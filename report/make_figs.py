@@ -232,6 +232,8 @@ def colour_key(ax, x, y, W, names):
         ax.add_patch(FancyBboxPatch((x + i * (bw + g), y), bw, 0.38, boxstyle="round,pad=0,rounding_size=0.035",
                                     fc=GROUP_COLS[i], ec="none"))
         lines, cur = [], ""
+        if "|" in nm:                                   # line break chosen by hand
+            lines, nm = [caps(s) for s in nm.split("|")[:-1]], nm.split("|")[-1]
         for word in caps(nm).split():
             nxt = f"{cur} {word}".strip()
             if cur and text_w(nxt, FS_TILE, bold=True, sans=True) > bw - 0.12:
@@ -248,7 +250,7 @@ def colour_key(ax, x, y, W, names):
 
 def fig_board_spin():
     pid = "2024-05-10"; lv = levels(pid)
-    names = ["Chutzpah", "Accessories for dog walking", "Things that spin", "Lead singers of ’70s rock bands"]
+    names = ["Chutzpah", "Accessories for|dog walking", "Things that spin", "Lead singers of|’70s rock bands"]
     W = 2 * PW + PGAP
     n = max(len(game(pid, "P1_greedy")), len(game(pid, "P2_map")))
     H = 0.64 + 0.17 + n * ROW
