@@ -40,27 +40,31 @@ def game(pid, pol):
 
 # ---------- pipeline ----------
 def fig_pipeline():
-    fig, ax = plt.subplots(figsize=(9, 3.4))
-    ax.set_xlim(-0.05, 9.1); ax.set_ylim(-0.25, 3.0); ax.axis("off")
+    fig, ax = plt.subplots(figsize=(9, 3.15))
+    ax.set_xlim(-0.05, 9.1); ax.set_ylim(0.05, 3.0); ax.axis("off")
     boxes = [
-        (0.0, "Suggest", "statistical", ["Llama 3.1 8B, many attempts", "word-similarity search", "wordplay code; Qwen 2.5 14B", "~145 candidate groups"]),
-        (3.15, "Score", "learned", ["calibrated logistic", "regression", "P(candidate is a real group)"]),
-        (6.25, "Play", "symbolic, exact", ["beliefs over all 2,627,625", "splits of 16 words", "greedy / best-guess / look-ahead"]),
+        (0.0, "Suggest", "statistical", ["Llama 3.1 8B, many attempts", "Word-similarity search",
+                                         "Later: wordplay code, a 14B model"], "About 145 candidates"),
+        (3.15, "Score", "learned", ["Calibrated logistic regression", "on each candidate's features"],
+         "P(real group), per candidate"),
+        (6.3, "Play", "symbolic, exact", ["Exact beliefs over all 2,627,625", "ways to split the 16 words"],
+         "Chooses the next guess"),
     ]
-    for x, name, kind, lines in boxes:
-        ax.add_patch(FancyBboxPatch((x, 0.75), 2.7, 2.0, boxstyle="round,pad=0.02,rounding_size=0.12",
+    for x, name, kind, lines, out in boxes:
+        ax.add_patch(FancyBboxPatch((x, 0.85), 2.75, 1.95, boxstyle="round,pad=0.02,rounding_size=0.12",
                                     fc="#F4F6F8", ec="#555555", lw=1.1))
-        ax.text(x + 1.35, 2.45, name, ha="center", fontsize=12.5, weight="bold", color=INK)
-        ax.text(x + 1.35, 2.17, kind, ha="center", fontsize=9.5, style="italic", color=QUIET)
+        ax.text(x + 1.375, 2.5, name, ha="center", fontsize=12.5, weight="bold", color=INK)
+        ax.text(x + 1.375, 2.24, kind, ha="center", fontsize=9.5, style="italic", color=QUIET)
         for i, l in enumerate(lines):
-            ax.text(x + 1.35, 1.82 - 0.27 * i, l, ha="center", fontsize=9, color=INK)
-    for x0, x1 in ((2.72, 3.13), (5.87, 6.23)):
-        ax.add_patch(FancyArrowPatch((x0, 1.75), (x1, 1.75), arrowstyle="-|>", mutation_scale=18, lw=1.5, color="#555555"))
-    # feedback loop: Play -> game -> Play
-    ax.add_patch(FancyArrowPatch((8.3, 0.73), (6.9, 0.73), connectionstyle="arc3,rad=-0.6", arrowstyle="-|>",
+            ax.text(x + 1.375, 1.9 - 0.25 * i, l, ha="center", fontsize=8.2, color=INK)
+        ax.text(x + 1.375, 1.05, out, ha="center", fontsize=8.6, weight="bold", color=INK)
+    for x0, x1 in ((2.79, 3.13), (5.94, 6.28)):
+        ax.add_patch(FancyArrowPatch((x0, 1.8), (x1, 1.8), arrowstyle="-|>", mutation_scale=18, lw=1.5, color="#555555"))
+    # feedback loop under the Play box
+    ax.add_patch(FancyArrowPatch((8.45, 0.83), (6.95, 0.83), connectionstyle="arc3,rad=-0.55", arrowstyle="-|>",
                                  mutation_scale=14, color=ACCENT, lw=1.4))
-    ax.text(6.0, 0.15, "each guess: the game answers correct / one away / wrong,\nand the beliefs are updated",
-            ha="right", va="center", fontsize=8.5, color=ACCENT)
+    ax.text(6.8, 0.42, "After each guess the game answers correct, one away or wrong,\nand the beliefs are updated.",
+            ha="right", va="center", fontsize=8.6, color=ACCENT)
     save(fig, "fig_pipeline")
 
 

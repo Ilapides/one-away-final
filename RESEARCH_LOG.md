@@ -162,7 +162,7 @@ puzzles, after the second model and the 14B checker for the best-guess player.
 - **Final test on 150 untouched puzzles** drawn from the unused 248: analysis plan drafted 7 December, not
   frozen; not run.
 - **Comparison with large API models,** promised in the proposal: not done.
-- **Abduction prompted by surprise** (report section 6.1): score complete explanations of the board (four
+- **Abduction prompted by surprise** (report section 6.2): score complete explanations of the board (four
   category labels plus a partition) by how well the labels explain their words. When the best explanation
   leaves words poorly explained, or a "one away" shows a word is misplaced, ask for a new label for just those
   words, and keep it if the best explanation improves sharply. Proposed, not built.
