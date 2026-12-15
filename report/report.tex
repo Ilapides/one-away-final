@@ -301,9 +301,11 @@ earlier answer had ruled out. After the same one away on \pw{carousel}, \pw{glob
 \begin{figure}[H]
 \centering
 \includegraphics{fig_board_spin}
-\caption{The same board played by the greedy player (left) and the best-guess player (right). Each tile is
-coloured by the real group its word belongs to, so a guess with mixed colours is wrong or one away. The greedy
-player's second guess repeats three words that the first answer had already ruled out as a group.}
+\caption{The 10 May 2024 board played by the greedy player (left) and the best-guess player (right). Each row of
+four tiles is a guess, with the game's answer in bold on the right; each tile is coloured by the real group its
+word belongs to (key at top), so a guess with mixed colours is wrong or one away. The same format is used in the
+figures that follow, where a single coloured bar is a real group. The greedy player's second guess repeats three
+words that the first answer had already ruled out as a group.}
 \label{fig:spin}
 \end{figure}
 
@@ -325,7 +327,8 @@ work. Figure~\ref{fig:shoe} shows the first; the table describes all three.
 \begin{figure}[H]
 \centering
 \includegraphics{fig_board_shoe}
-\caption{Both hurdles on one board (6 Apr 2024). Tiles are coloured by real group. \pw{shoe} belongs to the purple
+\caption{Both hurdles on one board (6 Apr 2024). Bars are the real groups; tiles are the player's guesses,
+coloured by real group. \pw{shoe} belongs to the purple
 fill-in-the-blank group \pw{horse}\blank, which was never suggested, so the player kept \pw{shoe} with the summer gear and
 left out a different summer word each time, losing on the third one away.}
 \label{fig:shoe}
@@ -376,8 +379,8 @@ game logs.
 \centering
 \includegraphics{fig_taxonomy}
 \caption{Four kinds of misdirection, one real example of each from the best-guess player's development games.
-Each panel shows one guess, with the game's answer in bold, and the two real groups its words came from. Tile
-colour is a word's real group.}
+Each panel shows one guess (tiles, with the game's answer in bold) and the two real groups its words came
+from (bars). Boards: 1 Feb 2024, 25 Jan 2024, 31 Jan 2025 and 9 Sep 2024.}
 \label{fig:taxonomy}
 \end{figure}
 
@@ -437,7 +440,7 @@ board.
 \begin{figure}[H]
 \centering
 \includegraphics{fig_control_boys}
-\caption{The same purple group on its real board and on a control board. The 8B model's 6 attempts never
+\caption{The same purple group on its real board (8 Sep 2024) and on a control board. The 8B model's 6 attempts never
 suggested \blank\ \pw{boys} on the real board and suggested it once on the control board.}
 \label{fig:boys}
 \end{figure}
@@ -716,8 +719,8 @@ $P(\lambda, \pi \mid B, L \cup \{\ell^\star\})$ is far below that of $P(\lambda,
 \centering
 \includegraphics{fig_aha}
 \caption{The ``aha'' on the 6 Apr 2024 board (an illustration of Equation~\eqref{eq:aha}, not output of our
-system). Without the label \pw{horse}\blank, any complete explanation leaves four words with no shared label. Adding
-that one label explains them and moves \pw{hat} back to summer gear.}
+system). Left, as tiles: the best explanation without the label \pw{horse}\blank, which leaves four words with no
+shared label. Right, as bars: adding that one label explains them and moves \pw{hat} back to summer gear.}
 \label{fig:aha}
 \end{figure}
 

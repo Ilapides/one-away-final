@@ -14,7 +14,7 @@ from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.patches import Circle, FancyBboxPatch, FancyArrowPatch, Rectangle
+from matplotlib.patches import FancyBboxPatch, FancyArrowPatch, Rectangle
 from matplotlib.font_manager import FontProperties
 from matplotlib.textpath import TextPath
 
@@ -83,17 +83,19 @@ def game(pid, pol):
 
 # ---------- shared style for board figures ----------
 # All sizes are in inches and the figures are placed in the report at natural size, so text is the same size in
-# every board figure. Tile colour is always the word's real group (yellow easiest, purple hardest); nothing else
-# is encoded by colour: the game's answer to a guess is written in bold next to it.
-TW, TH, TG = 0.64, 0.29, 0.05          # tile width, tile height, gap between tiles
+# every board figure. Two kinds of row, and nothing else:
+#   a guess       four separate tiles; label on the left says what happened, the game's answer is right-aligned
+#                 in bold at the tiles' right edge (so answers form one column);
+#   a real group  one coloured bar with the group's name centred on top and its words in the same four columns.
+# Colour is always a word's real group (yellow easiest, purple hardest) and encodes nothing else.
+TW, TH, TG = 0.66, 0.29, 0.05          # tile width, tile height, gap between tiles
 PW = 4 * TW + 3 * TG                   # panel width
 LAB = 0.20                             # label line above each row of tiles
 ROW = LAB + TH + 0.09                  # row pitch
 PGAP = 0.45                            # gap between side-by-side panels
-FS_TILE, FS_LAB, FS_TITLE, FS_NOTE = 7.6, 8.5, 10.0, 8.5
+FS_TILE, FS_LAB, FS_TITLE, FS_NOTE = 7.0, 8.5, 10.0, 8.5
 FS_DEF = 8.5                           # taxonomy definitions
 LAB_INK = "#333333"
-STATUS = {"correct": "#2E7D32", "one_away": "#E09B00", "wrong": "#C62828"}
 STATUS_WORD = {"correct": "correct", "one_away": "one away", "wrong": "wrong"}
 
 
@@ -145,13 +147,11 @@ def save_exact(fig, name):
     _png(name)
 
 
-def _fit(word, size, maxw):
-    w = text_w(word, size, bold=True, sans=True)
-    if w > maxw:
-        size = max(5.6, size * maxw / w * 0.98)
-        if text_w(word, size, bold=True, sans=True) > maxw:
-            OVERFLOW.append(f"tile {word!r} too wide at {size:.1f} pt")
-    return size
+def word_on_tile(word):
+    """Every tile word is set at the same size; flag any word that would not fit."""
+    if text_w(word, FS_TILE, bold=True, sans=True) > TW - 0.08:
+        OVERFLOW.append(f"tile {word!r} too wide")
+    return word
 
 
 def levels(pid):
@@ -161,36 +161,65 @@ def levels(pid):
 def tile(ax, x, y, word, level):
     ax.add_patch(FancyBboxPatch((x, y), TW, TH, boxstyle="round,pad=0,rounding_size=0.035", fc=GROUP_COLS[level],
                                 ec="none"))
-    put(ax, x + TW / 2, y + TH / 2, word, _fit(word, FS_TILE, TW - 0.08), INK, bold=True, sans=True,
-        ha="center", va="center")
+    put(ax, x + TW / 2, y + TH / 2, word_on_tile(word), FS_TILE, INK, bold=True, sans=True, ha="center", va="center")
 
 
-def outcome(st):
-    """The game's answer, in bold ink. Colour is kept for real groups only, so answers get no colour."""
-    return r"\textbf{" + STATUS_WORD[st] + "}"
+def left_right(ax, x, y, left, right=None, size=FS_LAB, color=LAB_INK):
+    """Text on the left; an answer right-aligned in bold at the panel's right edge."""
+    put(ax, x, y, left, size, color, va="center")
+    used = text_w(left, size) + (text_w(right, size, bold=True) + 0.15 if right else 0)
+    if used > PW + 1e-6:
+        OVERFLOW.append(f"{left!r} + {right!r} is {used:.2f} in, limit {PW:.2f}")
+    if right:
+        put(ax, x + PW, y, right, size, INK, bold=True, ha="right", va="center")
 
 
-def label(ax, x, y, text, status=None, color=LAB_INK, size=FS_LAB, maxw=PW, italic=False):
-    check(text, size, maxw, italic=italic)
-    put(ax, x, y, text, size, color, italic=italic, va="center")
+def title(ax, x, y, text, result=None):
+    """Panel title; a game result, if any, right-aligned like the answers below it."""
+    put(ax, x, y, text, FS_TITLE, INK, bold=True, va="center")
+    used = text_w(text, FS_TITLE, bold=True) + (text_w(result, FS_TITLE, bold=True) + 0.15 if result else 0)
+    if used > PW + 1e-6:
+        OVERFLOW.append(f"title {text!r} is too wide")
+    if result:
+        put(ax, x + PW, y, result, FS_TITLE, INK, bold=True, ha="right", va="center")
 
 
-def row(ax, x, y, text, words, lv, status=None):
-    """A labelled row of four tiles; y is the top of the label line."""
-    label(ax, x, y + 0.08, text, status)
+def guess_row(ax, x, y, left, answer, words, lv):
+    """A guess: four separate tiles. y is the top of the label line."""
+    left_right(ax, x, y + 0.08, left, answer)
     for j, w in enumerate(words):
         tile(ax, x + j * (TW + TG), y + LAB, w, lv[w])
 
 
-def title(ax, x, y, text, size=FS_TITLE, maxw=PW):
-    check(text, size, maxw, bold=True)
-    put(ax, x, y, text, size, INK, bold=True, va="center")
+def group_bar(ax, x, y, name, words, level):
+    """A real group: one bar in its colour, name centred on top, words in the four tile columns."""
+    ax.add_patch(FancyBboxPatch((x, y + 0.01), PW, LAB + TH - 0.01, boxstyle="round,pad=0,rounding_size=0.035",
+                                fc=GROUP_COLS[level], ec="none"))
+    check(name, FS_LAB, PW - 0.2)
+    put(ax, x + PW / 2, y + 0.125, name, FS_LAB, INK, ha="center", va="center")
+    for j, w in enumerate(words):
+        put(ax, x + j * (TW + TG) + TW / 2, y + LAB + TH / 2, word_on_tile(w), FS_TILE, INK, bold=True, sans=True,
+            ha="center", va="center")
 
 
 def guess_rows(ax, x, y, hist, lv, notes=None):
     for k, h in enumerate(hist):
-        note = (notes or {}).get(k + 1, "")
-        row(ax, x, y + k * ROW, f"Guess {k + 1} · {outcome(h['feedback'])}{note}", h["guess"], lv, h["feedback"])
+        left = f"Guess {k + 1}" + ((notes or {}).get(k + 1, ""))
+        guess_row(ax, x, y + k * ROW, left, STATUS_WORD[h["feedback"]], h["guess"], lv)
+
+
+def colour_key(ax, x, y, W, names):
+    """The colour key: the four real groups as bars with names only, across the full width."""
+    g = 0.06; bw = (W - 3 * g) / 4
+    for i, nm in enumerate(names):
+        ax.add_patch(FancyBboxPatch((x + i * (bw + g), y), bw, 0.40, boxstyle="round,pad=0,rounding_size=0.035",
+                                    fc=GROUP_COLS[i], ec="none"))
+        lines = wrap(nm, FS_LAB, bw - 0.12)
+        if len(lines) > 2:
+            OVERFLOW.append(f"key name {nm!r} needs {len(lines)} lines")
+        for k, l in enumerate(lines):
+            put(ax, x + i * (bw + g) + bw / 2, y + 0.20 + (k - (len(lines) - 1) / 2) * 0.15, l, FS_LAB, INK,
+                ha="center", va="center")
 
 
 def fig_board_spin():
@@ -198,34 +227,30 @@ def fig_board_spin():
     names = ["Chutzpah", "Accessories for dog walking", "Things that spin", "Lead singers of ’70s rock bands"]
     W = 2 * PW + PGAP
     n = max(len(game(pid, "P1_greedy")), len(game(pid, "P2_map")))
-    H = 1.0 + 0.3 + n * ROW
+    H = 0.66 + 0.17 + n * ROW
     fig, ax = canvas(W, H)
-    title(ax, 0, 0.14, "The real groups (10 May 2024)")
-    for gi, nm in enumerate(names):
-        x, y = (gi % 2) * (PW + PGAP), 0.42 + (gi // 2) * 0.24
-        ax.add_patch(FancyBboxPatch((x, y - 0.075), 0.26, 0.15, boxstyle="round,pad=0,rounding_size=0.03",
-                                    fc=GROUP_COLS[gi], ec="none"))
-        label(ax, x + 0.34, y, nm)
-    for c, (pol, head, notes) in enumerate((
-            ("P1_greedy", "Greedy player · lost", {2: " (ruled out by guess 1)"}),
-            ("P2_map", "Best-guess player · won", {5: " (PLANT swapped for TOP)"}))):
+    colour_key(ax, 0, 0, W, names)
+    for c, (pol, head, res, notes) in enumerate((
+            ("P1_greedy", "Greedy player", "lost", {2: ", ruled out by guess 1"}),
+            ("P2_map", "Best-guess player", "won", {5: ", PLANT swapped for TOP"}))):
         x = c * (PW + PGAP)
-        title(ax, x, 1.0, head)
-        guess_rows(ax, x, 1.17, game(pid, pol), lv, notes)
+        title(ax, x, 0.66, head, res)
+        guess_rows(ax, x, 0.83, game(pid, pol), lv, notes)
     save_exact(fig, "fig_board_spin")
 
 
 def fig_board_shoe():
     pid = "2024-04-06"; lv = levels(pid)
     names = ["Intrinsic motivators", "Summer gear", "Collection", "Horse___"]
-    W, H = 2 * PW + PGAP, 0.3 + 4 * ROW
+    W, H = 2 * PW + PGAP, 0.27 + 4 * ROW
     fig, ax = canvas(W, H)
-    title(ax, 0, 0.14, "The real groups (6 Apr 2024)")
+    title(ax, 0, 0.1, "The real groups")
     for gi, (nm, (_, ws)) in enumerate(zip(names, PUZ[pid])):
-        row(ax, 0, 0.31 + gi * ROW, nm, sorted(ws), lv)
+        group_bar(ax, 0, 0.27 + gi * ROW, nm, sorted(ws), gi)
     x = PW + PGAP
-    title(ax, x, 0.14, "Best-guess player · lost")
-    guess_rows(ax, x, 0.31, game(pid, "P2_map"), lv, {2: ", without HAT", 3: ", without SHORTS", 4: ", without TEE"})
+    title(ax, x, 0.1, "Best-guess player", "lost")
+    guess_rows(ax, x, 0.27, game(pid, "P2_map"), lv,
+               {2: ", HAT left out", 3: ", SHORTS left out", 4: ", TEE left out"})
     save_exact(fig, "fig_board_shoe")
 
 
@@ -235,41 +260,42 @@ def fig_taxonomy():
          "One word, two senses: its everyday sense fits one group, and the puzzle uses the other.",
          ("Guessed", ["CLIP", "CUT", "TRIM", "PRUNE"], "one_away"),
          [("Make shorter", ["CLIP", "CUT", "TRIM", "PARE"]), ("Wrinkly things", ["BRAIN", "PUG", "WALNUT", "PRUNE"])],
-         "1 Feb 2024 · PRUNE kept in 3 guesses · lost"),
+         ("PRUNE kept in 3 guesses", "lost")),
         ("2  Wordplay in disguise", "2024-01-25",
          "Its real group uses the word’s letters or sound, while its meaning points to another group.",
          ("Guessed", ["GLYPH", "ICON", "SYMBOL", "LEGEND"], "one_away"),
          [("Pictograph", ["GLYPH", "ICON", "SYMBOL", "CHARACTER"]),
           ("Words beginning with body parts", ["HANDSOME", "HIPPO", "LIPID", "LEGEND"])],
-         "25 Jan 2024 · LEGEND kept in 2 guesses · lost"),
+         ("LEGEND kept in 2 guesses", "lost")),
         ("3  Phantom group", "2025-01-31",
          "Four words that look like a group but come from two different real groups.",
-         ("Guessed (rated 68% likely)", ["BACK", "BREAST", "CHEST", "TRUNK"], "wrong"),
+         ("Guessed, rated 68% likely", ["BACK", "BREAST", "CHEST", "TRUNK"], "wrong"),
          [("Starts of swimming strokes", ["BACK", "BREAST", "BUTTER", "FREE"]),
           ("Storage containers", ["CASE", "CRATE", "CHEST", "TRUNK"])],
-         "31 Jan 2025 · won after this mistake"),
+         ("Recovered from this mistake", "won")),
         ("4  Weak link", "2024-09-09",
          "A real group whose last member fits only in an unusual sense, so another word looks better.",
          ("Guessed", ["PLATTER", "SAMPLER", "TASTING", "COMMUNITY"], "one_away"),
          [("Flavor assortment", ["PLATTER", "SAMPLER", "TASTING", "FLIGHT"]),
           ("Sitcoms", ["BLOSSOM", "COACH", "FULL HOUSE", "COMMUNITY"])],
-         "9 Sep 2024 · FLIGHT never tried · lost"),
+         ("FLIGHT never tried", "lost")),
     ]
-    PH = 0.62 + 3 * ROW + 0.22
+    PH = 0.62 + 3 * ROW + 0.16
     W, H = 2 * PW + PGAP, 2 * PH + 0.3
     fig, ax = canvas(W, H)
-    for i, (head, pid, defn, (glab, gw, gst), real, foot) in enumerate(panels):
+    for i, (head, pid, defn, (glab, gw, gst), real, (foot, res)) in enumerate(panels):
         lv = levels(pid)
         x, y = (i % 2) * (PW + PGAP), (i // 2) * (PH + 0.3)
-        title(ax, x, y + 0.12, head)
-        if len(wrap(defn, FS_DEF, PW)) > 2:
+        title(ax, x, y + 0.1, head)
+        lines = wrap(defn, FS_DEF, PW)
+        if len(lines) > 2:
             OVERFLOW.append(f"definition longer than two lines: {defn!r}")
-        for k, line in enumerate(wrap(defn, FS_DEF, PW)):
-            label(ax, x, y + 0.33 + k * 0.155, line, color=INK, size=FS_DEF)
-        row(ax, x, y + 0.62, f"{glab} · {outcome(gst)}", gw, lv, gst)
+        for k, line in enumerate(lines):
+            put(ax, x, y + 0.29 + k * 0.155, line, FS_DEF, INK, va="center")
+        guess_row(ax, x, y + 0.58, glab, STATUS_WORD[gst], gw, lv)
         for k, (nm, ws) in enumerate(real):
-            row(ax, x, y + 0.62 + (k + 1) * ROW, nm, ws, lv)
-        label(ax, x, y + 0.62 + 3 * ROW + 0.08, foot, color=LAB_INK, size=FS_NOTE, italic=True)
+            group_bar(ax, x, y + 0.58 + (k + 1) * ROW, nm, ws, lv[ws[0]])
+        left_right(ax, x, y + 0.58 + 3 * ROW + 0.06, foot, res)
     save_exact(fig, "fig_taxonomy")
 
 
@@ -282,41 +308,39 @@ def fig_control_boys():
             ("Be adjacent to", ["ABUT", "FLANK", "NEIGHBOR", "TOUCH"]),
             ("N.F.L. team member", ["COWBOY", "JET", "RAM", "RAVEN"]),
             ("___ Boys (unchanged)", ["BAD", "BEACH", "HARDY", "PET SHOP"])]
-    W, H = 2 * PW + PGAP, 0.3 + 4 * ROW + 0.3
+    W, H = 2 * PW + PGAP, 0.27 + 4 * ROW + 0.2
     fig, ax = canvas(W, H)
-    for c, (head, rows, n, st) in enumerate((("Real board (8 Sep 2024)", real, 0, "wrong"),
-                                            ("Control board (groups swapped)", ctrl, 1, "correct"))):
+    for c, (head, rows, n) in enumerate((("Real board", real, 0), ("Control board (groups swapped)", ctrl, 1))):
         x = c * (PW + PGAP)
-        title(ax, x, 0.14, head)
+        title(ax, x, 0.1, head)
         for gi, (nm, ws) in enumerate(rows):
-            row(ax, x, 0.31 + gi * ROW, nm, ws, {w: gi for w in ws})
-        label(ax, x, 0.31 + 4 * ROW + 0.12, f"___ Boys suggested in {n} of 6 attempts", st, color=INK)
+            group_bar(ax, x, 0.27 + gi * ROW, nm, ws, gi)
+        left_right(ax, x, 0.27 + 4 * ROW + 0.06, "___ Boys suggested", f"{n} of 6 attempts")
     save_exact(fig, "fig_control_boys")
 
 
 def fig_aha():
     pid = "2024-04-06"; lv = levels(pid)
-    before = [("Intrinsic motivators", ["DESIRE", "DRIVE", "RESOLVE", "WILL"], "correct"),
-              ("Summer gear, but SHOE fits only loosely", ["SHORTS", "SUNGLASSES", "TEE", "SHOE"], "wrong"),
-              ("Collection", ["ARRAY", "BATTERY", "SERIES", "SET"], "correct"),
-              ("No label fits these four", ["FLY", "POWER", "RADISH", "HAT"], "wrong")]
-    after = [("Intrinsic motivators", ["DESIRE", "DRIVE", "RESOLVE", "WILL"], "correct"),
-             ("Summer gear", ["SHORTS", "SUNGLASSES", "TEE", "HAT"], "correct"),
-             ("Collection", ["ARRAY", "BATTERY", "SERIES", "SET"], "correct"),
-             ("Horse___, the new label", ["FLY", "POWER", "RADISH", "SHOE"], "correct")]
-    gap = 0.8
-    W, H = 2 * PW + gap, 0.3 + 4 * ROW
+    before = [("Intrinsic motivators", ["DESIRE", "DRIVE", "RESOLVE", "WILL"], "fits"),
+              ("Summer gear", ["SHORTS", "SUNGLASSES", "TEE", "SHOE"], "fits loosely"),
+              ("Collection", ["ARRAY", "BATTERY", "SERIES", "SET"], "fits"),
+              ("Left over", ["FLY", "POWER", "RADISH", "HAT"], "no shared label")]
+    after = [("Intrinsic motivators", ["DESIRE", "DRIVE", "RESOLVE", "WILL"]),
+             ("Summer gear", ["HAT", "SHORTS", "SUNGLASSES", "TEE"]),
+             ("Collection", ["ARRAY", "BATTERY", "SERIES", "SET"]),
+             ("Horse___, the new label", ["FLY", "POWER", "RADISH", "SHOE"])]
+    gap = 0.7
+    W, H = 2 * PW + gap, 0.27 + 4 * ROW
     fig, ax = canvas(W, H)
-    for c, (head, rows) in enumerate((("Before: no label fits four words", before),
-                                      ("After adding one label, Horse___", after))):
-        x = c * (PW + gap)
-        title(ax, x, 0.14, head)
-        for gi, (nm, ws, st) in enumerate(rows):
-            label(ax, x, 0.31 + gi * ROW + 0.08, nm, st)
-            for j, w in enumerate(ws):
-                tile(ax, x + j * (TW + TG), 0.31 + gi * ROW + LAB, w, lv[w])
-    ym = 0.31 + 1.5 * ROW + LAB
-    ax.add_patch(FancyArrowPatch((PW + 0.14, ym + 0.12), (PW + gap - 0.14, ym + 0.12), arrowstyle="-|>",
+    title(ax, 0, 0.1, "Best explanation without Horse___")
+    for gi, (nm, ws, verdict) in enumerate(before):
+        guess_row(ax, 0, 0.27 + gi * ROW, nm, verdict, ws, lv)
+    x = PW + gap
+    title(ax, x, 0.1, "After adding one label")
+    for gi, (nm, ws) in enumerate(after):
+        group_bar(ax, x, 0.27 + gi * ROW, nm, ws, gi)
+    ym = 0.27 + 1.5 * ROW + LAB
+    ax.add_patch(FancyArrowPatch((PW + 0.12, ym + 0.12), (PW + gap - 0.12, ym + 0.12), arrowstyle="-|>",
                                  mutation_scale=16, lw=1.8, color=INK))
     put(ax, PW + gap / 2, ym - 0.08, "Aha!", 11, INK, bold=True, ha="center", va="center")
     save_exact(fig, "fig_aha")
