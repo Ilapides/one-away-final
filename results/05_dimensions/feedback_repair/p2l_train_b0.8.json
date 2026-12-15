@@ -1,0 +1,2188 @@
+{
+ "split": "train",
+ "beta": 0.8,
+ "P2": {
+  "win": 0.15,
+  "repair": 0.24873096446700507,
+  "one_aways": 197,
+  "mean_groups": 1.25
+ },
+ "P2L": {
+  "win": 0.10833333333333334,
+  "repair": 0.14893617021276595,
+  "one_aways": 188,
+  "mean_groups": 1.05
+ },
+ "P2L_minus_P2": [
+  -0.041666666666666664,
+  -0.1,
+  0.016666666666666666
+ ],
+ "llm_valid_rate": 0.9355281207133059,
+ "games": {
+  "P2": {
+   "2024-01-07": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-01-26": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-02-04": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-02-05": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-02-15": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-02-18": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-02-24": {
+    "won": true,
+    "mistakes": 0,
+    "groups": 4,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-03-02": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-03-09": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-03-22": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-04-08": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-04-19": {
+    "won": true,
+    "mistakes": 1,
+    "groups": 4,
+    "oa": 1,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-05-04": {
+    "won": true,
+    "mistakes": 2,
+    "groups": 4,
+    "oa": 1,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-05-05": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-05-08": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-05-17": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-05-24": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-05-27": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-06-01": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-06-09": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-07-20": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-08-07": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-08-18": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-08-19": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 3,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-08-24": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-08-25": {
+    "won": true,
+    "mistakes": 3,
+    "groups": 4,
+    "oa": 2,
+    "rep": 2,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-08-31": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-09-07": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-09-17": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-09-18": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-09-26": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-09-29": {
+    "won": true,
+    "mistakes": 3,
+    "groups": 4,
+    "oa": 3,
+    "rep": 2,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-10-02": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-10-17": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 3,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-10-22": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-10-28": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-10-29": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-11-16": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 2,
+    "rep": 2,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-12-05": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-12-16": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-12-21": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-12-26": {
+    "won": true,
+    "mistakes": 2,
+    "groups": 4,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-01-06": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-01-25": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-01-27": {
+    "won": true,
+    "mistakes": 3,
+    "groups": 4,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-01-28": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-02-04": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-02-20": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 3,
+    "rep": 2,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-03-11": {
+    "won": true,
+    "mistakes": 3,
+    "groups": 4,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-03-16": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-04-12": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-04-17": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-04-24": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-05-03": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-05-16": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 3,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-05-19": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-05-20": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-05-24": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-05-25": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-05-31": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-06-03": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-06-07": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-06-16": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 3,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-06-25": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-06-29": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-07-05": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-07-08": {
+    "won": true,
+    "mistakes": 2,
+    "groups": 4,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-07-15": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-07-18": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-07-22": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-07-23": {
+    "won": true,
+    "mistakes": 0,
+    "groups": 4,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-08-01": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-08-09": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-08-13": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-08-16": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-08-24": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-08-30": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-09-13": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 3,
+    "rep": 2,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-09-28": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-10-21": {
+    "won": true,
+    "mistakes": 3,
+    "groups": 4,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-10-24": {
+    "won": true,
+    "mistakes": 2,
+    "groups": 4,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-12-02": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-12-10": {
+    "won": true,
+    "mistakes": 3,
+    "groups": 4,
+    "oa": 3,
+    "rep": 2,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-12-12": {
+    "won": true,
+    "mistakes": 2,
+    "groups": 4,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-12-13": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-12-22": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 3,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-01-10": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-01-24": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-01-25": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-01-28": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 3,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-02-02": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 1,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-02-03": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-02-04": {
+    "won": true,
+    "mistakes": 0,
+    "groups": 4,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-02-25": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-02-27": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-03-06": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 2,
+    "rep": 2,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-03-14": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-03-16": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-03-23": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-04-02": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-04-16": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-04-23": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-04-25": {
+    "won": true,
+    "mistakes": 3,
+    "groups": 4,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-05-29": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-05-30": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-07-02": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-07-04": {
+    "won": true,
+    "mistakes": 3,
+    "groups": 4,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-07-08": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-07-10": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-07-15": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-07-24": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-08-07": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-08-14": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-08-16": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 3,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-08-31": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-09-07": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-09-11": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-09-12": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 3,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-09-21": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-09-29": {
+    "won": true,
+    "mistakes": 2,
+    "groups": 4,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 0,
+    "llm_calls": 0
+   }
+  },
+  "P2L": {
+   "2024-01-07": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-01-26": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 11,
+    "llm_calls": 12
+   },
+   "2024-02-04": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 9,
+    "llm_calls": 9
+   },
+   "2024-02-05": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 9,
+    "llm_calls": 9
+   },
+   "2024-02-15": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2024-02-18": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 12,
+    "llm_calls": 12
+   },
+   "2024-02-24": {
+    "won": true,
+    "mistakes": 0,
+    "groups": 4,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-03-02": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 3,
+    "rep": 1,
+    "valid_answers": 5,
+    "llm_calls": 9
+   },
+   "2024-03-09": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-03-22": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 2,
+    "rep": 2,
+    "valid_answers": 9,
+    "llm_calls": 9
+   },
+   "2024-04-08": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 12,
+    "llm_calls": 12
+   },
+   "2024-04-19": {
+    "won": true,
+    "mistakes": 3,
+    "groups": 4,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 6,
+    "llm_calls": 6
+   },
+   "2024-05-04": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 6,
+    "llm_calls": 6
+   },
+   "2024-05-05": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 6,
+    "llm_calls": 6
+   },
+   "2024-05-08": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 7,
+    "llm_calls": 9
+   },
+   "2024-05-17": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-05-24": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2024-05-27": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 6,
+    "llm_calls": 6
+   },
+   "2024-06-01": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 9,
+    "llm_calls": 9
+   },
+   "2024-06-09": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2024-07-20": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 3,
+    "rep": 1,
+    "valid_answers": 12,
+    "llm_calls": 12
+   },
+   "2024-08-07": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2024-08-18": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 1,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2024-08-19": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 3,
+    "rep": 2,
+    "valid_answers": 9,
+    "llm_calls": 9
+   },
+   "2024-08-24": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 3,
+    "rep": 1,
+    "valid_answers": 12,
+    "llm_calls": 12
+   },
+   "2024-08-25": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2024-08-31": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2024-09-07": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 8,
+    "llm_calls": 9
+   },
+   "2024-09-17": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-09-18": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2024-09-26": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 8,
+    "llm_calls": 9
+   },
+   "2024-09-29": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 9,
+    "llm_calls": 9
+   },
+   "2024-10-02": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 7,
+    "llm_calls": 9
+   },
+   "2024-10-17": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 8,
+    "llm_calls": 9
+   },
+   "2024-10-22": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 7,
+    "llm_calls": 9
+   },
+   "2024-10-28": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2024-10-29": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 6,
+    "llm_calls": 6
+   },
+   "2024-11-16": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2024-12-05": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2024-12-16": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 1,
+    "valid_answers": 5,
+    "llm_calls": 6
+   },
+   "2024-12-21": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 6,
+    "llm_calls": 6
+   },
+   "2024-12-26": {
+    "won": true,
+    "mistakes": 2,
+    "groups": 4,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-01-06": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 3,
+    "rep": 1,
+    "valid_answers": 9,
+    "llm_calls": 9
+   },
+   "2025-01-25": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 1,
+    "llm_calls": 3
+   },
+   "2025-01-27": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 12,
+    "llm_calls": 12
+   },
+   "2025-01-28": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 9,
+    "llm_calls": 9
+   },
+   "2025-02-04": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2025-02-20": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 12,
+    "llm_calls": 12
+   },
+   "2025-03-11": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2025-03-16": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 6,
+    "llm_calls": 6
+   },
+   "2025-04-12": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 12,
+    "llm_calls": 12
+   },
+   "2025-04-17": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2025-04-24": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2025-05-03": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 2,
+    "llm_calls": 3
+   },
+   "2025-05-16": {
+    "won": true,
+    "mistakes": 2,
+    "groups": 4,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 6,
+    "llm_calls": 6
+   },
+   "2025-05-19": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2025-05-20": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2025-05-24": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 6,
+    "llm_calls": 9
+   },
+   "2025-05-25": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 9,
+    "llm_calls": 9
+   },
+   "2025-05-31": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 6,
+    "llm_calls": 6
+   },
+   "2025-06-03": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 6,
+    "llm_calls": 6
+   },
+   "2025-06-07": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2025-06-16": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 8,
+    "llm_calls": 9
+   },
+   "2025-06-25": {
+    "won": true,
+    "mistakes": 2,
+    "groups": 4,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2025-06-29": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-07-05": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2025-07-08": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 12,
+    "llm_calls": 12
+   },
+   "2025-07-15": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-07-18": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 9,
+    "llm_calls": 9
+   },
+   "2025-07-22": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 9,
+    "llm_calls": 9
+   },
+   "2025-07-23": {
+    "won": true,
+    "mistakes": 0,
+    "groups": 4,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-08-01": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-08-09": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 9,
+    "llm_calls": 9
+   },
+   "2025-08-13": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2025-08-16": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 11,
+    "llm_calls": 12
+   },
+   "2025-08-24": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 12,
+    "llm_calls": 12
+   },
+   "2025-08-30": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 9,
+    "llm_calls": 9
+   },
+   "2025-09-13": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 3,
+    "llm_calls": 6
+   },
+   "2025-09-28": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2025-10-21": {
+    "won": true,
+    "mistakes": 2,
+    "groups": 4,
+    "oa": 1,
+    "rep": 1,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2025-10-24": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 5,
+    "llm_calls": 6
+   },
+   "2025-12-02": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 10,
+    "llm_calls": 12
+   },
+   "2025-12-10": {
+    "won": true,
+    "mistakes": 3,
+    "groups": 4,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 5,
+    "llm_calls": 6
+   },
+   "2025-12-12": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 6,
+    "llm_calls": 6
+   },
+   "2025-12-13": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 6,
+    "llm_calls": 6
+   },
+   "2025-12-22": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 6,
+    "llm_calls": 6
+   },
+   "2026-01-10": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 12,
+    "llm_calls": 12
+   },
+   "2026-01-24": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 8,
+    "llm_calls": 9
+   },
+   "2026-01-25": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 11,
+    "llm_calls": 12
+   },
+   "2026-01-28": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 12,
+    "llm_calls": 12
+   },
+   "2026-02-02": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2026-02-03": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2026-02-04": {
+    "won": true,
+    "mistakes": 0,
+    "groups": 4,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-02-25": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 3,
+    "rep": 1,
+    "valid_answers": 9,
+    "llm_calls": 9
+   },
+   "2026-02-27": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 8,
+    "llm_calls": 9
+   },
+   "2026-03-06": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 3,
+    "rep": 1,
+    "valid_answers": 11,
+    "llm_calls": 12
+   },
+   "2026-03-14": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 6,
+    "llm_calls": 6
+   },
+   "2026-03-16": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 9,
+    "llm_calls": 9
+   },
+   "2026-03-23": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 2,
+    "rep": 1,
+    "valid_answers": 5,
+    "llm_calls": 9
+   },
+   "2026-04-02": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-04-16": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 1,
+    "llm_calls": 3
+   },
+   "2026-04-23": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2026-04-25": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 6,
+    "llm_calls": 6
+   },
+   "2026-05-29": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2026-05-30": {
+    "won": true,
+    "mistakes": 3,
+    "groups": 4,
+    "oa": 1,
+    "rep": 1,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2026-07-02": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2026-07-04": {
+    "won": true,
+    "mistakes": 1,
+    "groups": 4,
+    "oa": 1,
+    "rep": 1,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2026-07-08": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 2,
+    "llm_calls": 3
+   },
+   "2026-07-10": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 3,
+    "rep": 1,
+    "valid_answers": 12,
+    "llm_calls": 12
+   },
+   "2026-07-15": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 9,
+    "llm_calls": 9
+   },
+   "2026-07-24": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2026-08-07": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 3,
+    "rep": 0,
+    "valid_answers": 11,
+    "llm_calls": 12
+   },
+   "2026-08-14": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 6,
+    "llm_calls": 6
+   },
+   "2026-08-16": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 2,
+    "oa": 3,
+    "rep": 1,
+    "valid_answers": 6,
+    "llm_calls": 9
+   },
+   "2026-08-31": {
+    "won": true,
+    "mistakes": 3,
+    "groups": 4,
+    "oa": 1,
+    "rep": 1,
+    "valid_answers": 3,
+    "llm_calls": 3
+   },
+   "2026-09-07": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 1,
+    "rep": 0,
+    "valid_answers": 6,
+    "llm_calls": 6
+   },
+   "2026-09-11": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 2,
+    "rep": 0,
+    "valid_answers": 9,
+    "llm_calls": 9
+   },
+   "2026-09-12": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 1,
+    "oa": 3,
+    "rep": 1,
+    "valid_answers": 10,
+    "llm_calls": 12
+   },
+   "2026-09-21": {
+    "won": false,
+    "mistakes": 4,
+    "groups": 0,
+    "oa": 0,
+    "rep": 0,
+    "valid_answers": 0,
+    "llm_calls": 0
+   },
+   "2026-09-29": {
+    "won": true,
+    "mistakes": 1,
+    "groups": 4,
+    "oa": 1,
+    "rep": 1,
+    "valid_answers": 3,
+    "llm_calls": 3
+   }
+  }
+ }
+}

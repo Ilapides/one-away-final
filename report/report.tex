@@ -282,7 +282,7 @@ a first look at these puzzles, so the top two bars are slightly optimistic.}
 \end{figure}
 
 The model cannot use ``one away'' on its own: asked to repair a one-away guess, it names the exact fix 6\% of the
-time \todo{source file for the 6\% repair rate; not found in the evidence folders}.
+time (79 of 1,311 answers; it picks the right word to drop 40\% of the time).
 
 \paragraph{Example: using feedback exactly (10 May 2024).} The board's four groups were:
 \begin{itemize}
@@ -466,7 +466,7 @@ Sampling temperature & 0.8, 1.0, 1.2 & Recall flat: 40.5\%, 39.8\%, 39.8\% (8B, 
 Prompt type & Brainstorm; categories first; wordplay only; phrase lists & First two complement each other; wordplay-only found 2 of 100 purples \\
 Wordplay in code & Compounds, sound-alikes, anagrams, hidden words & Covers 11\% of purples with few false candidates \\
 Board size & 16 words; 12 and 8 left after solving groups & With 8 words left the model suggests 86\% of real groups, against 40.5\% on the full board \\
-Board date & 2023 vs 2024 puzzles & All models suggest more real groups on 2023 puzzles (about 48\% vs 40\%) \todo{source file}, including one trained before Connections existed: this suggests puzzles got harder, not that they were memorised \\
+Board date & 2023 vs later puzzles & All three models suggest more real groups on 2023 puzzles than on the 2024--2026 development puzzles (48--49\% vs 38--41\%), including one trained before Connections existed: this suggests puzzles got harder, not that they were memorised \\
 Scorer & Logistic regression vs gradient-boosted trees & Trees rank slightly better (AUC 0.84 vs 0.82) but win fewer games (18\% vs 21\%) \\
 Second model & One model vs two at 36 attempts & Development: $+10$ points \rng{+2}{+18}. Held-out: $+2.0$ \rng{-2.3}{+6.3}; the gain came from more attempts, not a second model \\
 Re-asking on remaining words & During play & Held-out: $+4.6$ \rng{+0.6}{+8.6} for the look-ahead player on the base system; no clear gain on top of the best combination \\
@@ -808,11 +808,14 @@ checker's scores were fitted on, and the widened version gave $+4.0$ on the same
 puzzles was used in fitting, but the decision to change the checker was made after looking at them, so the
 checker's gain and the best-combination wins that include it (34.6\% and 36.3\%) are somewhat optimistic. A
 final test on the 150 untouched puzzles, planned under rules fixed in advance, would settle it; we did not run it.
-\item \textbf{We reached for bigger models before fixing the front end.} The first held-out round (29 October)
-already showed that only 53\% of real groups, and 21\% of purple groups, were ever suggested. Our plan gave
-that two weeks and then moved on to larger models and an API comparison. The size sweep later showed that a 14B model suggests no
-more real groups than the 8B model (recall 38\% against 40.5\%), and the analysis that located and priced the
-two hurdles came only in December.
+\item \textbf{We planned to scale up before the base problem was solved.} The first held-out round (29 October)
+showed that the suggesters were the bottleneck: only 53\% of real groups, and 21\% of purple groups, were ever
+suggested. The plan we wrote the same day still gave half of the next stage to scaling up: 32-word boards with
+an approximate belief tracker, on top of the larger models and API comparison in the proposal. Neither was
+needed. Exact tracking on 16-word boards was not what lost games, and a 14B model suggests no more real groups
+than the 8B model (recall 38\% against 40.5\%). At the mid-November checkpoints neither the new front end nor
+the larger boards had a single measurement; the analysis that located and priced the two hurdles came only in
+December.
 \item \textbf{We built infrastructure for a project we did not have.} We self-hosted a development server where
 AI coding agents worked alongside us, including an unattended bot account. Its setup and repairs fill seven logs
 between 29 October and 3 November (setup scripts written for a different operating system, a broken agent
@@ -838,9 +841,9 @@ folder and one agent at a time would have cost less than the automation saved.
 commit.
 \item \textbf{Models:} Llama 3.2 3B, Llama 3.1 8B, Qwen 2.5 14B, Qwen3 14B and nomic-embed-text, run locally
 through Ollama.
-\item \textbf{Libraries:} NumPy, SciPy, scikit-learn, Matplotlib, Requests, pytest \todo{add wordplay
-libraries}.
-\item \textbf{Word resources:} WordNet and word lists for the wordplay code.
+\item \textbf{Libraries:} NumPy, SciPy, scikit-learn, Matplotlib, Requests, pytest; for the wordplay code, wordfreq, pronouncing and NLTK.
+\item \textbf{Word resources:} WordNet (through NLTK), the CMU Pronouncing Dictionary (through pronouncing) and
+wordfreq's word-frequency lists, for the wordplay code.
 \item \textbf{Generative AI:} Claude (Anthropic), through Claude Code, was used to write and test much of the
 code, run experiments, analyse results and draft documents including this report. The team set the questions,
 chose the designs, reviewed the results and owns the judgement of what works and why it fails. The
@@ -853,8 +856,8 @@ member confirms and adds specifics}
 \begin{thebibliography}{99}
 \bibitem{samadarshi} P.~Samadarshi, M.~Mustafa, A.~Kulkarni, R.~Rothkopf, T.~Chakrabarty, S.~Muresan.
 \emph{Connecting the Dots: Evaluating Abstract Reasoning Capabilities of LLMs Using the New York Times Connections
-Word Game}. arXiv:2406.11012v7, 2024 \todo{arXiv lists no venue; confirm EMNLP 2024 before citing it}.
-\url{https://arxiv.org/abs/2406.11012}
+Word Game}. In \emph{Proceedings of EMNLP 2024}, pages 21219--21236, 2024. arXiv:2406.11012.
+\url{https://aclanthology.org/2024.emnlp-main.1182/}
 \bibitem{naeini} S.~Alavi Naeini, R.~Saqur, M.~Saeidi, J.~Giorgi, B.~Taati. \emph{Large Language Models are
 Fixated by Red Herrings: Exploring Creative Problem Solving and Einstellung Effect using the Only Connect Wall
 Dataset}. NeurIPS 2023 Track on Datasets and Benchmarks; arXiv:2306.11167v4.

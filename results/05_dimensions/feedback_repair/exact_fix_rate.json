@@ -1,0 +1,23 @@
+{
+ "dev": {
+  "answers": 573,
+  "valid": 541,
+  "right_odd_word": 211,
+  "exact_fix": 34,
+  "exact_fix_rate": 0.0593
+ },
+ "train": {
+  "answers": 738,
+  "valid": 691,
+  "right_odd_word": 315,
+  "exact_fix": 45,
+  "exact_fix_rate": 0.061
+ },
+ "all": {
+  "answers": 1311,
+  "valid": 1232,
+  "right_odd_word": 526,
+  "exact_fix": 79,
+  "exact_fix_rate": 0.0603
+ }
+}

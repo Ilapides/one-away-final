@@ -1,0 +1,44 @@
+{
+ "llama3-8b": {
+  "2023": {
+   "puzzles": 60,
+   "recall": 0.4875
+  },
+  "dev_all": {
+   "puzzles": 100,
+   "recall": 0.3975
+  },
+  "dev_2024": {
+   "puzzles": 34,
+   "recall": 0.4191
+  }
+ },
+ "llama3.1-8b": {
+  "2023": {
+   "puzzles": 60,
+   "recall": 0.4792
+  },
+  "dev_all": {
+   "puzzles": 100,
+   "recall": 0.405
+  },
+  "dev_2024": {
+   "puzzles": 34,
+   "recall": 0.4044
+  }
+ },
+ "qwen2.5-14b": {
+  "2023": {
+   "puzzles": 60,
+   "recall": 0.4917
+  },
+  "dev_all": {
+   "puzzles": 100,
+   "recall": 0.3825
+  },
+  "dev_2024": {
+   "puzzles": 34,
+   "recall": 0.3971
+  }
+ }
+}
