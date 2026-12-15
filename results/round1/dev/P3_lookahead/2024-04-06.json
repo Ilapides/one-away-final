@@ -1,0 +1,78 @@
+{
+ "pid": "2024-04-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ARRAY",
+    "BATTERY",
+    "DRIVE",
+    "POWER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4459,
+   "q": 0.3607,
+   "q_map": 0.3607,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9101,
+   "nodes": 18451
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "SHOE",
+    "SHORTS",
+    "SUNGLASSES",
+    "TEE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3789,
+   "q": 0.1684,
+   "q_map": 0.1684,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.7534,
+   "nodes": 6512
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HAT",
+    "SHOE",
+    "SUNGLASSES",
+    "TEE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.7284,
+   "q": 0.1151,
+   "q_map": 0.1151,
+   "deviates_from_map": false,
+   "n_alive": 235200,
+   "trunc_mass": 0.9298,
+   "nodes": 1521
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HAT",
+    "SHOE",
+    "SHORTS",
+    "SUNGLASSES"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4451,
+   "q": 0.0183,
+   "q_map": 0.0183,
+   "deviates_from_map": false,
+   "n_alive": 68040,
+   "trunc_mass": 0.9626,
+   "nodes": 124
+  }
+ ],
+ "seconds": 3.044
+}

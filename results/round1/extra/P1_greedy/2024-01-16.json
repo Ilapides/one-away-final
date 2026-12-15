@@ -1,0 +1,50 @@
+{
+ "pid": "2024-01-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CANT",
+    "DUPE",
+    "FOOL",
+    "TRICK"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DUPE",
+    "LEAN",
+    "SKINNY",
+    "SLOPE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOOB",
+    "CANT",
+    "DOPE",
+    "DUPE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOOB",
+    "CANT",
+    "DUPE",
+    "TRICK"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.001
+}

@@ -1,0 +1,78 @@
+{
+ "pid": "2024-06-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FORM",
+    "FOUNTAIN",
+    "PINWHEEL",
+    "SHAPE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1553,
+   "q": 0.2555,
+   "q_map": 0.2555,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6128,
+   "nodes": 22585
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FAIRY",
+    "FLAMINGO",
+    "FOLK",
+    "GNOME"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1044,
+   "q": 0.1121,
+   "q_map": 0.1121,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.4928,
+   "nodes": 7167
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUSH",
+    "FISH",
+    "FLAMINGO",
+    "GNOME"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0265,
+   "q": 0.0236,
+   "q_map": 0.0222,
+   "deviates_from_map": true,
+   "n_alive": 2104830,
+   "trunc_mass": 0.3819,
+   "nodes": 1616
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUSH",
+    "COUNTRY",
+    "STATE",
+    "WOODS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.04,
+   "q": 0.0046,
+   "q_map": 0.0034,
+   "deviates_from_map": true,
+   "n_alive": 1888290,
+   "trunc_mass": 0.3802,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.319
+}

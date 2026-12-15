@@ -1,0 +1,62 @@
+{
+ "pid": "2024-05-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HEADLINER",
+    "LEAD",
+    "PRINCIPAL",
+    "STAR"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GARLIC",
+    "ONION",
+    "SANDWICH",
+    "SILVER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GARLIC",
+    "MUSIC",
+    "ONION",
+    "SANDWICH"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GARLIC",
+    "ONION",
+    "SANDWICH",
+    "SODA"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GARLIC",
+    "ONION",
+    "SILVER",
+    "SODA"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

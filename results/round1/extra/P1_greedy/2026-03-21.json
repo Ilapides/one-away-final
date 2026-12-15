@@ -1,0 +1,50 @@
+{
+ "pid": "2026-03-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BISHOP",
+    "CROWN",
+    "GOAL",
+    "KING"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BISHOP",
+    "CROWN",
+    "KING",
+    "MARK"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BISHOP",
+    "CAPTURE",
+    "CROWN",
+    "KING"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BISHOP",
+    "CROWN",
+    "KING",
+    "RICH"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

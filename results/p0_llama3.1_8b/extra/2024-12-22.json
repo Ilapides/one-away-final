@@ -1,0 +1,53 @@
+{
+ "pid": "2024-12-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ABBA",
+    "COCONUT",
+    "CROWN",
+    "KAYAK"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ABBA",
+    "COCONUT",
+    "KAYAK",
+    "SKULL"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ABBA",
+    "KAYAK",
+    "KOJAK",
+    "MONK"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ABBA",
+    "KOJAK",
+    "LAUREL",
+    "MONK"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

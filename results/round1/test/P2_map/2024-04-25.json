@@ -1,0 +1,72 @@
+{
+ "pid": "2024-04-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BODY",
+    "CELL",
+    "HEART",
+    "NUCLEUS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.32,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BODY",
+    "HEART",
+    "LOVE",
+    "ROMANCE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4276,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BEAKER",
+    "DROPPER",
+    "GOGGLES",
+    "MICROSCOPE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2101,
+   "n_alive": 247800
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CELL",
+    "CENTER",
+    "HUB",
+    "NUCLEUS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1337,
+   "n_alive": 920
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BODY",
+    "CELL",
+    "CENTER",
+    "HUB"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1936,
+   "n_alive": 296
+  }
+ ],
+ "seconds": 0.382
+}

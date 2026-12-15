@@ -1,0 +1,54 @@
+{
+ "pid": "2023-10-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HIVE",
+    "LAIR",
+    "NEST",
+    "WARREN"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DEN",
+    "HIVE",
+    "LAIR",
+    "NEST"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the solved groups are all related to animal habitats, I'll try to find another group related to animal habitats, focusing on the remaining words.\",\n  \"group\": [\"HIVE\", \"NEST\", \"WEB\", \"WARREN\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the solved groups are all related to animal habitats, I'll try to find a group related to a similar concept, focusing on the remaining words.\",\n  \"group\": [\"WARREN\", \"HIVE\", \"NET\", \"NEST\"]\n}"
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the solved groups are all related to animal habitats, I'll try to find a group related to a similar concept.\",\n  \"group\": [\"NEST\", \"WEB\", \"NET\", \"CLOUD\"]\n}"
+  }
+ ]
+}

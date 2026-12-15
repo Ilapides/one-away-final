@@ -1,0 +1,45 @@
+{
+ "pid": "2025-03-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ABE",
+    "ABEL",
+    "PANDA",
+    "TEDDY"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BALE",
+    "CAL",
+    "MUD",
+    "OREO"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words ABE, ABEL, and ABLE all share a common theme related to biblical figures, and the fourth word is also related to a biblical figure.\",\n  \"group\": [\"ABE\", \"ABEL\", \"ABLE\", \"BELL\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words ABE, ABEL, and ABLE all share a common theme related to biblical figures, and the fourth word is also related to this theme.\",\n  \"group\": [\"ABE\", \"ABEL\", \"ABLE\", \"BELL\"]\n}"
+  }
+ ]
+}

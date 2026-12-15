@@ -1,0 +1,66 @@
+{
+ "pid": "2024-11-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CASK",
+    "CYLINDER",
+    "DRUM",
+    "TANK"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "PENDULUM",
+    "RAVEN",
+    "STEER",
+    "SWING"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COWBOY",
+    "GOLFER",
+    "PILOT",
+    "SALOON DOORS"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COWBOY",
+    "GOLFER",
+    "PILOT",
+    "SHEPHERD"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "COWBOY",
+    "GOLFER",
+    "JET",
+    "PILOT"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

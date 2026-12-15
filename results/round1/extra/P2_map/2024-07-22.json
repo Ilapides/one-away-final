@@ -1,0 +1,58 @@
+{
+ "pid": "2024-07-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CONE",
+    "PYRAMID",
+    "SPHERE",
+    "TRIANGLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.94,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FIDDLE",
+    "FLARE",
+    "HORN",
+    "RECORDER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2185,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FIDDLE",
+    "FLAG",
+    "FLARE",
+    "HORN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1498,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHAIN",
+    "FIDDLE",
+    "HORN",
+    "RECORDER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2632,
+   "n_alive": 162540
+  }
+ ],
+ "seconds": 0.364
+}

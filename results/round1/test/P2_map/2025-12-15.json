@@ -1,0 +1,58 @@
+{
+ "pid": "2025-12-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GIANT",
+    "MONSTER",
+    "ONE HUNDRED",
+    "TITANIC"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1739,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FINAL",
+    "GIANT",
+    "MONSTER",
+    "TITANIC"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4555,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CELSIUS",
+    "GIANT",
+    "MONSTER",
+    "TITANIC"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3227,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GIANT",
+    "JOINT",
+    "MONSTER",
+    "TITANIC"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3445,
+   "n_alive": 57750
+  }
+ ],
+ "seconds": 0.221
+}

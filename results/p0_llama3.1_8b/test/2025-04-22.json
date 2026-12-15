@@ -1,0 +1,66 @@
+{
+ "pid": "2025-04-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BANANA PEEL",
+    "GREASE",
+    "ICE",
+    "SCRAP"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FIRE",
+    "GLAZE",
+    "KILN",
+    "VOLCANO"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AXE",
+    "CUT",
+    "DROP",
+    "SCRAP"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BANANA PEEL",
+    "GLAZE",
+    "GREASE",
+    "ICE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BANANA PEEL",
+    "GREASE",
+    "ICE",
+    "SUN"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  }
+ ]
+}

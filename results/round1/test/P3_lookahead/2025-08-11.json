@@ -1,0 +1,115 @@
+{
+ "pid": "2025-08-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COUNT",
+    "MEASURE",
+    "VOLUME",
+    "WEIGHT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6842,
+   "q": 0.3875,
+   "q_map": 0.3875,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8639,
+   "nodes": 18603
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AGES",
+    "CHOCOLATE",
+    "MAROON",
+    "VANILLA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.382,
+   "q": 0.4442,
+   "q_map": 0.4442,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AGES",
+    "NORMAL",
+    "PLAIN",
+    "STANDARD"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1372,
+   "q": 0.0999,
+   "q_map": 0.0999,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2893
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AGES",
+    "MATTER",
+    "NORMAL",
+    "STANDARD"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1324,
+   "q": 0.088,
+   "q_map": 0.0746,
+   "deviates_from_map": true,
+   "n_alive": 945,
+   "trunc_mass": 1.0,
+   "nodes": 595
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "NORMAL",
+    "PLAIN",
+    "STANDARD",
+    "VANILLA"
+   ],
+   "feedback": "correct",
+   "marginal": 0.121,
+   "q": 0.0216,
+   "q_map": 0.0133,
+   "deviates_from_map": true,
+   "n_alive": 612,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CHOCOLATE",
+    "DESERT",
+    "HORSE",
+    "MAROON"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1785,
+   "q": 0.1785,
+   "q_map": 0.1785,
+   "deviates_from_map": false,
+   "n_alive": 30,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.445
+}

@@ -1,0 +1,97 @@
+{
+ "pid": "2025-04-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BAH",
+    "GRINCH",
+    "GUSTO",
+    "NAUGHTY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1575,
+   "q": 0.1822,
+   "q_map": 0.1816,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4499,
+   "nodes": 21614
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "LEMON",
+    "MAYO",
+    "MUSTARD",
+    "SOY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1999,
+   "q": 0.0763,
+   "q_map": 0.0763,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.7258,
+   "nodes": 7016
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GRINCH",
+    "GUSTO",
+    "MUSTARD",
+    "NAUGHTY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1316,
+   "q": 0.0271,
+   "q_map": 0.0271,
+   "deviates_from_map": false,
+   "n_alive": 235200,
+   "trunc_mass": 0.6482,
+   "nodes": 1588
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BAH",
+    "COAL",
+    "GRINCH",
+    "NAUGHTY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1221,
+   "q": 0.0042,
+   "q_map": 0.0042,
+   "deviates_from_map": false,
+   "n_alive": 160020,
+   "trunc_mass": 0.6688,
+   "nodes": 156
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GOLD",
+    "MINE",
+    "SOY",
+    "STORE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0673,
+   "q": 0.0229,
+   "q_map": 0.0229,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 3.003
+}

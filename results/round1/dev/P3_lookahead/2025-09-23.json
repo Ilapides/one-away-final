@@ -1,0 +1,78 @@
+{
+ "pid": "2025-09-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUGGY",
+    "BUMPER",
+    "FERRIS",
+    "ROLLER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0772,
+   "q": 0.2791,
+   "q_map": 0.2769,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7943,
+   "nodes": 18952
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUMPER",
+    "CARRY-ON",
+    "DUFFEL",
+    "HARD-SHELL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1707,
+   "q": 0.2123,
+   "q_map": 0.2089,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.7467,
+   "nodes": 6382
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRIGHT",
+    "HEATHER",
+    "MERRY",
+    "SUNNY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.7372,
+   "q": 0.1822,
+   "q_map": 0.1822,
+   "deviates_from_map": false,
+   "n_alive": 257355,
+   "trunc_mass": 0.9158,
+   "nodes": 1537
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BABY",
+    "BRIGHT",
+    "MERRY",
+    "SUNNY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3146,
+   "q": 0.0101,
+   "q_map": 0.0101,
+   "deviates_from_map": false,
+   "n_alive": 36540,
+   "trunc_mass": 0.9795,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.1
+}

@@ -1,0 +1,62 @@
+{
+ "pid": "2025-10-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "JUST",
+    "MERELY",
+    "ONLY",
+    "SIMPLY"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHERRY",
+    "MINT",
+    "OLIVE",
+    "PETIT"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FAB",
+    "FAN",
+    "FANTASTIC",
+    "PETIT"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BRANCH",
+    "CONNECT",
+    "RADIATE",
+    "SPREAD"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words CHERRY, MINT, OLIVE, and PETIT all seem to be related to flavors or types of food, which could be a common thread among them.\",\n  \"group\": [\"CHERRY\", \"MINT\", \"OLIVE\", \"PETIT\"]\n}"
+  }
+ ]
+}

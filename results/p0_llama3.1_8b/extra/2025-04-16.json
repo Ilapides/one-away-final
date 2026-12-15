@@ -1,0 +1,62 @@
+{
+ "pid": "2025-04-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CORSET",
+    "GARTER",
+    "SCAR",
+    "STOCKINGS"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOA",
+    "CORSET",
+    "GARTER",
+    "STOCKINGS"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "KATY PERRY",
+    "SCAR",
+    "SCRAPE",
+    "SCRATCH"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CROWD",
+    "KATY PERRY",
+    "LION",
+    "MAMBA"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the previous 'one away' feedback for CORSET, GARTER, SCAR, STOCKINGS and the solved group BOA, CORSET, GARTER, STOCKINGS, I'll try to find a connection with the remaining words, focusing on words related to clothing or accessories.\",\n  \"group\": [\"CORSET\", \"GARTER\", \"SCA"
+  }
+ ]
+}

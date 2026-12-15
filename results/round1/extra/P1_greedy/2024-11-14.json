@@ -1,0 +1,50 @@
+{
+ "pid": "2024-11-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GRAIN",
+    "POWDER",
+    "SAP",
+    "SYRUP"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "POWDER",
+    "SAP",
+    "SHRED",
+    "SYRUP"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DRAIN",
+    "EXHAUST",
+    "GRAIN",
+    "POWDER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DRAIN",
+    "EXHAUST",
+    "SAP",
+    "SHRED"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

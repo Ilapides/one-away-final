@@ -1,0 +1,85 @@
+{
+ "pid": "2024-03-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BEIGE",
+    "COLOR",
+    "KHAKI",
+    "TAN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4917,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BEIGE",
+    "CAMEL",
+    "KHAKI",
+    "TAN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5401,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CUT",
+    "DITCH",
+    "SKIP",
+    "SWEEP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1053,
+   "n_alive": 5775
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DITCH",
+    "MISS",
+    "SKIP",
+    "SWEEP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1818,
+   "n_alive": 1120
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CUT",
+    "DITCH",
+    "MISS",
+    "SKIP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3583,
+   "n_alive": 350
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BLOWOUT",
+    "CHEESE",
+    "COLOR",
+    "SWEEP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.172,
+   "n_alive": 35
+  }
+ ],
+ "seconds": 0.231
+}

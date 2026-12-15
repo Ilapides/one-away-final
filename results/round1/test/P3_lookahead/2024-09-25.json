@@ -1,0 +1,111 @@
+{
+ "pid": "2024-09-25",
+ "won": true,
+ "mistakes": 2,
+ "groups_solved": 4,
+ "solved_levels": [
+  2,
+  0,
+  1,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BROIL",
+    "CHEESESTEAK",
+    "SPROUTS",
+    "WINGS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7817,
+   "q": 0.6687,
+   "q_map": 0.6687,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9681,
+   "nodes": 16250
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HAT TRICK",
+    "HOME RUN",
+    "TRIFECTA",
+    "TRIPLE CROWN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4872,
+   "q": 0.7572,
+   "q_map": 0.7572,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7258
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HAT TRICK",
+    "THREEPEAT",
+    "TRIFECTA",
+    "TRIPLE CROWN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6923,
+   "q": 0.6726,
+   "q_map": 0.6726,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2466
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DROP CLOTH",
+    "HOME RUN",
+    "KENTUCKY",
+    "SOAP BOX"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0196,
+   "q": 0.767,
+   "q_map": 0.72,
+   "deviates_from_map": true,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DROP CLOTH",
+    "PAINT",
+    "ROLLER",
+    "TAPE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7404,
+   "q": 0.8616,
+   "q_map": 0.8616,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "DEMOLITION",
+    "HOME RUN",
+    "KENTUCKY",
+    "SOAP BOX"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 2.114
+}

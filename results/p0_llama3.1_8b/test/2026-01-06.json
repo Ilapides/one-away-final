@@ -1,0 +1,49 @@
+{
+ "pid": "2026-01-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FLUSH",
+    "FULL",
+    "QUADS",
+    "STRAIGHT"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BALLOON",
+    "PACK",
+    "PARTY",
+    "QUARTERS"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DEEP",
+    "FLAT",
+    "RICH",
+    "STRAIGHT"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words DEEP, FLAT, RICH, and STRAIGHT all relate to types of fishing, with DEEP and FLAT being types of fishing and RICH and STRAIGHT being related to the type of fishing line or presentation.\",\n  \"group\": [\"DEEP\", \"FLAT\", \"RICH\", \"STRAIGHT\"]\n}"
+  }
+ ]
+}

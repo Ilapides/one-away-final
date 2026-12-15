@@ -1,0 +1,50 @@
+{
+ "pid": "2024-08-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DECK",
+    "FLOOR",
+    "POST",
+    "SCREEN"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DECK",
+    "FLOOR",
+    "LEVEL",
+    "SCREEN"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DECK",
+    "LEVEL",
+    "POST",
+    "SCREEN"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "PROJECTOR",
+    "SCREEN",
+    "SPEAKER",
+    "STORY"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

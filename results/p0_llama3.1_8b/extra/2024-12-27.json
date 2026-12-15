@@ -1,0 +1,62 @@
+{
+ "pid": "2024-12-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BACON",
+    "GRITS",
+    "HASH",
+    "TOAST"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words all relate to breakfast foods, and the solved groups already contain a few of these foods. The remaining words should also be related to breakfast.\",\n  \"group\": [\"GRITS\", \"HASH\", \"BACON\", \"SAUSAGE\"]\n}"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUGLER",
+    "IRONS",
+    "PRESSES",
+    "TAPS"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AFRICA",
+    "CAR",
+    "PHOENIX",
+    "UNICORN"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "AFRICA",
+    "BRIDGES",
+    "PHOENIX",
+    "UNICORN"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

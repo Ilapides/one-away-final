@@ -1,0 +1,78 @@
+{
+ "pid": "2025-09-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FISHEYE",
+    "FLAKE",
+    "MACRO",
+    "TELEPHOTO"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BID",
+    "CALL",
+    "EMAIL",
+    "NUMBER"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "APPEAL",
+    "BID",
+    "CALL",
+    "PETITION"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ADDRESS",
+    "EMAIL",
+    "NAME",
+    "NUMBER"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DRIVER",
+    "EBAY",
+    "FLAKE",
+    "ZOOM"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "FINLET",
+    "FISHEYE",
+    "MACRO",
+    "TELEPHOTO"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  }
+ ]
+}

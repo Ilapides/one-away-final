@@ -1,0 +1,49 @@
+{
+ "pid": "2026-03-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to chess pieces, as they are all types of pieces in the game.\",\n  \"group\": [\"BISHOP\", \"KING\", \"QUEEN\", \"ROOK\"]\n}"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BISHOP",
+    "CAPTURE",
+    "GOAL",
+    "KING"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BISHOP",
+    "CAPTURE",
+    "CROWN",
+    "KING"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BISHOP",
+    "CROWN",
+    "KING",
+    "RICH"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

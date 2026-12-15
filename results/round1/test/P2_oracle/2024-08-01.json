@@ -1,0 +1,58 @@
+{
+ "pid": "2024-08-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FICTION",
+    "FLING",
+    "HUMOR",
+    "ROMANCE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1404,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHUCK",
+    "FICTION",
+    "HUMOR",
+    "ROMANCE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2242,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FICTION",
+    "HUMOR",
+    "ROMANCE",
+    "TUBE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2484,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FICTION",
+    "HUMOR",
+    "MARKET",
+    "ROMANCE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2053,
+   "n_alive": 57750
+  }
+ ],
+ "seconds": 0.208
+}

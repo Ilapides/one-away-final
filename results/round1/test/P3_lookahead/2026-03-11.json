@@ -1,0 +1,115 @@
+{
+ "pid": "2026-03-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  3,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DRESS",
+    "LIFT",
+    "PINCH",
+    "SPIFF"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3152,
+   "q": 0.3473,
+   "q_map": 0.3376,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8506,
+   "nodes": 18112
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DRESS",
+    "HEE",
+    "MI",
+    "OUI"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1324,
+   "q": 0.1068,
+   "q_map": 0.1056,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.7505,
+   "nodes": 6443
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "PALM",
+    "PINE",
+    "SPRUCE",
+    "YEW"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6185,
+   "q": 0.1282,
+   "q_map": 0.1282,
+   "deviates_from_map": false,
+   "n_alive": 257355,
+   "trunc_mass": 0.9243,
+   "nodes": 1535
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HEE",
+    "MI",
+    "OUI",
+    "YEW"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3966,
+   "q": 0.015,
+   "q_map": 0.015,
+   "deviates_from_map": false,
+   "n_alive": 219870,
+   "trunc_mass": 0.8173,
+   "nodes": 155
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "LIFT",
+    "PALM",
+    "PINCH",
+    "POCKET"
+   ],
+   "feedback": "correct",
+   "marginal": 0.166,
+   "q": 0.0309,
+   "q_map": 0.0309,
+   "deviates_from_map": false,
+   "n_alive": 4410,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "ICE CREAM",
+    "PINE",
+    "SNOW",
+    "SPRUCE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.186,
+   "q": 0.186,
+   "q_map": 0.186,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 3.015
+}

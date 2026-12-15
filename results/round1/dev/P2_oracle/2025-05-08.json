@@ -1,0 +1,72 @@
+{
+ "pid": "2025-05-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COMPOSE",
+    "PEN",
+    "PENCIL",
+    "WRITE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2202,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AUTHOR",
+    "COMPOSE",
+    "PEN",
+    "WRITE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4369,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOND",
+    "CHOP",
+    "CUP",
+    "DICE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1032,
+   "n_alive": 5775
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CUP",
+    "OCEAN",
+    "SCORECARD",
+    "YARD"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0878,
+   "n_alive": 4620
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BOND",
+    "DICE",
+    "SCORECARD",
+    "YARD"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.077,
+   "n_alive": 3645
+  }
+ ],
+ "seconds": 0.246
+}

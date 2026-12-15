@@ -1,0 +1,37 @@
+{
+ "pid": "2026-06-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to types of food, specifically savory pastries or snacks.\",\n  \"group\": [\"SAMOSA\", \"EMAPANADA\", \"FATAYER\", \"SUSHI\"]\n}"
+  },
+  {
+   "turn": 1,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to types of food, specifically savory pastries or snacks.\",\n  \"group\": [\"SAMOSA\", \"PASTY\", \"EM\u30d1\u30f3ADA\", \"FATAYER\"]\n}"
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to types of food, specifically savory or sweet pastries or snacks.\",\n  \"group\": [\"SAMOSA\", \"EMPA\u00d1ADA\", \"FATAYER\", \"SUSHI\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to types of food, specifically savory pastries or snacks from different cultures.\",\n  \"group\": [\"SAMOSA\", \"EMAPANADA\", \"FATAYER\", \"SUSHI\"]\n}"
+  }
+ ]
+}

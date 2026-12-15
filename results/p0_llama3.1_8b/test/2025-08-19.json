@@ -1,0 +1,87 @@
+{
+ "pid": "2025-08-19",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  3,
+  1,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DARTMOUTH",
+    "MARSALA",
+    "SHERRY",
+    "VERMOUTH"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLABBERMOUTH",
+    "CHATTERBOX",
+    "PRATTLER",
+    "WINDBAG"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The connection between the solved groups is that they are all terms for people who talk excessively, so I'll look for words related to excessive talk or speech.\",\n  \"group\": [\"BLABBERMOUTH\", \"CHATTERBOX\", \"PRATTLER\", \"LITTLE\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CLASSIC",
+    "PLYMOUTH",
+    "PORT",
+    "THE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DARTMOUTH",
+    "DASHBOARD",
+    "FLYWHEEL",
+    "RUSHMORE"
+   ],
+   "feedback": "correct",
+   "retries": 2
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "MARSALA",
+    "PORT",
+    "SHERRY",
+    "VERMOUTH"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "CLASSIC",
+    "LITTLE",
+    "PLYMOUTH",
+    "THE"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "pid": "2024-12-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLEATS",
+    "HELMET",
+    "JERSEY",
+    "PADS"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HAVEN",
+    "PORT",
+    "RETREAT",
+    "SHELTER"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "KINDER",
+    "SOLO",
+    "WILLY",
+    "WONKA"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BIRD",
+    "WILLY",
+    "WONKA",
+    "YORK"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BIRD",
+    "KINDER",
+    "WILLY",
+    "WONKA"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "FALLIN\u2019",
+    "KINDER",
+    "SOLO",
+    "WONKA"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,50 @@
+{
+ "pid": "2025-08-29",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHEVRON",
+    "GULF",
+    "SHELL",
+    "STAR"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GULF",
+    "SHELL",
+    "STAR",
+    "WAX"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHEVRON",
+    "GULF",
+    "STAR",
+    "WAX"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHEVRON",
+    "SHELL",
+    "STAR",
+    "WAX"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

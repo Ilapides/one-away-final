@@ -1,0 +1,74 @@
+{
+ "pid": "2026-06-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "EMPEROR",
+    "FOXTROT",
+    "SWING",
+    "TAP"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FOXTROT",
+    "MODERN",
+    "SWING",
+    "TAP"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FEATURED",
+    "POPULAR",
+    "RECENT",
+    "TRENDING"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the solved groups and the remaining words, I'm looking for a connection that involves a type of dance, as hinted by the previous correct guess FOXTROT, MODERN, SWING, TAP. The words EMPEROR and FIREPLACE seem unrelated to dance, so I'll try to form a group with words th"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DEED",
+    "EMPEROR",
+    "MONEY",
+    "TOKEN"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "EARTH",
+    "FIREPLACE",
+    "HOTEL",
+    "YANKEES"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

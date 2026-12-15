@@ -1,0 +1,49 @@
+{
+ "pid": "2024-11-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DIE",
+    "DOMINO",
+    "HORSESHOE",
+    "ROLLERS"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COMB",
+    "FIDDLER",
+    "HAIRSPRAY",
+    "LADYBUG"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to games or activities that involve chance or luck, and the words DOMINO and HORSESHOE are already present in the previous guesses, so I'll try to find a new group with a similar connection.\",\n  \"group\": [\"DOMINO\", \"DIE\", \"DART\", \"LADYBUG\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DIE",
+    "DOMINO",
+    "HORSESHOE",
+    "SPIDER"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

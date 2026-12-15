@@ -1,0 +1,97 @@
+{
+ "pid": "2025-06-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DIVA",
+    "MOM",
+    "QUEEN",
+    "RAT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1567,
+   "q": 0.1146,
+   "q_map": 0.1146,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.3999,
+   "nodes": 22531
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARROW",
+    "ASTRO",
+    "HEART",
+    "RIBBON"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0621,
+   "q": 0.0687,
+   "q_map": 0.0652,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.3036,
+   "nodes": 7139
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DIVA",
+    "ICON",
+    "LEGEND",
+    "QUEEN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1665,
+   "q": 0.0452,
+   "q_map": 0.0437,
+   "deviates_from_map": true,
+   "n_alive": 235200,
+   "trunc_mass": 0.7306,
+   "nodes": 1578
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARROW",
+    "BORDER",
+    "HEART",
+    "RIBBON"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3096,
+   "q": 0.1786,
+   "q_map": 0.1786,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 575
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ARROW",
+    "ASTRO",
+    "BORDER",
+    "RIBBON"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5064,
+   "q": 0.113,
+   "q_map": 0.113,
+   "deviates_from_map": false,
+   "n_alive": 350,
+   "trunc_mass": 1.0,
+   "nodes": 9
+  }
+ ],
+ "seconds": 3.118
+}

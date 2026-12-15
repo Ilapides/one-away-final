@@ -1,0 +1,62 @@
+{
+ "pid": "2025-01-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOOTH",
+    "STALL",
+    "STAND",
+    "TABLE"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COME",
+    "FROM",
+    "IT",
+    "TO"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HEEL",
+    "LEGAL",
+    "SALES",
+    "STAY"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COME",
+    "SEA",
+    "SHINING",
+    "STAY"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words SHINING, COME, SEA, and STAY are all related to light or brightness, or can be associated with a sense of being or existing.\",\n  \"group\": [\"SHINING\", \"COME\", \"SEA\", \"STAY\"]\n}"
+  }
+ ]
+}

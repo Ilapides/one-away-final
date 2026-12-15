@@ -1,0 +1,58 @@
+{
+ "pid": "2025-11-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "JFK",
+    "NIXON",
+    "QUEEN",
+    "WARREN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3314,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BURROW",
+    "DEN",
+    "LODGE",
+    "QUEEN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2095,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BURROW",
+    "DEN",
+    "LODGE",
+    "PLATOON"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2637,
+   "n_alive": 257355
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BURROW",
+    "DEN",
+    "LODGE",
+    "WALL STREET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.283,
+   "n_alive": 69720
+  }
+ ],
+ "seconds": 0.387
+}

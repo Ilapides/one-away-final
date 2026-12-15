@@ -1,0 +1,30 @@
+{
+ "run": "D0_letter_ops_recall_full",
+ "n_puzzles": 100,
+ "real_groups_in_top5_of_an_op": 7,
+ "of_which_not_found_by_any_current_suggester": 1,
+ "purple_among_those": 1,
+ "go_for_gpu_part_D": false,
+ "true_groups_in_overall_top5_sent_to_D": 3,
+ "recovered": [
+  {
+   "pid": "2025-06-18",
+   "op": "drop_first",
+   "colour": 3,
+   "words": [
+    "BARM",
+    "LEAR",
+    "RANKLE",
+    "SHIP"
+   ],
+   "transformed": [
+    "arm",
+    "ear",
+    "ankle",
+    "hip"
+   ]
+  }
+ ],
+ "words_embedded": 2278,
+ "seconds": 71.66595101356506
+}

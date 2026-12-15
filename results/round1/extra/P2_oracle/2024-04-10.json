@@ -1,0 +1,74 @@
+{
+ "pid": "2024-04-10",
+ "won": true,
+ "mistakes": 1,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  0,
+  2,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BROWN",
+    "GREEN",
+    "HAZEL",
+    "PEA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2242,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FIELD",
+    "GREEN",
+    "GROUNDS",
+    "LAWN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1662,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHAIR",
+    "CHIEF",
+    "DIRECTOR",
+    "HEAD"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1567,
+   "n_alive": 5460
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHEST",
+    "COCO",
+    "HAZEL",
+    "PEA"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2541,
+   "n_alive": 30
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BROWN",
+    "DOGS",
+    "FICTION",
+    "UNCHAINED"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.333
+}

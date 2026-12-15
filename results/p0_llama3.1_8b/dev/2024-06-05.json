@@ -1,0 +1,53 @@
+{
+ "pid": "2024-06-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COOL",
+    "KIND",
+    "NICE",
+    "SWEET"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DRIFT",
+    "SICK",
+    "STICK",
+    "TYPE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "IDEA",
+    "POINT",
+    "RING",
+    "STYLE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DRIFT",
+    "SORT",
+    "STICK",
+    "TYPE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

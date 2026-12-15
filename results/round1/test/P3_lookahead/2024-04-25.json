@@ -1,0 +1,97 @@
+{
+ "pid": "2024-04-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BEAKER",
+    "DROPPER",
+    "GOGGLES",
+    "MICROSCOPE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2657,
+   "q": 0.3376,
+   "q_map": 0.3275,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7202,
+   "nodes": 20387
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BODY",
+    "HEART",
+    "LOVE",
+    "ROMANCE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3069,
+   "q": 0.671,
+   "q_map": 0.6557,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7993
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CENTER",
+    "HUB",
+    "SIGN",
+    "SORT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2637,
+   "q": 0.397,
+   "q_map": 0.397,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2723
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CELL",
+    "CENTER",
+    "HUB",
+    "NUCLEUS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1799,
+   "q": 0.1216,
+   "q_map": 0.1216,
+   "deviates_from_map": false,
+   "n_alive": 768,
+   "trunc_mass": 1.0,
+   "nodes": 582
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BODY",
+    "CENTER",
+    "HUB",
+    "NUCLEUS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1567,
+   "q": 0.0686,
+   "q_map": 0.054,
+   "deviates_from_map": true,
+   "n_alive": 240,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.379
+}

@@ -1,0 +1,72 @@
+{
+ "pid": "2025-02-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MUNSTER",
+    "PICKLES",
+    "POP",
+    "SORRY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0752,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DUCK",
+    "GRIFFIN",
+    "HAWK",
+    "SWALLOW"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0557,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BLUE",
+    "DUCK",
+    "HAWK",
+    "SWALLOW"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1852,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DUCK",
+    "GROUSE",
+    "HAWK",
+    "SWALLOW"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4313,
+   "n_alive": 68040
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "MART",
+    "MUNSTER",
+    "POP",
+    "SWISS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1017,
+   "n_alive": 4620
+  }
+ ],
+ "seconds": 0.379
+}

@@ -1,0 +1,72 @@
+{
+ "pid": "2024-02-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUCKLE",
+    "LOOP",
+    "SANDAL",
+    "STRAP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.346,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BREAK",
+    "BUCKLE",
+    "SANDAL",
+    "STRAP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4586,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUCKLE",
+    "HOLE",
+    "LOOP",
+    "STRAP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3356,
+   "n_alive": 190575
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BREAK",
+    "DRIFT",
+    "LEAVE",
+    "RECESS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2556,
+   "n_alive": 5775
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HOLI",
+    "HOLIDAY",
+    "HOLLY",
+    "HOLY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2255,
+   "n_alive": 1120
+  }
+ ],
+ "seconds": 0.251
+}

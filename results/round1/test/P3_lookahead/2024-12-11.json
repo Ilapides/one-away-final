@@ -1,0 +1,97 @@
+{
+ "pid": "2024-12-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "PARADISE",
+    "SEVENTH HEAVEN",
+    "SHANGRI-LA",
+    "XANADU"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4957,
+   "q": 0.2635,
+   "q_map": 0.2635,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6584,
+   "nodes": 19689
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "PARALYMPICS",
+    "PAYPAL",
+    "POK\u00c9MON",
+    "WIKIPEDIA"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1632,
+   "q": 0.3269,
+   "q_map": 0.3269,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8381
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "PARALYMPICS",
+    "PAYPAL",
+    "POK\u00c9MON",
+    "PRIMATE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2375,
+   "q": 0.3583,
+   "q_map": 0.3583,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2691
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "KETCHUM",
+    "PAYPAL",
+    "POK\u00c9MON",
+    "WIKIPEDIA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4123,
+   "q": 0.2717,
+   "q_map": 0.2717,
+   "deviates_from_map": false,
+   "n_alive": 735,
+   "trunc_mass": 1.0,
+   "nodes": 552
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HAIRSPRAY",
+    "PARALYMPICS",
+    "POK\u00c9MON",
+    "WIKIPEDIA"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.317,
+   "q": 0.1195,
+   "q_map": 0.1195,
+   "deviates_from_map": false,
+   "n_alive": 420,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.666
+}

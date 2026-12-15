@@ -1,0 +1,62 @@
+{
+ "pid": "2024-08-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "APPROVAL",
+    "BLESSING",
+    "CONSENT",
+    "SUPPORT"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HOOK",
+    "SHANK",
+    "SLIP",
+    "TIRE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HOOK",
+    "SLIP",
+    "TIRE",
+    "WADE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "SLICE",
+    "SLIP",
+    "SNEAK",
+    "WHIFF"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BAGEL",
+    "HOOK",
+    "LOAF",
+    "SLICE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

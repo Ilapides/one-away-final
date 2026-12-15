@@ -1,0 +1,66 @@
+{
+ "pid": "2024-06-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUTTON",
+    "HAT",
+    "SHIRT",
+    "STICKER"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "APPRECIATE",
+    "HIT",
+    "PASTE",
+    "SMASH"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "APPRECIATE",
+    "FANCY",
+    "HIT",
+    "LIKE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CAT",
+    "EDITOR",
+    "SENSATION",
+    "SUCCESS"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "EDITOR",
+    "PASTE",
+    "SENSATION",
+    "SMASH"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

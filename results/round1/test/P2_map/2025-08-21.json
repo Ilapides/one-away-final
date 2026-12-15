@@ -1,0 +1,85 @@
+{
+ "pid": "2025-08-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOO-BOO",
+    "FLUB",
+    "GAFFE",
+    "NO-NO"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2943,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GOOGLE",
+    "RADIO TOWER",
+    "SATELLITE DISH",
+    "TELETUBBY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.142,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GOOGLE",
+    "INSECT",
+    "RADIO TOWER",
+    "SATELLITE DISH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2139,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GOOGLE",
+    "RADIO TOWER",
+    "SATELLITE DISH",
+    "YANKEE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3364,
+   "n_alive": 350
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "INSECT",
+    "RADIO TOWER",
+    "SATELLITE DISH",
+    "TELETUBBY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5082,
+   "n_alive": 105
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CHEESE",
+    "DREAM",
+    "GOOGLE",
+    "YANKEE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1023,
+   "n_alive": 35
+  }
+ ],
+ "seconds": 0.24
+}

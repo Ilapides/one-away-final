@@ -1,0 +1,78 @@
+{
+ "pid": "2025-02-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BEANS",
+    "MILK",
+    "PICKLE",
+    "SCRAPE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BEANS",
+    "FERMENT",
+    "JAM",
+    "PICKLE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GNASH",
+    "GRATE",
+    "GRIND",
+    "SCRAPE"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BEANS",
+    "GUTS",
+    "MILK",
+    "TEA"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FERMENT",
+    "JAM",
+    "PICKLE",
+    "SYRUP"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BUTTER",
+    "CAN",
+    "FREEZE",
+    "HOT SAUCE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

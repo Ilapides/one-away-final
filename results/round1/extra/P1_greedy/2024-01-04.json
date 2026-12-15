@@ -1,0 +1,50 @@
+{
+ "pid": "2024-01-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BLOCK",
+    "BOX",
+    "CARD",
+    "WRAPPING"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLOCK",
+    "BREAK",
+    "STRIKE",
+    "SWIPE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BLOCK",
+    "BREAK",
+    "STRIKE",
+    "TIGHT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOX",
+    "CARD",
+    "CHARM",
+    "WRAPPING"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.001
+}

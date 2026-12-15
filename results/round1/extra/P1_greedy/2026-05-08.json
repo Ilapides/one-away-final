@@ -1,0 +1,50 @@
+{
+ "pid": "2026-05-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FIRST BASE",
+    "HOME PLATE",
+    "LEFT FIELD",
+    "PITCHER'S MOUND"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BURGER KING WHOPPER",
+    "FIRST BASE",
+    "HOME PLATE",
+    "PITCHER'S MOUND"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FIRST BASE",
+    "HOME PLATE",
+    "PITCHER'S MOUND",
+    "TONSIL HOCKEY"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "NOWHERE",
+    "THE BLUE",
+    "THIN AIR",
+    "TONSIL HOCKEY"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

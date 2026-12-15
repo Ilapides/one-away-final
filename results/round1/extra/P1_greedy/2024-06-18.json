@@ -1,0 +1,62 @@
+{
+ "pid": "2024-06-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COVER",
+    "SCREEN",
+    "SHIELD",
+    "UMBRELLA"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLOCK",
+    "COVER",
+    "SCREEN",
+    "SHIELD"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHANNEL",
+    "POWER",
+    "QUANTUM",
+    "VOLUME"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "POWER",
+    "QUANTUM",
+    "TOMORROW",
+    "VOLUME"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CASINO",
+    "CHERRY",
+    "DIAMONDS",
+    "MENU"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

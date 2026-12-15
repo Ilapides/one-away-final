@@ -1,0 +1,11 @@
+{
+  "dataset": "CSymes/connections-data (NYT Connections JSONL dump)",
+  "url": "https://github.com/CSymes/connections-data",
+  "commit": "5554bd9606e423ce70bd0545f3e21d623631d86e",
+  "path": "data/connections-data/data/all_puzzles.jsonl",
+  "sha256": "96fd56a4c7a12db7e89959edc2831c1b3288b38c12f0075bb4096c1fea2510ab",
+  "rows": 1208,
+  "date_range": ["2023-06-12", "2026-10-01"],
+  "license": "none stated upstream; puzzle content is NYT's",
+  "note": "Do not update this clone in place: src/data.py:train_fit_pids re-derives the seed-0 draw order from the full post-cutoff pool and asserts it matches splits/splits.json."
+}

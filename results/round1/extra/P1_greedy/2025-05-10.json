@@ -1,0 +1,62 @@
+{
+ "pid": "2025-05-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ABSENT",
+    "MINUS",
+    "SANS",
+    "ZIP"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHEERS",
+    "LOVE",
+    "PEP",
+    "SINCERELY"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHEERS",
+    "LOVE",
+    "PEP",
+    "ZIP"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ABSENT",
+    "MINUS",
+    "SANS",
+    "WANTING"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHEERS",
+    "ENERGY",
+    "PEP",
+    "ZIP"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

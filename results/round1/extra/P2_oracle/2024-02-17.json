@@ -1,0 +1,86 @@
+{
+ "pid": "2024-02-17",
+ "won": true,
+ "mistakes": 2,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  0,
+  2,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COVERAGE",
+    "MEDIA",
+    "PRESS",
+    "PUBLICITY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4948,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COVERAGE",
+    "EXPOSURE",
+    "PRESS",
+    "PUBLICITY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6445,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CURL",
+    "FLYING",
+    "RINGLET",
+    "TRESS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.129,
+   "n_alive": 5775
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CURL",
+    "LOCK",
+    "RINGLET",
+    "TRESS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3401,
+   "n_alive": 1120
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DOM",
+    "ION",
+    "NESS",
+    "SHIP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2459,
+   "n_alive": 35
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "FAMILY",
+    "FLEA",
+    "FLYING",
+    "MEDIA"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.209
+}

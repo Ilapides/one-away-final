@@ -1,0 +1,73 @@
+{
+ "pid": "2025-01-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DITCH",
+    "HOLE",
+    "PIT",
+    "TRENCH"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOXER",
+    "JUDGE",
+    "LAWYER",
+    "MONK"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DISCUSSION",
+    "LECTURE",
+    "MONK",
+    "SEMINAR"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DISCUSSION",
+    "LAB",
+    "LECTURE",
+    "SEMINAR"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "JUDGE",
+    "LAWYER",
+    "MONK",
+    "WIZARD"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BATTER",
+    "BOXER",
+    "JUDGE",
+    "LAWYER"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

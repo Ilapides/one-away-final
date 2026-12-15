@@ -1,0 +1,49 @@
+{
+ "pid": "2023-09-07",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HARRY",
+    "MAX",
+    "ROGER",
+    "SALLY"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FRAMED",
+    "MET",
+    "PICTURE",
+    "SHOW"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FURY",
+    "HORROR",
+    "MAD",
+    "ROAD"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words FRAMED, PICTURE, SHOW, and MET all relate to the arts or entertainment, which could be a common thread among them.\",\n  \"group\": [\"FRAMED\", \"PICTURE\", \"SHOW\", \"MET\"]\n}"
+  }
+ ]
+}

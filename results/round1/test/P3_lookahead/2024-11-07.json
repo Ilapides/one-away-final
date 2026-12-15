@@ -1,0 +1,97 @@
+{
+ "pid": "2024-11-07",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HASH",
+    "SALAD",
+    "SCRAMBLE",
+    "STEW"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2642,
+   "q": 0.3335,
+   "q_map": 0.326,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7315,
+   "nodes": 21236
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHARACTER",
+    "NAME",
+    "REPUTATION",
+    "TITLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1398,
+   "q": 0.4394,
+   "q_map": 0.4308,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8411
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHARACTER",
+    "MONTE",
+    "NAME",
+    "REPUTATION"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3783,
+   "q": 0.5038,
+   "q_map": 0.5038,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2766
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARTIST",
+    "IMAGE",
+    "MEDIUM",
+    "TITLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3504,
+   "q": 0.3796,
+   "q_map": 0.3796,
+   "deviates_from_map": false,
+   "n_alive": 350,
+   "trunc_mass": 1.0,
+   "nodes": 494
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ARTIST",
+    "CHARACTER",
+    "NAME",
+    "REPUTATION"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3449,
+   "q": 0.2479,
+   "q_map": 0.2479,
+   "deviates_from_map": false,
+   "n_alive": 94,
+   "trunc_mass": 1.0,
+   "nodes": 10
+  }
+ ],
+ "seconds": 2.515
+}

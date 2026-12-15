@@ -1,0 +1,62 @@
+{
+ "pid": "2026-08-29",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ALTERNATOR",
+    "BATTERY",
+    "ENGINE",
+    "RADIATOR"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ESCAPE",
+    "HOUSE",
+    "SPACE",
+    "WEDGE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AT LAST",
+    "ESCAPE",
+    "HOUSE",
+    "SPACE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ESCAPE",
+    "SHIFT",
+    "SPACE",
+    "WEDGE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHOPPED",
+    "ESCAPE",
+    "SHIFT",
+    "TRITONE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

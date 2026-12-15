@@ -1,0 +1,50 @@
+{
+ "pid": "2025-05-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOUNCE",
+    "HIT",
+    "RICOCHET",
+    "SMACK"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ATM",
+    "BANK",
+    "CASH REGISTER",
+    "WALLET"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOUNCE",
+    "CAROM",
+    "RICOCHET",
+    "SMACK"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ATM",
+    "BANK",
+    "PURSE",
+    "WALLET"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

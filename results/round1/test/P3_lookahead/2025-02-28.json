@@ -1,0 +1,78 @@
+{
+ "pid": "2025-02-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HESITATE",
+    "MIND",
+    "WAVER",
+    "WITS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1663,
+   "q": 0.3118,
+   "q_map": 0.3088,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6671,
+   "nodes": 21747
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BELL",
+    "MARBLES",
+    "PEACH",
+    "WAFFLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1378,
+   "q": 0.2011,
+   "q_map": 0.1836,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.603,
+   "nodes": 6998
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ANGEL",
+    "DOLL",
+    "MARBLES",
+    "YO-YO"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1137,
+   "q": 0.0323,
+   "q_map": 0.0273,
+   "deviates_from_map": true,
+   "n_alive": 2104830,
+   "trunc_mass": 0.5025,
+   "nodes": 1594
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ANGEL",
+    "DEAR",
+    "DOLL",
+    "GENIE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2126,
+   "q": 0.0113,
+   "q_map": 0.0113,
+   "deviates_from_map": false,
+   "n_alive": 1880550,
+   "trunc_mass": 0.414,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.26
+}

@@ -1,0 +1,78 @@
+{
+ "pid": "2024-12-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BITTER",
+    "BOCK",
+    "CHROME",
+    "STOUT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2235,
+   "q": 0.2361,
+   "q_map": 0.2344,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7407,
+   "nodes": 20568
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOCK",
+    "CAPITOL",
+    "CHROME",
+    "STOUT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2124,
+   "q": 0.1964,
+   "q_map": 0.1792,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.8994,
+   "nodes": 6753
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HANDLE",
+    "HOLD",
+    "MANAGE",
+    "TACKLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5134,
+   "q": 0.1206,
+   "q_map": 0.1206,
+   "deviates_from_map": false,
+   "n_alive": 190575,
+   "trunc_mass": 0.902,
+   "nodes": 1525
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BITTER",
+    "BOCK",
+    "SHORT",
+    "STOUT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4355,
+   "q": 0.0233,
+   "q_map": 0.0233,
+   "deviates_from_map": false,
+   "n_alive": 27300,
+   "trunc_mass": 0.9931,
+   "nodes": 153
+  }
+ ],
+ "seconds": 2.533
+}

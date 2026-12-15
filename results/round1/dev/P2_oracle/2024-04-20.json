@@ -1,0 +1,74 @@
+{
+ "pid": "2024-04-20",
+ "won": true,
+ "mistakes": 1,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  3,
+  2,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUNK",
+    "CROCK",
+    "HOGWASH",
+    "HORSEFEATHERS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3824,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BEND",
+    "BOWLINE",
+    "HITCH",
+    "SHEEPSHANK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1547,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BATON",
+    "GOATEE",
+    "HORNS",
+    "TAIL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4754,
+   "n_alive": 35
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GOATEE",
+    "HORNS",
+    "PITCHFORK",
+    "TAIL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1837,
+   "n_alive": 16
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BATON",
+    "HAMMER",
+    "HURDLE",
+    "POLE"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.258
+}

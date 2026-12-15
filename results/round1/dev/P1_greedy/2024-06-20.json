@@ -1,0 +1,62 @@
+{
+ "pid": "2024-06-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HOOK",
+    "LINE",
+    "ROD",
+    "SINKER"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DRYER",
+    "SINK",
+    "SINKER",
+    "WASHER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DRYER",
+    "MIRROR",
+    "SINK",
+    "WASHER"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHAIR",
+    "DRYER",
+    "MIRROR",
+    "SINK"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HOOK",
+    "LINE",
+    "ROD",
+    "STRIKE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

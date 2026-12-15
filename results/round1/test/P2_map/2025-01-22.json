@@ -1,0 +1,85 @@
+{
+ "pid": "2025-01-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DITCH",
+    "HOLE",
+    "PIT",
+    "TRENCH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.9232,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DISCUSSION",
+    "LAB",
+    "LECTURE",
+    "SEMINAR"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4748,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "JUDGE",
+    "LAWYER",
+    "MONK",
+    "WIZARD"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.7447,
+   "n_alive": 35
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOXER",
+    "JUDGE",
+    "LAWYER",
+    "MONK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6226,
+   "n_alive": 16
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BOXER",
+    "JUDGE",
+    "LAWYER",
+    "WIZARD"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5401,
+   "n_alive": 6
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BOXER",
+    "LAWYER",
+    "MONK",
+    "WIZARD"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.8784,
+   "n_alive": 2
+  }
+ ],
+ "seconds": 0.177
+}

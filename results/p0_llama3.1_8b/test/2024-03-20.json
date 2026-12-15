@@ -1,0 +1,78 @@
+{
+ "pid": "2024-03-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ASTROTURF",
+    "FUJIFILM",
+    "OLYMPUS",
+    "POLAROID"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FUJIFILM",
+    "HASSELBLAD",
+    "OLYMPUS",
+    "POLAROID"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ASTROTURF",
+    "JUMBOTRON",
+    "KISSCAM",
+    "SKYBOX"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOLOGNESE",
+    "NEAPOLITAN",
+    "PARMESAN",
+    "VENETIAN"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ASTROTURF",
+    "JUMBOTRON",
+    "KISSCAM",
+    "SCOREBOARD"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "JUMBOTRON",
+    "KISSCAM",
+    "RUSHMORE",
+    "SKYBOX"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

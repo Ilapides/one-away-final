@@ -1,0 +1,115 @@
+{
+ "pid": "2024-08-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOOM",
+    "CRASH",
+    "ROAR",
+    "THUNDER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6716,
+   "q": 0.3657,
+   "q_map": 0.3657,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7862,
+   "nodes": 18451
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FIRE",
+    "HEAT",
+    "MAGIC",
+    "SPICE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1715,
+   "q": 0.4118,
+   "q_map": 0.4118,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8477
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FIRE",
+    "HEAT",
+    "KICK",
+    "SPICE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2626,
+   "q": 0.3699,
+   "q_map": 0.3699,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2706
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BRUSH",
+    "CLIPPERS",
+    "GEL",
+    "SET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2849,
+   "q": 0.726,
+   "q_map": 0.726,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CAPE",
+    "MAGIC",
+    "SET",
+    "TAROT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3003,
+   "q": 0.5721,
+   "q_map": 0.5721,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CAPE",
+    "CLIPPERS",
+    "MAGIC",
+    "TAROT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5001,
+   "q": 0.5001,
+   "q_map": 0.5001,
+   "deviates_from_map": false,
+   "n_alive": 6,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.395
+}

@@ -1,0 +1,128 @@
+{
+ "pid": "2025-11-17",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  1,
+  3,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ABSOLUTELY",
+    "OF COURSE",
+    "SHOO-IN",
+    "SURE THING"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1434,
+   "q": 0.4047,
+   "q_map": 0.4005,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8466,
+   "nodes": 18333
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ABSOLUTELY",
+    "OF COURSE",
+    "OKEY-DOKE",
+    "SURE THING"
+   ],
+   "feedback": "correct",
+   "marginal": 0.381,
+   "q": 0.4162,
+   "q_map": 0.3971,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.9492,
+   "nodes": 6262
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ALLEY-OOP",
+    "FINGER ROLL",
+    "GO-GETTER",
+    "SLAM DUNK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2551,
+   "q": 0.8102,
+   "q_map": 0.8069,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 2692
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ALLEY-OOP",
+    "FINGER ROLL",
+    "SHOO-IN",
+    "SLAM DUNK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1131,
+   "q": 0.8217,
+   "q_map": 0.8212,
+   "deviates_from_map": true,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 528
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "OFF-LIMITS",
+    "PROSCRIBED",
+    "TABOO",
+    "VERBOTEN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.9738,
+   "q": 0.9143,
+   "q_map": 0.9143,
+   "deviates_from_map": false,
+   "n_alive": 350,
+   "trunc_mass": 1.0,
+   "nodes": 10
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "GO-GETTER",
+    "LEAVENING",
+    "SCATTERGORIES",
+    "SHOO-IN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.9389,
+   "q": 0.9389,
+   "q_map": 0.9389,
+   "deviates_from_map": false,
+   "n_alive": 6,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "ALLEY-OOP",
+    "FADEAWAY",
+    "FINGER ROLL",
+    "SLAM DUNK"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 2.729
+}

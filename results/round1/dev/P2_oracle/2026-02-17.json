@@ -1,0 +1,72 @@
+{
+ "pid": "2026-02-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOMBAY",
+    "HOISIN",
+    "PLUM",
+    "SOY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6276,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOMBAY",
+    "HOISIN",
+    "OYSTER",
+    "SOY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1648,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOMBAY",
+    "FLOPPY",
+    "HOISIN",
+    "SOY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2151,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HOISIN",
+    "OYSTER",
+    "PLUM",
+    "SOY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6436,
+   "n_alive": 17325
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BUSTLE",
+    "DART",
+    "FLIP",
+    "ZIP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0866,
+   "n_alive": 5775
+  }
+ ],
+ "seconds": 0.264
+}

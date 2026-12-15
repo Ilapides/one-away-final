@@ -1,0 +1,62 @@
+{
+ "pid": "2025-12-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FINAL",
+    "QUALIFIER",
+    "QUARTER",
+    "SEMI"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to the final stages of a competition, and the solved groups already hint at this connection.\",\n  \"group\": [\"FINAL\", \"SEMI\", \"QUARTER\", \"MONSTER\"]\n}"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COLD",
+    "DIVE",
+    "DUMP",
+    "HOLE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GIANT",
+    "MONSTER",
+    "ONE HUNDRED",
+    "TITANIC"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BUMPER",
+    "DIVE",
+    "DUMP",
+    "HOLE"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  }
+ ]
+}

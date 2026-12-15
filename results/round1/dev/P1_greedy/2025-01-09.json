@@ -1,0 +1,50 @@
+{
+ "pid": "2025-01-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOOTH",
+    "STAND",
+    "STAY",
+    "TABLE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COME",
+    "SIT",
+    "STAND",
+    "STAY"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "SALES",
+    "STAND",
+    "STAY",
+    "TABLE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "SIT",
+    "STAND",
+    "STAY",
+    "TABLE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,72 @@
+{
+ "pid": "2025-03-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ARTIFICIAL",
+    "BOGUS",
+    "FAKE",
+    "IMITATION"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4483,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOGUS",
+    "FAKE",
+    "IMITATION",
+    "MOCK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2979,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ARTIFICIAL",
+    "FAKE",
+    "IMITATION",
+    "MOCK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2548,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BULKY",
+    "DELICATE",
+    "EXCELLENT",
+    "TOTALLY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2911,
+   "n_alive": 5775
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "JUKE",
+    "SHADOW",
+    "SOAP",
+    "SPIN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1342,
+   "n_alive": 4620
+  }
+ ],
+ "seconds": 0.213
+}

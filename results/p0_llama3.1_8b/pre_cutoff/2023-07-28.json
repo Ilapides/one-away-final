@@ -1,0 +1,78 @@
+{
+ "pid": "2023-07-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DESERT",
+    "FOREST",
+    "GRASSLAND",
+    "TUNDRA"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COBRA",
+    "GECKO",
+    "IGUANA",
+    "MONITOR"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CAN",
+    "CHA",
+    "GO",
+    "NAE"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHAMELEON",
+    "COBRA",
+    "GECKO",
+    "IGUANA"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "LOTUS",
+    "MONITOR",
+    "TREE",
+    "WARRIOR"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "IGUANA",
+    "LOTUS",
+    "MONITOR",
+    "TREE"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

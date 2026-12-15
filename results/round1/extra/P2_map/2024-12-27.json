@@ -1,0 +1,85 @@
+{
+ "pid": "2024-12-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BACON",
+    "GRITS",
+    "HASH",
+    "TOAST"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8046,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLICKS",
+    "HITS",
+    "PRESSES",
+    "TAPS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6779,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AFRICA",
+    "CAR",
+    "PHOENIX",
+    "WASHINGTON"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2723,
+   "n_alive": 35
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AFRICA",
+    "BRIDGES",
+    "BUGLER",
+    "PHOENIX"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2304,
+   "n_alive": 18
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BRIDGES",
+    "BUGLER",
+    "CAR",
+    "WASHINGTON"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4016,
+   "n_alive": 9
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BUGLER",
+    "CAR",
+    "PHOENIX",
+    "UNICORN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.125,
+   "n_alive": 8
+  }
+ ],
+ "seconds": 0.219
+}

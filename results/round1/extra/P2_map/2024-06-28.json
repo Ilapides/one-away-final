@@ -1,0 +1,85 @@
+{
+ "pid": "2024-06-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  3,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOXER",
+    "BRIEF",
+    "SHORT",
+    "SLACK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5713,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOXER",
+    "BRIEF",
+    "SHORT",
+    "WORD"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.236,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DRAWER",
+    "SATCHEL",
+    "SLACK",
+    "TOTE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2211,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOXER",
+    "BRIEF",
+    "DRAWER",
+    "SHORT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4035,
+   "n_alive": 69720
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FREEDOM",
+    "LATITUDE",
+    "LICENSE",
+    "SLACK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2808,
+   "n_alive": 5460
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CLUTCH",
+    "CUE",
+    "PROMPT",
+    "SIGNAL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.635,
+   "n_alive": 35
+  }
+ ],
+ "seconds": 0.214
+}

@@ -1,0 +1,72 @@
+{
+ "pid": "2025-07-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MA",
+    "MARY",
+    "MOTHER",
+    "MUM"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.915,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BALL",
+    "FAIR",
+    "FOUL",
+    "OUT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5842,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "OK",
+    "PRIVATE",
+    "QUIET",
+    "SECRET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6405,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BED",
+    "BEE",
+    "MA",
+    "MUM"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3698,
+   "n_alive": 768
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BED",
+    "PRIVATE",
+    "QUIET",
+    "SECRET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3777,
+   "n_alive": 512
+  }
+ ],
+ "seconds": 0.335
+}

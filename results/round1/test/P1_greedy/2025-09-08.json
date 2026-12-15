@@ -1,0 +1,50 @@
+{
+ "pid": "2025-09-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BALONEY",
+    "BUNK",
+    "CRANK",
+    "RUBBISH"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HIKE",
+    "HUNT",
+    "RAISE",
+    "WALK"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HIKE",
+    "HUNT",
+    "PEEL",
+    "WALK"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HIKE",
+    "HUNT",
+    "TAIL",
+    "WALK"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

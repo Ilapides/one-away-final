@@ -1,0 +1,72 @@
+{
+ "pid": "2026-05-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BAGGAGE CLAIM",
+    "CARRY-ON",
+    "CHECK IN",
+    "CHECKOUT LANE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3593,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHECK IN",
+    "CHECKOUT LANE",
+    "FOLLOW UP",
+    "RECONNECT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1376,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHECK IN",
+    "CHECKOUT LANE",
+    "CUSTOM",
+    "RECONNECT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3151,
+   "n_alive": 247800
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHECK IN",
+    "FOLLOW UP",
+    "RECONNECT",
+    "TOUCH BASE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5842,
+   "n_alive": 173355
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BAGGAGE CLAIM",
+    "CARRY-ON",
+    "CUSTOM",
+    "LOOSEY-GOOSEY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0743,
+   "n_alive": 5460
+  }
+ ],
+ "seconds": 0.362
+}

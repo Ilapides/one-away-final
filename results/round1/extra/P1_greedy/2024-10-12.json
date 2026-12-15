@@ -1,0 +1,73 @@
+{
+ "pid": "2024-10-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "SCARF",
+    "SHAWL",
+    "STOLE",
+    "WRAP"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COO",
+    "GOBBLE",
+    "HONK",
+    "HOOT"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "APP",
+    "MOTOR",
+    "STAND",
+    "TAKE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "APP",
+    "STAND",
+    "SWALLOW",
+    "TAKE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BEAR",
+    "SAM",
+    "STAND",
+    "SWALLOW"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "MOTOR",
+    "SAM",
+    "STAND",
+    "TAKE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,78 @@
+{
+ "pid": "2025-02-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HUMOR",
+    "INDULGE",
+    "PAMPER",
+    "SURPRISE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1101,
+   "q": 0.2366,
+   "q_map": 0.236,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4752,
+   "nodes": 22161
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "INDULGE",
+    "PAMPER",
+    "STRAIGHT",
+    "SURPRISE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1858,
+   "q": 0.1209,
+   "q_map": 0.119,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.7814,
+   "nodes": 6819
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CREAK",
+    "HISS",
+    "RATTLE",
+    "SLITHER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1211,
+   "q": 0.0704,
+   "q_map": 0.0661,
+   "deviates_from_map": true,
+   "n_alive": 190575,
+   "trunc_mass": 0.772,
+   "nodes": 1582
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BABY",
+    "BAE",
+    "BOO",
+    "SEE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2877,
+   "q": 0.0278,
+   "q_map": 0.0278,
+   "deviates_from_map": false,
+   "n_alive": 27300,
+   "trunc_mass": 0.9848,
+   "nodes": 156
+  }
+ ],
+ "seconds": 2.694
+}

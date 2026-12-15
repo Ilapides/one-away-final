@@ -1,0 +1,50 @@
+{
+ "pid": "2024-10-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BERET",
+    "GOBLIN",
+    "JACKET",
+    "JEANS"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BERET",
+    "JACKET",
+    "JAY",
+    "JEANS"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BERET",
+    "CAB",
+    "JACKET",
+    "JEANS"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GOBLIN",
+    "HAZE",
+    "MOON",
+    "RAIN"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

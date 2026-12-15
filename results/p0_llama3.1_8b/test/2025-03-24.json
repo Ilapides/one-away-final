@@ -1,0 +1,53 @@
+{
+ "pid": "2025-03-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ADULTS ONLY",
+    "MATURE",
+    "RIPE",
+    "TEEN"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HENHOUSE",
+    "LEVEL",
+    "STABLE",
+    "UNIFORM"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ADULTS ONLY",
+    "LEVEL",
+    "MATURE",
+    "RIPE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ADULTS ONLY",
+    "HENHOUSE",
+    "STABLE",
+    "UNIFORM"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

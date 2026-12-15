@@ -1,0 +1,53 @@
+{
+ "pid": "2024-05-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BALL",
+    "CUE",
+    "MATCH",
+    "POCKET"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BIT",
+    "BUY",
+    "DASH",
+    "STEAL"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUY",
+    "DASH",
+    "DEAL",
+    "STEAL"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BIT",
+    "MAC",
+    "PINCH",
+    "RACK"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

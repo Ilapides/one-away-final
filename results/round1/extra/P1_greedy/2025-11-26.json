@@ -1,0 +1,50 @@
+{
+ "pid": "2025-11-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "APR",
+    "JAN",
+    "MAR",
+    "MAY"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CFO",
+    "IRA",
+    "SEC",
+    "TAB"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "APR",
+    "COULD",
+    "MAY",
+    "MIGHT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CAN",
+    "DEB",
+    "KAT",
+    "SUE"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

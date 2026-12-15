@@ -1,0 +1,58 @@
+{
+ "pid": "2025-11-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AVENUE",
+    "PARKING",
+    "PEDESTRIAN",
+    "RAILROAD"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4974,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "APPROACH",
+    "EVERYDAY",
+    "METHOD",
+    "PHILOSOPHY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1903,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BANAL",
+    "EVERYDAY",
+    "HUMDRUM",
+    "TAX"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2094,
+   "n_alive": 40880
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AVENUE",
+    "PARKING",
+    "RAILROAD",
+    "SCHOOL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2346,
+   "n_alive": 4240
+  }
+ ],
+ "seconds": 0.227
+}

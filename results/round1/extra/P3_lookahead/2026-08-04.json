@@ -1,0 +1,97 @@
+{
+ "pid": "2026-08-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ANGLE BRACKET",
+    "CHEVRON",
+    "GOOSE FORMATION",
+    "PEACE SIGN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0408,
+   "q": 0.1079,
+   "q_map": 0.1069,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.2399,
+   "nodes": 22603
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "SUBWAY STATION",
+    "SWAN BOAT",
+    "TAXI CAB",
+    "UNICYCLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1281,
+   "q": 0.3179,
+   "q_map": 0.3066,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8461
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BODEGA",
+    "CIGARETTE",
+    "SUBWAY STATION",
+    "TAXI CAB"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0811,
+   "q": 0.1303,
+   "q_map": 0.1253,
+   "deviates_from_map": true,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2883
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BODEGA",
+    "CIGARETTE",
+    "PRETZEL ROD",
+    "SUBWAY STATION"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2207,
+   "q": 0.1407,
+   "q_map": 0.1407,
+   "deviates_from_map": false,
+   "n_alive": 920,
+   "trunc_mass": 1.0,
+   "nodes": 582
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CIGARETTE",
+    "PIGEON",
+    "SUBWAY STATION",
+    "TAXI CAB"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1423,
+   "q": 0.0254,
+   "q_map": 0.0254,
+   "deviates_from_map": false,
+   "n_alive": 570,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.844
+}

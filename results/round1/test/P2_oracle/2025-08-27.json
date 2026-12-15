@@ -1,0 +1,62 @@
+{
+ "pid": "2025-08-27",
+ "won": true,
+ "mistakes": 0,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  2,
+  0,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHECKING",
+    "DEPOSIT",
+    "SAVINGS",
+    "WITHDRAWAL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.9404,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FALSE",
+    "NO",
+    "TRUE",
+    "YES"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7999,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOTTLED",
+    "SPARKLING",
+    "STILL",
+    "TAP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5347,
+   "n_alive": 35
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLACK",
+    "EVEN",
+    "ODD",
+    "RED"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.18
+}

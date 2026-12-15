@@ -1,0 +1,97 @@
+{
+ "pid": "2024-01-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHECK",
+    "PAIN",
+    "TAP",
+    "TICK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1714,
+   "q": 0.5396,
+   "q_map": 0.5201,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9735,
+   "nodes": 15117
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COLE",
+    "MARK",
+    "MIKE",
+    "TAP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1379,
+   "q": 0.2635,
+   "q_map": 0.2542,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.9463,
+   "nodes": 5858
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COLE",
+    "MIKE",
+    "WIRE",
+    "X"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2375,
+   "q": 0.2197,
+   "q_map": 0.2038,
+   "deviates_from_map": true,
+   "n_alive": 2081835,
+   "trunc_mass": 0.9309,
+   "nodes": 1444
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FLOAT",
+    "FLY",
+    "GLIDE",
+    "SOAR"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8314,
+   "q": 0.0235,
+   "q_map": 0.0235,
+   "deviates_from_map": false,
+   "n_alive": 1868055,
+   "trunc_mass": 0.8894,
+   "nodes": 154
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHECK",
+    "MARK",
+    "MIKE",
+    "X"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0685,
+   "q": 0.0251,
+   "q_map": 0.0099,
+   "deviates_from_map": true,
+   "n_alive": 3003,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 3.012
+}

@@ -1,0 +1,115 @@
+{
+ "pid": "2025-11-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DAB",
+    "DROP",
+    "SPLASH",
+    "SWAB"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5766,
+   "q": 0.6892,
+   "q_map": 0.6876,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8836,
+   "nodes": 17262
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BIG",
+    "RAW",
+    "SALTY DOG",
+    "TAR"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1271,
+   "q": 0.4041,
+   "q_map": 0.4029,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.9331,
+   "nodes": 6279
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BITTER MELON",
+    "CHAYOTE",
+    "DURIAN",
+    "SOURSOP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6692,
+   "q": 0.3067,
+   "q_map": 0.3067,
+   "deviates_from_map": false,
+   "n_alive": 235200,
+   "trunc_mass": 0.9093,
+   "nodes": 1544
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DAB",
+    "DROP",
+    "SPLASH",
+    "TOUCH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.396,
+   "q": 0.4142,
+   "q_map": 0.4068,
+   "deviates_from_map": true,
+   "n_alive": 768,
+   "trunc_mass": 1.0,
+   "nodes": 595
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BIG",
+    "SKIPPER",
+    "SWAB",
+    "TAR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.8713,
+   "q": 0.9341,
+   "q_map": 0.9341,
+   "deviates_from_map": false,
+   "n_alive": 18,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "RAW",
+    "SKIPPER",
+    "SWAB",
+    "TAR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3739,
+   "q": 0.3739,
+   "q_map": 0.3739,
+   "deviates_from_map": false,
+   "n_alive": 8,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.522
+}

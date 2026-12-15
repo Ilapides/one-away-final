@@ -1,0 +1,85 @@
+{
+ "pid": "2025-11-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  3,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COMO",
+    "POCO",
+    "ROJO",
+    "YOLO"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0941,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COMO",
+    "LOCO",
+    "POCO",
+    "ROJO"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2823,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GOLF",
+    "JUDO",
+    "POLO",
+    "SUMO"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1131,
+   "n_alive": 5775
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOGO",
+    "DODO",
+    "YO-YO",
+    "YOLO"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2704,
+   "n_alive": 35
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FOMO",
+    "GOAT",
+    "YO-YO",
+    "YOLO"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3039,
+   "n_alive": 18
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BOZO",
+    "GOAT",
+    "YO-YO",
+    "YOLO"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4359,
+   "n_alive": 8
+  }
+ ],
+ "seconds": 0.216
+}

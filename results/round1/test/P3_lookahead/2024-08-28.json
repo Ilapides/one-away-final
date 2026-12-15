@@ -1,0 +1,97 @@
+{
+ "pid": "2024-08-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MONKEY BARS",
+    "SLIDE",
+    "SWINGS",
+    "TEETER-TOTTER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.344,
+   "q": 0.2935,
+   "q_map": 0.2935,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5925,
+   "nodes": 20755
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "PENDULUM",
+    "TEETH",
+    "TETHERBALL",
+    "YO-YO"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3786,
+   "q": 0.4225,
+   "q_map": 0.4225,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8111
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOOMER",
+    "MARTINI",
+    "TEA BAG",
+    "TEETOTALER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.254,
+   "q": 0.1886,
+   "q_map": 0.1886,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2832
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "PENDULUM",
+    "TEETH",
+    "TEETOTALER",
+    "TETHERBALL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0431,
+   "q": 0.0319,
+   "q_map": 0.0265,
+   "deviates_from_map": true,
+   "n_alive": 768,
+   "trunc_mass": 1.0,
+   "nodes": 612
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HUMOR",
+    "MARTINI",
+    "STEPS",
+    "TEA BAG"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.093,
+   "q": 0.0103,
+   "q_map": 0.009,
+   "deviates_from_map": true,
+   "n_alive": 486,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.345
+}

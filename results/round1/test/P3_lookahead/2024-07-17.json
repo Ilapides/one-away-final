@@ -1,0 +1,97 @@
+{
+ "pid": "2024-07-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BIDE",
+    "HAMPER",
+    "INHIBIT",
+    "PRIDE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0795,
+   "q": 0.1842,
+   "q_map": 0.1811,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5196,
+   "nodes": 21078
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "LAUNDROMAT",
+    "POST OFFICE",
+    "SCHOOL",
+    "SUPERMARKET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2486,
+   "q": 0.0619,
+   "q_map": 0.0619,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.4384,
+   "nodes": 7026
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BANK",
+    "LAUNDROMAT",
+    "POST OFFICE",
+    "SUPERMARKET"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1927,
+   "q": 0.0131,
+   "q_map": 0.0131,
+   "deviates_from_map": false,
+   "n_alive": 235200,
+   "trunc_mass": 0.7112,
+   "nodes": 1601
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHECK",
+    "CURB",
+    "INHIBIT",
+    "NIX"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0433,
+   "q": 0.033,
+   "q_map": 0.0296,
+   "deviates_from_map": true,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 612
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CART",
+    "CHECK",
+    "INHIBIT",
+    "NIX"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1407,
+   "q": 0.0258,
+   "q_map": 0.024,
+   "deviates_from_map": true,
+   "n_alive": 945,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.885
+}

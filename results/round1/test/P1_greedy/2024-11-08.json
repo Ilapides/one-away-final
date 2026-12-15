@@ -1,0 +1,50 @@
+{
+ "pid": "2024-11-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DILL",
+    "MUSTARD",
+    "SOUR",
+    "SPICY"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLUE",
+    "DILL",
+    "MUSTARD",
+    "SOUR"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ANTIC",
+    "CAPER",
+    "STUNT",
+    "SUGGESTIVE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DILL",
+    "MUSTARD",
+    "SOUR",
+    "SWEET"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

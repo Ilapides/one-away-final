@@ -1,0 +1,50 @@
+{
+ "pid": "2026-02-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOMBAY",
+    "HOISIN",
+    "PLUM",
+    "SOY"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUSTLE",
+    "DART",
+    "FLIP",
+    "ZIP"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "LEAF",
+    "PLUM",
+    "SKIM",
+    "THUMB"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FLASH",
+    "FLIP",
+    "FLOPPY",
+    "SKIM"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

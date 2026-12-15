@@ -1,0 +1,72 @@
+{
+ "pid": "2026-02-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "PLUG",
+    "SHARP",
+    "THORN",
+    "WEDGE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0952,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "MORGAN",
+    "MULE",
+    "SHARP",
+    "THORN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0982,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MORGAN",
+    "MULE",
+    "PITCH",
+    "THORN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1441,
+   "n_alive": 247800
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GLUTE",
+    "MORGAN",
+    "SHARP",
+    "THORN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1645,
+   "n_alive": 164640
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BOOST",
+    "BOP",
+    "JAM",
+    "PLUG"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0787,
+   "n_alive": 5775
+  }
+ ],
+ "seconds": 0.42
+}

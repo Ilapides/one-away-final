@@ -1,0 +1,49 @@
+{
+ "pid": "2024-01-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOOB",
+    "DOPE",
+    "DUPE",
+    "FOOL"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CANT",
+    "CON",
+    "SCOOP",
+    "TRICK"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words 'CANT', 'CON', 'SCOOP', and 'TRICK' all have a similar sound or wordplay, and 'CANT' and 'CON' were previously submitted as a group, but with a different set of words.\",\n  \"group\": [\"CANT\", \"CON\", \"SCOOP\", \"TRICK\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HELLO",
+    "LEAN",
+    "LIST",
+    "SKINNY"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

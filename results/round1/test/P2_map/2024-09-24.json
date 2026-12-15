@@ -1,0 +1,72 @@
+{
+ "pid": "2024-09-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FRESH",
+    "ORIGINAL",
+    "RESERVE",
+    "SECURE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6332,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BANNER",
+    "CONFETTI",
+    "GARLAND",
+    "STREAMER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3124,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BALLOON",
+    "BANNER",
+    "GARLAND",
+    "STREAMER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5737,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BALLOON",
+    "BANNER",
+    "CONFETTI",
+    "GARLAND"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4151,
+   "n_alive": 68040
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "AMBASSADOR",
+    "INFLUENCER",
+    "MODEL",
+    "SECURE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1133,
+   "n_alive": 4620
+  }
+ ],
+ "seconds": 0.353
+}

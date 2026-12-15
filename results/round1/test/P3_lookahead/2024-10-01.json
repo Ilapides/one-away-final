@@ -1,0 +1,78 @@
+{
+ "pid": "2024-10-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CASCADE",
+    "LATHER",
+    "RINSE",
+    "SANITIZE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4297,
+   "q": 0.3041,
+   "q_map": 0.3041,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6775,
+   "nodes": 20295
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CURRENT",
+    "NORMAL",
+    "QUICK",
+    "RAPID"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1663,
+   "q": 0.0634,
+   "q_map": 0.0634,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.3949,
+   "nodes": 6828
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CONDITION",
+    "HEALTH",
+    "SANITIZE",
+    "SHAPE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0372,
+   "q": 0.0149,
+   "q_map": 0.0133,
+   "deviates_from_map": true,
+   "n_alive": 2104830,
+   "trunc_mass": 0.2092,
+   "nodes": 1616
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CASCADE",
+    "CURRENT",
+    "RINSE",
+    "WAVE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0995,
+   "q": 0.0046,
+   "q_map": 0.0046,
+   "deviates_from_map": false,
+   "n_alive": 219870,
+   "trunc_mass": 0.507,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.042
+}

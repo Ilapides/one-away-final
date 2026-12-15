@@ -1,0 +1,97 @@
+{
+ "pid": "2025-09-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AREA",
+    "LENGTH",
+    "PERIMETER",
+    "VOLUME"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2316,
+   "q": 0.2018,
+   "q_map": 0.2018,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4019,
+   "nodes": 21622
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARIA",
+    "LUXOR",
+    "ORCA",
+    "OREO"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0753,
+   "q": 0.2942,
+   "q_map": 0.2846,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8518
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ARIA",
+    "CROSSWORD",
+    "DOMINO",
+    "ENCORE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0936,
+   "q": 0.1584,
+   "q_map": 0.1584,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2886
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARIA",
+    "ENCORE",
+    "EXCALIBUR",
+    "OREO"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0948,
+   "q": 0.0932,
+   "q_map": 0.0916,
+   "deviates_from_map": true,
+   "n_alive": 3645,
+   "trunc_mass": 1.0,
+   "nodes": 612
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CROSSWORD",
+    "ENCORE",
+    "EXCALIBUR",
+    "OREO"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3041,
+   "q": 0.1891,
+   "q_map": 0.1891,
+   "deviates_from_map": false,
+   "n_alive": 740,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.821
+}

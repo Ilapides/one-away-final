@@ -1,0 +1,73 @@
+{
+ "pid": "2026-04-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ANGEL",
+    "CHAMPION",
+    "PATRON",
+    "SPONSOR"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BEAM",
+    "BRACE",
+    "COLUMN",
+    "STRUT"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "JACK",
+    "JUMPER CABLES",
+    "SCREWDRIVER",
+    "SPARE TIRE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ICE SCRAPER",
+    "JUMPER CABLES",
+    "SCREWDRIVER",
+    "SPARE TIRE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ICE SCRAPER",
+    "JUMPER CABLES",
+    "SNOWFLAKE",
+    "SPARE TIRE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BOMBAY",
+    "ICE SCRAPER",
+    "SNOWFLAKE",
+    "SPARE TIRE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

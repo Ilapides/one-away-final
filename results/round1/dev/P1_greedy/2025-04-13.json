@@ -1,0 +1,73 @@
+{
+ "pid": "2025-04-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ABSENT",
+    "EXCUSED",
+    "LATE",
+    "PRESENT"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CAPER",
+    "PINCH",
+    "POCKET",
+    "SWIPE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ELDER",
+    "GOTHIC",
+    "ROMAN",
+    "SANS"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ELDER",
+    "GOTHIC",
+    "LOGAN",
+    "ROMAN"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "NICK",
+    "PINCH",
+    "POCKET",
+    "SWIPE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "ELDER",
+    "GOTHIC",
+    "LOGAN",
+    "SANS"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

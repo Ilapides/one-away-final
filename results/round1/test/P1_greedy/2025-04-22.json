@@ -1,0 +1,62 @@
+{
+ "pid": "2025-04-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AXE",
+    "CUT",
+    "DROP",
+    "SCRAP"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FIRE",
+    "ICE",
+    "LIGHTNING",
+    "SUN"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FIRE",
+    "KILN",
+    "LIGHTNING",
+    "VOLCANO"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FIRE",
+    "GLAZE",
+    "GREASE",
+    "KILN"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CLAY",
+    "GLAZE",
+    "GREASE",
+    "ICE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

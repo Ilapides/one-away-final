@@ -1,0 +1,66 @@
+{
+ "pid": "2025-04-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BALANCE",
+    "DIAMOND",
+    "FIELD",
+    "HARMONY"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DIAMOND",
+    "FIELD",
+    "PARK",
+    "STADIUM"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BALANCE",
+    "CRUISE",
+    "RIDE",
+    "SPIN"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BALANCE",
+    "DIFFERENCE",
+    "HARMONY",
+    "REMAINDER"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CRUISE",
+    "RIDE",
+    "SPIN",
+    "TRADE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

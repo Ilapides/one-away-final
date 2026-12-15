@@ -1,0 +1,50 @@
+{
+ "pid": "2025-06-30",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AIRPLANE",
+    "BRIDGE",
+    "DRIVE",
+    "HIGHWAY"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AIRPLANE",
+    "BRIDGE",
+    "HIGHWAY",
+    "ROLLER COASTER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AIRPLANE",
+    "DRIVE",
+    "HIGHWAY",
+    "ROLLER COASTER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AIRPLANE",
+    "BRIDGE",
+    "CROWN",
+    "ROLLER COASTER"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

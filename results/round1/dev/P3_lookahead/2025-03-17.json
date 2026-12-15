@@ -1,0 +1,94 @@
+{
+ "pid": "2025-03-17",
+ "won": true,
+ "mistakes": 1,
+ "groups_solved": 4,
+ "solved_levels": [
+  3,
+  0,
+  2,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ABANDON",
+    "DUMP",
+    "GARBAGE",
+    "PICKUP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.8224,
+   "q": 0.6278,
+   "q_map": 0.6272,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9769,
+   "nodes": 14182
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BEN FOLDS",
+    "JACKSON",
+    "MAROON",
+    "MC"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1793,
+   "q": 0.4211,
+   "q_map": 0.4194,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.9424,
+   "nodes": 5766
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FIBER",
+    "STRAND",
+    "STRING",
+    "THREAD"
+   ],
+   "feedback": "correct",
+   "marginal": 0.9716,
+   "q": 0.9348,
+   "q_map": 0.9348,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2288
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DUMP",
+    "GARBAGE",
+    "MONSTER",
+    "PICKUP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8214,
+   "q": 0.9513,
+   "q_map": 0.9513,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ABANDON",
+    "FREEDOM",
+    "SPONTANEITY",
+    "UNRESTRAINT"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 2.486
+}

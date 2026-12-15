@@ -1,0 +1,53 @@
+{
+ "pid": "2025-05-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "SHEET",
+    "TEDDY",
+    "TOWEL",
+    "WASHCLOTH"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GARTER",
+    "GUMMY",
+    "HOSE",
+    "SLIP"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COUNTER",
+    "FRIDGE",
+    "GARTER",
+    "HOSE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GARTER",
+    "GUMMY",
+    "SLIP",
+    "TEDDY"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

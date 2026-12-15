@@ -1,0 +1,50 @@
+{
+ "pid": "2024-12-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BEARS",
+    "JAYS",
+    "LIONS",
+    "TIGERS"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLOSE",
+    "DEAR",
+    "INTIMATE",
+    "PLEASE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BYE",
+    "GIMME",
+    "OH MY",
+    "PLEASE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DEAR",
+    "GIMME",
+    "OH MY",
+    "PLEASE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

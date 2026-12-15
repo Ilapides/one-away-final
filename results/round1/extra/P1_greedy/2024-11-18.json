@@ -1,0 +1,73 @@
+{
+ "pid": "2024-11-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COMB",
+    "DRYER",
+    "HAIRSPRAY",
+    "ROLLERS"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DIE",
+    "DOMINO",
+    "INTERNET",
+    "PHONE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DIE",
+    "DOMINO",
+    "FIDDLER",
+    "SPIDER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DALMATIAN",
+    "HERMIT",
+    "LADYBUG",
+    "SPIDER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GAS",
+    "INTERNET",
+    "PHONE",
+    "RENT"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "DOMINO",
+    "FIDDLER",
+    "HORSESHOE",
+    "SPIDER"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

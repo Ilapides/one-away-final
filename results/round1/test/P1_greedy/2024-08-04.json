@@ -1,0 +1,50 @@
+{
+ "pid": "2024-08-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHAMP",
+    "GAME",
+    "SPORT",
+    "WILLING"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AARDVARK",
+    "BUDDY",
+    "LLAMA",
+    "TIGER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHAMP",
+    "DOWN",
+    "GAME",
+    "SPORT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHAMP",
+    "GAME",
+    "SPORT",
+    "TIGER"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

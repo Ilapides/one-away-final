@@ -1,0 +1,78 @@
+{
+ "pid": "2024-11-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CARP",
+    "CRAB",
+    "RAM",
+    "SCALES"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1217,
+   "q": 0.0977,
+   "q_map": 0.0977,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.3188,
+   "nodes": 21760
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BELLYACHE",
+    "GRUMBLE",
+    "SPEAR",
+    "STALK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0303,
+   "q": 0.0224,
+   "q_map": 0.0218,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.2492,
+   "nodes": 7130
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ROBE",
+    "SPEAR",
+    "STALK",
+    "SWORD"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0371,
+   "q": 0.0058,
+   "q_map": 0.0058,
+   "deviates_from_map": true,
+   "n_alive": 2104830,
+   "trunc_mass": 0.2478,
+   "nodes": 1620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "RAM",
+    "ROBE",
+    "SPEAR",
+    "STORAGE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0386,
+   "q": 0.0018,
+   "q_map": 0.0012,
+   "deviates_from_map": true,
+   "n_alive": 1888290,
+   "trunc_mass": 0.2534,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.766
+}

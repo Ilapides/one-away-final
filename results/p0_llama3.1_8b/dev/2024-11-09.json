@@ -1,0 +1,66 @@
+{
+ "pid": "2024-11-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "EXPONENT",
+    "POWER",
+    "RADICAL",
+    "ROOT"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "POWDER",
+    "SHRED",
+    "TWISTED",
+    "WARPED"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BATH",
+    "REST",
+    "THRONE",
+    "TRACE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BENT",
+    "LICK",
+    "REST",
+    "TRACE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BENT",
+    "GNARLY",
+    "SHRED",
+    "TWISTED"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

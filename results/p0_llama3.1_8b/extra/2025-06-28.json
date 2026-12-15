@@ -1,0 +1,53 @@
+{
+ "pid": "2025-06-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BALL",
+    "SCORE",
+    "STICK",
+    "TICKET"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DIESEL",
+    "HOST",
+    "LOAD",
+    "WATT"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BALL",
+    "BOOT",
+    "DROVE",
+    "TOW"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BALL",
+    "BOOT",
+    "STICK",
+    "WATT"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "pid": "2024-06-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRIDGE",
+    "DECK",
+    "KEEL",
+    "SPAN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4527,
+   "q": 0.4844,
+   "q_map": 0.4844,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8536,
+   "nodes": 17859
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLEF",
+    "SECTION",
+    "STAFF",
+    "SUITE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5993,
+   "q": 0.5905,
+   "q_map": 0.5905,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.9331,
+   "nodes": 6064
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRIDGE",
+    "DECK",
+    "HATCH",
+    "KEEL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7477,
+   "q": 0.3184,
+   "q_map": 0.3184,
+   "deviates_from_map": false,
+   "n_alive": 40880,
+   "trunc_mass": 0.9871,
+   "nodes": 1491
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "SECTION",
+    "SPAN",
+    "STAFF",
+    "SUITE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3975,
+   "q": 0.3883,
+   "q_map": 0.3883,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 567
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BEARD",
+    "HAT",
+    "NET",
+    "ROBE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2182,
+   "q": 0.1314,
+   "q_map": 0.1314,
+   "deviates_from_map": false,
+   "n_alive": 350,
+   "trunc_mass": 1.0,
+   "nodes": 11
+  }
+ ],
+ "seconds": 2.92
+}

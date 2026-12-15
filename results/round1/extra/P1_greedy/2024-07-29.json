@@ -1,0 +1,62 @@
+{
+ "pid": "2024-07-29",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ARENA",
+    "BOWL",
+    "COLISEUM",
+    "COURT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARENA",
+    "BOWL",
+    "COLISEUM",
+    "DOME"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ALLEY",
+    "DRIVE",
+    "GUTTER",
+    "LANE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FISH",
+    "LANE",
+    "TEAPOT",
+    "WHALE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ALLEY",
+    "FOUNTAIN",
+    "GUTTER",
+    "LANE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

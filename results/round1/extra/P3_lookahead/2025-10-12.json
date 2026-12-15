@@ -1,0 +1,115 @@
+{
+ "pid": "2025-10-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ETERNAL",
+    "EVERLASTING",
+    "FOREVER",
+    "PERMANENT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8892,
+   "q": 0.5244,
+   "q_map": 0.5244,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9463,
+   "nodes": 15452
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "KITE",
+    "ROBIN",
+    "SWALLOW",
+    "SWIFT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4913,
+   "q": 0.548,
+   "q_map": 0.548,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8106
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "INSTITUTES",
+    "LAUNCHES",
+    "PIONEERS",
+    "RETURNS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3803,
+   "q": 0.9421,
+   "q_map": 0.9421,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 1746
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ENDING",
+    "INSTITUTES",
+    "PIONEERS",
+    "RETURNS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4033,
+   "q": 0.9368,
+   "q_map": 0.9368,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "LAUNCHES",
+    "PIONEERS",
+    "RETURNS",
+    "TRAILS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3449,
+   "q": 0.7321,
+   "q_map": 0.7321,
+   "deviates_from_map": false,
+   "n_alive": 9,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "DAYS",
+    "INSTITUTES",
+    "LAUNCHES",
+    "PIONEERS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.25,
+   "q": 0.25,
+   "q_map": 0.25,
+   "deviates_from_map": false,
+   "n_alive": 4,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.027
+}

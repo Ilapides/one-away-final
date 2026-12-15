@@ -1,0 +1,66 @@
+{
+ "pid": "2023-08-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ALTAR",
+    "RELIQUARY",
+    "SHRINE",
+    "TEMPLE"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHESTER",
+    "GROVER",
+    "HARRY",
+    "SYLVESTER"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ABBEY",
+    "FELIX",
+    "GARFIELD",
+    "ROCKY"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CALVIN",
+    "FELIX",
+    "GARFIELD",
+    "SILK"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CALVIN",
+    "FELIX",
+    "GARFIELD",
+    "HARRY"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "pid": "2025-05-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DIFFERENCE",
+    "PRODUCT",
+    "QUOTIENT",
+    "SUM"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6929,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COLOR",
+    "CONTRAST",
+    "SHADE",
+    "TINT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4885,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRIGHTNESS",
+    "COLOR",
+    "SHADE",
+    "TINT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5846,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLIND",
+    "DIM",
+    "FAINT",
+    "VAGUE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.346,
+   "n_alive": 350
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DIM",
+    "FAINT",
+    "REMOTE",
+    "VAGUE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5281,
+   "n_alive": 116
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BLIND",
+    "DRAPE",
+    "SHUTTER",
+    "TINT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6813,
+   "n_alive": 6
+  }
+ ],
+ "seconds": 0.193
+}

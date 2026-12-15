@@ -1,0 +1,115 @@
+{
+ "pid": "2024-08-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ABSENT",
+    "ELSEWHERE",
+    "GONE",
+    "MIA"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8544,
+   "q": 0.693,
+   "q_map": 0.693,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9678,
+   "nodes": 15779
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHAMPION",
+    "CHEERLEADER",
+    "JOCK",
+    "WAVE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.427,
+   "q": 0.7588,
+   "q_map": 0.7544,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7468
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHAMPION",
+    "EXPONENT",
+    "VALUE",
+    "WAVE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1009,
+   "q": 0.2593,
+   "q_map": 0.2573,
+   "deviates_from_map": true,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2819
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GOTH",
+    "HORROR",
+    "METAL",
+    "PUNK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2584,
+   "q": 0.1069,
+   "q_map": 0.1069,
+   "deviates_from_map": false,
+   "n_alive": 3665,
+   "trunc_mass": 1.0,
+   "nodes": 610
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GLAM",
+    "GOTH",
+    "METAL",
+    "PUNK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4231,
+   "q": 0.047,
+   "q_map": 0.047,
+   "deviates_from_map": false,
+   "n_alive": 512,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "EXPONENT",
+    "HORROR",
+    "JOCK",
+    "WAVE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1111,
+   "q": 0.1111,
+   "q_map": 0.1111,
+   "deviates_from_map": false,
+   "n_alive": 9,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.091
+}

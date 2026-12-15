@@ -1,0 +1,94 @@
+{
+ "pid": "2025-09-06",
+ "won": true,
+ "mistakes": 1,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  3,
+  1,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BLEW",
+    "BROKE",
+    "BURST",
+    "SPLIT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.419,
+   "q": 0.5535,
+   "q_map": 0.5496,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9049,
+   "nodes": 17855
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AMERICANA",
+    "CHORAL",
+    "JAZZ",
+    "RAP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6984,
+   "q": 0.8086,
+   "q_map": 0.8086,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7367
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CALL",
+    "DIVINE",
+    "READ",
+    "WIGHT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1415,
+   "q": 0.944,
+   "q_map": 0.9378,
+   "deviates_from_map": true,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 1744
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "SHADE",
+    "SPECTER",
+    "SPIRIT",
+    "WIGHT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6499,
+   "q": 0.9594,
+   "q_map": 0.9594,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CALL",
+    "DIVINE",
+    "FORECAST",
+    "READ"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 2.594
+}

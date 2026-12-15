@@ -1,0 +1,50 @@
+{
+ "pid": "2025-02-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AROMA",
+    "BOUQUET",
+    "TOMATO",
+    "VASE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AUNT",
+    "MERCY",
+    "TRUCE",
+    "UNCLE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AROMA",
+    "BOUQUET",
+    "SHOWER",
+    "VASE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOUQUET",
+    "SCATTER",
+    "SHOWER",
+    "VASE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

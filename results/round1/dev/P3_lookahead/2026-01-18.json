@@ -1,0 +1,77 @@
+{
+ "pid": "2026-01-18",
+ "won": true,
+ "mistakes": 0,
+ "groups_solved": 4,
+ "solved_levels": [
+  2,
+  1,
+  0,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AUTHOR",
+    "QUOTE",
+    "SYNOPSIS",
+    "TITLE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4986,
+   "q": 0.472,
+   "q_map": 0.472,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7158,
+   "nodes": 18239
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BREAK",
+    "DAMAGE",
+    "TOTAL",
+    "WRECK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4897,
+   "q": 0.6221,
+   "q_map": 0.6221,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7880
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BILL",
+    "FEATHERS",
+    "WEBBING",
+    "WINGS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.037,
+   "q": 0.9187,
+   "q_map": 0.9064,
+   "deviates_from_map": true,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 1712
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COOPER",
+    "GRANT",
+    "PECK",
+    "PRICE"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 2.44
+}

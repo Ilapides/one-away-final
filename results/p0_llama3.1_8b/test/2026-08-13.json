@@ -1,0 +1,62 @@
+{
+ "pid": "2026-08-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CARRY ON",
+    "CHECKED BAGS",
+    "SHOULDER",
+    "UPGRADE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COMFORT",
+    "EASE",
+    "LOUNGE",
+    "PERSIST"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COMFORT",
+    "EASE",
+    "FEET",
+    "INCH"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CARRY ON",
+    "CONTINUE",
+    "MAKE IT",
+    "PERSIST"
+   ],
+   "feedback": "correct",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"I'll look for phrases that encourage persistence, similar to the previous correct group.\",\n  \"group\": [\"CARRY ON\", \"MAKE IT\", \"PERSIST\", \"CONTINUE\"]\n}"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "pid": "2026-08-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ANY OLD HOW",
+    "AT RANDOM",
+    "COLONEL SANDERS",
+    "WILLY-NILLY"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ANY OLD HOW",
+    "AT RANDOM",
+    "HELTER-SKELTER",
+    "WILLY-NILLY"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BILLY GOAT",
+    "COLONEL SANDERS",
+    "DOCTOR STRANGE",
+    "THE DEVIL"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BILL TO",
+    "MOBILE TICKET",
+    "PRINT-AT-HOME",
+    "WILL CALL"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BILL TO",
+    "MOBILE TICKET",
+    "ORDER NUMBER",
+    "WILL CALL"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "MOBILE TICKET",
+    "ORDER NUMBER",
+    "PRINT-AT-HOME",
+    "WILL CALL"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

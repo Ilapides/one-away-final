@@ -1,0 +1,42 @@
+{
+ "real dev": {
+  "n": 100,
+  "recall_by_colour": [
+   0.76,
+   0.66,
+   0.5,
+   0.22
+  ],
+  "win": {
+   "P1_greedy": 0.11,
+   "P2_map": 0.21,
+   "P3_lookahead": 0.18
+  },
+  "groups_solved_mean": {
+   "P1_greedy": 1.17,
+   "P2_map": 1.55,
+   "P3_lookahead": 1.36
+  },
+  "separation_median": null
+ },
+ "mixed": {
+  "n": 100,
+  "recall_by_colour": [
+   0.83,
+   0.73,
+   0.57,
+   0.37
+  ],
+  "win": {
+   "P1_greedy": 0.22,
+   "P2_map": 0.37,
+   "P3_lookahead": 0.37
+  },
+  "groups_solved_mean": {
+   "P1_greedy": 1.68,
+   "P2_map": 2.18,
+   "P3_lookahead": 2.12
+  },
+  "separation_median": 0.027113593749999998
+ }
+}

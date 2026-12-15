@@ -1,0 +1,72 @@
+{
+ "pid": "2024-11-07",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ARTIST",
+    "IMAGE",
+    "MEDIUM",
+    "TITLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2886,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HASH",
+    "SALAD",
+    "SCRAMBLE",
+    "STEW"
+   ],
+   "feedback": "correct",
+   "marginal": 0.283,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ARTIST",
+    "MEDIUM",
+    "NAME",
+    "TITLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1997,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "IMAGE",
+    "MEDIUM",
+    "NAME",
+    "TITLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4072,
+   "n_alive": 350
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ARTIST",
+    "CHARACTER",
+    "MEDIUM",
+    "TITLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.7237,
+   "n_alive": 245
+  }
+ ],
+ "seconds": 0.209
+}

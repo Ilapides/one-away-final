@@ -1,0 +1,73 @@
+{
+ "pid": "2024-03-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ABSURDITY",
+    "FOLLY",
+    "MADNESS",
+    "NONSENSE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ADVANCE",
+    "FREEZE",
+    "MARCH",
+    "PUSH"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ADVANCE",
+    "MARCH",
+    "PROGRESS",
+    "PUSH"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHEESE",
+    "FAKE",
+    "GARBAGE",
+    "SKUNK"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHEESE",
+    "GARBAGE",
+    "SIX",
+    "SKUNK"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CHEESE",
+    "CUT",
+    "GARBAGE",
+    "SKUNK"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

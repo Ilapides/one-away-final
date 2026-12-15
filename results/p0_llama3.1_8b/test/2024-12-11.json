@@ -1,0 +1,54 @@
+{
+ "pid": "2024-12-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "SEVENTH HEAVEN",
+    "SHANGRI-LA",
+    "SNOWGLOBE",
+    "XANADU"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "PARADISE",
+    "SEVENTH HEAVEN",
+    "SHANGRI-LA",
+    "XANADU"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the solved groups are all names of fictional or mythological paradises, I'm looking for a group related to a similar concept.\",\n  \"group\": [\"SHANGRI-LA\", \"PARADISE\", \"XANADU\", \"SEVENTH HEAVEN\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the solved groups are all names of fictional or mythological paradises, I'll look for a group related to a similar concept.\",\n  \"group\": [\"SHANGRI-LA\", \"PARADISE\", \"XANADU\", \"SEVENTH HEAVEN\"]\n}"
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The connection between the solved groups is a type of paradise or utopia, and the remaining words seem to fit this theme.\",\n  \"group\": [\"SHANGRI-LA\", \"PARADISE\", \"SNOWGLOBE\", \"XANADU\"]\n}"
+  }
+ ]
+}

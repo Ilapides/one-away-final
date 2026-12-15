@@ -1,0 +1,78 @@
+{
+ "pid": "2024-09-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "PROM",
+    "RETRO",
+    "SUPER",
+    "VINTAGE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2969,
+   "q": 0.3121,
+   "q_map": 0.3121,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.584,
+   "nodes": 21097
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GRAPE",
+    "RETRO",
+    "VINTAGE",
+    "WINERY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0533,
+   "q": 0.0758,
+   "q_map": 0.0749,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.3776,
+   "nodes": 7064
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUTTON",
+    "KNOB",
+    "PRO",
+    "SWITCH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2687,
+   "q": 0.0599,
+   "q_map": 0.0599,
+   "deviates_from_map": false,
+   "n_alive": 247800,
+   "trunc_mass": 0.736,
+   "nodes": 1591
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CALIFORNIA",
+    "GRAPE",
+    "VINTAGE",
+    "WINERY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2752,
+   "q": 0.0085,
+   "q_map": 0.0085,
+   "deviates_from_map": false,
+   "n_alive": 34960,
+   "trunc_mass": 0.975,
+   "nodes": 156
+  }
+ ],
+ "seconds": 2.997
+}

@@ -1,0 +1,62 @@
+{
+ "pid": "2025-10-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AMP",
+    "PREAMP",
+    "SPEAKER",
+    "WIRE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AMP",
+    "PREAMP",
+    "SPEAKER",
+    "TURNTABLE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CAMEL",
+    "DUFFLE",
+    "PEA",
+    "YEOMAN"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DUFFLE",
+    "PEA",
+    "THREAD",
+    "YEOMAN"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DUFFLE",
+    "HAYSTACK",
+    "TRENCH",
+    "YEOMAN"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

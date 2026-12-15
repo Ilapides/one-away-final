@@ -1,0 +1,97 @@
+{
+ "pid": "2025-01-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ALBUM",
+    "ARTIST",
+    "LABEL",
+    "TRACK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2831,
+   "q": 0.2518,
+   "q_map": 0.2513,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7906,
+   "nodes": 19503
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DRIVE",
+    "IMPULSE",
+    "SPUR",
+    "URGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5184,
+   "q": 0.4493,
+   "q_map": 0.4493,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7533
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DRIVE",
+    "IMPULSE",
+    "TIDE",
+    "URGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4906,
+   "q": 0.3565,
+   "q_map": 0.3565,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2515
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CORNER",
+    "PAGE",
+    "SPINE",
+    "TABLES"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1165,
+   "q": 0.1726,
+   "q_map": 0.1669,
+   "deviates_from_map": true,
+   "n_alive": 350,
+   "trunc_mass": 1.0,
+   "nodes": 503
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CORNER",
+    "SPINE",
+    "STICKER",
+    "TABLES"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3606,
+   "q": 0.1864,
+   "q_map": 0.1864,
+   "deviates_from_map": false,
+   "n_alive": 116,
+   "trunc_mass": 1.0,
+   "nodes": 10
+  }
+ ],
+ "seconds": 2.47
+}

@@ -1,0 +1,73 @@
+{
+ "pid": "2025-10-29",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BACKBONE",
+    "COURAGE",
+    "HEART",
+    "SPIRIT"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "MEDIUM",
+    "OUIJA BOARD",
+    "SEITAN",
+    "S\u00c9ANCE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MEDIUM",
+    "OUTLET",
+    "PLATFORM",
+    "VENUE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ABECEDARIUM",
+    "SEITAN",
+    "SEYCHELLES",
+    "S\u00c9ANCE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ABECEDARIUM",
+    "SCRABBLE",
+    "SEITAN",
+    "SEYCHELLES"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "SCRABBLE",
+    "SEITAN",
+    "SEYCHELLES",
+    "S\u00c9ANCE"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

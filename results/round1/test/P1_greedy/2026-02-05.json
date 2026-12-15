@@ -1,0 +1,50 @@
+{
+ "pid": "2026-02-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRUCE",
+    "BUMP",
+    "KNOCK",
+    "SPIKE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUMP",
+    "KNOCK",
+    "RAM",
+    "SPIKE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUMP",
+    "BUTT",
+    "KNOCK",
+    "SPIKE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BASEBALL",
+    "BUMP",
+    "KNOCK",
+    "SPIKE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

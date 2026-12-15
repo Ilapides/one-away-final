@@ -1,0 +1,58 @@
+{
+ "pid": "2024-04-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ARRAY",
+    "BATTERY",
+    "DRIVE",
+    "POWER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4459,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "SHOE",
+    "SHORTS",
+    "SUNGLASSES",
+    "TEE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3789,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HAT",
+    "SHOE",
+    "SUNGLASSES",
+    "TEE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.7284,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HAT",
+    "SHOE",
+    "SHORTS",
+    "SUNGLASSES"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4451,
+   "n_alive": 68040
+  }
+ ],
+ "seconds": 0.843
+}

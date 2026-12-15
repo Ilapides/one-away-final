@@ -1,0 +1,66 @@
+{
+ "pid": "2024-02-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GIN",
+    "HEART",
+    "ROSE",
+    "SPIT"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARROW",
+    "BOW",
+    "QUIVER",
+    "TARGET"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BELT",
+    "BRIDGE",
+    "DECK",
+    "ROSE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ANCHOR",
+    "BELT",
+    "BRIDGE",
+    "DECK"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DRAGON",
+    "GIN",
+    "HEART",
+    "ROSE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

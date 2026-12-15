@@ -1,0 +1,53 @@
+{
+ "pid": "2025-02-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ANCHOR",
+    "BUCKLE",
+    "COMPASS",
+    "SCARF"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ANCHOR",
+    "BOW",
+    "COMPASS",
+    "SCARF"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GOBBLE",
+    "GULP",
+    "SCARF",
+    "SWALLOW"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GIVE",
+    "GOBBLE",
+    "GULP",
+    "SWALLOW"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "pid": "2025-04-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "EQUALS",
+    "MINUS",
+    "PERCENT",
+    "TIMES"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHEF",
+    "FISH",
+    "GOLDFISH",
+    "MEATBALL"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "RUFFLE",
+    "SHOCK",
+    "THATCH",
+    "TUFT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COMBO",
+    "RUFFLE",
+    "THATCH",
+    "TUFT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FISH",
+    "GOLDFISH",
+    "MEATBALL",
+    "TAKI"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

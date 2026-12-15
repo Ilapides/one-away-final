@@ -1,0 +1,58 @@
+{
+ "pid": "2025-06-30",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AIRPLANE",
+    "BRIDGE",
+    "DRIVE",
+    "HIGHWAY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1838,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CIRCUS",
+    "NFL PLAYER",
+    "ROLLER COASTER",
+    "SOAP OPERA"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.057,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRIDGE",
+    "CIRCUS",
+    "NFL PLAYER",
+    "SOAP OPERA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1168,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DRIVE",
+    "HIGHWAY",
+    "PEAKS",
+    "WHIRLWIND"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0774,
+   "n_alive": 160020
+  }
+ ],
+ "seconds": 0.472
+}

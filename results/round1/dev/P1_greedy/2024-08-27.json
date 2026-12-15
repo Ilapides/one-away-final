@@ -1,0 +1,73 @@
+{
+ "pid": "2024-08-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOOM",
+    "CRASH",
+    "ROAR",
+    "THUNDER"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FIRE",
+    "HEAT",
+    "MAGIC",
+    "SPICE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FIRE",
+    "HEAT",
+    "KICK",
+    "SPICE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CAPE",
+    "MAGIC",
+    "SET",
+    "TAROT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BASEBALL",
+    "CAPE",
+    "MAGIC",
+    "TAROT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CAPE",
+    "GEL",
+    "MAGIC",
+    "SET"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,53 @@
+{
+ "pid": "2025-10-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CRISP",
+    "CRUMBLE",
+    "FLUKE",
+    "TART"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOAT",
+    "PIKE",
+    "SKATE",
+    "SLUG"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHAR",
+    "COBBLER",
+    "CRUMBLE",
+    "SPLIT"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CRISP",
+    "CRUMBLE",
+    "SOUR",
+    "TART"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

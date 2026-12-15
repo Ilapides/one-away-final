@@ -1,0 +1,85 @@
+{
+ "pid": "2025-09-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DEPARTED",
+    "LEFT",
+    "SHAKE",
+    "SPLIT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2223,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DEPARTED",
+    "LEFT",
+    "LIBERAL",
+    "PROGRESSIVE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2411,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GOOD SHEPHERD",
+    "LEFT",
+    "LIBERAL",
+    "PROGRESSIVE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2878,
+   "n_alive": 247800
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLUE",
+    "LEFT",
+    "LIBERAL",
+    "PROGRESSIVE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3597,
+   "n_alive": 77700
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CONE",
+    "CUP",
+    "SHAKE",
+    "SPLIT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.153,
+   "n_alive": 5460
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "FICTIONAL BOXER",
+    "MARTIAN",
+    "RAINMAKER",
+    "SPACECRAFT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1979,
+   "n_alive": 35
+  }
+ ],
+ "seconds": 0.352
+}

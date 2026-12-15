@@ -1,0 +1,58 @@
+{
+ "pid": "2025-03-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FOUL",
+    "ONION",
+    "RIPE",
+    "SOUR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1122,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FOUL",
+    "MATURE",
+    "RIPE",
+    "SOUR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1381,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MATURE",
+    "ONION",
+    "RIPE",
+    "SOUR"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2791,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FOUL",
+    "LEVEL",
+    "RIPE",
+    "SOUR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3397,
+   "n_alive": 63525
+  }
+ ],
+ "seconds": 0.223
+}

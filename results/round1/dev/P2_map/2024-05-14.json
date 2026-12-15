@@ -1,0 +1,98 @@
+{
+ "pid": "2024-05-14",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  2,
+  0,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DINE",
+    "FEAST",
+    "FEED",
+    "SUP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6029,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ELLA",
+    "JIM",
+    "ME",
+    "YO"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3115,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "JIM",
+    "ME",
+    "SUS",
+    "YO"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3835,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ELLA",
+    "ME",
+    "SUS",
+    "YO"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4286,
+   "n_alive": 350
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FIT",
+    "OUTLINE",
+    "PLAN",
+    "SKETCH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.314,
+   "n_alive": 35
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "DRAFT",
+    "OUTLINE",
+    "PLAN",
+    "SKETCH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.297,
+   "n_alive": 16
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "FIT",
+    "JIM",
+    "PICKINGS",
+    "SHADY"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.208
+}

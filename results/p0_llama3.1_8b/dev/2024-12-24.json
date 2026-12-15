@@ -1,0 +1,49 @@
+{
+ "pid": "2024-12-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BEARS",
+    "BEES",
+    "JAYS",
+    "LIONS"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BYE",
+    "CLOSE",
+    "DEAR",
+    "PLEASE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BEARS",
+    "JAYS",
+    "LIONS",
+    "TIGERS"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words BEARS, TIGERS, LIONS, and JAYS are all types of wild animals, which could be a common connection.\",\n  \"group\": [\"BEARS\", \"TIGERS\", \"LIONS\", \"JAYS\"]\n}"
+  }
+ ]
+}

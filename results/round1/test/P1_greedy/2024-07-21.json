@@ -1,0 +1,50 @@
+{
+ "pid": "2024-07-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLAMP",
+    "LOG",
+    "SAW",
+    "STUMP"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CAMPAIGN",
+    "COMPOSITION",
+    "ORGANIZE",
+    "STRUCTURE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CAMPAIGN",
+    "CANVASS",
+    "COMPOSITION",
+    "STRUCTURE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CAMPAIGN",
+    "CANVASS",
+    "MAX",
+    "MOD"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

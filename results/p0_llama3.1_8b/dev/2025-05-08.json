@@ -1,0 +1,53 @@
+{
+ "pid": "2025-05-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COMPOSE",
+    "PEN",
+    "PENCIL",
+    "WRITE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CANDLE",
+    "OCEAN",
+    "SCORECARD",
+    "WICK"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CUP",
+    "DICE",
+    "SCORECARD",
+    "YARD"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AUTHOR",
+    "JONES",
+    "PEN",
+    "WRITE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

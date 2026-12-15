@@ -1,0 +1,53 @@
+{
+ "pid": "2026-09-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLASSY",
+    "FANCY",
+    "POSH",
+    "SWANK"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AYKROYD",
+    "LEVY",
+    "PENDULUM",
+    "RATCHET"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOUGIE",
+    "GENIUS",
+    "RATHER",
+    "SAVAGE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOUGIE",
+    "ESCAPEMENT",
+    "PENDULUM",
+    "RATCHET"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

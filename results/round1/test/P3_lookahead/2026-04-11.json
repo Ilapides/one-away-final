@@ -1,0 +1,115 @@
+{
+ "pid": "2026-04-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ANGEL",
+    "CHAMPION",
+    "PATRON",
+    "SPONSOR"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1888,
+   "q": 0.2438,
+   "q_map": 0.2438,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6017,
+   "nodes": 22330
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "JUMPER CABLES",
+    "SCREWDRIVER",
+    "SPARE TIRE",
+    "STRUT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1633,
+   "q": 0.4149,
+   "q_map": 0.4079,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8220
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BEAM",
+    "BRACE",
+    "COLUMN",
+    "STRUT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.331,
+   "q": 0.1748,
+   "q_map": 0.1748,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2881
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ICE SCRAPER",
+    "JUMPER CABLES",
+    "SNOWFLAKE",
+    "SPARE TIRE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1537,
+   "q": 0.3812,
+   "q_map": 0.3812,
+   "deviates_from_map": false,
+   "n_alive": 30,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHELSEA",
+    "JACK",
+    "JUMPER CABLES",
+    "SCREWDRIVER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.21,
+   "q": 0.3315,
+   "q_map": 0.3315,
+   "deviates_from_map": false,
+   "n_alive": 14,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "JACK",
+    "JUMPER CABLES",
+    "SNOWFLAKE",
+    "SPARE TIRE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1429,
+   "q": 0.1429,
+   "q_map": 0.1429,
+   "deviates_from_map": false,
+   "n_alive": 7,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.401
+}

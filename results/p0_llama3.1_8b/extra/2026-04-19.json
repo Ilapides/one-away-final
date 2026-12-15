@@ -1,0 +1,53 @@
+{
+ "pid": "2026-04-19",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUST",
+    "CAP",
+    "DUD",
+    "FLOP"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARCH",
+    "HOLE",
+    "RIVER",
+    "TURN"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ARCH",
+    "CAP",
+    "HIPS",
+    "WAIST"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FRESH",
+    "LENGTH",
+    "MINT",
+    "SASSY"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

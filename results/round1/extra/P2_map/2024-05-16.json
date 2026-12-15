@@ -1,0 +1,58 @@
+{
+ "pid": "2024-05-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CINCH",
+    "LOCK",
+    "SECURE",
+    "SNAP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1495,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CINCH",
+    "LOCK",
+    "SECURE",
+    "SECURITY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1933,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CINCH",
+    "LOCK",
+    "SECURE",
+    "STILL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4177,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CINCH",
+    "LOCK",
+    "SECURE",
+    "THROW"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1818,
+   "n_alive": 57750
+  }
+ ],
+ "seconds": 0.249
+}

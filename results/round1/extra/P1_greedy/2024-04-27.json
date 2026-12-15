@@ -1,0 +1,50 @@
+{
+ "pid": "2024-04-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ACCEPT",
+    "BELIEVE",
+    "BUY",
+    "KNEEL"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ACCEPT",
+    "BUY",
+    "DIGEST",
+    "SWALLOW"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "OUTAGE",
+    "SPIKE",
+    "SURGE",
+    "WANE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ABSTRACT",
+    "BRIEF",
+    "CURT",
+    "SHORT"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,62 @@
+{
+ "pid": "2024-01-11",
+ "won": true,
+ "mistakes": 0,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  2,
+  1,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GAS",
+    "LIQUID",
+    "PLASMA",
+    "SOLID"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4838,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "PHAT",
+    "PHEW",
+    "PHILLY",
+    "PHISH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4216,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GREAT",
+    "HERO",
+    "ICON",
+    "LEGEND"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4753,
+   "n_alive": 35
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ELEVATOR",
+    "FEVER",
+    "PERFECT",
+    "SALES"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.176
+}

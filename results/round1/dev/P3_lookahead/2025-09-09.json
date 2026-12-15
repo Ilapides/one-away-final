@@ -1,0 +1,97 @@
+{
+ "pid": "2025-09-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BELT",
+    "BULL",
+    "SLUG",
+    "SNAIL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.088,
+   "q": 0.1685,
+   "q_map": 0.1668,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.75,
+   "nodes": 19282
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BELT",
+    "BULL",
+    "LAP",
+    "WATCH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.044,
+   "q": 0.0775,
+   "q_map": 0.0768,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.7151,
+   "nodes": 6657
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COMPLETE",
+    "DONE",
+    "OVER",
+    "THROUGH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6123,
+   "q": 0.0597,
+   "q_map": 0.0597,
+   "deviates_from_map": false,
+   "n_alive": 247800,
+   "trunc_mass": 0.8965,
+   "nodes": 1589
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BELT",
+    "BULL",
+    "GULP",
+    "WATCH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1696,
+   "q": 0.0816,
+   "q_map": 0.0816,
+   "deviates_from_map": false,
+   "n_alive": 920,
+   "trunc_mass": 1.0,
+   "nodes": 612
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BELT",
+    "BULL",
+    "LAP",
+    "UNDER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0989,
+   "q": 0.0251,
+   "q_map": 0.0251,
+   "deviates_from_map": false,
+   "n_alive": 615,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 3.284
+}

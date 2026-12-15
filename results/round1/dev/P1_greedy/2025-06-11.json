@@ -1,0 +1,50 @@
+{
+ "pid": "2025-06-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CROW",
+    "ELVES",
+    "LEPRECHAUN",
+    "ROOSTER"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "EYEBROW",
+    "FLIGHT PATH",
+    "PARENS",
+    "ROOSTER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ASTERISK",
+    "COUNT",
+    "NUMBER",
+    "PARENS"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CROW",
+    "DAGGER",
+    "ELVES",
+    "LEPRECHAUN"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

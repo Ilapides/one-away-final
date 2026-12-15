@@ -1,0 +1,78 @@
+{
+ "pid": "2025-01-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AUTOHARP",
+    "BOP",
+    "CONTRABASS",
+    "OPERA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3586,
+   "q": 0.5117,
+   "q_map": 0.5097,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7697,
+   "nodes": 20326
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BRAT",
+    "PEPPERONI",
+    "SAFARI",
+    "SAUSAGE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1289,
+   "q": 0.1232,
+   "q_map": 0.1203,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.6138,
+   "nodes": 6972
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHROME",
+    "EDGE",
+    "ROSEBUD",
+    "SAFARI"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2173,
+   "q": 0.0592,
+   "q_map": 0.0564,
+   "deviates_from_map": true,
+   "n_alive": 2104830,
+   "trunc_mass": 0.5603,
+   "nodes": 1568
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BANGER",
+    "HIT",
+    "KNOCK",
+    "TAP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.36,
+   "q": 0.0153,
+   "q_map": 0.0153,
+   "deviates_from_map": false,
+   "n_alive": 219870,
+   "trunc_mass": 0.7701,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.268
+}

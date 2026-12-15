@@ -1,0 +1,72 @@
+{
+ "pid": "2026-07-29",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "NAIL",
+    "RIVET",
+    "SCREW",
+    "STAPLE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8201,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CORK",
+    "GEM",
+    "NUGGET",
+    "PEARL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.508,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BASIC",
+    "BLACK",
+    "PLAIN",
+    "WHITE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5499,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLACK",
+    "GEM",
+    "NUGGET",
+    "PEARL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1313,
+   "n_alive": 768
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BLACK",
+    "CORK",
+    "GEM",
+    "PEARL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.273,
+   "n_alive": 252
+  }
+ ],
+ "seconds": 0.218
+}

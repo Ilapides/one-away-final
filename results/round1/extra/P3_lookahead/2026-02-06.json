@@ -1,0 +1,97 @@
+{
+ "pid": "2026-02-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DRAGON",
+    "HORSE",
+    "TIGER",
+    "YEOH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1882,
+   "q": 0.1395,
+   "q_map": 0.1389,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6,
+   "nodes": 21861
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DRAGON",
+    "FIRE",
+    "HIGH",
+    "TIGER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0783,
+   "q": 0.0711,
+   "q_map": 0.0705,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.5127,
+   "nodes": 6921
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUTTER",
+    "CUP",
+    "LID",
+    "STIRRER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1964,
+   "q": 0.0132,
+   "q_map": 0.0132,
+   "deviates_from_map": false,
+   "n_alive": 2091075,
+   "trunc_mass": 0.4639,
+   "nodes": 1602
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CUP",
+    "LID",
+    "STIRRER",
+    "STRAW"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2955,
+   "q": 0.0035,
+   "q_map": 0.0035,
+   "deviates_from_map": false,
+   "n_alive": 199120,
+   "trunc_mass": 0.7905,
+   "nodes": 156
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BUTTER",
+    "CANDY CANE",
+    "CROSSWALK",
+    "YEOH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0571,
+   "q": 0.0095,
+   "q_map": 0.0095,
+   "deviates_from_map": false,
+   "n_alive": 3665,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 3.872
+}

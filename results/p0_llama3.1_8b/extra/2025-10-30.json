@@ -1,0 +1,58 @@
+{
+ "pid": "2025-10-30",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FANTASY",
+    "HORROR",
+    "MYSTERY",
+    "ROMANCE"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to literary genres, and since the solved groups are already romance and mystery, the remaining genres are likely to be the focus.\",\n  \"group\": [\"ROMANCE\", \"LOVE\", \"CHARM\", \"ANGEL\"]\n}"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BLOOM",
+    "GAGGLE",
+    "LEVY",
+    "MURDER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The solved groups are all genres of fiction, so I'll look for a group of words related to a specific genre or theme.\",\n  \"group\": [\"ROMANCE\", \"LOVE\", \"CHARM\", \"PUMPKIN\"]\n}"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BLOOM",
+    "GAGGLE",
+    "MURDER",
+    "PUMPKIN"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

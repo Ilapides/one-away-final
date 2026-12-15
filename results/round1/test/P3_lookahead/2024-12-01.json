@@ -1,0 +1,115 @@
+{
+ "pid": "2024-12-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HAVEN",
+    "PORT",
+    "RETREAT",
+    "SHELTER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3967,
+   "q": 0.5277,
+   "q_map": 0.5233,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8865,
+   "nodes": 15444
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FALLIN\u2019",
+    "KINDER",
+    "SOLO",
+    "WONKA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0341,
+   "q": 0.8977,
+   "q_map": 0.8844,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 6189
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CLEATS",
+    "HELMET",
+    "JERSEY",
+    "PADS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8182,
+   "q": 0.6295,
+   "q_map": 0.6295,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2700
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHARMS",
+    "FALLIN\u2019",
+    "SOLO",
+    "YORK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2584,
+   "q": 0.7601,
+   "q_map": 0.7601,
+   "deviates_from_map": false,
+   "n_alive": 18,
+   "trunc_mass": 1.0,
+   "nodes": 589
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FALLIN\u2019",
+    "WILLY",
+    "WONKA",
+    "YORK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4662,
+   "q": 0.5997,
+   "q_map": 0.5997,
+   "deviates_from_map": false,
+   "n_alive": 9,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BIRD",
+    "CHARMS",
+    "FALLIN\u2019",
+    "WONKA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.25,
+   "q": 0.25,
+   "q_map": 0.25,
+   "deviates_from_map": false,
+   "n_alive": 4,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 1.925
+}

@@ -1,0 +1,53 @@
+{
+ "pid": "2026-03-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRISKET",
+    "FLANK",
+    "HANGER",
+    "HOOK"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FLEETWOOD",
+    "MAC",
+    "NEIGHBOR",
+    "ROD"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ABUT",
+    "BRISKET",
+    "FLANK",
+    "HANGER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ABUT",
+    "HOOK",
+    "NEIGHBOR",
+    "TOUCH"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

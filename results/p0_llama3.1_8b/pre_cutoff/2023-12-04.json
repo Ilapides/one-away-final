@@ -1,0 +1,62 @@
+{
+ "pid": "2023-12-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BAGUETTE",
+    "BUN",
+    "LOAF",
+    "ROLL"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLINCH",
+    "LOCK",
+    "NICK",
+    "SECURE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHIP",
+    "HAIR",
+    "LETTUCE",
+    "SCRATCH"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHIP",
+    "GUARANTEE",
+    "MARK",
+    "STATE"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words CHIP, GUARANTEE, MARK, and STATE are all related to making or giving a mark, which could be a connection.\",\n  \"group\": [\"CHIP\", \"GUARANTEE\", \"MARK\", \"STATE\"]\n}"
+  }
+ ]
+}

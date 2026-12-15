@@ -1,0 +1,58 @@
+{
+ "pid": "2026-04-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DECK",
+    "KILN",
+    "TRUCK",
+    "WHEEL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0624,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLAY",
+    "GLAZE",
+    "KILN",
+    "POLISH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0507,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CLAY",
+    "GLAZE",
+    "POLISH",
+    "SLUG"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.154,
+   "n_alive": 257355
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARTIST",
+    "CLAY",
+    "GLAZE",
+    "KILN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.342,
+   "n_alive": 183015
+  }
+ ],
+ "seconds": 0.352
+}

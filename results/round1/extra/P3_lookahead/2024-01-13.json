@@ -1,0 +1,78 @@
+{
+ "pid": "2024-01-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CENTER",
+    "CHAIR",
+    "STALL",
+    "TABLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2123,
+   "q": 0.2403,
+   "q_map": 0.2403,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5682,
+   "nodes": 21804
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DIRECT",
+    "LEAD",
+    "PASS",
+    "RUN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1205,
+   "q": 0.0634,
+   "q_map": 0.0634,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.4656,
+   "nodes": 7194
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BADGE",
+    "PUNT",
+    "SAFETY",
+    "TACKLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0939,
+   "q": 0.0299,
+   "q_map": 0.026,
+   "deviates_from_map": true,
+   "n_alive": 235200,
+   "trunc_mass": 0.8074,
+   "nodes": 1596
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DIRECT",
+    "HOLD",
+    "LEAD",
+    "RUN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1228,
+   "q": 0.0057,
+   "q_map": 0.005,
+   "deviates_from_map": true,
+   "n_alive": 202464,
+   "trunc_mass": 0.7918,
+   "nodes": 155
+  }
+ ],
+ "seconds": 2.968
+}

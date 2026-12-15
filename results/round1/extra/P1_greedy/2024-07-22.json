@@ -1,0 +1,50 @@
+{
+ "pid": "2024-07-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CONE",
+    "PYRAMID",
+    "SPHERE",
+    "TRIANGLE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AREA",
+    "CHAIN",
+    "DOMAIN",
+    "FIELD"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CONE",
+    "FIELD",
+    "PYRAMID",
+    "SPHERE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FIDDLE",
+    "FLARE",
+    "HORN",
+    "RECORDER"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

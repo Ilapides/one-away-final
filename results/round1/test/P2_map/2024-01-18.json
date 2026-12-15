@@ -1,0 +1,98 @@
+{
+ "pid": "2024-01-18",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  2,
+  1,
+  0,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BLUE",
+    "GREEN",
+    "WHITE",
+    "YELLOW"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7927,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "MAIN",
+    "PARAMOUNT",
+    "PRIME",
+    "SUPREME"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6651,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHAIN",
+    "COVER",
+    "POSTURE",
+    "STRUT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4275,
+   "n_alive": 35
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GRANDSTAND",
+    "LOVE",
+    "POSTURE",
+    "STRUT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0556,
+   "n_alive": 18
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "LOVE",
+    "PEACOCK",
+    "POSTURE",
+    "STRUT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.125,
+   "n_alive": 8
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "GRANDSTAND",
+    "PEACOCK",
+    "POSTURE",
+    "STRUT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5,
+   "n_alive": 2
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "CHAIN",
+    "COVER",
+    "LOVE",
+    "SCARLET"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.406
+}

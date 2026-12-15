@@ -1,0 +1,73 @@
+{
+ "pid": "2024-09-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DWELL",
+    "INHABIT",
+    "LIVE",
+    "STAY"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DECLINE",
+    "DROP",
+    "DWINDLE",
+    "EBB"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CLOWN",
+    "DWARF",
+    "DWEEB",
+    "TURKEY"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CLOWN",
+    "DWEEB",
+    "TURKEY",
+    "WONDER"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CLOWN",
+    "DWEEB",
+    "SEA",
+    "TURKEY"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "SAP",
+    "SEA",
+    "SIN",
+    "WONDER"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

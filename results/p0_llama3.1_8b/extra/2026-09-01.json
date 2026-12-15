@@ -1,0 +1,66 @@
+{
+ "pid": "2026-09-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CROSS MY HEART",
+    "ON GOD",
+    "PINKY SWEAR",
+    "SPAGHETTO"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CROSS MY HEART",
+    "ON GOD",
+    "PINKY SWEAR",
+    "WISHY-WASHY"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HERCULE POIROT",
+    "MIKE HAMMER",
+    "SAM SPADE",
+    "SHERLOCK HOLMES"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HOPE DIAMOND",
+    "ON GOD",
+    "PICK-UP STICK",
+    "PINKY SWEAR"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "AIMEE MANN",
+    "ON GOD",
+    "PINKY SWEAR",
+    "WISHY-WASHY"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

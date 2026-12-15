@@ -1,0 +1,72 @@
+{
+ "pid": "2024-12-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BROADCAST",
+    "DECLARE",
+    "HERALD",
+    "PAPER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1085,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BROADCAST",
+    "DECLARE",
+    "HERALD",
+    "VIDEO"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3042,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BROADCAST",
+    "HERALD",
+    "PAPER",
+    "VIDEO"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6489,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BROADCAST",
+    "DECLARE",
+    "HERALD",
+    "TRUMPET"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3802,
+   "n_alive": 63525
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "PAPER",
+    "VIDEO",
+    "WHAC-A-MOLE",
+    "XYLOPHONE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.102,
+   "n_alive": 5775
+  }
+ ],
+ "seconds": 0.264
+}

@@ -1,0 +1,91 @@
+{
+ "pid": "2025-04-28",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  0,
+  2,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MOUSSE",
+    "SPARE",
+    "SPRAY",
+    "WAX"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HAIR",
+    "MOUSSE",
+    "SPARE",
+    "SPRAY"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BARE",
+    "BORE",
+    "DRAIN",
+    "EXHAUST"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BARE",
+    "PLAIN",
+    "SIMPLE",
+    "SPARE"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GEL",
+    "MOUSSE",
+    "SPRAY",
+    "WAX"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "FIBER",
+    "FINGERPRINT",
+    "HAIR",
+    "TIRE MARK"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "BORE",
+    "DRAIN",
+    "EXHAUST",
+    "TIRE"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ]
+}

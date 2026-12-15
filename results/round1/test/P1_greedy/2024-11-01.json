@@ -1,0 +1,50 @@
+{
+ "pid": "2024-11-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CRAWL",
+    "CREEP",
+    "DRAFT",
+    "DRAG"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CRAWL",
+    "CREEP",
+    "CURL",
+    "DRAG"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CREEP",
+    "DRAFT",
+    "DRAG",
+    "PUFF"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CREEP",
+    "CURL",
+    "DRAFT",
+    "DRAG"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

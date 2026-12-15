@@ -1,0 +1,53 @@
+{
+ "pid": "2025-01-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOXER",
+    "JUDGE",
+    "LAB",
+    "WIZARD"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOXER",
+    "JUDGE",
+    "LAWYER",
+    "WIZARD"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "LAB",
+    "LECTURE",
+    "MONK",
+    "WIZARD"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "LAB",
+    "LECTURE",
+    "SEMINAR",
+    "WIZARD"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

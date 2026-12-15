@@ -1,0 +1,66 @@
+{
+ "pid": "2026-05-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GUT FEELING",
+    "HUNCH",
+    "INTUITION",
+    "SIXTH SENSE"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DO NOT DISTURB",
+    "RING",
+    "SILENT",
+    "VIBRATE"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AIR CAIRO",
+    "BREADCRUMB",
+    "CATFISH",
+    "LOVE BOMB"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to phrases or expressions that are often used to signal that someone is not to be disturbed or is in a state of relaxation.\",\n  \"group\": [\"DO NOT DISTURB\", \"RING\", \"SILENT\", \"HALLOWS\"]\n}"
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to phrases or signs that indicate a person's relationship status or availability.\",\n  \"group\": [\"DO NOT DISTURB\", \"RING\", \"SILENT\", \"LOVE BOMB\"]\n}"
+  },
+  {
+   "turn": 5,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to phrases or signs that indicate a person's relationship status or availability.\",\n  \"group\": [\"DO NOT DISTURB\", \"RING\", \"SILENT\", \"AIR CAIRO\"]\n}"
+  }
+ ]
+}

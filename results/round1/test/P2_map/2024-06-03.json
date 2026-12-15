@@ -1,0 +1,58 @@
+{
+ "pid": "2024-06-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COIL",
+    "SPOOL",
+    "THREAD",
+    "WRAP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0683,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COIL",
+    "PLUCK",
+    "SPOOL",
+    "WRAP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1627,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BALL",
+    "COIL",
+    "SPOOL",
+    "WRAP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2651,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COIL",
+    "SPOOL",
+    "WAX",
+    "WRAP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4642,
+   "n_alive": 57750
+  }
+ ],
+ "seconds": 0.225
+}

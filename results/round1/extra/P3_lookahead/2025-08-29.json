@@ -1,0 +1,78 @@
+{
+ "pid": "2025-08-29",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FIGURE",
+    "NAME",
+    "PERSONALITY",
+    "STOCK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0318,
+   "q": 0.0595,
+   "q_map": 0.0591,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.3866,
+   "nodes": 18967
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHEVRON",
+    "GULF",
+    "SHELL",
+    "STAR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2055,
+   "q": 0.0522,
+   "q_map": 0.0522,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.7368,
+   "nodes": 7042
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BALLOON",
+    "BANANA",
+    "MUSHROOM",
+    "WAX"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0662,
+   "q": 0.021,
+   "q_map": 0.0171,
+   "deviates_from_map": true,
+   "n_alive": 40880,
+   "trunc_mass": 0.968,
+   "nodes": 1569
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BALLOON",
+    "BANANA",
+    "MUSHROOM",
+    "NAME"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1542,
+   "q": 0.0149,
+   "q_map": 0.0081,
+   "deviates_from_map": true,
+   "n_alive": 8576,
+   "trunc_mass": 1.0,
+   "nodes": 156
+  }
+ ],
+ "seconds": 2.657
+}

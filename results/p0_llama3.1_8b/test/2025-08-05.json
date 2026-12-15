@@ -1,0 +1,66 @@
+{
+ "pid": "2025-08-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "METRO",
+    "SUBWAY",
+    "TUBE",
+    "UNDERGROUND"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CARROT",
+    "GRATE",
+    "MINCE",
+    "SLICE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COAL",
+    "PIPE",
+    "SECRET",
+    "ZIP"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CARROT",
+    "DRESS",
+    "SCARF",
+    "SLICE"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CARROT",
+    "GRATE",
+    "PIPE",
+    "SLICE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

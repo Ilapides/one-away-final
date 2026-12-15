@@ -1,0 +1,50 @@
+{
+ "pid": "2024-11-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FEELING",
+    "HEARING",
+    "LISTENING",
+    "TOUCHING"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HEARING",
+    "LISTENING",
+    "SENSE",
+    "TOUCHING"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FEELING",
+    "HEARING",
+    "LISTENING",
+    "SENSE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HEARING",
+    "LISTENING",
+    "MOVING",
+    "PROCEEDING"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

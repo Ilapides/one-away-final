@@ -1,0 +1,49 @@
+{
+ "pid": "2024-06-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BE KIND REWIND",
+    "BEETLEJUICE",
+    "CHINATOWN",
+    "DUMBO"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "E.T.",
+    "HEDWIG AND THE ANGRY INCH",
+    "KILL BILL",
+    "MY LEFT FOOT"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FOXY BROWN",
+    "FRIGHT NIGHT",
+    "THE GREEN MILE",
+    "THE LONGEST YARD"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to movies, and the titles are often associated with iconic films.\",\n  \"group\": [\"FOXY BROWN\", \"FRIGHT NIGHT\", \"THE GREEN MILE\", \"THE LONGEST YARD\"]\n}"
+  }
+ ]
+}

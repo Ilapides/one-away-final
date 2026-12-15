@@ -1,0 +1,72 @@
+{
+ "pid": "2024-06-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BE KIND REWIND",
+    "BEETLEJUICE",
+    "FOXY BROWN",
+    "HEDWIG AND THE ANGRY INCH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2409,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHINATOWN",
+    "DUMBO",
+    "MANHATTAN",
+    "WALL STREET"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0539,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BE KIND REWIND",
+    "DOGMA",
+    "FOXY BROWN",
+    "KILL BILL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.051,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BE KIND REWIND",
+    "FOXY BROWN",
+    "THE GREEN MILE",
+    "THE LONGEST YARD"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.03,
+   "n_alive": 3665
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BE KIND REWIND",
+    "DOGMA",
+    "HEDWIG AND THE ANGRY INCH",
+    "THE LONGEST YARD"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0392,
+   "n_alive": 2910
+  }
+ ],
+ "seconds": 0.4
+}

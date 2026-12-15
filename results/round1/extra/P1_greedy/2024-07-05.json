@@ -1,0 +1,50 @@
+{
+ "pid": "2024-07-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "K",
+    "M",
+    "O",
+    "Q"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "K",
+    "M",
+    "O",
+    "YEN"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOND",
+    "EURO",
+    "MONEYPENNY",
+    "YEN"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOND",
+    "DESIRE",
+    "MAD",
+    "POWER"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

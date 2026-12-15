@@ -1,0 +1,72 @@
+{
+ "pid": "2025-02-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FIT",
+    "MATCH",
+    "SET",
+    "SUIT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.038,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COMPLEMENT",
+    "FIT",
+    "MATCH",
+    "SUIT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0621,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "OSCAR",
+    "POINT",
+    "SET",
+    "SUGGESTION"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0536,
+   "n_alive": 5775
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HINT",
+    "POINT",
+    "RETRIEVE",
+    "SUGGESTION"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0418,
+   "n_alive": 4620
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HINT",
+    "POINT",
+    "PUNCH",
+    "TOUCH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0393,
+   "n_alive": 3665
+  }
+ ],
+ "seconds": 0.885
+}

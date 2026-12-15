@@ -1,0 +1,50 @@
+{
+ "pid": "2025-03-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FOUL",
+    "ONION",
+    "RIPE",
+    "SOUR"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ADULTS ONLY",
+    "MATURE",
+    "TEEN",
+    "UNIFORM"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ADULTS ONLY",
+    "MATURE",
+    "RIPE",
+    "TEEN"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FOUL",
+    "MATURE",
+    "RIPE",
+    "SOUR"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

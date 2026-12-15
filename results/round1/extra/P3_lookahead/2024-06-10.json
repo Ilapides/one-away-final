@@ -1,0 +1,97 @@
+{
+ "pid": "2024-06-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BAROQUE",
+    "COMPLEX",
+    "ELABORATE",
+    "SUBSTANCE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1721,
+   "q": 0.1048,
+   "q_map": 0.1048,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.421,
+   "nodes": 22424
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BAROQUE",
+    "COMPLEX",
+    "ELABORATE",
+    "INVOLVED"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1175,
+   "q": 0.0418,
+   "q_map": 0.0418,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.6713,
+   "nodes": 7199
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ARROW",
+    "BULLET",
+    "CRUX",
+    "HYPHEN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1036,
+   "q": 0.145,
+   "q_map": 0.145,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 2894
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARROW",
+    "BULLET",
+    "HYBRID",
+    "HYPHEN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1784,
+   "q": 0.1308,
+   "q_map": 0.1308,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 593
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ARROW",
+    "BULLET",
+    "CRUCIFIX",
+    "HYPHEN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2718,
+   "q": 0.0816,
+   "q_map": 0.0816,
+   "deviates_from_map": false,
+   "n_alive": 350,
+   "trunc_mass": 1.0,
+   "nodes": 11
+  }
+ ],
+ "seconds": 2.99
+}

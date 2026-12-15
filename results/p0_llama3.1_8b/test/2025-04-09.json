@@ -1,0 +1,66 @@
+{
+ "pid": "2025-04-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BALL",
+    "BAT",
+    "GLOVE",
+    "SOCK"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BALL",
+    "GLOBE",
+    "ORB",
+    "SPHERE"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BAT",
+    "HOUND",
+    "NEWT",
+    "SLUG"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BAT",
+    "FROG",
+    "HOUND",
+    "NEWT"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GLOVE",
+    "POUND",
+    "SOCK",
+    "TROT"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

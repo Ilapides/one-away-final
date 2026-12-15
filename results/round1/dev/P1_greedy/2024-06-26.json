@@ -1,0 +1,62 @@
+{
+ "pid": "2024-06-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "APPETITE",
+    "ATTACK",
+    "DEMAND",
+    "WANT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CAPTAIN",
+    "GENERAL",
+    "MAJOR",
+    "PRIVATE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "APPETITE",
+    "DEMAND",
+    "MARKET",
+    "WANT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ATTACK",
+    "AUDIENCE",
+    "DEMAND",
+    "WANT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "MARKET",
+    "OUTLET",
+    "POP-UP",
+    "SOCKET"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

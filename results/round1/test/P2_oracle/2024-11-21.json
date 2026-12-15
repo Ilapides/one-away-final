@@ -1,0 +1,72 @@
+{
+ "pid": "2024-11-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CORAL",
+    "PEARL",
+    "SPONGE",
+    "STAR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2615,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FLANNEL",
+    "OXFORD",
+    "POLO",
+    "TEE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2362,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CORAL",
+    "PEARL",
+    "PENN",
+    "STAR"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1108,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CORAL",
+    "JELLY",
+    "PEARL",
+    "SPONGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1258,
+   "n_alive": 735
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BUBBLE",
+    "CORAL",
+    "PEARL",
+    "SPONGE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2778,
+   "n_alive": 280
+  }
+ ],
+ "seconds": 0.278
+}

@@ -1,0 +1,74 @@
+{
+ "pid": "2026-01-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CAPTAIN",
+    "GENERAL",
+    "MAJOR",
+    "PRIVATE"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "JEAN",
+    "JOGGER",
+    "OVERALL",
+    "SLACK"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BAR",
+    "SOS",
+    "UMBRELLA",
+    "WORK"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLANKET",
+    "DIAMONDS",
+    "NURSE",
+    "WILLY"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BAR",
+    "DIAMONDS",
+    "SOS",
+    "UMBRELLA"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 5,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words BAR, DIAMONDS, SOS, and UMBRELLA are all related to things that can be found in a casino, but SOS seems out of place.\",\n  \"group\": [\"BAR\", \"DIAMONDS\", \"SOS\", \"UMBRELLA\"]\n}"
+  }
+ ]
+}

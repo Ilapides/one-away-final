@@ -1,0 +1,62 @@
+{
+ "pid": "2024-07-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CAVEAT",
+    "ERGO",
+    "QUID",
+    "VOX"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARCADE",
+    "STASH",
+    "STORE",
+    "STOW"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FROZEN",
+    "LIQUID",
+    "SQUID",
+    "TOXIC"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "SQUID",
+    "SQUIRREL",
+    "STORE",
+    "STOW"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the connection between words that can be related to a place where things are kept or stored, I'll try to form a new group with words that fit this theme.\",\n  \"group\": [\"STORE\", \"STOW\", \"STASH\", \"ARCADE\"]\n}"
+  }
+ ]
+}

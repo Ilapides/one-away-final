@@ -1,0 +1,115 @@
+{
+ "pid": "2024-04-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DRYER",
+    "IRON",
+    "KETTLE",
+    "RANGE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3054,
+   "q": 0.3215,
+   "q_map": 0.3215,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6588,
+   "nodes": 21916
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARMS",
+    "COAT",
+    "CREST",
+    "SHIELD"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1637,
+   "q": 0.0625,
+   "q_map": 0.0625,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.4991,
+   "nodes": 7101
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "EAR",
+    "EXTENT",
+    "REACH",
+    "SCOPE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1026,
+   "q": 0.1145,
+   "q_map": 0.1145,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2892
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "IRON",
+    "KETTLE",
+    "OIL",
+    "STEEL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0986,
+   "q": 0.1346,
+   "q_map": 0.1224,
+   "deviates_from_map": true,
+   "n_alive": 768,
+   "trunc_mass": 1.0,
+   "nodes": 581
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "EXTENT",
+    "RANGE",
+    "REACH",
+    "SCOPE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.31,
+   "q": 0.0718,
+   "q_map": 0.0718,
+   "deviates_from_map": false,
+   "n_alive": 240,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "EAR",
+    "IRON",
+    "OIL",
+    "STEEL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2318,
+   "q": 0.2318,
+   "q_map": 0.2318,
+   "deviates_from_map": false,
+   "n_alive": 14,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 3.322
+}

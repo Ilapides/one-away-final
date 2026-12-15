@@ -1,0 +1,78 @@
+{
+ "pid": "2025-05-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOTTLE",
+    "BRACE",
+    "BREAK",
+    "BUST"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4731,
+   "q": 0.5799,
+   "q_map": 0.5747,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9293,
+   "nodes": 17712
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BREAK",
+    "BUST",
+    "RELIEF",
+    "SUPPORT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0767,
+   "q": 0.1522,
+   "q_map": 0.1521,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.8349,
+   "nodes": 6490
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOTTLE",
+    "BUST",
+    "RIB",
+    "STATUE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.104,
+   "q": 0.0925,
+   "q_map": 0.092,
+   "deviates_from_map": true,
+   "n_alive": 2091075,
+   "trunc_mass": 0.8171,
+   "nodes": 1563
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DOG",
+    "GOOSE",
+    "TURTLE",
+    "WING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5606,
+   "q": 0.0209,
+   "q_map": 0.0209,
+   "deviates_from_map": false,
+   "n_alive": 1856400,
+   "trunc_mass": 0.778,
+   "nodes": 153
+  }
+ ],
+ "seconds": 4.1
+}

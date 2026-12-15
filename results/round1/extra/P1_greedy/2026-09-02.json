@@ -1,0 +1,50 @@
+{
+ "pid": "2026-09-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DAZZLE",
+    "MUTE",
+    "STUN",
+    "WOW"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DAZZLE",
+    "STUN",
+    "TOP",
+    "WOW"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CORN",
+    "HUNTING",
+    "PRAIRIE",
+    "SHEEP"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "MUTE",
+    "SALTY",
+    "STUN",
+    "WOW"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

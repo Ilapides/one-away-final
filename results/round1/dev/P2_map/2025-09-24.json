@@ -1,0 +1,85 @@
+{
+ "pid": "2025-09-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FEATURE",
+    "FILM",
+    "FLICK",
+    "PICTURE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8265,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BRAIN",
+    "PEPPER",
+    "POTATO",
+    "PRUNE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.348,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRAIN",
+    "PEPPER",
+    "SHAR PEI",
+    "TOOTH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4321,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "LITTER",
+    "PEPPER",
+    "SCATTER",
+    "SPRINKLE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1371,
+   "n_alive": 3665
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BRAIN",
+    "POTATO",
+    "TALK",
+    "TOOTH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.04,
+   "n_alive": 25
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "POTATO",
+    "PRUNE",
+    "TALK",
+    "TOOTH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0833,
+   "n_alive": 12
+  }
+ ],
+ "seconds": 0.243
+}

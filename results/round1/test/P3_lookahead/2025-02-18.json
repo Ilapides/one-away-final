@@ -1,0 +1,111 @@
+{
+ "pid": "2025-02-18",
+ "won": true,
+ "mistakes": 2,
+ "groups_solved": 4,
+ "solved_levels": [
+  3,
+  1,
+  2,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUTTY",
+    "CHIPPY",
+    "FOOTY",
+    "TELLY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5742,
+   "q": 0.6245,
+   "q_map": 0.6245,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9115,
+   "nodes": 18380
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AVAILABLE",
+    "HANDY",
+    "NEARBY",
+    "READY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2368,
+   "q": 0.7604,
+   "q_map": 0.7542,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7469
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FILLING",
+    "HEARTY",
+    "PIT",
+    "SOLID"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.042,
+   "q": 0.9565,
+   "q_map": 0.8963,
+   "deviates_from_map": true,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 1744
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CAVITY",
+    "HOLE",
+    "PIT",
+    "SQUARE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1642,
+   "q": 0.9598,
+   "q_map": 0.9528,
+   "deviates_from_map": true,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FILLING",
+    "HEARTY",
+    "SOLID",
+    "SQUARE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.9427,
+   "q": 0.979,
+   "q_map": 0.979,
+   "deviates_from_map": false,
+   "n_alive": 6,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CAVITY",
+    "HOLE",
+    "HOLLOW",
+    "PIT"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 2.027
+}

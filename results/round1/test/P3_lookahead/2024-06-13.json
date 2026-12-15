@@ -1,0 +1,115 @@
+{
+ "pid": "2024-06-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUTTON",
+    "HAT",
+    "SHIRT",
+    "STICKER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1182,
+   "q": 0.0728,
+   "q_map": 0.0728,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.3406,
+   "nodes": 22399
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "APPRECIATE",
+    "HIT",
+    "SENSATION",
+    "SUCCESS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0732,
+   "q": 0.1181,
+   "q_map": 0.1181,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8463
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HIT",
+    "SENSATION",
+    "SMASH",
+    "SUCCESS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2515,
+   "q": 0.185,
+   "q_map": 0.185,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2616
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DIG",
+    "FANCY",
+    "LIKE",
+    "PASTE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1092,
+   "q": 0.4129,
+   "q_map": 0.4129,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CAT",
+    "DIG",
+    "FANCY",
+    "PASTE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1982,
+   "q": 0.3051,
+   "q_map": 0.3051,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "FANCY",
+    "LIKE",
+    "PASTE",
+    "THAT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1111,
+   "q": 0.1111,
+   "q_map": 0.1111,
+   "deviates_from_map": false,
+   "n_alive": 9,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 3.485
+}

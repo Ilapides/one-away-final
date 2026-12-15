@@ -1,0 +1,72 @@
+{
+ "pid": "2025-04-07",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CAPE",
+    "GORGE",
+    "HILLS",
+    "RIDGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4183,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CRATER",
+    "GORGE",
+    "HILLS",
+    "RIDGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5229,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CAPE",
+    "CRATER",
+    "GORGE",
+    "RIDGE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7206,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BALL",
+    "HANGER",
+    "HILLS",
+    "LOCKER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5057,
+   "n_alive": 5775
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BALL",
+    "HAMMER",
+    "HANGER",
+    "LOCKER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3819,
+   "n_alive": 1120
+  }
+ ],
+ "seconds": 0.213
+}

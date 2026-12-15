@@ -1,0 +1,78 @@
+{
+ "pid": "2025-11-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BAND",
+    "HARD BOILED",
+    "MARTIAL ARTS",
+    "SUPERHERO"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0776,
+   "q": 0.1303,
+   "q_map": 0.1286,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4608,
+   "nodes": 23116
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARMAGEDDON",
+    "DISASTER",
+    "HEAT",
+    "SUPERHERO"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0459,
+   "q": 0.0438,
+   "q_map": 0.0429,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.4001,
+   "nodes": 7176
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FREQUENCY",
+    "GRADE",
+    "RATE",
+    "SPEED"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0972,
+   "q": 0.013,
+   "q_map": 0.013,
+   "deviates_from_map": false,
+   "n_alive": 2081835,
+   "trunc_mass": 0.3672,
+   "nodes": 1611
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHANNEL",
+    "FREQUENCY",
+    "RATE",
+    "STATION"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0747,
+   "q": 0.0028,
+   "q_map": 0.0028,
+   "deviates_from_map": false,
+   "n_alive": 1880550,
+   "trunc_mass": 0.2775,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.51
+}

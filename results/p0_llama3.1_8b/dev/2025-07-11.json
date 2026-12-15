@@ -1,0 +1,53 @@
+{
+ "pid": "2025-07-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DODO",
+    "FOWL",
+    "GOOSE",
+    "SWAN"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FOLK",
+    "GOOF",
+    "LOVE",
+    "MIEN"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GOOGLE",
+    "UBER",
+    "YAHOO",
+    "ZOOM"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GOOF",
+    "LOVE",
+    "MIEN",
+    "OFFAL"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

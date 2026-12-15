@@ -1,0 +1,85 @@
+{
+ "pid": "2024-06-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BAROQUE",
+    "COMPLEX",
+    "ELABORATE",
+    "SUBSTANCE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1705,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BAROQUE",
+    "COMPLEX",
+    "ELABORATE",
+    "INVOLVED"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1236,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CRUX",
+    "ESSENCE",
+    "HEART",
+    "SUBSTANCE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1383,
+   "n_alive": 5775
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARROW",
+    "BULLET",
+    "HYBRID",
+    "HYPHEN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.131,
+   "n_alive": 35
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ARROW",
+    "BULLET",
+    "CRUCIFIX",
+    "HYPHEN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1829,
+   "n_alive": 16
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "ARROW",
+    "BULLET",
+    "CRUCIFIX",
+    "HYBRID"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3339,
+   "n_alive": 6
+  }
+ ],
+ "seconds": 0.212
+}

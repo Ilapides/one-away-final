@@ -1,0 +1,50 @@
+{
+ "pid": "2024-03-07",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "JOINT",
+    "PENCIL",
+    "PIPE",
+    "TOE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AMERICAN",
+    "CIGARETTE",
+    "JOINT",
+    "PIPE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AMERICAN",
+    "COLLECTIVE",
+    "COMMON",
+    "MUTUAL"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CIGARETTE",
+    "JOINT",
+    "PENCIL",
+    "PIPE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

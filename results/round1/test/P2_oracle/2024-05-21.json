@@ -1,0 +1,98 @@
+{
+ "pid": "2024-05-21",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  0,
+  2,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUY",
+    "DASH",
+    "DEAL",
+    "STEAL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1502,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUY",
+    "DEAL",
+    "STEAL",
+    "VALUE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3229,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BIT",
+    "FACE",
+    "PINCH",
+    "TOUCH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2164,
+   "n_alive": 5775
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BALL",
+    "CUE",
+    "MATCH",
+    "RACK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.248,
+   "n_alive": 1120
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BIT",
+    "DASH",
+    "PINCH",
+    "TOUCH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1783,
+   "n_alive": 336
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BALL",
+    "CHALK",
+    "CUE",
+    "RACK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2177,
+   "n_alive": 16
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "FACE",
+    "MAC",
+    "MATCH",
+    "POCKET"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.194
+}

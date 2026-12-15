@@ -1,0 +1,50 @@
+{
+ "pid": "2025-01-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CALM",
+    "MUTE",
+    "QUIET",
+    "SLEEPY"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CALM",
+    "MUTE",
+    "QUIET",
+    "VOLUME"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CALM",
+    "MUTE",
+    "QUIET",
+    "SLOW"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CALM",
+    "MUTE",
+    "SLEEPY",
+    "SLOW"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,45 @@
+{
+ "pid": "2026-05-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BEAN",
+    "DONUT",
+    "HOAGIE",
+    "SUB"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ADJUST",
+    "CAUSE",
+    "FILTERS",
+    "GRINDER"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to the concept of a 'basis' or a fundamental aspect of something.\",\n  \"group\": [\"BASIS\", \"CAUSE\", \"GROUND\", \"ARGUMENT\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to the concept of a 'basis' or a fundamental aspect of something.\",\n  \"group\": [\"BASIS\", \"CAUSE\", \"GROUND\", \"ARGUMENT\"]\n}"
+  }
+ ]
+}

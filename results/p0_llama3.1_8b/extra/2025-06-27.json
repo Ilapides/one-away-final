@@ -1,0 +1,53 @@
+{
+ "pid": "2025-06-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BLUES",
+    "HARP",
+    "MARX",
+    "ROBE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHEMICAL",
+    "CURRENT",
+    "FRESH",
+    "HALO"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BIRD",
+    "BLUES",
+    "HARP",
+    "WINGS"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BIRD",
+    "HALO",
+    "ROBE",
+    "WINGS"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

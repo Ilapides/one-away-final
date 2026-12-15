@@ -1,0 +1,50 @@
+{
+ "pid": "2025-11-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FREQUENCY",
+    "GRADE",
+    "RATE",
+    "SPEED"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHANNEL",
+    "FREQUENCY",
+    "GRADE",
+    "RATE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FREQUENCY",
+    "GRADE",
+    "RATE",
+    "STATION"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHANNEL",
+    "FREQUENCY",
+    "RATE",
+    "STATION"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

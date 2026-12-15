@@ -1,0 +1,49 @@
+{
+ "pid": "2024-06-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BALL",
+    "COIL",
+    "HONEYCOMB",
+    "SPOOL"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BALL",
+    "LASER",
+    "SOLAR PANEL",
+    "WIND"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COIL",
+    "HONEYCOMB",
+    "SPOOL",
+    "THREAD"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words WAX, HONEYCOMB, HONEY, and VITAMIN are all related to bees or bee products.\",\n  \"group\": [\"WAX\", \"HONEYCOMB\", \"HONEY\", \"VITAMIN\"]\n}"
+  }
+ ]
+}

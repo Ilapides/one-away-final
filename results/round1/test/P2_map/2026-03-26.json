@@ -1,0 +1,72 @@
+{
+ "pid": "2026-03-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AGRICULTURE",
+    "FISHING",
+    "GATHERING",
+    "HUNTING"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4607,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HARDWARE STORE",
+    "LEVER",
+    "LOCK",
+    "PISTON"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3775,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BALLOT",
+    "BOOTH",
+    "CURTAIN",
+    "LOCK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4152,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOOTH",
+    "CURTAIN",
+    "LEVER",
+    "LOCK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3494,
+   "n_alive": 945
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BALLOT",
+    "BOOTH",
+    "LEVER",
+    "LOCK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6865,
+   "n_alive": 320
+  }
+ ],
+ "seconds": 0.192
+}

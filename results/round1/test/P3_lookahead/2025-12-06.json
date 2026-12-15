@@ -1,0 +1,115 @@
+{
+ "pid": "2025-12-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AVERAGE",
+    "MEAN",
+    "MODERATE",
+    "STANDARD"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.092,
+   "q": 0.1099,
+   "q_map": 0.1099,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4232,
+   "nodes": 23082
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AVERAGE",
+    "INCREDIBLE",
+    "MODERATE",
+    "STANDARD"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1823,
+   "q": 0.0977,
+   "q_map": 0.0948,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.7582,
+   "nodes": 6980
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AVERAGE",
+    "MEAN",
+    "PAR",
+    "STANDARD"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0868,
+   "q": 0.0228,
+   "q_map": 0.0202,
+   "deviates_from_map": true,
+   "n_alive": 190575,
+   "trunc_mass": 0.7282,
+   "nodes": 1598
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "MINION",
+    "MONSTER",
+    "NEWTON",
+    "TOADY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1556,
+   "q": 0.1457,
+   "q_map": 0.1421,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 612
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "COOL",
+    "MODERATE",
+    "SETTLE",
+    "TEMPER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0756,
+   "q": 0.0236,
+   "q_map": 0.0236,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "ADDERALL",
+    "MONITORSHIP",
+    "MONSTER",
+    "NEWTON"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3116,
+   "q": 0.3116,
+   "q_map": 0.3116,
+   "deviates_from_map": false,
+   "n_alive": 18,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.918
+}

@@ -1,0 +1,58 @@
+{
+ "pid": "2024-07-19",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "LOVER",
+    "SLIGHT",
+    "STEADY",
+    "SWEETHEART"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4314,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "LOVER",
+    "REGULAR",
+    "STEADY",
+    "SWEETHEART"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2364,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BURN",
+    "FLAME",
+    "POOL",
+    "WATER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1982,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "REGULAR",
+    "SLIGHT",
+    "STEADY",
+    "SWEETHEART"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1774,
+   "n_alive": 68040
+  }
+ ],
+ "seconds": 0.299
+}

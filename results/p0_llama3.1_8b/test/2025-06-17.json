@@ -1,0 +1,62 @@
+{
+ "pid": "2025-06-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FREEZE",
+    "GLITCH",
+    "QUIT",
+    "TIMEOUT"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FIGHT",
+    "FLIGHT",
+    "GRIT",
+    "RESOLVE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CAR",
+    "ELEPHANT",
+    "FAWN",
+    "MOUSE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the previous 'one away' guesses, I'll try to find a new group that shares a connection with one of the previous groups. Since CAR, ELEPHANT, FAWN, and MOUSE are all related to animals, I'll look for a connection between these words.\",\n  \"group\": [\"CAR\", \"ELEPHANT\", \"FAW"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CAR",
+    "ELEPHANT",
+    "FAWN",
+    "MARIONETTE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

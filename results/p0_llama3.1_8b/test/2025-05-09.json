@@ -1,0 +1,66 @@
+{
+ "pid": "2025-05-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BLIND",
+    "DIM",
+    "DRAPE",
+    "FAINT"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLIND",
+    "DIM",
+    "TINT",
+    "VAGUE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BLIND",
+    "DIM",
+    "DRAPE",
+    "SHADE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLIND",
+    "DRAPE",
+    "SHADE",
+    "SHUTTER"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DIM",
+    "FAINT",
+    "TINT",
+    "VAGUE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

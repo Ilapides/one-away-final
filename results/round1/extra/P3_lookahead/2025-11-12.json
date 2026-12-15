@@ -1,0 +1,115 @@
+{
+ "pid": "2025-11-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COMO",
+    "POCO",
+    "ROJO",
+    "YOLO"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0941,
+   "q": 0.0956,
+   "q_map": 0.0956,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4048,
+   "nodes": 22796
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GOLF",
+    "JUDO",
+    "POLO",
+    "SUMO"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0897,
+   "q": 0.0731,
+   "q_map": 0.0728,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.7304,
+   "nodes": 6953
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COMO",
+    "LOCO",
+    "POCO",
+    "ROJO"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3561,
+   "q": 0.3951,
+   "q_map": 0.3951,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2632
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOZO",
+    "DOPE",
+    "GOAT",
+    "YOLO"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0834,
+   "q": 0.7659,
+   "q_map": 0.7229,
+   "deviates_from_map": true,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FOMO",
+    "GOAT",
+    "YO-YO",
+    "YOLO"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2504,
+   "q": 0.5981,
+   "q_map": 0.5981,
+   "deviates_from_map": false,
+   "n_alive": 18,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BOGO",
+    "GOAT",
+    "YO-YO",
+    "YOLO"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4673,
+   "q": 0.4673,
+   "q_map": 0.4673,
+   "deviates_from_map": false,
+   "n_alive": 8,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.778
+}

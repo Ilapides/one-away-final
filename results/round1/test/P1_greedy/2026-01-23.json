@@ -1,0 +1,50 @@
+{
+ "pid": "2026-01-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ACRE",
+    "BUSHEL",
+    "FOOT",
+    "METER"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GARAGE",
+    "PILOT",
+    "TRAFFIC",
+    "VALET"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GARAGE",
+    "PILOT",
+    "STREET",
+    "VALET"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHEEK",
+    "EYE",
+    "FOOT",
+    "LIP"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

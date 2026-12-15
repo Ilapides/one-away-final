@@ -1,0 +1,78 @@
+{
+ "pid": "2025-02-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HUE",
+    "SHADE",
+    "TINGE",
+    "TONE"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ALIBI",
+    "CLUE",
+    "CONTEST",
+    "DISPUTE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHORD",
+    "DETECTIVE",
+    "MATCH",
+    "POSE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHALLENGE",
+    "CONTEST",
+    "DISPUTE",
+    "QUESTION"
+   ],
+   "feedback": "correct",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ALIBI",
+    "CLUE",
+    "DEAL",
+    "SUSPECT"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "ALIBI",
+    "CLUE",
+    "POSE",
+    "SUSPECT"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  }
+ ]
+}

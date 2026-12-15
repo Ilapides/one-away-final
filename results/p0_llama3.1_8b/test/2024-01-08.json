@@ -1,0 +1,53 @@
+{
+ "pid": "2024-01-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HOLE",
+    "PITCHFORK",
+    "STAFF",
+    "TEE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CARROT",
+    "GOLDFISH",
+    "POLE",
+    "PUMPKIN"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CIRCLE",
+    "HOLE",
+    "STICK",
+    "TEE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BASKETBALL",
+    "CART",
+    "HORSESHOE",
+    "ROD"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

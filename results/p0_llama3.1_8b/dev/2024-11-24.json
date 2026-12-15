@@ -1,0 +1,53 @@
+{
+ "pid": "2024-11-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HEAVE",
+    "LURCH",
+    "REEL",
+    "TRANCE"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AMBIENT",
+    "BLOND",
+    "PLACE",
+    "TREE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HOUSE",
+    "PITCH",
+    "PLACE",
+    "TREE"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HEAVE",
+    "PITCH",
+    "REEL",
+    "TRANCE"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  }
+ ]
+}

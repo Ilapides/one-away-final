@@ -1,0 +1,85 @@
+{
+ "pid": "2024-08-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GLOBE",
+    "MOON",
+    "STREAK",
+    "SUN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1838,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DECK",
+    "FLOOR",
+    "POST",
+    "SCREEN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1618,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "PROJECTOR",
+    "REEL",
+    "SCREEN",
+    "SPEAKER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0799,
+   "n_alive": 2104830
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DECK",
+    "GLOBE",
+    "POST",
+    "SUN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0653,
+   "n_alive": 4410
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GLOBE",
+    "MIRROR",
+    "POST",
+    "SUN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2436,
+   "n_alive": 860
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "DECK",
+    "EGG",
+    "FLOOR",
+    "LEVEL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4033,
+   "n_alive": 35
+  }
+ ],
+ "seconds": 0.53
+}

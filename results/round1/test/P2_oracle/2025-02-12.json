@@ -1,0 +1,98 @@
+{
+ "pid": "2025-02-12",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CERTIFICATE",
+    "DEED",
+    "RECEIPT",
+    "TITLE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7751,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DANCE",
+    "MONOLOGUE",
+    "SKETCH",
+    "SONG"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2154,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ANDROID",
+    "PACIFIER",
+    "ROLLERBLADE",
+    "SKATEBOARD"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1558,
+   "n_alive": 35
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ANDROID",
+    "DONUT",
+    "ROLLERBLADE",
+    "SAXOPHONE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1811,
+   "n_alive": 18
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ANDROID",
+    "DONUT",
+    "RATTLESNAKE",
+    "SKATEBOARD"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2744,
+   "n_alive": 9
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "DONUT",
+    "PACIFIER",
+    "SAXOPHONE",
+    "SKATEBOARD"
+   ],
+   "feedback": "correct",
+   "marginal": 0.533,
+   "n_alive": 4
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "ANDROID",
+    "RATTLESNAKE",
+    "ROLLERBLADE",
+    "SHAKESPEARE"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.174
+}

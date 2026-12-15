@@ -1,0 +1,53 @@
+{
+ "pid": "2026-05-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOA",
+    "CHAIN",
+    "LANYARD",
+    "SHOELACES"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "MACRAM\u00c9",
+    "PUFF",
+    "QUIPU",
+    "SEASON"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "EPISODE",
+    "PERIOD",
+    "SEASON",
+    "SERIES"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "EPISODE",
+    "FRANCHISE",
+    "PERIOD",
+    "SEASON"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  }
+ ]
+}

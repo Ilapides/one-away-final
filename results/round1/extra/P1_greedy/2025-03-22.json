@@ -1,0 +1,73 @@
+{
+ "pid": "2025-03-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "TCHOTCHKE",
+    "THINGAMAJIG",
+    "TRIFLE",
+    "TRINKET"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "THEREMIN",
+    "TIMPANI",
+    "TRIANGLE",
+    "TROMBONE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "THEREMIN",
+    "TIMPANI",
+    "TROMBONE",
+    "TUBERCULOSIS"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "TAMBOURINE",
+    "TIMPANI",
+    "TROMBONE",
+    "TUBERCULOSIS"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "TAMBOURINE",
+    "THEREMIN",
+    "TIMPANI",
+    "TROMBONE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "TOUCHDOWN",
+    "TRIDENT",
+    "TRILOBITE",
+    "TUBERCULOSIS"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

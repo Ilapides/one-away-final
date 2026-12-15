@@ -1,0 +1,97 @@
+{
+ "pid": "2024-04-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BALLOON",
+    "DOMINO",
+    "MARBLE",
+    "SNOWBALL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6939,
+   "q": 0.797,
+   "q_map": 0.7932,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.975,
+   "nodes": 14501
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLEAN",
+    "NEAT",
+    "TIDY",
+    "TRIM"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7776,
+   "q": 0.3512,
+   "q_map": 0.3512,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.8843,
+   "nodes": 5996
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DOMINO",
+    "JACK",
+    "MARBLE",
+    "MUSHROOM"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.142,
+   "q": 0.3937,
+   "q_map": 0.3926,
+   "deviates_from_map": true,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2876
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DOMINO",
+    "MARBLE",
+    "MUSHROOM",
+    "STICK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4219,
+   "q": 0.4267,
+   "q_map": 0.4248,
+   "deviates_from_map": true,
+   "n_alive": 920,
+   "trunc_mass": 1.0,
+   "nodes": 572
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HYPER",
+    "SUPER",
+    "SWELL",
+    "ULTRA"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4344,
+   "q": 0.2172,
+   "q_map": 0.2172,
+   "deviates_from_map": false,
+   "n_alive": 270,
+   "trunc_mass": 1.0,
+   "nodes": 10
+  }
+ ],
+ "seconds": 2.491
+}

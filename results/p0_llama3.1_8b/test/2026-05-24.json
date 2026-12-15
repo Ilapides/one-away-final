@@ -1,0 +1,66 @@
+{
+ "pid": "2026-05-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MASK",
+    "PICKET",
+    "RALLY",
+    "STRIKE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COOP",
+    "DRUM",
+    "HISS",
+    "RATTLE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COOP",
+    "PEN",
+    "SHED",
+    "STABLE"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DRUM",
+    "HISS",
+    "RALLY",
+    "RATTLE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DRUM",
+    "HISS",
+    "ITSY",
+    "RATTLE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

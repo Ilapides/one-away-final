@@ -1,0 +1,72 @@
+{
+ "pid": "2025-06-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHAIR",
+    "IMAGE",
+    "TABLE",
+    "TEXT BOX"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3958,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHART",
+    "IMAGE",
+    "TABLE",
+    "TEXT BOX"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2564,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "JUDGE",
+    "JURY",
+    "MEDIATE",
+    "MODERATE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2096,
+   "n_alive": 5775
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CIVIC",
+    "CUSTOMS",
+    "HEAVY",
+    "RADICAL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.237,
+   "n_alive": 1120
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CUSTOMS",
+    "HEAVY",
+    "PSYCH",
+    "RADICAL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2035,
+   "n_alive": 336
+  }
+ ],
+ "seconds": 0.264
+}

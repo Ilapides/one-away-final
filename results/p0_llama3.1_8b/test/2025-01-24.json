@@ -1,0 +1,74 @@
+{
+ "pid": "2025-01-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BROOD",
+    "MUSE",
+    "PONDER",
+    "REFLECT"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CRAFT",
+    "LINE",
+    "TRADE",
+    "WORK"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CABBAGE",
+    "LITTER",
+    "POINT",
+    "ROUGH"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "INTERRUPT",
+    "NICOTINE",
+    "SOUL",
+    "STARE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "LITTER",
+    "NICOTINE",
+    "ROUGH",
+    "SOUL"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 5,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words CABBAGE, LITTER, POINT, and ROUGH are all related to the theme of 'things that can be found in or on the ground'.\",\n  \"group\": [\"CABBAGE\", \"LITTER\", \"POINT\", \"ROUGH\"]\n}"
+  }
+ ]
+}

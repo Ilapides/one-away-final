@@ -1,0 +1,53 @@
+{
+ "pid": "2025-09-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "JUROR",
+    "MONITOR",
+    "PRINTER",
+    "WATCH"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ROGER",
+    "ROSE",
+    "TATTOO MACHINE",
+    "VELVETEEN"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DONUT",
+    "ROSE",
+    "TATTOO MACHINE",
+    "VELVETEEN"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DONUT",
+    "MONTH",
+    "SQUID",
+    "TRACK"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "pid": "2025-05-06",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  0,
+  3,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GAME",
+    "MATCH",
+    "SET",
+    "TOURNAMENT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5156,
+   "q": 0.4964,
+   "q_map": 0.4961,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8905,
+   "nodes": 17415
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CALM",
+    "HUSH",
+    "PEACE",
+    "STILL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6861,
+   "q": 0.6097,
+   "q_map": 0.6097,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7510
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COMPACT",
+    "MINUTE",
+    "MOCKINGBIRD",
+    "RAZZMATAZZ"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5785,
+   "q": 0.7844,
+   "q_map": 0.7844,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 1712
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COMPACT",
+    "MINUTE",
+    "RIBBON",
+    "TOY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2642,
+   "q": 0.5239,
+   "q_map": 0.5239,
+   "deviates_from_map": false,
+   "n_alive": 18,
+   "trunc_mass": 1.0,
+   "nodes": 584
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "MINUTE",
+    "RAZZMATAZZ",
+    "RIBBON",
+    "TOY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.125,
+   "q": 0.375,
+   "q_map": 0.375,
+   "deviates_from_map": false,
+   "n_alive": 8,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "KIDNEY",
+    "MOCKINGBIRD",
+    "RAZZMATAZZ",
+    "RIBBON"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2,
+   "q": 0.2,
+   "q_map": 0.2,
+   "deviates_from_map": false,
+   "n_alive": 5,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "BABY",
+    "COMPACT",
+    "MINUTE",
+    "TOY"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 3.157
+}

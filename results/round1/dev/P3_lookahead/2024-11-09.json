@@ -1,0 +1,115 @@
+{
+ "pid": "2024-11-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BATH",
+    "OUNCE",
+    "POWDER",
+    "REST"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.075,
+   "q": 0.1854,
+   "q_map": 0.1807,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5538,
+   "nodes": 21051
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BATH",
+    "OUNCE",
+    "POWDER",
+    "SHRED"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1895,
+   "q": 0.2111,
+   "q_map": 0.2103,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.8456,
+   "nodes": 6499
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "EXPONENT",
+    "POWER",
+    "RADICAL",
+    "ROOT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3751,
+   "q": 0.1435,
+   "q_map": 0.1435,
+   "deviates_from_map": false,
+   "n_alive": 190575,
+   "trunc_mass": 0.8537,
+   "nodes": 1573
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BATH",
+    "POWDER",
+    "REST",
+    "TRACE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4226,
+   "q": 0.2928,
+   "q_map": 0.2928,
+   "deviates_from_map": false,
+   "n_alive": 735,
+   "trunc_mass": 1.0,
+   "nodes": 563
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BENT",
+    "GNARLY",
+    "TWISTED",
+    "WARPED"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3029,
+   "q": 0.0757,
+   "q_map": 0.0757,
+   "deviates_from_map": false,
+   "n_alive": 280,
+   "trunc_mass": 1.0,
+   "nodes": 10
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "OUNCE",
+    "SHRED",
+    "THRONE",
+    "TRACE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.25,
+   "q": 0.25,
+   "q_map": 0.25,
+   "deviates_from_map": false,
+   "n_alive": 4,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 3.235
+}

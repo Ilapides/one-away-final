@@ -1,0 +1,72 @@
+{
+ "pid": "2025-10-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BIG",
+    "IMPORTANT",
+    "MAJOR",
+    "SERIOUS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1852,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DEVIL",
+    "EVIL",
+    "MAGIC",
+    "MAGICIAN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1207,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MAGIC",
+    "MAGICIAN",
+    "STAR",
+    "WONDER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.225,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CONTINENT",
+    "DEVIL",
+    "MAGIC",
+    "WONDER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0637,
+   "n_alive": 3665
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DEADLY SIN",
+    "LOVERS",
+    "MAGICIAN",
+    "WONDER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0591,
+   "n_alive": 2860
+  }
+ ],
+ "seconds": 0.211
+}

@@ -1,0 +1,73 @@
+{
+ "pid": "2025-02-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BEAUCOUP",
+    "GUSTO",
+    "MOLTO",
+    "MUCHO"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "LIME",
+    "PICKLE",
+    "RELISH",
+    "ZEST"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BEAUCOUP",
+    "MOLTO",
+    "MUCHO",
+    "MULTI"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BRICK",
+    "FISH TANK",
+    "MICROWAVE",
+    "SHOEBOX"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "JENNY",
+    "LIME",
+    "PICKLE",
+    "ZEST"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "LIME",
+    "PASSION",
+    "RELISH",
+    "ZEST"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

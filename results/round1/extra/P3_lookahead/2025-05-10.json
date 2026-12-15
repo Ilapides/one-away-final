@@ -1,0 +1,115 @@
+{
+ "pid": "2025-05-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  3,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ABSENT",
+    "MINUS",
+    "SANS",
+    "ZIP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2142,
+   "q": 0.1595,
+   "q_map": 0.1595,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5504,
+   "nodes": 22032
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BACON",
+    "COMIC",
+    "LANDING",
+    "SUNSET"
+   ],
+   "feedback": "correct",
+   "marginal": 0.051,
+   "q": 0.0919,
+   "q_map": 0.0916,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.8416,
+   "nodes": 6550
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ABSENT",
+    "MINUS",
+    "SANS",
+    "WANTING"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5515,
+   "q": 0.5257,
+   "q_map": 0.5257,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2480
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHEERS",
+    "ENERGY",
+    "PEP",
+    "ZIP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2514,
+   "q": 0.7247,
+   "q_map": 0.7247,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHEERS",
+    "LOVE",
+    "PEP",
+    "ZIP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2977,
+   "q": 0.6316,
+   "q_map": 0.6316,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BEST",
+    "LOVE",
+    "PEP",
+    "SINCERELY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2845,
+   "q": 0.2845,
+   "q_map": 0.2845,
+   "deviates_from_map": false,
+   "n_alive": 9,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.646
+}

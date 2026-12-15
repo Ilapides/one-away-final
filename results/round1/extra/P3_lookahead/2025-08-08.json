@@ -1,0 +1,78 @@
+{
+ "pid": "2025-08-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GRANT",
+    "MARVEL",
+    "PAC-MAN",
+    "SPACE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0614,
+   "q": 0.0803,
+   "q_map": 0.0737,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.3426,
+   "nodes": 22597
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CONFER",
+    "DEGREE",
+    "GRANT",
+    "PRESENT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0993,
+   "q": 0.0378,
+   "q_map": 0.0378,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.3268,
+   "nodes": 7137
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DEGREE",
+    "GRANT",
+    "PRESENT",
+    "SPACE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.225,
+   "q": 0.0232,
+   "q_map": 0.0232,
+   "deviates_from_map": false,
+   "n_alive": 257355,
+   "trunc_mass": 0.6688,
+   "nodes": 1575
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CONFER",
+    "GRANT",
+    "MARVEL",
+    "PRESENT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3395,
+   "q": 0.0187,
+   "q_map": 0.0187,
+   "deviates_from_map": false,
+   "n_alive": 173880,
+   "trunc_mass": 0.6837,
+   "nodes": 155
+  }
+ ],
+ "seconds": 3.199
+}

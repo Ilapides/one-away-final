@@ -1,0 +1,53 @@
+{
+ "pid": "2025-06-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHEER",
+    "CHORUS",
+    "CLAP",
+    "REFRAIN"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BENCH",
+    "COAT RACK",
+    "HOOK",
+    "PIPE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "APPLE",
+    "BOWLER",
+    "BRIDGE",
+    "RUNNER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BENCH",
+    "BRIDGE",
+    "HOOK",
+    "PIPE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

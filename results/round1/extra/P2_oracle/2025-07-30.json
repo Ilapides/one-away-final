@@ -1,0 +1,58 @@
+{
+ "pid": "2025-07-30",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COACH",
+    "MONORAIL",
+    "TRAIN",
+    "VEHICLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6542,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ABUT",
+    "COACH",
+    "DIRECT",
+    "GUIDE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2186,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COACH",
+    "DIRECT",
+    "GUIDE",
+    "MEDIUM"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2041,
+   "n_alive": 257355
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ABUT",
+    "DIRECT",
+    "GUIDE",
+    "MEDIUM"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2137,
+   "n_alive": 76545
+  }
+ ],
+ "seconds": 0.352
+}

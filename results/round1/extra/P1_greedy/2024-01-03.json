@@ -1,0 +1,62 @@
+{
+ "pid": "2024-01-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FLOAT",
+    "FLY",
+    "GLIDE",
+    "SOAR"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHECK",
+    "MARK",
+    "TAP",
+    "TICK"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHECK",
+    "PAIN",
+    "TAP",
+    "TICK"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHECK",
+    "TAP",
+    "TICK",
+    "TIP"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHECK",
+    "MARK",
+    "TAP",
+    "TIP"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.001
+}

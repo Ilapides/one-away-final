@@ -1,0 +1,73 @@
+{
+ "pid": "2025-09-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COMPLETE",
+    "DONE",
+    "OVER",
+    "THROUGH"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BELT",
+    "BULL",
+    "SLUG",
+    "SNAIL"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BELT",
+    "BULL",
+    "GULP",
+    "SHOT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BULL",
+    "EGG",
+    "SLUG",
+    "SNAIL"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BELT",
+    "GULP",
+    "SHOT",
+    "SLUG"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BULL",
+    "EGG",
+    "SNAIL",
+    "WATCH"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

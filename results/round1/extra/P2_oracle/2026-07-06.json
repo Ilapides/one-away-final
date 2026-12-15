@@ -1,0 +1,58 @@
+{
+ "pid": "2026-07-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOMBSHELL",
+    "SHOCKER",
+    "THUNDERBOLT",
+    "TNT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0497,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ATOM",
+    "BOMBSHELL",
+    "THUNDERBOLT",
+    "TNT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2176,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOMBSHELL",
+    "SHOCKER",
+    "THUNDERBOLT",
+    "TINDERBOX"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1742,
+   "n_alive": 190575
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOMBSHELL",
+    "ROCKET SKATES",
+    "SHOCKER",
+    "THUNDERBOLT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2917,
+   "n_alive": 69300
+  }
+ ],
+ "seconds": 0.252
+}

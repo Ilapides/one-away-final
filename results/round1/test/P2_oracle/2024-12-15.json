@@ -1,0 +1,58 @@
+{
+ "pid": "2024-12-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLOVE",
+    "MAR",
+    "NUTMEG",
+    "PEPPER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6301,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FLAIL",
+    "FLIP",
+    "FLOP",
+    "FLOUNDER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5346,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CLOVE",
+    "LEAF",
+    "NUTMEG",
+    "PEPPER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4172,
+   "n_alive": 40880
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FLAIL",
+    "FLIP",
+    "FLOP",
+    "RIFFLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3638,
+   "n_alive": 12460
+  }
+ ],
+ "seconds": 0.214
+}

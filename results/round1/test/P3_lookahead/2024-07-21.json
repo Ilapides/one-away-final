@@ -1,0 +1,97 @@
+{
+ "pid": "2024-07-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLAMP",
+    "LOG",
+    "SAW",
+    "STUMP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1402,
+   "q": 0.1452,
+   "q_map": 0.1452,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4279,
+   "nodes": 22934
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLAMP",
+    "FILE",
+    "LEVEL",
+    "SAW"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0306,
+   "q": 0.0373,
+   "q_map": 0.0368,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.3283,
+   "nodes": 7257
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "LOG",
+    "MAX",
+    "MOD",
+    "STUMP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0947,
+   "q": 0.1599,
+   "q_map": 0.1599,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 2893
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "LOG",
+    "MAKEUP",
+    "MAX",
+    "MOD"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2238,
+   "q": 0.1489,
+   "q_map": 0.1489,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 570
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FABRIC",
+    "LOG",
+    "MAX",
+    "MOD"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5909,
+   "q": 0.0931,
+   "q_map": 0.0931,
+   "deviates_from_map": false,
+   "n_alive": 350,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.983
+}

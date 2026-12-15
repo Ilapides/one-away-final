@@ -1,0 +1,97 @@
+{
+ "pid": "2025-02-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUNCH",
+    "GATHER",
+    "PLAYER",
+    "TEAM"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5427,
+   "q": 0.5708,
+   "q_map": 0.5691,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9714,
+   "nodes": 13492
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "LATER",
+    "NOW",
+    "SOON",
+    "THEN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8954,
+   "q": 0.086,
+   "q_map": 0.086,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.916,
+   "nodes": 5535
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "JUNK",
+    "PLAYER",
+    "PUCKER",
+    "TEAM"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0578,
+   "q": 0.0877,
+   "q_map": 0.0846,
+   "deviates_from_map": true,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2886
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUNCH",
+    "FAST",
+    "GATHER",
+    "JUNK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0489,
+   "q": 0.0318,
+   "q_map": 0.0318,
+   "deviates_from_map": false,
+   "n_alive": 3665,
+   "trunc_mass": 1.0,
+   "nodes": 609
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BUNCH",
+    "JUNK",
+    "PUCKER",
+    "RUFFLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0573,
+   "q": 0.0159,
+   "q_map": 0.0159,
+   "deviates_from_map": false,
+   "n_alive": 2870,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.312
+}

@@ -1,0 +1,62 @@
+{
+ "pid": "2023-12-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BANK",
+    "SAVE",
+    "STASH",
+    "STORE"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BONE",
+    "CARROT",
+    "COAL",
+    "GALL"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GUTS",
+    "NERVE",
+    "PAGES",
+    "STICKS"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the solved groups are related to money and storage, I'll look for words related to a different theme, such as objects or things.\",\n  \"group\": [\"STONE\", \"SNOW\", \"STICKS\", \"GUTS\"]\n}"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GIRL",
+    "SNOW",
+    "STICKS",
+    "STONES"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

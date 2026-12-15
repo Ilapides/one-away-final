@@ -1,0 +1,72 @@
+{
+ "pid": "2024-12-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CALL",
+    "CRUISE",
+    "TAKEOFF",
+    "TAXI"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4401,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FUMBLE",
+    "RAN",
+    "ROOT",
+    "TOUCHDOWN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3101,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CRUISE",
+    "TAKEOFF",
+    "TAXI",
+    "TOUCHDOWN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.183,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "LABEL",
+    "NAME",
+    "OLIVIA",
+    "WANDA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1124,
+   "n_alive": 5460
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CALL",
+    "LABEL",
+    "NAME",
+    "ROOT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0892,
+   "n_alive": 4410
+  }
+ ],
+ "seconds": 0.247
+}

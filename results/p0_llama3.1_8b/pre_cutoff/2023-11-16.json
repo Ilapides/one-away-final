@@ -1,0 +1,53 @@
+{
+ "pid": "2023-11-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUFFALO",
+    "DEER",
+    "MOOSE",
+    "STEER"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUFFALO",
+    "BULL",
+    "HOGWASH",
+    "STEER"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUFFALO",
+    "BULL",
+    "DEER",
+    "MOOSE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUFFALO",
+    "DEER",
+    "LEAD",
+    "MOOSE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

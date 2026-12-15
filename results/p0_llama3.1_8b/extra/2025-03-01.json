@@ -1,0 +1,53 @@
+{
+ "pid": "2025-03-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "LADYBUG",
+    "MERRILY",
+    "RHINESTONE",
+    "SHAMROCK"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "LADYBUG",
+    "PENNY",
+    "RHINESTONE",
+    "SHAMROCK"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DRUGSTORE",
+    "PHANTOM",
+    "TOLLBOOTH",
+    "TOOLBOX"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HORSESHOE",
+    "MIDNIGHT",
+    "PENNY",
+    "SPACE"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "pid": "2025-10-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FROZEN",
+    "SEED",
+    "SHAKE",
+    "SOIL"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FLOOR",
+    "POT",
+    "SEED",
+    "SOIL"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHERISH",
+    "HOLIDAY",
+    "ROCK",
+    "SEED"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FROZEN",
+    "SHAKE",
+    "SHOCK",
+    "WATER"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

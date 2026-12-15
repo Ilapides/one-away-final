@@ -1,0 +1,53 @@
+{
+ "pid": "2026-08-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MOBILE TICKET",
+    "ORDER NUMBER",
+    "PRINT-AT-HOME",
+    "WILL CALL"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "MOBILE TICKET",
+    "ORDER NUMBER",
+    "PRINT-AT-HOME",
+    "WILLY-NILLY"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BILL TO",
+    "MOBILE TICKET",
+    "ORDER NUMBER",
+    "PRINT-AT-HOME"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BILL TO",
+    "ORDER NUMBER",
+    "PRINT-AT-HOME",
+    "WILL CALL"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

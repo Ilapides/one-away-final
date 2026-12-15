@@ -1,0 +1,78 @@
+{
+ "pid": "2024-10-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRAID",
+    "BUN",
+    "COMB",
+    "PONY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.7535,
+   "q": 0.6185,
+   "q_map": 0.6185,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9365,
+   "nodes": 19079
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ROOT",
+    "SALAD",
+    "TABLE",
+    "TREE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3537,
+   "q": 0.3081,
+   "q_map": 0.2946,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.9509,
+   "nodes": 6712
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOOK",
+    "ROOT",
+    "SALAD",
+    "TREE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4141,
+   "q": 0.1845,
+   "q_map": 0.1845,
+   "deviates_from_map": false,
+   "n_alive": 40880,
+   "trunc_mass": 0.9966,
+   "nodes": 1500
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOOK",
+    "ROOT",
+    "TABLE",
+    "TREE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.52,
+   "q": 0.0816,
+   "q_map": 0.0816,
+   "deviates_from_map": false,
+   "n_alive": 12460,
+   "trunc_mass": 1.0,
+   "nodes": 126
+  }
+ ],
+ "seconds": 2.678
+}

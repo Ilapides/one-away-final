@@ -1,0 +1,50 @@
+{
+ "pid": "2026-01-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "PARCH",
+    "PRESS",
+    "RANKLE",
+    "SHOVE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOWTIE",
+    "GIFT WRAP",
+    "RIBBON",
+    "TOP HAT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOW",
+    "ELBOW",
+    "OTOE",
+    "SHOULDER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOW",
+    "BOWTIE",
+    "ELBOW",
+    "SHOULDER"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

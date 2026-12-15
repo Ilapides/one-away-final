@@ -1,0 +1,62 @@
+{
+ "pid": "2024-06-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FILM",
+    "RECORD",
+    "SHOOT",
+    "TAPE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ABSORB",
+    "ENGROSS",
+    "GOOD",
+    "PLEASE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "PASTEL",
+    "PENNY",
+    "PETALS",
+    "PLEATS"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ABSORB",
+    "ENGROSS",
+    "PLEASE",
+    "STAPLE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GOOD",
+    "PASTEL",
+    "PENNY",
+    "PETALS"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

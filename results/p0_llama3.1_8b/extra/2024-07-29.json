@@ -1,0 +1,49 @@
+{
+ "pid": "2024-07-29",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ALLEY",
+    "ARENA",
+    "BOWL",
+    "COLISEUM"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to types of sports venues, and the previous guess of ALLEY, ARENA, BOWL, COLISEUM was one away, suggesting that the group is likely to be related to sports venues.\",\n  \"group\": [\"ARENA\", \"BOWL\", \"COLISEUM\", \"ALLEY\"]\n}"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DOME",
+    "FOUNTAIN",
+    "GUTTER",
+    "LANE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOWL",
+    "DOME",
+    "FOUNTAIN",
+    "TEAPOT"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

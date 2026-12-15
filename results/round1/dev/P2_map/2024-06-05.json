@@ -1,0 +1,85 @@
+{
+ "pid": "2024-06-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COOL",
+    "KIND",
+    "NICE",
+    "SWEET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2667,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COOL",
+    "KIND",
+    "SICK",
+    "SWEET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1336,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COOL",
+    "NICE",
+    "SICK",
+    "SWEET"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1632,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "KIND",
+    "SORT",
+    "STYLE",
+    "TYPE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1269,
+   "n_alive": 5775
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "POINT",
+    "RING",
+    "STICK",
+    "WING"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1461,
+   "n_alive": 35
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "DRIFT",
+    "RING",
+    "STICK",
+    "WING"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2162,
+   "n_alive": 16
+  }
+ ],
+ "seconds": 0.293
+}

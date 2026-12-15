@@ -1,0 +1,58 @@
+{
+ "pid": "2024-09-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BIRTH",
+    "HOTEL",
+    "HOUSE",
+    "LODGE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2142,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLEND",
+    "COMPOUND",
+    "HYBRID",
+    "PLANT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0807,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CRUISE",
+    "HOTEL",
+    "LODGE",
+    "REMOTE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.085,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLEND",
+    "HYBRID",
+    "PLANT",
+    "STICK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0651,
+   "n_alive": 199120
+  }
+ ],
+ "seconds": 0.357
+}

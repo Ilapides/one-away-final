@@ -1,0 +1,62 @@
+{
+ "pid": "2025-07-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOOTLEG",
+    "COPY",
+    "FAKE",
+    "REPLICA"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DREAMS",
+    "PAIN",
+    "SHIRT",
+    "SLIP"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "JUNIPER",
+    "OEDIPUS",
+    "REX",
+    "SOPHOCLES"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FRESHWATER",
+    "ID",
+    "MOBILE",
+    "REX"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words DREAMS, PAIN, SHIRT, and SLIP all have a common theme of being related to the concept of 'loss' or 'giving up', as in 'giving up the ghost' (dreams), 'giving up the fight' (pain), 'giving up one's shirt' (a phrase), and 'slipping up' (making a mistake).\",\n  \"group\": [\"DRE"
+  }
+ ]
+}

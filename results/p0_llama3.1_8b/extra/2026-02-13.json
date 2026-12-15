@@ -1,0 +1,49 @@
+{
+ "pid": "2026-02-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BANNER",
+    "FLAG",
+    "PARLIAMENT",
+    "STANDARD"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CAMEL",
+    "SALEM",
+    "UTTER",
+    "WAYNE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COLORS",
+    "PURE",
+    "RESEED",
+    "SHEER"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words COLORS, PURE, RESEED, and SHEER all relate to the concept of 'full' or 'complete' in some way.\",\n  \"group\": [\"COLORS\", \"PURE\", \"RESEED\", \"SHEER\"]\n}"
+  }
+ ]
+}

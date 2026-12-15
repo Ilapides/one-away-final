@@ -1,0 +1,58 @@
+{
+ "pid": "2024-06-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BLOCK",
+    "CASINO",
+    "DIAMONDS",
+    "SWORD"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0702,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHANNEL",
+    "POWER",
+    "QUANTUM",
+    "VOLUME"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0499,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "POWER",
+    "QUANTUM",
+    "TOMORROW",
+    "VOLUME"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1857,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHANNEL",
+    "QUANTUM",
+    "SCREEN",
+    "VOLUME"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1352,
+   "n_alive": 162540
+  }
+ ],
+ "seconds": 0.334
+}

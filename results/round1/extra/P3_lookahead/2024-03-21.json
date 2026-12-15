@@ -1,0 +1,97 @@
+{
+ "pid": "2024-03-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GAB",
+    "GAG",
+    "POP",
+    "YAP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4661,
+   "q": 0.3631,
+   "q_map": 0.3631,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.752,
+   "nodes": 20477
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COW",
+    "DOE",
+    "EWE",
+    "HEN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1685,
+   "q": 0.1067,
+   "q_map": 0.1067,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.4957,
+   "nodes": 7093
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MAR",
+    "POP",
+    "YAK",
+    "YAP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1603,
+   "q": 0.2575,
+   "q_map": 0.2529,
+   "deviates_from_map": true,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2877
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BIB",
+    "GAB",
+    "GAG",
+    "MAR"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0939,
+   "q": 0.085,
+   "q_map": 0.0685,
+   "deviates_from_map": true,
+   "n_alive": 3665,
+   "trunc_mass": 1.0,
+   "nodes": 612
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "EAR",
+    "EYE",
+    "GAG",
+    "POP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0732,
+   "q": 0.0343,
+   "q_map": 0.0127,
+   "deviates_from_map": true,
+   "n_alive": 2870,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.936
+}

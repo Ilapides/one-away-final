@@ -1,0 +1,62 @@
+{
+ "pid": "2023-12-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOUGH",
+    "FAIRWAY",
+    "GREEN",
+    "ROUGH"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOUGH",
+    "BUNKER",
+    "FAIRWAY",
+    "ROUGH"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COARSE",
+    "ROUGH",
+    "TOUGH",
+    "UNCLE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUNKER",
+    "FAIRWAY",
+    "GREEN",
+    "ROUGH"
+   ],
+   "feedback": "correct",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The solved groups are related to golf, and the words BUNKER, FAIRWAY, GREEN, and ROUGH are all connected to golf. I'll try to find another group of four words related to golf, using only the remaining words.\",\n  \"group\": [\"BOUGH\", \"GREEN\", \"ROUGH\", \"TOUGH\"]\n}"
+  }
+ ]
+}

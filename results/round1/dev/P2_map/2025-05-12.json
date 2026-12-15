@@ -1,0 +1,58 @@
+{
+ "pid": "2025-05-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOUNCE",
+    "HIT",
+    "RICOCHET",
+    "SMACK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3421,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOUNCE",
+    "CAROM",
+    "PUCKER",
+    "RICOCHET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3606,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOUNCE",
+    "CAROM",
+    "CLICK",
+    "RICOCHET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4143,
+   "n_alive": 247800
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ATM",
+    "BANK",
+    "CASH REGISTER",
+    "WALLET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2766,
+   "n_alive": 68670
+  }
+ ],
+ "seconds": 0.476
+}

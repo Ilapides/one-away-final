@@ -1,0 +1,72 @@
+{
+ "pid": "2024-07-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CAVEAT",
+    "STASH",
+    "STORE",
+    "STOW"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1953,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARCADE",
+    "STASH",
+    "STORE",
+    "STOW"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2925,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "SQUIRREL",
+    "STASH",
+    "STORE",
+    "STOW"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3424,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARCADE",
+    "BLAME",
+    "CAVEAT",
+    "ERGO"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0728,
+   "n_alive": 5775
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CAVEAT",
+    "ERGO",
+    "FROZEN",
+    "TOXIC"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0744,
+   "n_alive": 4620
+  }
+ ],
+ "seconds": 0.221
+}

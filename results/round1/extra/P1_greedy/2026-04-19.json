@@ -1,0 +1,50 @@
+{
+ "pid": "2026-04-19",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUST",
+    "CAP",
+    "DUD",
+    "FLOP"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUST",
+    "DUD",
+    "FLOP",
+    "FRESH"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FRESH",
+    "MINT",
+    "SASSY",
+    "WISE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CAP",
+    "FRESH",
+    "KID",
+    "MINT"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

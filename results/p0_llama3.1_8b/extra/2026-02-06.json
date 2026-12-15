@@ -1,0 +1,62 @@
+{
+ "pid": "2026-02-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUTTER",
+    "CANDY CANE",
+    "CUP",
+    "STIRRER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUTTER",
+    "CUP",
+    "LID",
+    "STIRRER"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CUP",
+    "HAY",
+    "HORSE",
+    "STIRRER"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CUP",
+    "LID",
+    "STIRRER",
+    "STRAW"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Given the previous correct guess of CUP, LID, STIRRER, STRAW, I'm going to try to find other words that fit the category of tableware or items related to eating.\",\n  \"group\": [\"BUTTER\", \"CUP\", \"LID\", \"STIRRER\"]\n}"
+  }
+ ]
+}

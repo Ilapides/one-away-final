@@ -1,0 +1,53 @@
+{
+ "pid": "2025-11-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DAB",
+    "DROP",
+    "SKIPPER",
+    "SWAB"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DAB",
+    "DROP",
+    "SPLASH",
+    "SWAB"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BIG",
+    "RAW",
+    "SALTY DOG",
+    "SWEETHEART"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BIG",
+    "RAW",
+    "SWEETHEART",
+    "TAR"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

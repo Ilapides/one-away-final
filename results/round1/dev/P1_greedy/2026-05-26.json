@@ -1,0 +1,62 @@
+{
+ "pid": "2026-05-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLUE",
+    "FOCUS",
+    "LISTEN",
+    "SILENT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CUP",
+    "MEDAL",
+    "PENNANT",
+    "RING"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FOCUS",
+    "LISTEN",
+    "SUBJECT",
+    "TWINS"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AIRPLANE",
+    "FOCUS",
+    "LISTEN",
+    "SUBJECT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "AIRPLANE",
+    "CLUE",
+    "FOCUS",
+    "LISTEN"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

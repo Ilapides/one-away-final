@@ -1,0 +1,62 @@
+{
+ "pid": "2024-01-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DIP",
+    "DROP",
+    "SHOWER",
+    "SINK"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DIP",
+    "DROP",
+    "SINK",
+    "TAP"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DIP",
+    "DROP",
+    "FALL",
+    "SINK"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "MODERN",
+    "RACE",
+    "SALSA",
+    "SWING"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "MODERN",
+    "SALSA",
+    "SWING",
+    "TALK"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.001
+}

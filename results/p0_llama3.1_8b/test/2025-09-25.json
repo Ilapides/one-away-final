@@ -1,0 +1,53 @@
+{
+ "pid": "2025-09-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FICTIONAL BOXER",
+    "GOOD SHEPHERD",
+    "GREEK/ROMAN GOD",
+    "MARTIAN"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FICTIONAL BOXER",
+    "GOOD SHEPHERD",
+    "MARTIAN",
+    "RAINMAKER"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BLUE",
+    "CUP",
+    "LEFT",
+    "SPLIT"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLUE",
+    "CUP",
+    "LEFT",
+    "SHAKE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

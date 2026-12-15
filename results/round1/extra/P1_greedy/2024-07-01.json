@@ -1,0 +1,50 @@
+{
+ "pid": "2024-07-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRITISH",
+    "PRINCE",
+    "SEAL",
+    "WASHINGTON"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BRITISH",
+    "PRINCE",
+    "USHER",
+    "WASHINGTON"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CON",
+    "DIRECT",
+    "GUIDE",
+    "LEAD"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BRITISH",
+    "EAGLE",
+    "PRINCE",
+    "WASHINGTON"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

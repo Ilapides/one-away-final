@@ -1,0 +1,62 @@
+{
+ "pid": "2026-08-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "EDGE",
+    "FEET",
+    "INCH",
+    "MILES"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CARRY ON",
+    "CONTINUE",
+    "MAKE IT",
+    "PERSIST"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "EDGE",
+    "FEET",
+    "INCH",
+    "SHOULDER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CREEP",
+    "EDGE",
+    "FEET",
+    "INCH"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CREEP",
+    "EDGE",
+    "FEET",
+    "SHOULDER"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

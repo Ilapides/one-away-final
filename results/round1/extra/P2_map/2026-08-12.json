@@ -1,0 +1,58 @@
+{
+ "pid": "2026-08-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BULL",
+    "GREEN",
+    "LEMON",
+    "TREE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1068,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GREEN",
+    "LEMON",
+    "MAINTAIN",
+    "TREE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0899,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BULL",
+    "GREAT WHITE",
+    "LEMON",
+    "TREE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1168,
+   "n_alive": 190575
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BULL",
+    "GREEN",
+    "HARBOR",
+    "TREE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1783,
+   "n_alive": 115500
+  }
+ ],
+ "seconds": 0.248
+}

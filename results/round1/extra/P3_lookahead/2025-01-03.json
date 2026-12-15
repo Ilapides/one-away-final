@@ -1,0 +1,78 @@
+{
+ "pid": "2025-01-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ARCH",
+    "CLAM",
+    "OYSTER",
+    "SOLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0602,
+   "q": 0.0319,
+   "q_map": 0.0306,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.3118,
+   "nodes": 21524
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARCH",
+    "BUCK",
+    "HEEL",
+    "SOLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1843,
+   "q": 0.0141,
+   "q_map": 0.0141,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.2934,
+   "nodes": 6581
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BALL",
+    "BUCK",
+    "BUTTON",
+    "LUCK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0285,
+   "q": 0.0085,
+   "q_map": 0.007,
+   "deviates_from_map": true,
+   "n_alive": 247800,
+   "trunc_mass": 0.3693,
+   "nodes": 1507
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARCH",
+    "HEEL",
+    "SMACKER",
+    "SOLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0515,
+   "q": 0.0018,
+   "q_map": 0.001,
+   "deviates_from_map": true,
+   "n_alive": 231315,
+   "trunc_mass": 0.3224,
+   "nodes": 156
+  }
+ ],
+ "seconds": 2.95
+}

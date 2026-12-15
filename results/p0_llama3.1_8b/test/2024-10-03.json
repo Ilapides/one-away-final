@@ -1,0 +1,53 @@
+{
+ "pid": "2024-10-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "EARBUD",
+    "PANT",
+    "SOCK",
+    "STICK"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "PUNCH",
+    "SKI",
+    "SMITE",
+    "STICK"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BLOUSE",
+    "PANT",
+    "SOCK",
+    "STICK"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FERTILIZE",
+    "PRUNE",
+    "PUNCH",
+    "SMITE"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

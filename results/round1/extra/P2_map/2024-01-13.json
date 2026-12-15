@@ -1,0 +1,58 @@
+{
+ "pid": "2024-01-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CENTER",
+    "CHAIR",
+    "STALL",
+    "TABLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2123,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DIRECT",
+    "LEAD",
+    "PASS",
+    "RUN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1205,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DIRECT",
+    "PASS",
+    "PUNT",
+    "RUN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2186,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DIRECT",
+    "HOLD",
+    "LEAD",
+    "RUN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4109,
+   "n_alive": 162540
+  }
+ ],
+ "seconds": 0.783
+}

@@ -1,0 +1,72 @@
+{
+ "pid": "2025-08-07",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLICK",
+    "POKE",
+    "PUNCH",
+    "SCROLL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2068,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLICK",
+    "DRAG",
+    "HOVER",
+    "SCROLL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0922,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BORG",
+    "GRAF",
+    "KING",
+    "VULCAN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1847,
+   "n_alive": 5775
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BORG",
+    "ELF",
+    "KING",
+    "VULCAN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2399,
+   "n_alive": 1120
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BORE",
+    "BORG",
+    "GRAF",
+    "KING"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2874,
+   "n_alive": 735
+  }
+ ],
+ "seconds": 0.406
+}

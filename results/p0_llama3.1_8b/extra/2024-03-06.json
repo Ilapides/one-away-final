@@ -1,0 +1,66 @@
+{
+ "pid": "2024-03-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HANGAR",
+    "RUNWAY",
+    "TARMAC",
+    "TERMINAL"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLUB",
+    "GUMSHOE",
+    "RING",
+    "TURNCOAT"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BEANBAG",
+    "CLUB",
+    "GUMSHOE",
+    "RING"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BEANBAG",
+    "CLUB",
+    "GUMSHOE",
+    "TURNCOAT"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BEANBAG",
+    "FOXGLOVE",
+    "TORCH",
+    "WINDSOCK"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

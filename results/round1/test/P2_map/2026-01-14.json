@@ -1,0 +1,85 @@
+{
+ "pid": "2026-01-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLIENT",
+    "CONSUMER",
+    "PARTNER",
+    "USER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4389,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLIENT",
+    "FIRM",
+    "PARTNER",
+    "USER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4614,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ACCOUNT",
+    "CLIENT",
+    "CONSUMER",
+    "USER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2393,
+   "n_alive": 190575
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FROSTY",
+    "MISTLETOE",
+    "RAINMAKER",
+    "SNOWMAN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1109,
+   "n_alive": 5775
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "AUCTION",
+    "FAST",
+    "SECURE",
+    "TIGHT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1771,
+   "n_alive": 35
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "FAST",
+    "SECURE",
+    "TIGHT",
+    "TREATMENT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3166,
+   "n_alive": 16
+  }
+ ],
+ "seconds": 0.277
+}

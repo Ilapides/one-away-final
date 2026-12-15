@@ -1,0 +1,72 @@
+{
+ "pid": "2025-10-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "JUST",
+    "MERELY",
+    "ONLY",
+    "SIMPLY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.9512,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CONNECT",
+    "RADIATE",
+    "SPREAD",
+    "TWIST"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3053,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CONNECT",
+    "FAB",
+    "FANTASTIC",
+    "RADIATE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3368,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FAB",
+    "FAN",
+    "SPREAD",
+    "TWIST"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3927,
+   "n_alive": 920
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BRANCH",
+    "CHERRY",
+    "OLIVE",
+    "PETIT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2527,
+   "n_alive": 765
+  }
+ ],
+ "seconds": 0.192
+}

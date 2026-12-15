@@ -1,0 +1,58 @@
+{
+ "pid": "2026-01-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BADGE",
+    "FOSTER",
+    "RABBI",
+    "WEAVER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1447,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BADGE",
+    "FLEECE",
+    "RUFFLE",
+    "WEAVER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0979,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CLOSE",
+    "RATTLE",
+    "RUFFLE",
+    "SQUEEZE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0813,
+   "n_alive": 2091075
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUFFALO",
+    "COW",
+    "MOOS",
+    "WEAVER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0671,
+   "n_alive": 1868055
+  }
+ ],
+ "seconds": 0.664
+}

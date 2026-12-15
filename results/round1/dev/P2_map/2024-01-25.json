@@ -1,0 +1,85 @@
+{
+ "pid": "2024-01-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ASSESS",
+    "CHARGE",
+    "FINE",
+    "LEVY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6416,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GLYPH",
+    "ICON",
+    "LEGEND",
+    "SYMBOL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3293,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHARACTER",
+    "ICON",
+    "LEGEND",
+    "SYMBOL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3476,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHARACTER",
+    "GLYPH",
+    "ICON",
+    "SYMBOL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.557,
+   "n_alive": 350
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BIG",
+    "HIPPO",
+    "HOT",
+    "IN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1052,
+   "n_alive": 35
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "HANDSOME",
+    "HIPPO",
+    "LIPID",
+    "POPULAR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2292,
+   "n_alive": 16
+  }
+ ],
+ "seconds": 0.432
+}

@@ -1,0 +1,78 @@
+{
+ "pid": "2024-11-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DILL",
+    "MUSTARD",
+    "SOUR",
+    "SPICY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2284,
+   "q": 0.2896,
+   "q_map": 0.2895,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6423,
+   "nodes": 21299
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ANTIC",
+    "CAPER",
+    "STUNT",
+    "SUGGESTIVE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2714,
+   "q": 0.0654,
+   "q_map": 0.0654,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.4881,
+   "nodes": 7015
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ADULT",
+    "SPICY",
+    "SUGGESTIVE",
+    "SWEET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0469,
+   "q": 0.0297,
+   "q_map": 0.0293,
+   "deviates_from_map": true,
+   "n_alive": 235200,
+   "trunc_mass": 0.7262,
+   "nodes": 1583
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "SOUR",
+    "SPICY",
+    "SUGGESTIVE",
+    "SWEET"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3599,
+   "q": 0.0325,
+   "q_map": 0.0325,
+   "deviates_from_map": false,
+   "n_alive": 17760,
+   "trunc_mass": 1.0,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.012
+}

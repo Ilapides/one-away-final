@@ -1,0 +1,50 @@
+{
+ "pid": "2024-09-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "PROM",
+    "RETRO",
+    "SUPER",
+    "VINTAGE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUTTON",
+    "KNOB",
+    "PRO",
+    "SWITCH"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "RETRO",
+    "SUB",
+    "SUPER",
+    "VINTAGE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUTTON",
+    "KNOB",
+    "SUB",
+    "SWITCH"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

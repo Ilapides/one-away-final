@@ -1,0 +1,50 @@
+{
+ "pid": "2025-09-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRIGHT",
+    "HEATHER",
+    "MERRY",
+    "SUNNY"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BABY",
+    "BRIGHT",
+    "MERRY",
+    "SUNNY"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUGGY",
+    "BUMPER",
+    "FERRIS",
+    "ROLLER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUMPER",
+    "FERRIS",
+    "ROLLER",
+    "RUBBER"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

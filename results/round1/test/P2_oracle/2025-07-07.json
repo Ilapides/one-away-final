@@ -1,0 +1,58 @@
+{
+ "pid": "2025-07-07",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BANANA",
+    "CANARY",
+    "DOG",
+    "RAT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1376,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "LEAK",
+    "SECRET",
+    "SOURCE",
+    "SPLASH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0418,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MARK",
+    "PASS",
+    "SECRET",
+    "SOURCE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0403,
+   "n_alive": 2104830
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "IMPACT",
+    "LEAK",
+    "MARK",
+    "SPLASH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0386,
+   "n_alive": 1888290
+  }
+ ],
+ "seconds": 0.574
+}

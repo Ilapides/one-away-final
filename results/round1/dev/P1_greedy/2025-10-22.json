@@ -1,0 +1,50 @@
+{
+ "pid": "2025-10-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ELECTRIC",
+    "FIRE",
+    "GAS",
+    "WATER"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CARPENTER",
+    "PHARAOH",
+    "TAILOR",
+    "WRITER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ELECTRIC",
+    "FIRE",
+    "RIGHT",
+    "WATER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ELECTRIC",
+    "FIRE",
+    "GAS",
+    "RIGHT"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

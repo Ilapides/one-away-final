@@ -1,0 +1,72 @@
+{
+ "pid": "2024-12-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MULLET",
+    "SOLE",
+    "TANG",
+    "YUAN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0663,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "POUND",
+    "SOLE",
+    "TANG",
+    "YUAN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1745,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MULLET",
+    "SOLE",
+    "SOLO",
+    "TANG"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3825,
+   "n_alive": 190575
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FLUKE",
+    "MULLET",
+    "SOLE",
+    "TANG"
+   ],
+   "feedback": "correct",
+   "marginal": 0.229,
+   "n_alive": 69300
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DIVA",
+    "GOING",
+    "SOLD",
+    "SOLO"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1202,
+   "n_alive": 5775
+  }
+ ],
+ "seconds": 0.214
+}

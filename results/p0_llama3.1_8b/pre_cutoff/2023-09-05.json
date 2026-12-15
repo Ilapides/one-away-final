@@ -1,0 +1,66 @@
+{
+ "pid": "2023-09-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GRAVY",
+    "ICING",
+    "PIE",
+    "STUFFING"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BONUS",
+    "EXTRA",
+    "PERK",
+    "SATISFACTION"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHART",
+    "DIAGRAM",
+    "GRAPH",
+    "MAP"
+   ],
+   "feedback": "correct",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ICING",
+    "ISTANBUL",
+    "MONTERO",
+    "TURKEY"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GRAVY",
+    "ICING",
+    "ISTANBUL",
+    "MONTERO"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

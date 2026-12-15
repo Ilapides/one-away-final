@@ -1,0 +1,72 @@
+{
+ "pid": "2024-04-30",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BARBECUE",
+    "CATTLE",
+    "GRILL",
+    "RANCH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6971,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BILL",
+    "INVOICE",
+    "RECEIPT",
+    "STATEMENT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4322,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ANCESTRY",
+    "EXAMINE",
+    "PROBE",
+    "QUESTION"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5311,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "EXAMINE",
+    "PROBE",
+    "QUESTION",
+    "RANCH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3006,
+   "n_alive": 768
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CATTLE",
+    "EXAMINE",
+    "PROBE",
+    "QUESTION"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2725,
+   "n_alive": 252
+  }
+ ],
+ "seconds": 0.377
+}

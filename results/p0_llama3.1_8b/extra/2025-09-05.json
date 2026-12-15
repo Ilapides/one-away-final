@@ -1,0 +1,53 @@
+{
+ "pid": "2025-09-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MING",
+    "SINGLE",
+    "SOLO",
+    "ZEST"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "MING",
+    "SINGLE",
+    "SOLO",
+    "STAG"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUCK",
+    "MING",
+    "STAG",
+    "TANG"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BILLY",
+    "JACK",
+    "RAM",
+    "STAG"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

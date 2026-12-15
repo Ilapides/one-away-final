@@ -1,0 +1,30 @@
+{
+ "run": "D0_letter_ops_recall",
+ "n_puzzles": 100,
+ "real_groups_all_4_words_transformable_by_one_op": 286,
+ "real_groups_in_top5_4sets_of_an_op": 5,
+ "of_which_not_found_by_any_current_suggester": 1,
+ "purple_among_those": 1,
+ "go_for_gpu_part_D": false,
+ "recovered": [
+  {
+   "pid": "2025-06-18",
+   "op": "drop_first",
+   "colour": 3,
+   "words": [
+    "BARM",
+    "LEAR",
+    "RANKLE",
+    "SHIP"
+   ],
+   "transformed": [
+    "arm",
+    "ear",
+    "ankle",
+    "hip"
+   ]
+  }
+ ],
+ "note": "Similarity uses cached nomic-embed-text vectors only (no new embedding calls); transformed words without a cached vector are skipped, so this is a lower bound.",
+ "transformed_words_without_cached_vector": "5713/7792"
+}

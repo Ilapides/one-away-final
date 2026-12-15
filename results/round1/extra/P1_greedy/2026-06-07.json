@@ -1,0 +1,50 @@
+{
+ "pid": "2026-06-07",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "POP",
+    "STEP",
+    "VOICE",
+    "WAVE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CORE",
+    "GAUZY",
+    "GOSSAMER",
+    "SHEER"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "POP",
+    "TRASH",
+    "VOICE",
+    "WAVE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "LEVEL",
+    "POP",
+    "STEP",
+    "VOICE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

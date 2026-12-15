@@ -1,0 +1,73 @@
+{
+ "pid": "2026-06-30",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FENCE",
+    "GATE",
+    "HEDGE",
+    "WALL"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOTTLE",
+    "BOX",
+    "CAN",
+    "NEWSPAPER"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BREEZE",
+    "LUGE",
+    "SKATE",
+    "SKI"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "LUGE",
+    "RECRUIT",
+    "SKATE",
+    "SKI"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "LUGE",
+    "SKATE",
+    "SKETCH",
+    "SKI"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CURL",
+    "ON TAP",
+    "SKATE",
+    "SKI"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,50 @@
+{
+ "pid": "2024-07-19",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "LOVER",
+    "SLIGHT",
+    "STEADY",
+    "SWEETHEART"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "LOVER",
+    "REGULAR",
+    "STEADY",
+    "SWEETHEART"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COFFEE",
+    "DIESEL",
+    "PREMIUM",
+    "REGULAR"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BURN",
+    "COFFEE",
+    "DIESEL",
+    "REGULAR"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

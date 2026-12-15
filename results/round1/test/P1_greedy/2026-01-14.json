@@ -1,0 +1,62 @@
+{
+ "pid": "2026-01-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLIENT",
+    "CONSUMER",
+    "PARTNER",
+    "USER"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLIENT",
+    "FIRM",
+    "PARTNER",
+    "USER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CLIENT",
+    "CONSUMER",
+    "FIRM",
+    "PARTNER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ACCOUNT",
+    "CLIENT",
+    "CONSUMER",
+    "USER"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FAST",
+    "FROSTY",
+    "SECURE",
+    "TIGHT"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

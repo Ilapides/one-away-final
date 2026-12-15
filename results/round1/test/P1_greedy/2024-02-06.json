@@ -1,0 +1,50 @@
+{
+ "pid": "2024-02-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GAS",
+    "OXYGEN",
+    "WIND",
+    "ZERO"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GAS",
+    "OXYGEN",
+    "PLATINUM",
+    "ZERO"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HONEY",
+    "OXYGEN",
+    "PLATINUM",
+    "ZERO"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BRIGHT",
+    "DIRTY",
+    "FLASHY",
+    "GARISH"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

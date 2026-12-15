@@ -1,0 +1,53 @@
+{
+ "pid": "2023-08-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BLACK WIDOW",
+    "CATFISH",
+    "EEL",
+    "SHARK"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLACK WIDOW",
+    "CATFISH",
+    "EEL",
+    "SCORPION"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CATFISH",
+    "EEL",
+    "PERCH",
+    "SHARK"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CRIBS",
+    "MITE",
+    "SPIDER",
+    "TICK"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "pid": "2026-09-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CANARY",
+    "COOT",
+    "GOOSE",
+    "LOON"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.8661,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CRAB",
+    "RAT",
+    "SNITCH",
+    "STOOLIE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5262,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CANARY",
+    "GOOSE",
+    "LOON",
+    "TEAL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.342,
+   "n_alive": 40880
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CANARY",
+    "COOT",
+    "GOOSE",
+    "TEAL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6003,
+   "n_alive": 12460
+  }
+ ],
+ "seconds": 0.289
+}

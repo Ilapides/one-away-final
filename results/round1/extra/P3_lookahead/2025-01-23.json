@@ -1,0 +1,78 @@
+{
+ "pid": "2025-01-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BETTER",
+    "SMARTER",
+    "SURPASS",
+    "WIDEN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2086,
+   "q": 0.118,
+   "q_map": 0.118,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.3891,
+   "nodes": 21486
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BETTER",
+    "COOLER",
+    "SMARTER",
+    "TOP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0596,
+   "q": 0.0335,
+   "q_map": 0.0335,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.228,
+   "nodes": 7148
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ECLIPSE",
+    "SMARTER",
+    "SURPASS",
+    "VIXEN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.021,
+   "q": 0.008,
+   "q_map": 0.0067,
+   "deviates_from_map": true,
+   "n_alive": 2091075,
+   "trunc_mass": 0.2058,
+   "nodes": 1619
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BASKET",
+    "BLANKET",
+    "SATCHEL",
+    "UTENSILS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0306,
+   "q": 0.001,
+   "q_map": 0.001,
+   "deviates_from_map": false,
+   "n_alive": 1856400,
+   "trunc_mass": 0.2091,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.333
+}

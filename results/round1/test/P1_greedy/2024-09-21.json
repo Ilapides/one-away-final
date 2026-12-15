@@ -1,0 +1,62 @@
+{
+ "pid": "2024-09-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COLLECTIBLE",
+    "EXCLUSIVE",
+    "LIMITED",
+    "RARE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "MEDIUM",
+    "NICE",
+    "REAL",
+    "WELL DONE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MEDIUM",
+    "NICE",
+    "REAL",
+    "WAY"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "MEDIUM",
+    "NICE",
+    "WAY",
+    "WELL DONE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "MEDIUM",
+    "NICE",
+    "PROPS",
+    "WAY"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

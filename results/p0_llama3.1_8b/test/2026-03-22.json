@@ -1,0 +1,62 @@
+{
+ "pid": "2026-03-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BAR",
+    "BENCH",
+    "RACK",
+    "WEIGHTS"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to objects or things that can be found in a gym or a place where people exercise.\",\n  \"group\": [\"WEIGHTS\", \"SHOT\", \"LEAD\", \"FRAME\"]\n}"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHAIR",
+    "LEAD",
+    "RUN",
+    "SHOT"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHAIR",
+    "COUCH",
+    "CROWD",
+    "FRAME"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FRAME",
+    "HEAD",
+    "LEAD",
+    "SHOT"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

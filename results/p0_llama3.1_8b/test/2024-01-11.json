@@ -1,0 +1,70 @@
+{
+ "pid": "2024-01-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GAS",
+    "PHAT",
+    "PHILLY",
+    "PHISH"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "PHAT",
+    "PHEW",
+    "PHILLY",
+    "PHISH"
+   ],
+   "feedback": "correct",
+   "retries": 2
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ELEVATOR",
+    "GAS",
+    "LIQUID",
+    "PLASMA"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the previous correct guess PHAT, PHEW, PHILLY, PHISH and the one away guesses, it seems like the connection is related to the word 'PH' as a prefix or a part of the word. I'll try to find a group that fits this connection among the remaining words.\",\n  \"group\": [\"PHAT\","
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GREAT",
+    "HERO",
+    "ICON",
+    "LEGEND"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 5,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words PHAT, PHEW, PHILLY, and PHISH share a connection related to the word 'phat', which is slang for something being excellent or impressive. I'll look for a connection among the remaining words that could be related to a similar theme.\",\n  \"group\": [\"PHEW\", \"PHAT\", \"PHILLY\", "
+  }
+ ]
+}

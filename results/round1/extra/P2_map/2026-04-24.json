@@ -1,0 +1,72 @@
+{
+ "pid": "2026-04-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHEESE",
+    "DOUGH",
+    "PEPPERONI",
+    "TOMATO SAUCE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7962,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CALLOWAY",
+    "INK",
+    "INTELLIGENCE",
+    "RED WINE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.304,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CABIN",
+    "HELICOPTER",
+    "LAWN MOWER",
+    "TAXI"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1828,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARMS",
+    "CABIN",
+    "INTELLIGENCE",
+    "LAWN MOWER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1166,
+   "n_alive": 3834
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ARMS",
+    "GRASS",
+    "ICE SKATES",
+    "LAWN MOWER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0816,
+   "n_alive": 3003
+  }
+ ],
+ "seconds": 0.187
+}

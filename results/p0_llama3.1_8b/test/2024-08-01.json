@@ -1,0 +1,53 @@
+{
+ "pid": "2024-08-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CAST",
+    "CHUCK",
+    "HURL",
+    "PITCH"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CAST",
+    "CREW",
+    "MARKET",
+    "SELL"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FICTION",
+    "FLING",
+    "HUMOR",
+    "ROMANCE"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FICTION",
+    "HUMOR",
+    "HYPE",
+    "ROMANCE"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  }
+ ]
+}

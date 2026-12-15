@@ -1,0 +1,74 @@
+{
+ "pid": "2026-05-14",
+ "won": true,
+ "mistakes": 1,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GUT FEELING",
+    "HUNCH",
+    "INTUITION",
+    "SIXTH SENSE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.56,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DO NOT DISTURB",
+    "RING",
+    "SILENT",
+    "VIBRATE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1232,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AIR CAIRO",
+    "CATFISH",
+    "GHOST",
+    "LOVE BOMB"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1026,
+   "n_alive": 35
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BREADCRUMB",
+    "CATFISH",
+    "GHOST",
+    "LOVE BOMB"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2285,
+   "n_alive": 16
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "AIR CAIRO",
+    "ALL HALLOWS",
+    "ARM WARMER",
+    "THE OTHERS"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.188
+}

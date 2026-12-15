@@ -1,0 +1,62 @@
+{
+ "pid": "2024-07-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLAY",
+    "PAPYRUS",
+    "PARCHMENT",
+    "WAX"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FLAIR",
+    "GIFT",
+    "PRESENT",
+    "TALENT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FLAIR",
+    "GIFT",
+    "INSTINCT",
+    "TALENT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ANCHOR",
+    "GIFT",
+    "MUMMY",
+    "PRESENT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GIFT",
+    "HOST",
+    "PRESENT",
+    "TALENT"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

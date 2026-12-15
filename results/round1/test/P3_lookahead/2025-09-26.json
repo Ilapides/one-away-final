@@ -1,0 +1,97 @@
+{
+ "pid": "2025-09-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DIM",
+    "FAINT",
+    "LIGHT",
+    "PALE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7116,
+   "q": 0.766,
+   "q_map": 0.7644,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9219,
+   "nodes": 17034
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLACK",
+    "BLONDE",
+    "BROWN",
+    "POLAR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.9317,
+   "q": 0.9158,
+   "q_map": 0.9158,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 6780
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BEAT",
+    "POOL",
+    "WHIP",
+    "WHISK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2049,
+   "q": 0.3262,
+   "q_map": 0.3262,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2772
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CREAM",
+    "RICE",
+    "SUN",
+    "WORD"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1802,
+   "q": 0.2124,
+   "q_map": 0.1695,
+   "deviates_from_map": true,
+   "n_alive": 336,
+   "trunc_mass": 1.0,
+   "nodes": 543
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BLACK",
+    "BROWN",
+    "CREAM",
+    "POLAR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2586,
+   "q": 0.0948,
+   "q_map": 0.0948,
+   "deviates_from_map": false,
+   "n_alive": 192,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 1.985
+}

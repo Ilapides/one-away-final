@@ -1,0 +1,53 @@
+{
+ "pid": "2025-12-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BABE",
+    "DUCKLING",
+    "FAWN",
+    "PIGLET"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BABE",
+    "CALF",
+    "FAWN",
+    "PIGLET"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BABE",
+    "CALF",
+    "DUCKLING",
+    "FAWN"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COLONEL",
+    "EMPEROR",
+    "NAPOLEON",
+    "PRINCESS"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

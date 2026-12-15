@@ -1,0 +1,97 @@
+{
+ "pid": "2024-08-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOA",
+    "BUFF",
+    "CORSET",
+    "GLOVES"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4888,
+   "q": 0.5574,
+   "q_map": 0.5539,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8867,
+   "nodes": 17891
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUFF",
+    "CORSET",
+    "GLOVES",
+    "TIE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.219,
+   "q": 0.3678,
+   "q_map": 0.3677,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.9494,
+   "nodes": 6341
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DISPLAY",
+    "MONITOR",
+    "SCREEN",
+    "TERMINAL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7134,
+   "q": 0.2023,
+   "q_map": 0.2023,
+   "deviates_from_map": false,
+   "n_alive": 190575,
+   "trunc_mass": 0.9338,
+   "nodes": 1539
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOA",
+    "CORSET",
+    "CREAM",
+    "GLOVES"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2222,
+   "q": 0.2589,
+   "q_map": 0.2589,
+   "deviates_from_map": false,
+   "n_alive": 735,
+   "trunc_mass": 1.0,
+   "nodes": 546
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BOA",
+    "BUFF",
+    "CREAM",
+    "GLOVES"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.506,
+   "q": 0.1591,
+   "q_map": 0.1591,
+   "deviates_from_map": false,
+   "n_alive": 280,
+   "trunc_mass": 1.0,
+   "nodes": 11
+  }
+ ],
+ "seconds": 2.587
+}

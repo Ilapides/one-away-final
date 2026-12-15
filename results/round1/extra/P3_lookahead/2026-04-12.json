@@ -1,0 +1,115 @@
+{
+ "pid": "2026-04-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CAST",
+    "PROJECT",
+    "RADIATE",
+    "TAKE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1192,
+   "q": 0.1987,
+   "q_map": 0.1776,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6506,
+   "nodes": 22583
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FLY",
+    "PROJECT",
+    "RADIATE",
+    "TAKE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.241,
+   "q": 0.1736,
+   "q_map": 0.1736,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.8713,
+   "nodes": 6851
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ANGLE",
+    "POSITION",
+    "STANCE",
+    "TAKE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0948,
+   "q": 0.0708,
+   "q_map": 0.0595,
+   "deviates_from_map": true,
+   "n_alive": 190575,
+   "trunc_mass": 0.8623,
+   "nodes": 1580
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CAST",
+    "PROJECT",
+    "RADIATE",
+    "RUSSIAN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5465,
+   "q": 0.4594,
+   "q_map": 0.4594,
+   "deviates_from_map": false,
+   "n_alive": 280,
+   "trunc_mass": 1.0,
+   "nodes": 431
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BELT LOOP",
+    "CUFF",
+    "FLY",
+    "POCKET"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3968,
+   "q": 0.1493,
+   "q_map": 0.1493,
+   "deviates_from_map": false,
+   "n_alive": 245,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "PAPER",
+    "RAG",
+    "RUSSIAN",
+    "SHED"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3763,
+   "q": 0.3763,
+   "q_map": 0.3763,
+   "deviates_from_map": false,
+   "n_alive": 4,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.994
+}

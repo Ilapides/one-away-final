@@ -1,0 +1,98 @@
+{
+ "pid": "2024-09-03",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  3,
+  1,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "EXCUSE",
+    "PARDON",
+    "SAVE",
+    "SPARE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7364,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARROW",
+    "BLOCK",
+    "KNUCKLE",
+    "POUND"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2019,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ARROW",
+    "BLOCK",
+    "FORE",
+    "KNUCKLE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.179,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "EXTRA",
+    "REAL",
+    "TOO",
+    "WON"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.27,
+   "n_alive": 35
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "EXTRA",
+    "POUND",
+    "WON",
+    "YEN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5282,
+   "n_alive": 18
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BEYOND",
+    "EXTRA",
+    "OVER",
+    "TOO"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7705,
+   "n_alive": 8
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "POUND",
+    "REAL",
+    "WON",
+    "YEN"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.185
+}

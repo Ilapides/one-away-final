@@ -1,0 +1,41 @@
+{
+ "pid": "2026-09-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOW",
+    "ROSIN",
+    "SAUSAGE",
+    "STUN"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 1,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words BOW, ROSIN, SAUSAGE, and STUN all relate to music, specifically instruments or actions related to playing instruments.\",\n  \"group\": [\"BOW\", \"ROBIN\", \"ROBIN\", \"STUN\"]\n}"
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words BOW, ROSIN, SAUSAGE, and STUN all relate to music, with BOW referring to a violin bow, ROSIN being a substance used to condition violin bows, SAUSAGE being a type of musical term, and STUN being a term for a musical note.\",\n  \"group\": [\"BOW\", \"ROBIN\", \"SAUSAGE\", \"STUN\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words BOW, ROSIN, SAUSAGE, and STUN are all related to music, specifically instruments or actions related to playing instruments.\",\n  \"group\": [\"BOW\", \"ROBIN\", \"ROBIN\", \"STUN\"]\n}"
+  }
+ ]
+}

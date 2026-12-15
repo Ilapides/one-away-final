@@ -1,0 +1,62 @@
+{
+ "pid": "2025-09-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FOLLOW",
+    "MONITOR",
+    "TRACK",
+    "WATCH"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DONUT",
+    "ROSE",
+    "VELVETEEN",
+    "WHITE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DONUT",
+    "ROSE",
+    "SQUID",
+    "WHITE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "MONTH",
+    "ROGER",
+    "VELVETEEN",
+    "WHITE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "MONTH",
+    "ROGER",
+    "SQUID",
+    "WHITE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

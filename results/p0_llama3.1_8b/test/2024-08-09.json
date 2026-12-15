@@ -1,0 +1,74 @@
+{
+ "pid": "2024-08-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GLAM",
+    "GOTH",
+    "METAL",
+    "PUNK"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ABSENT",
+    "ELSEWHERE",
+    "GONE",
+    "MIA"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ADVOCATE",
+    "CHAMPION",
+    "CHEERLEADER",
+    "JOCK"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ADVOCATE",
+    "CHAMPION",
+    "CHEERLEADER",
+    "WAVE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words HORROR, VALUE, EXPONENT, and ADVOCATE all relate to concepts that can be quantified or measured.\",\n  \"group\": [\"HORROR\", \"VALUE\", \"EXPOENT\", \"ADVOCATE\"]\n}"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "ADVOCATE",
+    "CHAMPION",
+    "EXPONENT",
+    "VALUE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

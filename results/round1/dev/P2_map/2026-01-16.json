@@ -1,0 +1,72 @@
+{
+ "pid": "2026-01-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ALABAMA",
+    "BAHAMA",
+    "KANSAS",
+    "PANAMA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3827,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DERBY",
+    "FEDORA",
+    "PANAMA",
+    "PORKPIE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4811,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ALABAMA",
+    "CANYON",
+    "KANSAS",
+    "SLAM"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1205,
+   "n_alive": 5460
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BATH",
+    "CANYON",
+    "SLAM",
+    "STORY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0659,
+   "n_alive": 4375
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BANANARAMA",
+    "SANTANA",
+    "SLAM",
+    "STORY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0744,
+   "n_alive": 3515
+  }
+ ],
+ "seconds": 0.367
+}

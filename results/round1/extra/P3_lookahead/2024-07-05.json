@@ -1,0 +1,78 @@
+{
+ "pid": "2024-07-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOND",
+    "DESIRE",
+    "MAD",
+    "POWER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.36,
+   "q": 0.5799,
+   "q_map": 0.5786,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7862,
+   "nodes": 20149
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOND",
+    "EURO",
+    "MONEYPENNY",
+    "YEN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1633,
+   "q": 0.1402,
+   "q_map": 0.1351,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.6136,
+   "nodes": 6995
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "K",
+    "M",
+    "O",
+    "Q"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2448,
+   "q": 0.0605,
+   "q_map": 0.0605,
+   "deviates_from_map": false,
+   "n_alive": 2081835,
+   "trunc_mass": 0.5127,
+   "nodes": 1599
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOND",
+    "EURO",
+    "FORTUNE",
+    "POWER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.06,
+   "q": 0.0092,
+   "q_map": 0.0092,
+   "deviates_from_map": false,
+   "n_alive": 1880550,
+   "trunc_mass": 0.3436,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.161
+}

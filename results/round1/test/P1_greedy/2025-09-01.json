@@ -1,0 +1,62 @@
+{
+ "pid": "2025-09-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DEBUT",
+    "INTRODUCTION",
+    "LAUNCH",
+    "PREMIERE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BISHOP",
+    "POPE",
+    "SAINT PATRICK",
+    "SAINT VALENTINE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BISHOP",
+    "CLERGY MEMBER",
+    "POPE",
+    "SAINT PATRICK"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "MOTHER",
+    "POPE",
+    "SAINT PATRICK",
+    "SAINT VALENTINE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BISHOP",
+    "CLERGY MEMBER",
+    "MOTHER",
+    "POPE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

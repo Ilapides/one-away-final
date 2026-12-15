@@ -1,0 +1,97 @@
+{
+ "pid": "2024-06-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FILM",
+    "RECORD",
+    "SHOOT",
+    "TAPE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2357,
+   "q": 0.4598,
+   "q_map": 0.4598,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8229,
+   "nodes": 20122
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "PASTEL",
+    "PENNY",
+    "PETALS",
+    "PLEATS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5019,
+   "q": 0.6399,
+   "q_map": 0.6399,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7971
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ABSORB",
+    "ENGROSS",
+    "PLEASE",
+    "STAPLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2105,
+   "q": 0.4681,
+   "q_map": 0.4314,
+   "deviates_from_map": true,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2579
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ABSORB",
+    "PENNY",
+    "PETALS",
+    "PLEATS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.198,
+   "q": 0.1438,
+   "q_map": 0.1438,
+   "deviates_from_map": false,
+   "n_alive": 768,
+   "trunc_mass": 1.0,
+   "nodes": 574
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GOOD",
+    "PASTEL",
+    "PENNY",
+    "PETALS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2765,
+   "q": 0.0656,
+   "q_map": 0.0656,
+   "deviates_from_map": false,
+   "n_alive": 486,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 3.351
+}

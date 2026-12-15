@@ -1,0 +1,128 @@
+{
+ "pid": "2024-01-08",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  2,
+  3,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CART",
+    "PITCHFORK",
+    "POLE",
+    "STAFF"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0661,
+   "q": 0.3009,
+   "q_map": 0.2987,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5402,
+   "nodes": 22138
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BASKETBALL",
+    "CARROT",
+    "GOLDFISH",
+    "PUMPKIN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2044,
+   "q": 0.2299,
+   "q_map": 0.2299,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.4886,
+   "nodes": 7032
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CIRCLE",
+    "HOLE",
+    "TEE",
+    "TRIANGLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3454,
+   "q": 0.4817,
+   "q_map": 0.4817,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2878
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CART",
+    "CLUB",
+    "HOLE",
+    "TEE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0598,
+   "q": 0.074,
+   "q_map": 0.0597,
+   "deviates_from_map": true,
+   "n_alive": 3834,
+   "trunc_mass": 1.0,
+   "nodes": 612
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CIRCLE",
+    "POLE",
+    "ROD",
+    "TRIANGLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2855,
+   "q": 0.7188,
+   "q_map": 0.7188,
+   "deviates_from_map": false,
+   "n_alive": 30,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CIRCLE",
+    "HORSESHOE",
+    "PITCHFORK",
+    "TRIANGLE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7174,
+   "q": 0.7174,
+   "q_map": 0.7174,
+   "deviates_from_map": false,
+   "n_alive": 15,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "POLE",
+    "ROD",
+    "STAFF",
+    "STICK"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 3.078
+}

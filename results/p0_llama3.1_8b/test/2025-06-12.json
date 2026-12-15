@@ -1,0 +1,66 @@
+{
+ "pid": "2025-06-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CUDDLING",
+    "HUGGING",
+    "SNUGGLING",
+    "SPOONING"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUZZING",
+    "MISSING",
+    "SPILLING",
+    "WRESTLING"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MISSING",
+    "SEWING",
+    "SPILLING",
+    "WHISPERING"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ACUPUNCTURING",
+    "DOCTORING",
+    "LORDING",
+    "SIRING"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BUZZING",
+    "MISSING",
+    "SPILLING",
+    "WHISPERING"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

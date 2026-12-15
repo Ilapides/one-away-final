@@ -1,0 +1,50 @@
+{
+ "pid": "2024-08-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BALLOON",
+    "BUBBLE",
+    "CAKE",
+    "PIE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BALLOON",
+    "CAKE",
+    "PIE",
+    "TIRE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BALLOON",
+    "BUBBLE",
+    "FIZZ",
+    "FLOATIE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BALLOON",
+    "BUBBLE",
+    "COAT",
+    "FLOATIE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

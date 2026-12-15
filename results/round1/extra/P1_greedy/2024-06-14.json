@@ -1,0 +1,62 @@
+{
+ "pid": "2024-06-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ARTICLE",
+    "ESSAY",
+    "PAPER",
+    "REPORT"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DEREK JETER",
+    "FOXTROT",
+    "VICTOR",
+    "YANKEE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DEREK JETER",
+    "SILVER MEDAL",
+    "VICTOR",
+    "YANKEE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DEREK JETER",
+    "FLAMINGO",
+    "VICTOR",
+    "YANKEE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FLAMINGO",
+    "SILVER MEDAL",
+    "VICTOR",
+    "YANKEE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

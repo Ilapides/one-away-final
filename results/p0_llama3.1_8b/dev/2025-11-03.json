@@ -1,0 +1,66 @@
+{
+ "pid": "2025-11-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLOWN NOSE",
+    "FIRE ENGINE",
+    "WATER WINGS",
+    "WHOOPEE CUSHION"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "JIGSAW PUZZLE",
+    "LEGO SET",
+    "LITE-BRITE",
+    "PICK-UP STICKS"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BALLOON ANIMAL",
+    "JUMBO SHRIMP",
+    "MARASCHINO CHERRY",
+    "SEA MONKEY"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FUNKY CHICKEN",
+    "JUMBO SHRIMP",
+    "MARASCHINO CHERRY",
+    "SEA MONKEY"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DARK HORSE",
+    "FIRE ENGINE",
+    "JUMBO SHRIMP",
+    "SEA MONKEY"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  }
+ ]
+}

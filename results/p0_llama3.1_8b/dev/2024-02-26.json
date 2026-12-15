@@ -1,0 +1,62 @@
+{
+ "pid": "2024-02-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BITTER",
+    "SALTY",
+    "SOUR",
+    "SWEET"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to flavors or tastes, which is consistent with the previously solved groups.\",\n  \"group\": [\"SWEET\", \"KIND\", \"MANNER\", \"TYPE\"]\n}"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "EXPRESSION",
+    "MANNER",
+    "TYPE",
+    "VARIETY"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BRAVE",
+    "KIND",
+    "ROMANTIC",
+    "SURREAL"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "EXPRESSION",
+    "FACE",
+    "MANNER",
+    "TYPE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

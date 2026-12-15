@@ -1,0 +1,72 @@
+{
+ "pid": "2026-03-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DUKE",
+    "MASS",
+    "PENN",
+    "UNC"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6608,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GRAM",
+    "ROAST",
+    "SEAR",
+    "TOAST"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1073,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BROWN",
+    "ROAST",
+    "SEAR",
+    "TOAST"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1504,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CUZ",
+    "DUKE",
+    "MISS",
+    "UNC"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0989,
+   "n_alive": 4620
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BOX",
+    "CUZ",
+    "DUKE",
+    "PENN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0829,
+   "n_alive": 3665
+  }
+ ],
+ "seconds": 0.42
+}

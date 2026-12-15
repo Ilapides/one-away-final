@@ -1,0 +1,62 @@
+{
+ "pid": "2025-03-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ABANDON",
+    "DUMP",
+    "GARBAGE",
+    "PICKUP"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FIBER",
+    "STRAND",
+    "STRING",
+    "THREAD"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FREEDOM",
+    "MAROON",
+    "SPONTANEITY",
+    "UNRESTRAINT"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BEN FOLDS",
+    "MAROON",
+    "MC",
+    "MONSTER"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words FREEDOM, MAROON, SPONTANEITY, and UNRESTRAINT all relate to a sense of liberation or lack of constraint, which fits with the idea of freedom.\",\n  \"group\": [\"FREEDOM\", \"MAROON\", \"SPONTANEITY\", \"UNRESTRAINT\"]\n}"
+  }
+ ]
+}

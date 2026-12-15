@@ -1,0 +1,115 @@
+{
+ "pid": "2024-04-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COLD",
+    "DANK",
+    "DARK",
+    "MUSTY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3872,
+   "q": 0.5745,
+   "q_map": 0.5626,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8417,
+   "nodes": 18705
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FUZZ",
+    "KITTY",
+    "SCRUFF",
+    "WHISKERS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6049,
+   "q": 0.6841,
+   "q_map": 0.6841,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7635
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUD",
+    "CHUM",
+    "MATE",
+    "PAL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5481,
+   "q": 0.4997,
+   "q_map": 0.4997,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2651
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "KITTY",
+    "POOL",
+    "SCRUFF",
+    "WHISKERS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2532,
+   "q": 0.7786,
+   "q_map": 0.7786,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "POOL",
+    "POT",
+    "SCRUFF",
+    "SHADOW"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5131,
+   "q": 0.6348,
+   "q_map": 0.6348,
+   "deviates_from_map": false,
+   "n_alive": 9,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "FUZZ",
+    "POT",
+    "SCRUFF",
+    "WHISKERS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.25,
+   "q": 0.25,
+   "q_map": 0.25,
+   "deviates_from_map": false,
+   "n_alive": 4,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.145
+}

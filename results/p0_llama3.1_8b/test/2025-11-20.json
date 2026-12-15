@@ -1,0 +1,53 @@
+{
+ "pid": "2025-11-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ARTY",
+    "BRUSH",
+    "ENAMEL",
+    "STROKE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARTY",
+    "BRUSH",
+    "ENAMEL",
+    "STICK"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FIX",
+    "PASTE",
+    "PLASTER",
+    "PULP"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BRUSH",
+    "CROWN",
+    "ENAMEL",
+    "STICK"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

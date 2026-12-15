@@ -1,0 +1,85 @@
+{
+ "pid": "2026-07-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUCKET",
+    "DRAWER",
+    "MUG",
+    "UMBRELLA"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4827,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUSSIN",
+    "GRILL",
+    "KISSER",
+    "SMACKDOWN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0882,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUSSIN",
+    "KISSER",
+    "PECKISH",
+    "SMACKDOWN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2243,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "PUMP",
+    "PUSS",
+    "QUESTION",
+    "TOM"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0773,
+   "n_alive": 35
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GRILL",
+    "PUMP",
+    "SALEM",
+    "TOM"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1492,
+   "n_alive": 18
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "EXAMINE",
+    "QUESTION",
+    "SALEM",
+    "TOM"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3322,
+   "n_alive": 9
+  }
+ ],
+ "seconds": 0.234
+}

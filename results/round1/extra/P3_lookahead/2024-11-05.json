@@ -1,0 +1,78 @@
+{
+ "pid": "2024-11-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CARPET",
+    "FLEECE",
+    "MARKER",
+    "PIPE CLEANER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.7586,
+   "q": 0.7251,
+   "q_map": 0.7251,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8939,
+   "nodes": 17696
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DRAGON",
+    "KINGDOM",
+    "OGRE",
+    "PRINCESS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.287,
+   "q": 0.0987,
+   "q_map": 0.0987,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.521,
+   "nodes": 6908
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CLAM",
+    "EGG",
+    "NUT",
+    "PEACH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0939,
+   "q": 0.0268,
+   "q_map": 0.0232,
+   "deviates_from_map": true,
+   "n_alive": 235200,
+   "trunc_mass": 0.6817,
+   "nodes": 1611
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "EGG",
+    "MUSHROOM",
+    "NUT",
+    "PEACH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2857,
+   "q": 0.0151,
+   "q_map": 0.0151,
+   "deviates_from_map": false,
+   "n_alive": 31968,
+   "trunc_mass": 0.9803,
+   "nodes": 156
+  }
+ ],
+ "seconds": 2.834
+}

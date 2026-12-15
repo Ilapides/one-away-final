@@ -1,0 +1,72 @@
+{
+ "pid": "2024-10-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRAID",
+    "BUN",
+    "COMB",
+    "PONY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.7535,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BRAID",
+    "BUN",
+    "COMB",
+    "TWIST"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3649,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRAID",
+    "BUN",
+    "CLAP",
+    "COMB"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5072,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BRAID",
+    "BUN",
+    "PONY",
+    "TWIST"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8222,
+   "n_alive": 17325
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DIG",
+    "PEAL",
+    "ROLL",
+    "RUMBLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3651,
+   "n_alive": 5775
+  }
+ ],
+ "seconds": 0.202
+}

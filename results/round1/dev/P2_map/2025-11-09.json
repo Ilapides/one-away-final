@@ -1,0 +1,85 @@
+{
+ "pid": "2025-11-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRUSH",
+    "MIRROR",
+    "NAIL FILE",
+    "TWEEZERS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2808,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COMPACT",
+    "DENSE",
+    "THICK",
+    "TIGHT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2775,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CRONUT",
+    "LUNAR",
+    "NOODLE",
+    "PUFNSTUF"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2683,
+   "n_alive": 35
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CRANIUM",
+    "CRONUT",
+    "NOODLE",
+    "PUFNSTUF"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2247,
+   "n_alive": 16
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CRONUT",
+    "MUSE",
+    "NOODLE",
+    "PUFNSTUF"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3571,
+   "n_alive": 6
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "DELIBERATE",
+    "MUSE",
+    "PUFNSTUF",
+    "REFLECT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3333,
+   "n_alive": 3
+  }
+ ],
+ "seconds": 0.203
+}

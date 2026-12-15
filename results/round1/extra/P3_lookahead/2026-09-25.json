@@ -1,0 +1,97 @@
+{
+ "pid": "2026-09-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AYKROYD",
+    "GENIUS",
+    "LEVY",
+    "SAVAGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1225,
+   "q": 0.3644,
+   "q_map": 0.3535,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8305,
+   "nodes": 17704
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FOAMILY",
+    "GENIUS",
+    "LEVY",
+    "SAVAGE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1997,
+   "q": 0.3338,
+   "q_map": 0.3216,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.9479,
+   "nodes": 6023
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CLASSY",
+    "FANCY",
+    "POSH",
+    "SWANK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.7313,
+   "q": 0.2315,
+   "q_map": 0.2315,
+   "deviates_from_map": false,
+   "n_alive": 190575,
+   "trunc_mass": 0.9479,
+   "nodes": 1459
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ESCAPEMENT",
+    "PENDULUM",
+    "RATCHET",
+    "SPRING"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2845,
+   "q": 0.0196,
+   "q_map": 0.0196,
+   "deviates_from_map": false,
+   "n_alive": 27300,
+   "trunc_mass": 0.9817,
+   "nodes": 156
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "AYKROYD",
+    "BOUGIE",
+    "GENIUS",
+    "LEVY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2541,
+   "q": 0.0677,
+   "q_map": 0.0677,
+   "deviates_from_map": false,
+   "n_alive": 204,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.517
+}

@@ -1,0 +1,77 @@
+{
+ "pid": "2025-08-27",
+ "won": true,
+ "mistakes": 0,
+ "groups_solved": 4,
+ "solved_levels": [
+  2,
+  1,
+  0,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FALSE",
+    "NO",
+    "TRUE",
+    "YES"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7417,
+   "q": 0.8057,
+   "q_map": 0.8057,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.98,
+   "nodes": 15166
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHECKING",
+    "DEPOSIT",
+    "SAVINGS",
+    "WITHDRAWAL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.9015,
+   "q": 0.8652,
+   "q_map": 0.8652,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 6870
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOTTLED",
+    "SPARKLING",
+    "STILL",
+    "TAP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3171,
+   "q": 0.9274,
+   "q_map": 0.9274,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 1736
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLACK",
+    "EVEN",
+    "ODD",
+    "RED"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 1.878
+}

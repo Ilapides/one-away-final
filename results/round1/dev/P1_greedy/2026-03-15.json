@@ -1,0 +1,62 @@
+{
+ "pid": "2026-03-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COG",
+    "GEAR",
+    "PINION",
+    "SPROCKET"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLOG",
+    "DOG",
+    "FROG",
+    "HOG"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DOG",
+    "FROG",
+    "HOG",
+    "SPORK"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOGART",
+    "DOG",
+    "FROG",
+    "HOG"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CORNER",
+    "DOG",
+    "FROG",
+    "HOG"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

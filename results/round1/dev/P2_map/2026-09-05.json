@@ -1,0 +1,72 @@
+{
+ "pid": "2026-09-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COO",
+    "GOBBLE",
+    "HONK",
+    "WARBLE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2585,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HAMMER",
+    "JUG",
+    "PI",
+    "TAR"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0869,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HAMMER",
+    "JUG",
+    "TODDLE",
+    "TORT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1323,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HAMMER",
+    "SLEEPY",
+    "TAR",
+    "TORT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0896,
+   "n_alive": 3665
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BOBBLE",
+    "COBBLE",
+    "HAMMER",
+    "JUG"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0572,
+   "n_alive": 2860
+  }
+ ],
+ "seconds": 0.282
+}

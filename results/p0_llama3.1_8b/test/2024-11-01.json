@@ -1,0 +1,49 @@
+{
+ "pid": "2024-11-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CRAWL",
+    "CREEP",
+    "CURL",
+    "DRAG"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CAN",
+    "CRAWL",
+    "CREEP",
+    "DRAG"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words CAN, CRAWL, CREEP, and DRAG all relate to movement or locomotion, but I'll try a new combination that includes different words.\",\n  \"group\": [\"CAN\", \"CRAWL\", \"CREEP\", \"DRAG\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOTTLE",
+    "CAN",
+    "HALO",
+    "PLACEBO"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

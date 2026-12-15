@@ -1,0 +1,128 @@
+{
+ "pid": "2025-04-28",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  0,
+  2,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BARE",
+    "PLAIN",
+    "SIMPLE",
+    "SPARE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5548,
+   "q": 0.3912,
+   "q_map": 0.3912,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8819,
+   "nodes": 18519
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GEL",
+    "MOUSSE",
+    "SPRAY",
+    "WAX"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4122,
+   "q": 0.4625,
+   "q_map": 0.4625,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7835
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BORE",
+    "EXHAUST",
+    "FINGERPRINT",
+    "TIRE MARK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1347,
+   "q": 0.6997,
+   "q_map": 0.6664,
+   "deviates_from_map": true,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 1718
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DRAIN",
+    "EXHAUST",
+    "TIRE",
+    "TIRE MARK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2838,
+   "q": 0.6882,
+   "q_map": 0.6882,
+   "deviates_from_map": false,
+   "n_alive": 18,
+   "trunc_mass": 1.0,
+   "nodes": 587
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BORE",
+    "DRAIN",
+    "FIBER",
+    "FINGERPRINT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2166,
+   "q": 0.6925,
+   "q_map": 0.5562,
+   "deviates_from_map": true,
+   "n_alive": 8,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "FIBER",
+    "FINGERPRINT",
+    "HAIR",
+    "TIRE MARK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5307,
+   "q": 0.5307,
+   "q_map": 0.5307,
+   "deviates_from_map": false,
+   "n_alive": 5,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "BORE",
+    "DRAIN",
+    "EXHAUST",
+    "TIRE"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 2.212
+}

@@ -1,0 +1,78 @@
+{
+ "pid": "2025-07-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GREENLIGHT",
+    "MEDIOCRE",
+    "RECOGNIZE",
+    "TRENDY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0512,
+   "q": 0.0577,
+   "q_map": 0.0562,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8011,
+   "nodes": 17895
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "IDAHO",
+    "INDIANA",
+    "LOUISIANA",
+    "OKLAHOMA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5591,
+   "q": 0.0312,
+   "q_map": 0.0312,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.7854,
+   "nodes": 5814
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "INCH",
+    "LOS ANGELES",
+    "LOUISIANA",
+    "OKLAHOMA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0908,
+   "q": 0.0024,
+   "q_map": 0.0019,
+   "deviates_from_map": true,
+   "n_alive": 2104830,
+   "trunc_mass": 0.3945,
+   "nodes": 1535
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GREENLIGHT",
+    "INSIDE",
+    "LOS ANGELES",
+    "LOUISIANA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1258,
+   "q": 0.0008,
+   "q_map": 0.0008,
+   "deviates_from_map": false,
+   "n_alive": 1888290,
+   "trunc_mass": 0.2995,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.885
+}

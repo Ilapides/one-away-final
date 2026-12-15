@@ -1,0 +1,53 @@
+{
+ "pid": "2026-05-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MEDAL",
+    "PENNANT",
+    "RING",
+    "TINSEL"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLUE",
+    "CONCERN",
+    "LISTEN",
+    "SILENT"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AIRPLANE",
+    "POINT",
+    "SUBJECT",
+    "TWINS"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BIG",
+    "POINT",
+    "TINSEL",
+    "TWINS"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "pid": "2026-07-23",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  2,
+  1,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DEPLANE",
+    "HANGAR",
+    "RUNWAY",
+    "TERMINAL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.7701,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "EXCITED",
+    "FRENETIC",
+    "INTENSE",
+    "JANGLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5847,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BASEBALL",
+    "GLOBE",
+    "MARBLE",
+    "ORANGE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5612,
+   "n_alive": 40880
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "APPOINT",
+    "HANGAR",
+    "RUNWAY",
+    "TERMINAL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4464,
+   "n_alive": 336
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "APRON",
+    "HANGAR",
+    "RUNWAY",
+    "TERMINAL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8377,
+   "n_alive": 116
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "EXCITED",
+    "FEBRILE",
+    "FRENETIC",
+    "INTENSE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4542,
+   "n_alive": 16
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "APPOINT",
+    "DEPLANE",
+    "FELINE",
+    "JANGLE"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.304
+}

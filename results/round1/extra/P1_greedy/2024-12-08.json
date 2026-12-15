@@ -1,0 +1,50 @@
+{
+ "pid": "2024-12-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BELT",
+    "SHOEHORN",
+    "SOCK",
+    "WRAP"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BELT",
+    "GREYHOUND",
+    "INDY",
+    "PUMA"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BELT",
+    "SHOEHORN",
+    "SLUG",
+    "SOCK"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BELT",
+    "BLOW",
+    "SQUEEZE",
+    "WRAP"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

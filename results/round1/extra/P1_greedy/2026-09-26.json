@@ -1,0 +1,50 @@
+{
+ "pid": "2026-09-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MOUTHWASH",
+    "SPRAY",
+    "STARCH",
+    "WASH"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FOLD",
+    "PRESS",
+    "SPRAY",
+    "STARCH"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MINT",
+    "MOUTHWASH",
+    "SPRAY",
+    "WASH"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BEANS",
+    "GRAIN",
+    "GUM",
+    "STARCH"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

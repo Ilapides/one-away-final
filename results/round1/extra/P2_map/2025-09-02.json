@@ -1,0 +1,85 @@
+{
+ "pid": "2025-09-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHRISTMAS",
+    "HERRING",
+    "HOUSE",
+    "MOUSE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4358,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "EXPLETIVES",
+    "PROFANITY",
+    "STIRRING",
+    "SWEARING"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3715,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "EXPLETIVES",
+    "FOUR-LETTER WORDS",
+    "PROFANITY",
+    "SWEARING"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4774,
+   "n_alive": 40880
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "EARRING",
+    "MESH SHIRT",
+    "NECKLACE",
+    "PLEATHER VEST"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4034,
+   "n_alive": 1120
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHRISTMAS",
+    "HERRING",
+    "HISTAMINE",
+    "HOUSE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5643,
+   "n_alive": 16
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CHRISTMAS",
+    "HOUSE",
+    "MOUSE",
+    "OUROBOROS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1111,
+   "n_alive": 9
+  }
+ ],
+ "seconds": 0.201
+}

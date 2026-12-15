@@ -1,0 +1,66 @@
+{
+ "pid": "2026-06-29",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GUZZLE",
+    "INHALE",
+    "SNARF",
+    "WOOFER"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "MISCREANT",
+    "ROGUE",
+    "RUFFIAN",
+    "SCOUNDREL"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GROOT",
+    "GUZZLE",
+    "SNARF",
+    "WOOFER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CRUSH",
+    "INHALE",
+    "SNARF",
+    "STRUNK"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CABINET",
+    "EMBARK",
+    "MAGNET",
+    "NUDIBRANCH"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

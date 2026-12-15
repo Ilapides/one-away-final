@@ -1,0 +1,97 @@
+{
+ "pid": "2026-04-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CAROUSER",
+    "EVITE",
+    "HOEDOWN",
+    "RAVE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0976,
+   "q": 0.093,
+   "q_map": 0.0929,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.3903,
+   "nodes": 22902
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLAIM",
+    "EVITE",
+    "RAVE",
+    "SHARE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.045,
+   "q": 0.0208,
+   "q_map": 0.0201,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.3377,
+   "nodes": 7164
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CLAIM",
+    "HOP",
+    "SHARE",
+    "STAKE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0278,
+   "q": 0.0082,
+   "q_map": 0.0063,
+   "deviates_from_map": true,
+   "n_alive": 2091075,
+   "trunc_mass": 0.2965,
+   "nodes": 1619
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CLAIM",
+    "CONCERN",
+    "SHARE",
+    "STAKE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1031,
+   "q": 0.0035,
+   "q_map": 0.0017,
+   "deviates_from_map": true,
+   "n_alive": 208320,
+   "trunc_mass": 0.6582,
+   "nodes": 156
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CAROUSER",
+    "EVITE",
+    "MOLE",
+    "OLIVES"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0884,
+   "q": 0.0221,
+   "q_map": 0.0221,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 4.08
+}

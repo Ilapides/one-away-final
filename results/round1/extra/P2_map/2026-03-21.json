@@ -1,0 +1,72 @@
+{
+ "pid": "2026-03-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BLUNT",
+    "FRANK",
+    "PLAIN",
+    "STRAIGHT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0947,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BISHOP",
+    "CROWN",
+    "KING",
+    "RICH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1498,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CAPTURE",
+    "CROWN",
+    "GOAL",
+    "OBJECT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0567,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BISHOP",
+    "GOAL",
+    "KING",
+    "POINT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.066,
+   "n_alive": 3645
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CAPTURE",
+    "GOAL",
+    "MARK",
+    "POINT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0779,
+   "n_alive": 2843
+  }
+ ],
+ "seconds": 0.209
+}

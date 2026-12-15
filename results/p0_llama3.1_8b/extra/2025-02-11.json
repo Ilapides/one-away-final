@@ -1,0 +1,49 @@
+{
+ "pid": "2025-02-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BLOCK",
+    "HUB",
+    "KNEE",
+    "MAT"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "STRAP",
+    "TUG",
+    "WRENCH",
+    "YANK"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUB",
+    "BUD",
+    "HUB",
+    "KNEE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the previous 'one away' feedback for STRAP, TUG, WRENCH, YANK, and the presence of words related to physical force or action, I'm looking for a group of words that are all related to pulling or tugging.\",\n  \"group\": [\"STRAP\", \"TUG\", \"YANK\", \"PULL\"]\n}"
+  }
+ ]
+}

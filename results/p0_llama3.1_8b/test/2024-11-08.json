@@ -1,0 +1,66 @@
+{
+ "pid": "2024-11-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DILL",
+    "MUSTARD",
+    "SOUR",
+    "SWEET"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CAPER",
+    "CHEESE",
+    "EXPLOIT",
+    "STUNT"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ADULT",
+    "ANTIC",
+    "SPICY",
+    "SUGGESTIVE"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ANTIC",
+    "CAPER",
+    "EXPLOIT",
+    "STUNT"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHEESE",
+    "DECK",
+    "DILL",
+    "KOSHER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

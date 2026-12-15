@@ -1,0 +1,85 @@
+{
+ "pid": "2024-03-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AMEND",
+    "CORRECT",
+    "FIX",
+    "REVISE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.9941,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BINGO",
+    "LOTTERY",
+    "POKER",
+    "ROULETTE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.9937,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FIGHT",
+    "SCRAP",
+    "TIFF",
+    "WAR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.8231,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FIGHT",
+    "ROW",
+    "TIFF",
+    "WAR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2871,
+   "n_alive": 336
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FIGHT",
+    "ROW",
+    "SCRAP",
+    "TIFF"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5087,
+   "n_alive": 116
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BINGO",
+    "COMPUTER",
+    "POKER",
+    "ROULETTE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2316,
+   "n_alive": 16
+  }
+ ],
+ "seconds": 0.173
+}

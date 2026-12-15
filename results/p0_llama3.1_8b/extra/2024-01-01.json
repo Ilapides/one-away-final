@@ -1,0 +1,53 @@
+{
+ "pid": "2024-01-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "WEDGE",
+    "WEE",
+    "WEED",
+    "WHEEL"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "SEED",
+    "WEDGE",
+    "WEE",
+    "WEED"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GREEN",
+    "SEED",
+    "WEDGE",
+    "WEE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CAESAR",
+    "GREEN",
+    "MILLIONAIRE",
+    "PYRAMID"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

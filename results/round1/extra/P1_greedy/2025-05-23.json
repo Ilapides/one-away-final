@@ -1,0 +1,62 @@
+{
+ "pid": "2025-05-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MARBLE",
+    "OUNCE",
+    "POUND",
+    "STONE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BASH",
+    "BLAST",
+    "BLOWOUT",
+    "RAVE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FIBER",
+    "OUNCE",
+    "POUND",
+    "STONE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "EYELINER",
+    "FIBER",
+    "GLASSES",
+    "MAKEUP"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHARACTER",
+    "EYELINER",
+    "GLASSES",
+    "MAKEUP"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

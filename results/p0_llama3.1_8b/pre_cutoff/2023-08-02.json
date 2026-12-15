@@ -1,0 +1,53 @@
+{
+ "pid": "2023-08-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CARP",
+    "GERBIL",
+    "GROUSE",
+    "VOLE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CARP",
+    "GERBIL",
+    "GRIPE",
+    "GROUSE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CARP",
+    "GERBIL",
+    "HAMSTER",
+    "RAT"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CARP",
+    "GERBIL",
+    "HAMSTER",
+    "VOLE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

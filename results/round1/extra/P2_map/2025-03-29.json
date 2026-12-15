@@ -1,0 +1,58 @@
+{
+ "pid": "2025-03-29",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BERMUDA",
+    "BRAZIL",
+    "CHINA",
+    "PANAMA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.8658,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CRYSTAL",
+    "LINEN",
+    "MAN",
+    "SILVER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3118,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BIKE",
+    "CRYSTAL",
+    "LINEN",
+    "SILVER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2618,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CLUE",
+    "CRYSTAL",
+    "LINEN",
+    "SILVER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2999,
+   "n_alive": 68040
+  }
+ ],
+ "seconds": 1.081
+}

@@ -1,0 +1,62 @@
+{
+ "pid": "2025-12-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CIRCUIT",
+    "LAP",
+    "LP",
+    "PUPIL"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FULL MOON",
+    "METAMORPHOSIS",
+    "REVOLUTION",
+    "SEA CHANGE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "LAP",
+    "LP",
+    "ORBIT",
+    "PUPIL"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CIRCUIT",
+    "LAP",
+    "ORBIT",
+    "REVOLUTION"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CASTLE",
+    "LP",
+    "PEA SOUP",
+    "PIZZA PIE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

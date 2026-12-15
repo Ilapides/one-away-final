@@ -1,0 +1,50 @@
+{
+ "pid": "2025-05-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CAROUSEL",
+    "COASTER",
+    "LOUNGE",
+    "SLIDE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CAROUSEL",
+    "COASTER",
+    "GATE",
+    "SLIDE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CAROUSEL",
+    "COASTER",
+    "FRISBEE",
+    "SLIDE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BEND",
+    "PICK",
+    "RECORD",
+    "STRUM"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

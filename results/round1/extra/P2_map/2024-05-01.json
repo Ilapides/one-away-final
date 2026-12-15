@@ -1,0 +1,58 @@
+{
+ "pid": "2024-05-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUTTON",
+    "DOOR",
+    "PLANE",
+    "WINDOW"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1824,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUTTON",
+    "KINK",
+    "LINE",
+    "RIVET"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1117,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "LINE",
+    "POINT",
+    "SOLID",
+    "VIEW"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0491,
+   "n_alive": 2081835
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "KINK",
+    "LINE",
+    "POINT",
+    "SOLID"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.263,
+   "n_alive": 217155
+  }
+ ],
+ "seconds": 0.525
+}

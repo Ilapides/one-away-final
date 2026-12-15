@@ -1,0 +1,94 @@
+{
+ "pid": "2025-02-01",
+ "won": true,
+ "mistakes": 1,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  0,
+  3,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ALIBI",
+    "CLUE",
+    "DETECTIVE",
+    "SUSPECT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2732,
+   "q": 0.4627,
+   "q_map": 0.4579,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9333,
+   "nodes": 15933
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HUE",
+    "SHADE",
+    "TINGE",
+    "TONE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.9548,
+   "q": 0.9433,
+   "q_map": 0.9433,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 6384
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHALLENGE",
+    "DEAL",
+    "DISPUTE",
+    "QUESTION"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1246,
+   "q": 0.9675,
+   "q_map": 0.9607,
+   "deviates_from_map": true,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 1738
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHORD",
+    "DEAL",
+    "MATCH",
+    "POSE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7558,
+   "q": 0.9799,
+   "q_map": 0.9799,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHALLENGE",
+    "CONTEST",
+    "DISPUTE",
+    "QUESTION"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 2.298
+}

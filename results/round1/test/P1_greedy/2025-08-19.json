@@ -1,0 +1,73 @@
+{
+ "pid": "2025-08-19",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BLABBERMOUTH",
+    "CHATTERBOX",
+    "PRATTLER",
+    "WINDBAG"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DARTMOUTH",
+    "PLYMOUTH",
+    "RUSHMORE",
+    "THE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MARSALA",
+    "PORT",
+    "SHERRY",
+    "VERMOUTH"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DARTMOUTH",
+    "DASHBOARD",
+    "FLYWHEEL",
+    "PLYMOUTH"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CLASSIC",
+    "DARTMOUTH",
+    "RUSHMORE",
+    "THE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CLASSIC",
+    "PLYMOUTH",
+    "RUSHMORE",
+    "THE"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

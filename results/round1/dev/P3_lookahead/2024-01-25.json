@@ -1,0 +1,115 @@
+{
+ "pid": "2024-01-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ASSESS",
+    "CHARGE",
+    "FINE",
+    "LEVY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6416,
+   "q": 0.313,
+   "q_map": 0.313,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7925,
+   "nodes": 17783
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GLYPH",
+    "ICON",
+    "LEGEND",
+    "SYMBOL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3293,
+   "q": 0.373,
+   "q_map": 0.373,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8288
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHARACTER",
+    "ICON",
+    "LEGEND",
+    "SYMBOL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3476,
+   "q": 0.3144,
+   "q_map": 0.3144,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2659
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHARACTER",
+    "GLYPH",
+    "ICON",
+    "SYMBOL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.557,
+   "q": 0.1707,
+   "q_map": 0.1707,
+   "deviates_from_map": false,
+   "n_alive": 350,
+   "trunc_mass": 1.0,
+   "nodes": 499
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BIG",
+    "HOT",
+    "IN",
+    "LEGEND"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0979,
+   "q": 0.2763,
+   "q_map": 0.2736,
+   "deviates_from_map": true,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "HANDSOME",
+    "LEGEND",
+    "LIPID",
+    "POPULAR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2477,
+   "q": 0.2477,
+   "q_map": 0.2477,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.683
+}

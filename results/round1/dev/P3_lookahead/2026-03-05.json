@@ -1,0 +1,97 @@
+{
+ "pid": "2026-03-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOLT",
+    "NUT",
+    "SCREW",
+    "WASHER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.549,
+   "q": 0.4873,
+   "q_map": 0.4873,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7657,
+   "nodes": 20188
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ALTERNATE",
+    "REPLACEMENT",
+    "SWITCH",
+    "TOGGLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2942,
+   "q": 0.6149,
+   "q_map": 0.6149,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8048
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ALTERNATE",
+    "HERO",
+    "REPLACEMENT",
+    "TOGGLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3437,
+   "q": 0.4457,
+   "q_map": 0.4457,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2673
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HERO",
+    "LAB",
+    "SANDBOX",
+    "SEESAW"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1554,
+   "q": 0.2551,
+   "q_map": 0.2339,
+   "deviates_from_map": true,
+   "n_alive": 735,
+   "trunc_mass": 1.0,
+   "nodes": 546
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ALTERNATE",
+    "REPLACEMENT",
+    "SUBMARINE",
+    "SWITCH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3403,
+   "q": 0.1382,
+   "q_map": 0.1382,
+   "deviates_from_map": false,
+   "n_alive": 486,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.533
+}

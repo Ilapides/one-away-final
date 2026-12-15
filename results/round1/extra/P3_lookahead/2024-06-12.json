@@ -1,0 +1,97 @@
+{
+ "pid": "2024-06-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BE KIND REWIND",
+    "BEETLEJUICE",
+    "FOXY BROWN",
+    "HEDWIG AND THE ANGRY INCH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2412,
+   "q": 0.1493,
+   "q_map": 0.1493,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.3798,
+   "nodes": 20462
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHINATOWN",
+    "DUMBO",
+    "MANHATTAN",
+    "WALL STREET"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0537,
+   "q": 0.0232,
+   "q_map": 0.0232,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.1599,
+   "nodes": 7101
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BE KIND REWIND",
+    "DOGMA",
+    "FOXY BROWN",
+    "FRIGHT NIGHT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0339,
+   "q": 0.0428,
+   "q_map": 0.0424,
+   "deviates_from_map": true,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2904
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DOGMA",
+    "E.T.",
+    "FOXY BROWN",
+    "KILL BILL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.033,
+   "q": 0.0161,
+   "q_map": 0.0158,
+   "deviates_from_map": true,
+   "n_alive": 3665,
+   "trunc_mass": 1.0,
+   "nodes": 612
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FOXY BROWN",
+    "HEDWIG AND THE ANGRY INCH",
+    "MY LEFT FOOT",
+    "THE GREEN MILE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0294,
+   "q": 0.0044,
+   "q_map": 0.0042,
+   "deviates_from_map": true,
+   "n_alive": 2870,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.967
+}

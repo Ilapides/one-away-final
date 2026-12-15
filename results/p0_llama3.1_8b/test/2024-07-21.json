@@ -1,0 +1,53 @@
+{
+ "pid": "2024-07-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CAMPAIGN",
+    "CLAMP",
+    "SAW",
+    "STUMP"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CAMPAIGN",
+    "LEVEL",
+    "MAX",
+    "MOD"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CANVASS",
+    "CLAMP",
+    "SAW",
+    "STUMP"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FILE",
+    "LEVEL",
+    "MAX",
+    "MOD"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

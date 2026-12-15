@@ -1,0 +1,49 @@
+{
+ "pid": "2023-10-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "SATURDAY",
+    "SUNDAY",
+    "THURSDAY",
+    "WEDNESDAY"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FESTER",
+    "ROT",
+    "SOUR",
+    "SPOIL"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CAT",
+    "LURCH",
+    "THING",
+    "TURN"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words CAT, LURCH, THING, and TURN all seem to be related to movement or action, with 'lurch' implying a sudden movement and 'turn' implying a change in direction.\",\n  \"group\": [\"CAT\", \"LURCH\", \"THING\", \"TURN\"]\n}"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "pid": "2026-04-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BALL",
+    "STAKE",
+    "TIMER",
+    "WICKET"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BALL",
+    "CLAIM",
+    "SHARE",
+    "STAKE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BALL",
+    "HOLES",
+    "TIMER",
+    "WICKET"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BALL",
+    "HOLES",
+    "STAKE",
+    "WICKET"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,98 @@
+{
+ "pid": "2025-08-25",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  2,
+  3,
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FILTER",
+    "GUZZLE",
+    "LIGHTER",
+    "PIPE CLEANER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1052,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FILTER",
+    "LIGHTER",
+    "PIPE CLEANER",
+    "TAMPER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1608,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FEATHERS",
+    "MESS",
+    "SAD",
+    "WILLING"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1513,
+   "n_alive": 5775
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FEATHERS",
+    "GUZZLE",
+    "SAD",
+    "WILLING"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4037,
+   "n_alive": 1120
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "PEA",
+    "PEARL",
+    "PICKLE",
+    "POM-POM"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3437,
+   "n_alive": 35
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "MOTHBALL",
+    "PEA",
+    "PEARL",
+    "POM-POM"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5978,
+   "n_alive": 16
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "FIX",
+    "JAM",
+    "MESS",
+    "PICKLE"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.244
+}

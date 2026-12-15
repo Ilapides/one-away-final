@@ -1,0 +1,50 @@
+{
+ "pid": "2024-07-31",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GRUFF",
+    "HOARSE",
+    "ROUGH",
+    "SOUR"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GRUFF",
+    "HOARSE",
+    "ROUGH",
+    "STOUT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GRUFF",
+    "HOARSE",
+    "HORN",
+    "ROUGH"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BULLDOG",
+    "HUSKY",
+    "POINTER",
+    "STOUT"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

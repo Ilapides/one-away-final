@@ -1,0 +1,97 @@
+{
+ "pid": "2024-01-31",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHEER",
+    "FESTIVITY",
+    "GLEE",
+    "MIRTH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.33,
+   "q": 0.4257,
+   "q_map": 0.4212,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8174,
+   "nodes": 19186
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BARBECUE",
+    "FIRE",
+    "FRYER",
+    "TAR"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6018,
+   "q": 0.6801,
+   "q_map": 0.6801,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7968
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BARBECUE",
+    "FIRE",
+    "LIAR",
+    "SNAKE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1673,
+   "q": 0.2033,
+   "q_map": 0.2033,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2882
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BAND",
+    "CHOIR",
+    "FIRE",
+    "ORCHESTRA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1009,
+   "q": 0.0782,
+   "q_map": 0.0782,
+   "deviates_from_map": false,
+   "n_alive": 3665,
+   "trunc_mass": 1.0,
+   "nodes": 611
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BAND",
+    "BARBECUE",
+    "FIRE",
+    "FLORIST"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0934,
+   "q": 0.0268,
+   "q_map": 0.0225,
+   "deviates_from_map": true,
+   "n_alive": 2838,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.828
+}

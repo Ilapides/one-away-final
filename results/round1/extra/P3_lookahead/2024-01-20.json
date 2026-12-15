@@ -1,0 +1,97 @@
+{
+ "pid": "2024-01-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DIP",
+    "DROP",
+    "SHOWER",
+    "SINK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.16,
+   "q": 0.122,
+   "q_map": 0.122,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4858,
+   "nodes": 22954
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DROP",
+    "SHOWER",
+    "SINK",
+    "TAP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1057,
+   "q": 0.063,
+   "q_map": 0.06,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.7361,
+   "nodes": 7245
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MODERN",
+    "RACE",
+    "SALSA",
+    "SWING"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0835,
+   "q": 0.0243,
+   "q_map": 0.0222,
+   "deviates_from_map": true,
+   "n_alive": 190575,
+   "trunc_mass": 0.795,
+   "nodes": 1596
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DIP",
+    "DROP",
+    "FALL",
+    "SINK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3207,
+   "q": 0.0135,
+   "q_map": 0.0135,
+   "deviates_from_map": false,
+   "n_alive": 27300,
+   "trunc_mass": 0.9931,
+   "nodes": 156
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "MODERN",
+    "SALSA",
+    "SWING",
+    "TALK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2189,
+   "q": 0.0417,
+   "q_map": 0.0417,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 3.691
+}

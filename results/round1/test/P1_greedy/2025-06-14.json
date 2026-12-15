@@ -1,0 +1,62 @@
+{
+ "pid": "2025-06-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DIVA",
+    "MOM",
+    "QUEEN",
+    "RAT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DIVA",
+    "LEGEND",
+    "MOM",
+    "QUEEN"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DIVA",
+    "ICON",
+    "LEGEND",
+    "QUEEN"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARROW",
+    "ASTRO",
+    "HEART",
+    "RIBBON"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ARROW",
+    "BORDER",
+    "HEART",
+    "RIBBON"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

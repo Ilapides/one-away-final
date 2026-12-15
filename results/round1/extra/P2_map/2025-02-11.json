@@ -1,0 +1,58 @@
+{
+ "pid": "2025-02-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "JERK",
+    "STRAP",
+    "TUG",
+    "YANK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6133,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "JERK",
+    "MAD",
+    "STRAP",
+    "YANK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3418,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUB",
+    "JERK",
+    "TUG",
+    "YANK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2449,
+   "n_alive": 190575
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "JERK",
+    "MAN",
+    "TUG",
+    "YANK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2623,
+   "n_alive": 69300
+  }
+ ],
+ "seconds": 0.286
+}

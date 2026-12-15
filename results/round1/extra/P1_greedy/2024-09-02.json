@@ -1,0 +1,50 @@
+{
+ "pid": "2024-09-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COIN",
+    "MAIL",
+    "POST",
+    "STAMP"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "JOB",
+    "POSITION",
+    "STATION",
+    "STORE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "LETTER",
+    "MAIL",
+    "POST",
+    "STAMP"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "MAIL",
+    "POST",
+    "STATION",
+    "STORE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

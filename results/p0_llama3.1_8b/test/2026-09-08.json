@@ -1,0 +1,66 @@
+{
+ "pid": "2026-09-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BERET",
+    "GLOVES",
+    "PURPLE",
+    "STRIPES"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CORVETTE",
+    "FIREBIRD",
+    "MUSTANG",
+    "VIPER"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DOVES",
+    "SACRED",
+    "TAKE TO",
+    "TWIXT"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DOVES",
+    "GLOVES",
+    "MARSH",
+    "SKORT"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BERET",
+    "GLOVES",
+    "PURPLE",
+    "SKORT"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

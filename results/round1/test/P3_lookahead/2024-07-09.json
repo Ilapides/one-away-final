@@ -1,0 +1,97 @@
+{
+ "pid": "2024-07-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "JOURNAL",
+    "LOG",
+    "RECORD",
+    "REGISTER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3306,
+   "q": 0.3795,
+   "q_map": 0.3754,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7928,
+   "nodes": 19254
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "MOP",
+    "SCRUB",
+    "TRIMMER",
+    "WEED"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6243,
+   "q": 0.6535,
+   "q_map": 0.6535,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7633
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHEER",
+    "FRIEND",
+    "FUND",
+    "SHOCK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1116,
+   "q": 0.1536,
+   "q_map": 0.1536,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2893
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "MAZE",
+    "SHOCK",
+    "TANGLE",
+    "WEED"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.067,
+   "q": 0.0551,
+   "q_map": 0.0506,
+   "deviates_from_map": true,
+   "n_alive": 3834,
+   "trunc_mass": 1.0,
+   "nodes": 612
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FRIEND",
+    "FUND",
+    "HOG",
+    "WEED"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0749,
+   "q": 0.0116,
+   "q_map": 0.0093,
+   "deviates_from_map": true,
+   "n_alive": 2997,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.243
+}

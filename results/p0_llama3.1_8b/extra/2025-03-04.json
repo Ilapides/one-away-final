@@ -1,0 +1,53 @@
+{
+ "pid": "2025-03-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DAISY",
+    "DEWY",
+    "MOP",
+    "THATCH"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DAISY",
+    "DEWY",
+    "FRESH",
+    "GLOWING"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MAT",
+    "MOP",
+    "PIP",
+    "TANGLE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUCKET",
+    "MAT",
+    "MOP",
+    "PIP"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

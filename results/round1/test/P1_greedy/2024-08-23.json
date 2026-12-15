@@ -1,0 +1,62 @@
+{
+ "pid": "2024-08-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DISPLAY",
+    "MONITOR",
+    "SCREEN",
+    "TERMINAL"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOA",
+    "BUFF",
+    "CORSET",
+    "GLOVES"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BASK",
+    "CHECK",
+    "FAN",
+    "FINISH"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUFF",
+    "CORSET",
+    "GLOVES",
+    "TIE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BOA",
+    "BUFF",
+    "CORSET",
+    "TIE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

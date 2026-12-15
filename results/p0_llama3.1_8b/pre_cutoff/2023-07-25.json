@@ -1,0 +1,78 @@
+{
+ "pid": "2023-07-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GAS",
+    "LIQUID",
+    "PLASMA",
+    "SOLID"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COPY",
+    "CUT",
+    "PASTE",
+    "UNDO"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CRUSH",
+    "SLATE",
+    "STALE",
+    "TRASH"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "LEAST",
+    "ROUT",
+    "SHELLAC",
+    "SLATE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CRUSH",
+    "ROUT",
+    "SLATE",
+    "STALE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CRUSH",
+    "ROUT",
+    "SLATE",
+    "TRASH"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

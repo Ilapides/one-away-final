@@ -1,0 +1,53 @@
+{
+ "pid": "2024-01-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BADGE",
+    "PUNT",
+    "SAFETY",
+    "TACKLE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BADGE",
+    "PUNT",
+    "TABLE",
+    "TACKLE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DIRECT",
+    "PUNT",
+    "RUN",
+    "TACKLE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "PUNT",
+    "RUN",
+    "STALL",
+    "TACKLE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

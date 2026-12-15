@@ -1,0 +1,62 @@
+{
+ "pid": "2026-01-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CAPTAIN",
+    "GENERAL",
+    "MAJOR",
+    "PRIVATE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLANKET",
+    "OVERALL",
+    "SLACK",
+    "UMBRELLA"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "JEAN",
+    "OVERALL",
+    "SLACK",
+    "WORK"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLANKET",
+    "JEAN",
+    "OVERALL",
+    "SLACK"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BLANKET",
+    "OVERALL",
+    "SLACK",
+    "WORK"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

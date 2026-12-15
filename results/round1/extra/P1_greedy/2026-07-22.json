@@ -1,0 +1,62 @@
+{
+ "pid": "2026-07-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HIVES",
+    "ITCHING",
+    "RASH",
+    "REDNESS"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HOOVES",
+    "MANE",
+    "STROKES",
+    "TAIL"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HOOVES",
+    "MANE",
+    "TAIL",
+    "VINES"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "PAR",
+    "PINS",
+    "SCORE",
+    "STROKES"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HOOVES",
+    "MANE",
+    "SNAPS",
+    "TWEETS"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

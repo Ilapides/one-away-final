@@ -1,0 +1,97 @@
+{
+ "pid": "2026-07-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ATTITUDE",
+    "MIND",
+    "OPINION",
+    "VIEW"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2533,
+   "q": 0.2581,
+   "q_map": 0.2581,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5993,
+   "nodes": 21021
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CULTURE",
+    "HEALTH",
+    "LIVES",
+    "TIME"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2179,
+   "q": 0.4569,
+   "q_map": 0.4565,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8024
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HEALTH",
+    "LIVES",
+    "TIME",
+    "TRAVEL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4779,
+   "q": 0.528,
+   "q_map": 0.528,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2579
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CULTURE",
+    "LIVES",
+    "TIME",
+    "TRAVEL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1317,
+   "q": 0.2221,
+   "q_map": 0.2176,
+   "deviates_from_map": true,
+   "n_alive": 350,
+   "trunc_mass": 1.0,
+   "nodes": 520
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CARRY",
+    "DOUBLE DRIBBLE",
+    "GOALTEND",
+    "SCORE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2871,
+   "q": 0.0957,
+   "q_map": 0.0957,
+   "deviates_from_map": false,
+   "n_alive": 245,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.257
+}

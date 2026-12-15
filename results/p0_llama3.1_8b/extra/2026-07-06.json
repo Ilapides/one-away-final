@@ -1,0 +1,37 @@
+{
+ "pid": "2026-07-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words all relate to natural disasters or powerful events.\",\n  \"group\": [\"EARTHQUAKE\", \"VOLCANO\", \"THUNDERBOLT\", \"TNT\"]\n}"
+  },
+  {
+   "turn": 1,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The connection between the words is that they are all types of natural disasters or explosive events.\",\n  \"group\": [\"EARTHQUAKE\", \"VOLCANO\", \"THUNDERBOLT\", \"TNT\", \"BOMBSHELL\"]\n}"
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to natural disasters or powerful events.\",\n  \"group\": [\"EARTHQUAKE\", \"VOLCANO\", \"THUNDERBOLT\", \"SHOCKER\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to natural disasters or powerful events, so I'll look for words that describe sudden, intense phenomena.\",\n  \"group\": [\"EARTHQUAKE\", \"THUNDERBOLT\", \"TNT\", \"VOLCANO\"]\n}"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "pid": "2024-03-07",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AMERICAN",
+    "COLLECTIVE",
+    "COMMON",
+    "MUTUAL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3219,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COLLECTIVE",
+    "COMMON",
+    "LUCID",
+    "MUTUAL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1604,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AMERICAN",
+    "COLLECTIVE",
+    "LUCID",
+    "MUTUAL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3734,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COLLECTIVE",
+    "COMMON",
+    "JOINT",
+    "MUTUAL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4717,
+   "n_alive": 63525
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CLEAR",
+    "DRAIN",
+    "EMPTY",
+    "FLUSH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0882,
+   "n_alive": 5775
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CIGARETTE",
+    "PENCIL",
+    "PIPE",
+    "TICKET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1661,
+   "n_alive": 35
+  }
+ ],
+ "seconds": 0.193
+}

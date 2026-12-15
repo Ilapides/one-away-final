@@ -1,0 +1,128 @@
+{
+ "pid": "2025-07-06",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DISNEY",
+    "DRE",
+    "PRUSSIAN",
+    "SEUSS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1046,
+   "q": 0.2571,
+   "q_map": 0.2556,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6932,
+   "nodes": 20923
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CERAMICS",
+    "CHINA",
+    "POTTERY",
+    "WARE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2966,
+   "q": 0.0981,
+   "q_map": 0.0981,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.6212,
+   "nodes": 6913
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CRUMB",
+    "GRAIN",
+    "MORSEL",
+    "SHRED"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1264,
+   "q": 0.1619,
+   "q_map": 0.1619,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2878
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DECAF",
+    "DISNEY",
+    "PEPPER",
+    "SEUSS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2138,
+   "q": 0.4913,
+   "q_map": 0.4913,
+   "deviates_from_map": false,
+   "n_alive": 18,
+   "trunc_mass": 1.0,
+   "nodes": 583
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "EVIL",
+    "PEPPER",
+    "PRUSSIAN",
+    "SEUSS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1111,
+   "q": 0.3333,
+   "q_map": 0.3333,
+   "deviates_from_map": false,
+   "n_alive": 9,
+   "trunc_mass": 1.0,
+   "nodes": 23
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "DRE",
+    "EVIL",
+    "PEPPER",
+    "SEUSS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.25,
+   "q": 0.25,
+   "q_map": 0.25,
+   "deviates_from_map": false,
+   "n_alive": 4,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "CRYPTO",
+    "DECAF",
+    "DISNEY",
+    "PRUSSIAN"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 2.961
+}

@@ -1,0 +1,62 @@
+{
+ "pid": "2024-07-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DOWN",
+    "LEFT",
+    "RIGHT",
+    "UP"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHAMPION",
+    "ENDORSE",
+    "STRIKE",
+    "SUPPORT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BACK",
+    "CON",
+    "DING",
+    "MINUS"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DING",
+    "ENDORSE",
+    "LOOT",
+    "STRIKE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHAMPION",
+    "CON",
+    "ENDORSE",
+    "SUPPORT"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

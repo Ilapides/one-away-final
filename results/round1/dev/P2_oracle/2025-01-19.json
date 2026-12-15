@@ -1,0 +1,74 @@
+{
+ "pid": "2025-01-19",
+ "won": true,
+ "mistakes": 1,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  2,
+  0,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ACTION",
+    "CASE",
+    "CLAIM",
+    "SUIT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6493,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AQUARIUM",
+    "BASIN",
+    "POOL",
+    "POT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2805,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BASIN",
+    "BLUFF",
+    "CAPE",
+    "PLAIN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4667,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "KITTY",
+    "POOL",
+    "POT",
+    "PURSE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1289,
+   "n_alive": 30
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "AQUARIUM",
+    "GEOMETRY",
+    "SUN",
+    "TAMPA BAY"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.2
+}

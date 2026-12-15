@@ -1,0 +1,58 @@
+{
+ "pid": "2026-01-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ACRE",
+    "BUSHEL",
+    "FOOT",
+    "METER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4778,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GARAGE",
+    "PILOT",
+    "TRAFFIC",
+    "VALET"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2875,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ACRE",
+    "BUSHEL",
+    "FOOT",
+    "LIME"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0935,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ACRE",
+    "BUSHEL",
+    "FOOT",
+    "GARAGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2102,
+   "n_alive": 68040
+  }
+ ],
+ "seconds": 0.251
+}

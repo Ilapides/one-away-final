@@ -1,0 +1,66 @@
+{
+ "pid": "2026-08-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BULL",
+    "GREEN",
+    "POISON DART",
+    "TREE"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FINE PRINT",
+    "MAINTAIN",
+    "OKAYAMA",
+    "SCOTT"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FOSTER",
+    "GREAT WHITE",
+    "HARBOR",
+    "NURSE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FOSTER",
+    "GREAT WHITE",
+    "HARBOR",
+    "LEMON"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BENES",
+    "BING",
+    "FINE PRINT",
+    "GREAT WHITE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

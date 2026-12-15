@@ -1,0 +1,73 @@
+{
+ "pid": "2025-12-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BROOD",
+    "FAMILY",
+    "OFFSPRING",
+    "POSTERITY"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOLERO",
+    "FOXTROT",
+    "MAMBO",
+    "QUICKSTEP"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BELLHOP",
+    "CHIMERA",
+    "LIFEBOAT",
+    "ROPE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BELLHOP",
+    "CHIMERA",
+    "RATTLESNAKE",
+    "ROPE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BELLHOP",
+    "DRUMROLL",
+    "LIFEBOAT",
+    "ROPE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "RATTLESNAKE",
+    "ROPE",
+    "SPELLBOUND",
+    "SUSPICION"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,50 @@
+{
+ "pid": "2025-11-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AVENUE",
+    "PARKING",
+    "PEDESTRIAN",
+    "RAILROAD"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "APPROACH",
+    "EVERYDAY",
+    "METHOD",
+    "PHILOSOPHY"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "APPROACH",
+    "AVENUE",
+    "METHOD",
+    "PHILOSOPHY"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "APPROACH",
+    "AVENUE",
+    "PARKING",
+    "PEDESTRIAN"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

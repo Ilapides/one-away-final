@@ -1,0 +1,128 @@
+{
+ "per_k": {
+  "3": {
+   "win": {
+    "P1_greedy": 0.11,
+    "P2_map": 0.21,
+    "P3_lookahead": 0.18
+   },
+   "scorer_eps": 0.0011890962868220153,
+   "p_true_median": 8.854803682915643e-05,
+   "all4_share": 0.07,
+   "cands_per_board": 143.83,
+   "wrong_cands_per_board": 141.69
+  },
+  "6": {
+   "win": {
+    "P1_greedy": 0.15,
+    "P2_map": 0.23,
+    "P3_lookahead": 0.21
+   },
+   "scorer_eps": 0.0010504739943633103,
+   "p_true_median": 5.162737026451295e-05,
+   "all4_share": 0.09,
+   "cands_per_board": 182.68,
+   "wrong_cands_per_board": 180.32
+  },
+  "9": {
+   "win": {
+    "P1_greedy": 0.16,
+    "P2_map": 0.25,
+    "P3_lookahead": 0.27
+   },
+   "scorer_eps": 0.0009395240444673057,
+   "p_true_median": 0.00013055616322745574,
+   "all4_share": 0.16,
+   "cands_per_board": 217.64,
+   "wrong_cands_per_board": 215.05
+  }
+ },
+ "repro_k3_vs_committed": {
+  "P1_greedy": 1.0,
+  "P2_map": 1.0,
+  "P3_lookahead": 1.0
+ },
+ "diffs": {
+  "P1_greedy k6 - k3": [
+   0.04,
+   -0.01,
+   0.1
+  ],
+  "P1_greedy k9 - k3": [
+   0.05,
+   0.0,
+   0.1
+  ],
+  "P2_map k6 - k3": [
+   0.02,
+   -0.03,
+   0.08
+  ],
+  "P2_map k9 - k3": [
+   0.04,
+   -0.03,
+   0.11
+  ],
+  "P3_lookahead k6 - k3": [
+   0.03,
+   -0.02,
+   0.08
+  ],
+  "P3_lookahead k9 - k3": [
+   0.09,
+   0.03,
+   0.15
+  ],
+  "P2_map - P1_greedy k3": [
+   0.1,
+   0.04,
+   0.17
+  ],
+  "P2_map - P1_greedy k6": [
+   0.08,
+   0.03,
+   0.14
+  ],
+  "P2_map - P1_greedy k9": [
+   0.09,
+   0.04,
+   0.15
+  ]
+ },
+ "new_true_groups": 45,
+ "new_rank_median": 54.0,
+ "new_in_top10": 0.08888888888888889,
+ "old_rank_median": 6.0,
+ "boards_with_new": 33,
+ "flips_on_boards_with_new": {
+  "P1_greedy": {
+   "lose->win": 4,
+   "win->lose": 0,
+   "groups_solved_change": 0.3939393939393939
+  },
+  "P2_map": {
+   "lose->win": 7,
+   "win->lose": 0,
+   "groups_solved_change": 0.7272727272727273
+  },
+  "P3_lookahead": {
+   "lose->win": 9,
+   "win->lose": 0,
+   "groups_solved_change": 0.9393939393939394
+  }
+ },
+ "flips_on_other_boards": {
+  "P1_greedy": {
+   "lose->win": 2,
+   "win->lose": 1
+  },
+  "P2_map": {
+   "lose->win": 2,
+   "win->lose": 5
+  },
+  "P3_lookahead": {
+   "lose->win": 1,
+   "win->lose": 1
+  }
+ }
+}

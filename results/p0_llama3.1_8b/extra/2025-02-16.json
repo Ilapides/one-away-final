@@ -1,0 +1,53 @@
+{
+ "pid": "2025-02-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COMPLEMENT",
+    "MATCH",
+    "SET",
+    "SUIT"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HINT",
+    "POINT",
+    "SUGGESTION",
+    "TOUCH"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "LAMB CHOP",
+    "MATCH",
+    "PUNCH",
+    "RETRIEVE"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FIT",
+    "MATCH",
+    "SET",
+    "SUIT"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

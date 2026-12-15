@@ -1,0 +1,66 @@
+{
+ "pid": "2024-01-31",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CATERER",
+    "FLORIST",
+    "OFFICIANT",
+    "ORCHESTRA"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHEER",
+    "FESTIVITY",
+    "GLEE",
+    "MIRTH"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BAND",
+    "BARBECUE",
+    "CHOIR",
+    "ORCHESTRA"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BAND",
+    "CHOIR",
+    "FIRE",
+    "ORCHESTRA"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BAND",
+    "FIRE",
+    "LIAR",
+    "TAR"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

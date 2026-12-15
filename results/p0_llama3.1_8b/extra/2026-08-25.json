@@ -1,0 +1,66 @@
+{
+ "pid": "2026-08-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GREEN MILE",
+    "SHAWSHANK REDEMPTION",
+    "TELEPORTATION",
+    "TIME WARP"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COSMETIC",
+    "INSIDE SCOOP",
+    "SKIN-DEEP",
+    "SUPERFICIAL"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GREEN MILE",
+    "LICKETY-SPLIT",
+    "LONG WALK",
+    "RUNNING MAN"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GREEN MILE",
+    "LONG WALK",
+    "RUNNING MAN",
+    "SHAWSHANK REDEMPTION"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "LICKETY-SPLIT",
+    "ONE-DIMENSIONAL",
+    "PARALLEL UNIVERSE",
+    "TIME WARP"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

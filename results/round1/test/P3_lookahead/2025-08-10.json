@@ -1,0 +1,97 @@
+{
+ "pid": "2025-08-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CALCIUM",
+    "PULP",
+    "TRIGLYCERIDE",
+    "WEIGHT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1065,
+   "q": 0.2305,
+   "q_map": 0.228,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.661,
+   "nodes": 20333
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLUSTER",
+    "COLLECT",
+    "CONCENTRATE",
+    "GROUP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3901,
+   "q": 0.0878,
+   "q_map": 0.0878,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.5735,
+   "nodes": 6654
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FAN",
+    "PULL",
+    "SWAY",
+    "WEIGHT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0644,
+   "q": 0.1173,
+   "q_map": 0.1162,
+   "deviates_from_map": true,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2889
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "PULL",
+    "PULP",
+    "SWAY",
+    "WEIGHT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2971,
+   "q": 0.1645,
+   "q_map": 0.1645,
+   "deviates_from_map": false,
+   "n_alive": 945,
+   "trunc_mass": 1.0,
+   "nodes": 554
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CALCIUM",
+    "CHEMISE",
+    "SCIENCE",
+    "TRIGLYCERIDE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1738,
+   "q": 0.029,
+   "q_map": 0.029,
+   "deviates_from_map": false,
+   "n_alive": 320,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.768
+}

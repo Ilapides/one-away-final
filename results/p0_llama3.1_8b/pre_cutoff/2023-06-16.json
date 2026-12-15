@@ -1,0 +1,53 @@
+{
+ "pid": "2023-06-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BLUE",
+    "GREEN",
+    "PLUM",
+    "SCARLET"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLUE",
+    "GREEN",
+    "PRIME",
+    "SCARLET"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HULU",
+    "KETCHUP",
+    "MAYO",
+    "NETFLIX"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLUE",
+    "GREEN",
+    "LOW",
+    "SCARLET"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

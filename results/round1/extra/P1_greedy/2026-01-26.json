@@ -1,0 +1,50 @@
+{
+ "pid": "2026-01-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUFFALO",
+    "COW",
+    "MOOS",
+    "WEAVER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BADGE",
+    "FOSTER",
+    "RABBI",
+    "WEAVER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUFFALO",
+    "COW",
+    "MILK",
+    "MOOS"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BADGE",
+    "FLEECE",
+    "RUFFLE",
+    "WEAVER"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

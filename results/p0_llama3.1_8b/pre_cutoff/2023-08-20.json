@@ -1,0 +1,62 @@
+{
+ "pid": "2023-08-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CAMPER",
+    "COOLER",
+    "SLEEPING BAG",
+    "TENT"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DIG",
+    "HOUR",
+    "MEAL",
+    "MINUTE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DIG",
+    "MINUTE",
+    "SLEEPING BAG",
+    "TENT"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COOLER",
+    "LANTERN",
+    "SLEEPING BAG",
+    "TENT"
+   ],
+   "feedback": "correct",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Given the solved group COOLER, LANTERN, SLEEPING BAG, TENT, which are all related to camping, I'm going to try to find another group related to camping. Since CAMPER was already in the 'one away' group, I'll try to find three other words that fit the camping theme.\",\n  \"group\": [\"C"
+  }
+ ]
+}

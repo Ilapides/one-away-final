@@ -1,0 +1,50 @@
+{
+ "pid": "2024-01-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GREEN",
+    "PLANT",
+    "SEED",
+    "WEED"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GREEN",
+    "PLANT",
+    "SEED",
+    "WATER"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GREEN",
+    "PLANT",
+    "SEED",
+    "WHOA"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "WAY",
+    "WEDGE",
+    "WEE",
+    "WHOA"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.001
+}

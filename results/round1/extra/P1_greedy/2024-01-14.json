@@ -1,0 +1,66 @@
+{
+ "pid": "2024-01-14",
+ "won": true,
+ "mistakes": 1,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  1,
+  3,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BILL",
+    "CHECK",
+    "INVOICE",
+    "TAB"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "PINCH",
+    "ROB",
+    "STEAL",
+    "SWIPE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUCK",
+    "PANT",
+    "SHORT",
+    "TIGHT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "JEAN",
+    "PANT",
+    "SHORT",
+    "TIGHT"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BUCK",
+    "BULL",
+    "JACK",
+    "TOM"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.001
+}

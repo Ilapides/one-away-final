@@ -1,0 +1,78 @@
+{
+ "pid": "2026-05-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ASSEMBLY LINE",
+    "CONVENTION",
+    "EL NI\u00d1O",
+    "REVOLVING SUSHI BAR"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0842,
+   "q": 0.1938,
+   "q_map": 0.1918,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5719,
+   "nodes": 21212
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BAGGAGE CLAIM",
+    "CARRY-ON",
+    "CHECK IN",
+    "CHECKOUT LANE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2902,
+   "q": 0.0402,
+   "q_map": 0.0402,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.4946,
+   "nodes": 6925
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ASSEMBLY LINE",
+    "CONVENTION",
+    "SOCIAL NORM",
+    "TAILOR-MADE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0234,
+   "q": 0.0114,
+   "q_map": 0.0104,
+   "deviates_from_map": true,
+   "n_alive": 2104830,
+   "trunc_mass": 0.3558,
+   "nodes": 1600
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHECK IN",
+    "CHECKOUT LANE",
+    "FOLLOW UP",
+    "RECONNECT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0948,
+   "q": 0.0026,
+   "q_map": 0.0026,
+   "deviates_from_map": false,
+   "n_alive": 1888290,
+   "trunc_mass": 0.3462,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.078
+}

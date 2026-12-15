@@ -1,0 +1,85 @@
+{
+ "pid": "2025-04-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ENGINE",
+    "SCORE",
+    "SCRAPE",
+    "SCRATCH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4474,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOA",
+    "CORSET",
+    "GARTER",
+    "STOCKINGS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5356,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "SCAR",
+    "SCORE",
+    "SCRAPE",
+    "SCRATCH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3908,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "LION",
+    "MAMBA",
+    "SIMBA",
+    "TANGY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4166,
+   "n_alive": 35
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ENGINE",
+    "KATY PERRY",
+    "MERINGUE",
+    "TANGY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3465,
+   "n_alive": 16
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "KATY PERRY",
+    "LION",
+    "MAMBA",
+    "TANGY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2839,
+   "n_alive": 9
+  }
+ ],
+ "seconds": 0.213
+}

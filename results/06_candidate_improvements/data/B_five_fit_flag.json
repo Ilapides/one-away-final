@@ -1,0 +1,39 @@
+{
+ "run": "B_five_fit_flag",
+ "n_puzzles": 100,
+ "recall": {
+  "all": 0.75,
+  "purple": 0.55
+ },
+ "best-guess": {
+  "win": 0.32,
+  "groups_solved": 1.93,
+  "diff_vs_baseline": {
+   "diff": -0.01,
+   "lo": -0.06,
+   "hi": 0.04
+  }
+ },
+ "look-ahead": {
+  "win": 0.37,
+  "groups_solved": 2.08,
+  "diff_vs_baseline": {
+   "diff": 0.03,
+   "lo": -0.01,
+   "hi": 0.08
+  }
+ },
+ "passes_inclusion_rule": false,
+ "features": [
+  "has a checker answer",
+  "other board words the checker says fit (capped at 6)",
+  "flag: >= 1 other fits"
+ ],
+ "checker_coverage_of_top30": {
+  "trainfit": 0.9994444444444445,
+  "dev": 0.708
+ },
+ "note": "Cached qwen2.5:14b checker answers only. Dev answers exist for the top 20 of the old solver and the top 30 of the 8B-only stack, not for this baseline's own top 30, so dev coverage is lower than train-fit.",
+ "gpu_seconds": 0,
+ "model_calls": 0
+}

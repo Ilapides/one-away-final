@@ -1,0 +1,73 @@
+{
+ "pid": "2025-02-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DIZZY",
+    "FAINT",
+    "MILD",
+    "SOFT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COUNT",
+    "DUKE",
+    "GRAND",
+    "NOBLE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOTTLE",
+    "COUNT",
+    "DUKE",
+    "GUITAR"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GRAND",
+    "GREAT",
+    "LOFTY",
+    "NOBLE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FAINT",
+    "LIGHT",
+    "MILD",
+    "SOFT"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BOTTLE",
+    "CAB",
+    "COUNT",
+    "DUKE"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

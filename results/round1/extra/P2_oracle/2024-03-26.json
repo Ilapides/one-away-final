@@ -1,0 +1,74 @@
+{
+ "pid": "2024-03-26",
+ "won": true,
+ "mistakes": 1,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  2,
+  1,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BASS",
+    "BASSOON",
+    "HARP",
+    "RECORDER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8967,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FOSTER",
+    "NURSE",
+    "RAISE",
+    "REAR"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8712,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BLOOM",
+    "BUD",
+    "CORONA",
+    "SPROUT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6223,
+   "n_alive": 35
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLOOM",
+    "BUD",
+    "SHOOT",
+    "SPROUT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6453,
+   "n_alive": 16
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CORONA",
+    "FLARE",
+    "LIGHT",
+    "RADIATION"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.214
+}

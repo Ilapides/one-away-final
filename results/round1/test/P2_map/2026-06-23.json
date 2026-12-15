@@ -1,0 +1,85 @@
+{
+ "pid": "2026-06-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FOXTROT",
+    "MODERN",
+    "SWING",
+    "TAP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5246,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FEATURED",
+    "POPULAR",
+    "RECENT",
+    "TRENDING"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7287,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DEED",
+    "FIREPLACE",
+    "MONEY",
+    "TOKEN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3042,
+   "n_alive": 35
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DEED",
+    "EARTH",
+    "FIREPLACE",
+    "TOKEN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3048,
+   "n_alive": 16
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "EARTH",
+    "EMPEROR",
+    "FIREPLACE",
+    "HOTEL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2772,
+   "n_alive": 9
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "DEED",
+    "EMPEROR",
+    "MONEY",
+    "TOKEN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4195,
+   "n_alive": 4
+  }
+ ],
+ "seconds": 0.179
+}

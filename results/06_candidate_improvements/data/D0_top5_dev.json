@@ -1,0 +1,9502 @@
+[
+ {
+  "pid": "2024-01-25",
+  "sid": 190,
+  "op": "hidden",
+  "sim": 0.7525825182178822,
+  "words": [
+   "ASSESS",
+   "CHARGE",
+   "HANDSOME",
+   "HIPPO"
+  ],
+  "transformed": [
+   "ass",
+   "cha",
+   "and",
+   "hip"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-01-25",
+  "sid": 93,
+  "op": "hidden",
+  "sim": 0.7518567965547339,
+  "words": [
+   "ASSESS",
+   "CHARACTER",
+   "CHARGE",
+   "HANDSOME"
+  ],
+  "transformed": [
+   "ass",
+   "act",
+   "cha",
+   "and"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-01-25",
+  "sid": 124,
+  "op": "hidden",
+  "sim": 0.7502787185960996,
+  "words": [
+   "ASSESS",
+   "CHARACTER",
+   "HANDSOME",
+   "HIPPO"
+  ],
+  "transformed": [
+   "ass",
+   "act",
+   "and",
+   "hip"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-01-25",
+  "sid": 205,
+  "op": "hidden",
+  "sim": 0.748985900629763,
+  "words": [
+   "ASSESS",
+   "CHARGE",
+   "HIPPO",
+   "POPULAR"
+  ],
+  "transformed": [
+   "ass",
+   "cha",
+   "hip",
+   "pop"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-01-25",
+  "sid": 341,
+  "op": "hidden",
+  "sim": 0.7478938500114727,
+  "words": [
+   "ASSESS",
+   "HANDSOME",
+   "HIPPO",
+   "POPULAR"
+  ],
+  "transformed": [
+   "ass",
+   "and",
+   "hip",
+   "pop"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-01-31",
+  "sid": 1248,
+  "op": "hidden",
+  "sim": 0.7576630499917005,
+  "words": [
+   "CHEER",
+   "FLORIST",
+   "GLEE",
+   "LIAR"
+  ],
+  "transformed": [
+   "hee",
+   "lori",
+   "lee",
+   "lia"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-01-31",
+  "sid": 1139,
+  "op": "hidden",
+  "sim": 0.7545423502690877,
+  "words": [
+   "CHEER",
+   "CHOIR",
+   "GLEE",
+   "LIAR"
+  ],
+  "transformed": [
+   "hee",
+   "choi",
+   "lee",
+   "lia"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-01-31",
+  "sid": 1413,
+  "op": "hidden",
+  "sim": 0.7484680264989768,
+  "words": [
+   "CHOIR",
+   "FLORIST",
+   "GLEE",
+   "LIAR"
+  ],
+  "transformed": [
+   "choi",
+   "lori",
+   "lee",
+   "lia"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-01-31",
+  "sid": 195,
+  "op": "hidden",
+  "sim": 0.7482134215112192,
+  "words": [
+   "BAND",
+   "CHEER",
+   "FIRE",
+   "OFFICIANT"
+  ],
+  "transformed": [
+   "and",
+   "hee",
+   "fir",
+   "off"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-01-31",
+  "sid": 1117,
+  "op": "hidden",
+  "sim": 0.7473181730350665,
+  "words": [
+   "CHEER",
+   "CHOIR",
+   "FIRE",
+   "GLEE"
+  ],
+  "transformed": [
+   "hee",
+   "choi",
+   "fir",
+   "lee"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-02-01",
+  "sid": 1734,
+  "op": "hidden",
+  "sim": 0.7406021830789206,
+  "words": [
+   "LOVER",
+   "PRUNE",
+   "RIPPED",
+   "SWOLE"
+  ],
+  "transformed": [
+   "over",
+   "run",
+   "rip",
+   "ole"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-02-01",
+  "sid": 1043,
+  "op": "hidden",
+  "sim": 0.7376551089501581,
+  "words": [
+   "BUILT",
+   "LOVER",
+   "RIPPED",
+   "SWOLE"
+  ],
+  "transformed": [
+   "bui",
+   "over",
+   "rip",
+   "ole"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-02-01",
+  "sid": 1035,
+  "op": "hidden",
+  "sim": 0.7353938062118943,
+  "words": [
+   "BUILT",
+   "LOVER",
+   "PRUNE",
+   "RIPPED"
+  ],
+  "transformed": [
+   "bui",
+   "over",
+   "run",
+   "rip"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-02-01",
+  "sid": 1089,
+  "op": "hidden",
+  "sim": 0.7313179176359598,
+  "words": [
+   "BUILT",
+   "PRUNE",
+   "RIPPED",
+   "SWOLE"
+  ],
+  "transformed": [
+   "bui",
+   "run",
+   "rip",
+   "ole"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-02-01",
+  "sid": 1036,
+  "op": "hidden",
+  "sim": 0.730373464501206,
+  "words": [
+   "BUILT",
+   "LOVER",
+   "PRUNE",
+   "SWOLE"
+  ],
+  "transformed": [
+   "bui",
+   "over",
+   "run",
+   "ole"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-02-26",
+  "sid": 1649,
+  "op": "hidden",
+  "sim": 0.8067976646697209,
+  "words": [
+   "MANNER",
+   "ROMANTIC",
+   "SOUR",
+   "SURREAL"
+  ],
+  "transformed": [
+   "man",
+   "man",
+   "our",
+   "real"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-02-26",
+  "sid": 1612,
+  "op": "hidden",
+  "sim": 0.8030253303705392,
+  "words": [
+   "MANNER",
+   "MEET",
+   "ROMANTIC",
+   "SOUR"
+  ],
+  "transformed": [
+   "man",
+   "mee",
+   "man",
+   "our"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-02-26",
+  "sid": 1650,
+  "op": "hidden",
+  "sim": 0.7989687322898277,
+  "words": [
+   "MANNER",
+   "ROMANTIC",
+   "SOUR",
+   "SWEET"
+  ],
+  "transformed": [
+   "man",
+   "man",
+   "our",
+   "wee"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-02-26",
+  "sid": 1500,
+  "op": "hidden",
+  "sim": 0.7988348481025381,
+  "words": [
+   "KIND",
+   "MANNER",
+   "ROMANTIC",
+   "SOUR"
+  ],
+  "transformed": [
+   "kin",
+   "man",
+   "man",
+   "our"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-02-26",
+  "sid": 995,
+  "op": "hidden",
+  "sim": 0.7984786322698781,
+  "words": [
+   "CONFRONT",
+   "MANNER",
+   "ROMANTIC",
+   "SOUR"
+  ],
+  "transformed": [
+   "front",
+   "man",
+   "man",
+   "our"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-02-28",
+  "sid": 100,
+  "op": "hidden",
+  "sim": 0.7524958795109717,
+  "words": [
+   "AMERICAN",
+   "CUBAN",
+   "DATE",
+   "STILETTO"
+  ],
+  "transformed": [
+   "can",
+   "ban",
+   "ate",
+   "let"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-02-28",
+  "sid": 167,
+  "op": "hidden",
+  "sim": 0.7518876989951039,
+  "words": [
+   "AMERICAN",
+   "CUBAN",
+   "STILETTO",
+   "WEDGE"
+  ],
+  "transformed": [
+   "can",
+   "ban",
+   "let",
+   "edge"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-02-28",
+  "sid": 10,
+  "op": "hidden",
+  "sim": 0.7499254209597077,
+  "words": [
+   "AMERICAN",
+   "BLUE",
+   "CUBAN",
+   "STILETTO"
+  ],
+  "transformed": [
+   "can",
+   "blu",
+   "ban",
+   "let"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-02-28",
+  "sid": 151,
+  "op": "hidden",
+  "sim": 0.7493011055103617,
+  "words": [
+   "AMERICAN",
+   "CUBAN",
+   "JEOPARDY",
+   "STILETTO"
+  ],
+  "transformed": [
+   "can",
+   "ban",
+   "par",
+   "let"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-02-28",
+  "sid": 160,
+  "op": "hidden",
+  "sim": 0.7488246622010505,
+  "words": [
+   "AMERICAN",
+   "CUBAN",
+   "POLE",
+   "STILETTO"
+  ],
+  "transformed": [
+   "can",
+   "ban",
+   "ole",
+   "let"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-04-06",
+  "sid": 883,
+  "op": "hidden",
+  "sim": 0.7706064984226906,
+  "words": [
+   "DESIRE",
+   "DRIVE",
+   "SUNGLASSES",
+   "WILL"
+  ],
+  "transformed": [
+   "sir",
+   "ive",
+   "ass",
+   "ill"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-04-06",
+  "sid": 848,
+  "op": "hidden",
+  "sim": 0.7686808987920127,
+  "words": [
+   "DESIRE",
+   "DRIVE",
+   "POWER",
+   "WILL"
+  ],
+  "transformed": [
+   "sir",
+   "ive",
+   "owe",
+   "ill"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-04-06",
+  "sid": 1239,
+  "op": "hidden",
+  "sim": 0.759858909430196,
+  "words": [
+   "DRIVE",
+   "POWER",
+   "SUNGLASSES",
+   "WILL"
+  ],
+  "transformed": [
+   "ive",
+   "owe",
+   "ass",
+   "ill"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-04-06",
+  "sid": 1019,
+  "op": "hidden",
+  "sim": 0.7594113117709567,
+  "words": [
+   "DESIRE",
+   "POWER",
+   "SUNGLASSES",
+   "WILL"
+  ],
+  "transformed": [
+   "sir",
+   "owe",
+   "ass",
+   "ill"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-04-06",
+  "sid": 881,
+  "op": "hidden",
+  "sim": 0.7583979299300463,
+  "words": [
+   "DESIRE",
+   "DRIVE",
+   "SHORTS",
+   "WILL"
+  ],
+  "transformed": [
+   "sir",
+   "ive",
+   "short",
+   "ill"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-04-09",
+  "sid": 628,
+  "op": "hidden",
+  "sim": 0.7477391983805188,
+  "words": [
+   "BRUSH",
+   "CREST",
+   "IRON",
+   "RANGE"
+  ],
+  "transformed": [
+   "rush",
+   "rest",
+   "ron",
+   "ran"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-04-09",
+  "sid": 604,
+  "op": "hidden",
+  "sim": 0.7465897374963107,
+  "words": [
+   "BRUSH",
+   "CREST",
+   "DRYER",
+   "RANGE"
+  ],
+  "transformed": [
+   "rush",
+   "rest",
+   "dry",
+   "ran"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-04-09",
+  "sid": 647,
+  "op": "hidden",
+  "sim": 0.746314065678274,
+  "words": [
+   "BRUSH",
+   "CREST",
+   "RANGE",
+   "STEEL"
+  ],
+  "transformed": [
+   "rush",
+   "rest",
+   "ran",
+   "tee"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-04-09",
+  "sid": 31,
+  "op": "hidden",
+  "sim": 0.744269952155728,
+  "words": [
+   "ARMS",
+   "BRUSH",
+   "CREST",
+   "RANGE"
+  ],
+  "transformed": [
+   "arm",
+   "rush",
+   "rest",
+   "ran"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-04-09",
+  "sid": 539,
+  "op": "hidden",
+  "sim": 0.7369702548374889,
+  "words": [
+   "BRUSH",
+   "COMB",
+   "CREST",
+   "RANGE"
+  ],
+  "transformed": [
+   "rush",
+   "com",
+   "rest",
+   "ran"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-04-20",
+  "sid": 1563,
+  "op": "hidden",
+  "sim": 0.7637203625281961,
+  "words": [
+   "GOATEE",
+   "HOGWASH",
+   "HORSEFEATHERS",
+   "SHEEPSHANK"
+  ],
+  "transformed": [
+   "ate",
+   "was",
+   "the",
+   "she"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-04-20",
+  "sid": 1595,
+  "op": "hidden",
+  "sim": 0.7622539596820604,
+  "words": [
+   "GOATEE",
+   "HORSEFEATHERS",
+   "PITCHFORK",
+   "SHEEPSHANK"
+  ],
+  "transformed": [
+   "ate",
+   "the",
+   "for",
+   "she"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-04-20",
+  "sid": 1770,
+  "op": "hidden",
+  "sim": 0.7609121620006986,
+  "words": [
+   "HOGWASH",
+   "HORSEFEATHERS",
+   "PITCHFORK",
+   "SHEEPSHANK"
+  ],
+  "transformed": [
+   "was",
+   "the",
+   "for",
+   "she"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-04-20",
+  "sid": 1597,
+  "op": "hidden",
+  "sim": 0.7602435720629476,
+  "words": [
+   "GOATEE",
+   "HORSEFEATHERS",
+   "POLE",
+   "SHEEPSHANK"
+  ],
+  "transformed": [
+   "ate",
+   "the",
+   "ole",
+   "she"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-04-20",
+  "sid": 1090,
+  "op": "hidden",
+  "sim": 0.759558001138993,
+  "words": [
+   "BOWLINE",
+   "HORSEFEATHERS",
+   "PITCHFORK",
+   "SHEEPSHANK"
+  ],
+  "transformed": [
+   "line",
+   "the",
+   "for",
+   "she"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-05-10",
+  "sid": 1070,
+  "op": "hidden",
+  "sim": 0.7538251219062859,
+  "words": [
+   "CHEEK",
+   "LEAD",
+   "MERCURY",
+   "NERVE"
+  ],
+  "transformed": [
+   "hee",
+   "lea",
+   "mer",
+   "ner"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-05-10",
+  "sid": 1049,
+  "op": "hidden",
+  "sim": 0.7534510416887512,
+  "words": [
+   "CHEEK",
+   "HARNESS",
+   "LEAD",
+   "MERCURY"
+  ],
+  "transformed": [
+   "hee",
+   "ness",
+   "lea",
+   "mer"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-05-10",
+  "sid": 964,
+  "op": "hidden",
+  "sim": 0.7526922346831676,
+  "words": [
+   "CHEEK",
+   "GALL",
+   "LEAD",
+   "MERCURY"
+  ],
+  "transformed": [
+   "hee",
+   "all",
+   "lea",
+   "mer"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-05-10",
+  "sid": 919,
+  "op": "hidden",
+  "sim": 0.7520505258835954,
+  "words": [
+   "CHEEK",
+   "FERRY",
+   "LEAD",
+   "MERCURY"
+  ],
+  "transformed": [
+   "hee",
+   "err",
+   "lea",
+   "mer"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-05-10",
+  "sid": 864,
+  "op": "hidden",
+  "sim": 0.7510430746658646,
+  "words": [
+   "CHEEK",
+   "COLLAR",
+   "LEAD",
+   "MERCURY"
+  ],
+  "transformed": [
+   "hee",
+   "col",
+   "lea",
+   "mer"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-05-14",
+  "sid": 405,
+  "op": "hidden",
+  "sim": 0.7278348263966486,
+  "words": [
+   "DINE",
+   "OUTLINE",
+   "PLAN",
+   "SHADY"
+  ],
+  "transformed": [
+   "din",
+   "out",
+   "lan",
+   "had"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-05-14",
+  "sid": 1270,
+  "op": "hidden",
+  "sim": 0.7274027980838778,
+  "words": [
+   "FEAST",
+   "OUTLINE",
+   "PICKINGS",
+   "SHADY"
+  ],
+  "transformed": [
+   "east",
+   "out",
+   "king",
+   "had"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-05-14",
+  "sid": 142,
+  "op": "hidden",
+  "sim": 0.7270519596723358,
+  "words": [
+   "DINE",
+   "ELLA",
+   "OUTLINE",
+   "PLAN"
+  ],
+  "transformed": [
+   "din",
+   "ell",
+   "out",
+   "lan"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-05-14",
+  "sid": 400,
+  "op": "hidden",
+  "sim": 0.7231727752730355,
+  "words": [
+   "DINE",
+   "OUTLINE",
+   "PICKINGS",
+   "SHADY"
+  ],
+  "transformed": [
+   "din",
+   "out",
+   "king",
+   "had"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-05-14",
+  "sid": 399,
+  "op": "hidden",
+  "sim": 0.7230565488082393,
+  "words": [
+   "DINE",
+   "OUTLINE",
+   "PICKINGS",
+   "PLAN"
+  ],
+  "transformed": [
+   "din",
+   "out",
+   "king",
+   "lan"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-05-26",
+  "sid": 98,
+  "op": "hidden",
+  "sim": 0.7408239283207304,
+  "words": [
+   "FRILL",
+   "GEEZ",
+   "GRIDDLE",
+   "SEIZE"
+  ],
+  "transformed": [
+   "ill",
+   "gee",
+   "rid",
+   "sei"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-05-26",
+  "sid": 160,
+  "op": "hidden",
+  "sim": 0.7393363628345168,
+  "words": [
+   "FRILL",
+   "GEEZ",
+   "SEIZE",
+   "TEASE"
+  ],
+  "transformed": [
+   "ill",
+   "gee",
+   "sei",
+   "tea"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-05-26",
+  "sid": 11,
+  "op": "hidden",
+  "sim": 0.7386355307587632,
+  "words": [
+   "FRILL",
+   "FRINGE",
+   "GEEZ",
+   "TRIM"
+  ],
+  "transformed": [
+   "ill",
+   "ring",
+   "gee",
+   "rim"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-05-26",
+  "sid": 100,
+  "op": "hidden",
+  "sim": 0.7334655658247636,
+  "words": [
+   "FRILL",
+   "GEEZ",
+   "GRIDDLE",
+   "TEASE"
+  ],
+  "transformed": [
+   "ill",
+   "gee",
+   "rid",
+   "tea"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-05-26",
+  "sid": 162,
+  "op": "hidden",
+  "sim": 0.7330876631564047,
+  "words": [
+   "FRILL",
+   "GEEZ",
+   "SEIZE",
+   "WISE"
+  ],
+  "transformed": [
+   "ill",
+   "gee",
+   "sei",
+   "wis"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-05-31",
+  "sid": 596,
+  "op": "hidden",
+  "sim": 0.7481821316885604,
+  "words": [
+   "CANON",
+   "HANDS",
+   "SNOWGLOBE",
+   "WHITNEY"
+  ],
+  "transformed": [
+   "can",
+   "and",
+   "now",
+   "hit"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-05-31",
+  "sid": 590,
+  "op": "hidden",
+  "sim": 0.747956926284569,
+  "words": [
+   "CANON",
+   "HANDS",
+   "RECORD",
+   "SNOWGLOBE"
+  ],
+  "transformed": [
+   "can",
+   "and",
+   "cord",
+   "now"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-05-31",
+  "sid": 597,
+  "op": "hidden",
+  "sim": 0.7476971692452561,
+  "words": [
+   "CANON",
+   "HANDS",
+   "SNOWGLOBE",
+   "WORKS"
+  ],
+  "transformed": [
+   "can",
+   "and",
+   "now",
+   "work"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-05-31",
+  "sid": 586,
+  "op": "hidden",
+  "sim": 0.7449496431251057,
+  "words": [
+   "CANON",
+   "HANDS",
+   "POLAROID",
+   "SNOWGLOBE"
+  ],
+  "transformed": [
+   "can",
+   "and",
+   "polar",
+   "now"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-05-31",
+  "sid": 541,
+  "op": "hidden",
+  "sim": 0.7447609295736711,
+  "words": [
+   "CANON",
+   "HANDS",
+   "HOOD",
+   "SNOWGLOBE"
+  ],
+  "transformed": [
+   "can",
+   "and",
+   "hoo",
+   "now"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-04",
+  "sid": 832,
+  "op": "hidden",
+  "sim": 0.7789933127915253,
+  "words": [
+   "CLEAR",
+   "CLEF",
+   "EARN",
+   "KEEL"
+  ],
+  "transformed": [
+   "ear",
+   "cle",
+   "ear",
+   "eel"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-04",
+  "sid": 949,
+  "op": "hidden",
+  "sim": 0.7772666740675911,
+  "words": [
+   "CLEAR",
+   "EARN",
+   "HATCH",
+   "KEEL"
+  ],
+  "transformed": [
+   "ear",
+   "ear",
+   "hat",
+   "eel"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-04",
+  "sid": 116,
+  "op": "hidden",
+  "sim": 0.7765908994191194,
+  "words": [
+   "BEARD",
+   "CLEAR",
+   "EARN",
+   "KEEL"
+  ],
+  "transformed": [
+   "bear",
+   "ear",
+   "ear",
+   "eel"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-04",
+  "sid": 956,
+  "op": "hidden",
+  "sim": 0.7721209869357032,
+  "words": [
+   "CLEAR",
+   "EARN",
+   "HATCH",
+   "SUITE"
+  ],
+  "transformed": [
+   "ear",
+   "ear",
+   "hat",
+   "suit"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-04",
+  "sid": 479,
+  "op": "hidden",
+  "sim": 0.7712678659946572,
+  "words": [
+   "BRIDGE",
+   "CLEAR",
+   "EARN",
+   "HATCH"
+  ],
+  "transformed": [
+   "rid",
+   "ear",
+   "ear",
+   "hat"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-05",
+  "sid": 1176,
+  "op": "drop_first",
+  "sim": 0.8012929809198232,
+  "words": [
+   "KIND",
+   "NICE",
+   "RING",
+   "WING"
+  ],
+  "transformed": [
+   "ind",
+   "ice",
+   "ing",
+   "ing"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-05",
+  "sid": 1247,
+  "op": "drop_first",
+  "sim": 0.7915490298112452,
+  "words": [
+   "KIND",
+   "RING",
+   "SICK",
+   "WING"
+  ],
+  "transformed": [
+   "ind",
+   "ing",
+   "ick",
+   "ing"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-05",
+  "sid": 1267,
+  "op": "drop_first",
+  "sim": 0.7783459185359769,
+  "words": [
+   "KIND",
+   "RING",
+   "TENDER",
+   "WING"
+  ],
+  "transformed": [
+   "ind",
+   "ing",
+   "ender",
+   "ing"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-05",
+  "sid": 1258,
+  "op": "drop_first",
+  "sim": 0.7777629069192105,
+  "words": [
+   "KIND",
+   "RING",
+   "STICK",
+   "WING"
+  ],
+  "transformed": [
+   "ind",
+   "ing",
+   "tick",
+   "ing"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-05",
+  "sid": 1532,
+  "op": "drop_first",
+  "sim": 0.7769846631847751,
+  "words": [
+   "NICE",
+   "RING",
+   "SICK",
+   "WING"
+  ],
+  "transformed": [
+   "ice",
+   "ing",
+   "ick",
+   "ing"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-20",
+  "sid": 1746,
+  "op": "hidden",
+  "sim": 0.7554952323944372,
+  "words": [
+   "MIRROR",
+   "SINK",
+   "SINKER",
+   "STRIKE"
+  ],
+  "transformed": [
+   "mir",
+   "sin",
+   "sin",
+   "tri"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-20",
+  "sid": 1690,
+  "op": "hidden",
+  "sim": 0.7461868671189689,
+  "words": [
+   "LINE",
+   "SINK",
+   "SINKER",
+   "STRIKE"
+  ],
+  "transformed": [
+   "lin",
+   "sin",
+   "sin",
+   "tri"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-20",
+  "sid": 1819,
+  "op": "hidden",
+  "sim": 0.7446888470885935,
+  "words": [
+   "SINK",
+   "SINKER",
+   "STRIKE",
+   "WASHER"
+  ],
+  "transformed": [
+   "sin",
+   "sin",
+   "tri",
+   "was"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-20",
+  "sid": 1632,
+  "op": "hidden",
+  "sim": 0.741786096965499,
+  "words": [
+   "LINE",
+   "MIRROR",
+   "SINK",
+   "SINKER"
+  ],
+  "transformed": [
+   "lin",
+   "mir",
+   "sin",
+   "sin"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-20",
+  "sid": 1321,
+  "op": "hidden",
+  "sim": 0.7416135498109669,
+  "words": [
+   "DRYER",
+   "SINK",
+   "SINKER",
+   "STRIKE"
+  ],
+  "transformed": [
+   "dry",
+   "sin",
+   "sin",
+   "tri"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-21",
+  "sid": 343,
+  "op": "hidden",
+  "sim": 0.8780130861275618,
+  "words": [
+   "BUMPER-TO-BUMPER",
+   "GO-AHEAD",
+   "MERRY-GO-ROUND",
+   "RAGS-TO-RICHES"
+  ],
+  "transformed": [
+   "-to",
+   "go-",
+   "-go",
+   "-to"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-21",
+  "sid": 273,
+  "op": "hidden",
+  "sim": 0.865876300128028,
+  "words": [
+   "BUMPER-TO-BUMPER",
+   "DAVID-AND-GOLIATH",
+   "RAGS-TO-RICHES",
+   "TILT-A-WHIRL"
+  ],
+  "transformed": [
+   "-to",
+   "and-",
+   "-to",
+   "-a-"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-21",
+  "sid": 403,
+  "op": "hidden",
+  "sim": 0.8654076535614559,
+  "words": [
+   "BUMPER-TO-BUMPER",
+   "MERRY-GO-ROUND",
+   "RAGS-TO-RICHES",
+   "TILT-A-WHIRL"
+  ],
+  "transformed": [
+   "-to",
+   "-go",
+   "-to",
+   "-a-"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-21",
+  "sid": 432,
+  "op": "hidden",
+  "sim": 0.8615758684548264,
+  "words": [
+   "BUMPER-TO-BUMPER",
+   "RAGS-TO-RICHES",
+   "THUMBS-UP",
+   "TILT-A-WHIRL"
+  ],
+  "transformed": [
+   "-to",
+   "-to",
+   "-up",
+   "-a-"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-21",
+  "sid": 354,
+  "op": "hidden",
+  "sim": 0.8582534103055292,
+  "words": [
+   "BUMPER-TO-BUMPER",
+   "GO-AHEAD",
+   "RAGS-TO-RICHES",
+   "TILT-A-WHIRL"
+  ],
+  "transformed": [
+   "-to",
+   "go-",
+   "-to",
+   "-a-"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-26",
+  "sid": 919,
+  "op": "hidden",
+  "sim": 0.7538167653996423,
+  "words": [
+   "AUDIENCE",
+   "DEMAND",
+   "OUTLET",
+   "PERSONAL"
+  ],
+  "transformed": [
+   "die",
+   "and",
+   "out",
+   "person"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-26",
+  "sid": 1072,
+  "op": "hidden",
+  "sim": 0.7511334781029211,
+  "words": [
+   "AUDIENCE",
+   "OUTLET",
+   "PERSONAL",
+   "PRIVATE"
+  ],
+  "transformed": [
+   "die",
+   "out",
+   "person",
+   "ate"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-26",
+  "sid": 1459,
+  "op": "hidden",
+  "sim": 0.7502114801920498,
+  "words": [
+   "DEMAND",
+   "OUTLET",
+   "PERSONAL",
+   "WANT"
+  ],
+  "transformed": [
+   "and",
+   "out",
+   "person",
+   "ant"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-26",
+  "sid": 1457,
+  "op": "hidden",
+  "sim": 0.7492483839785501,
+  "words": [
+   "DEMAND",
+   "OUTLET",
+   "PERSONAL",
+   "PRIVATE"
+  ],
+  "transformed": [
+   "and",
+   "out",
+   "person",
+   "ate"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-26",
+  "sid": 1074,
+  "op": "hidden",
+  "sim": 0.7487865346404994,
+  "words": [
+   "AUDIENCE",
+   "OUTLET",
+   "PERSONAL",
+   "WANT"
+  ],
+  "transformed": [
+   "die",
+   "out",
+   "person",
+   "ant"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-29",
+  "sid": 1750,
+  "op": "homophone",
+  "sim": 0.8770227719940805,
+  "words": [
+   "TO",
+   "TOO",
+   "TUE",
+   "TWO"
+  ],
+  "transformed": [
+   "two",
+   "two",
+   "two",
+   "too"
+  ],
+  "is_true": true
+ },
+ {
+  "pid": "2024-06-29",
+  "sid": 1638,
+  "op": "homophone",
+  "sim": 0.8682139056808823,
+  "words": [
+   "SUN",
+   "TO",
+   "TOO",
+   "TUE"
+  ],
+  "transformed": [
+   "son",
+   "two",
+   "two",
+   "two"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-29",
+  "sid": 1752,
+  "op": "homophone",
+  "sim": 0.8587204411085648,
+  "words": [
+   "TO",
+   "TOO",
+   "TUE",
+   "WALL"
+  ],
+  "transformed": [
+   "two",
+   "two",
+   "two",
+   "wal"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-29",
+  "sid": 1049,
+  "op": "homophone",
+  "sim": 0.8528150605121848,
+  "words": [
+   "MAY",
+   "TO",
+   "TOO",
+   "TUE"
+  ],
+  "transformed": [
+   "mae",
+   "two",
+   "two",
+   "two"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-06-29",
+  "sid": 1694,
+  "op": "homophone",
+  "sim": 0.8515215424514473,
+  "words": [
+   "TIE",
+   "TO",
+   "TOO",
+   "TUE"
+  ],
+  "transformed": [
+   "thai",
+   "two",
+   "two",
+   "two"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-07-16",
+  "sid": 1757,
+  "op": "hidden",
+  "sim": 0.7372138393078767,
+  "words": [
+   "PILOT",
+   "PIPER",
+   "RABBIT",
+   "TESTY"
+  ],
+  "transformed": [
+   "lot",
+   "per",
+   "bit",
+   "test"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-07-16",
+  "sid": 1764,
+  "op": "hidden",
+  "sim": 0.7359278549094984,
+  "words": [
+   "PILOT",
+   "PIPER",
+   "TESTY",
+   "TRIAL"
+  ],
+  "transformed": [
+   "lot",
+   "per",
+   "test",
+   "tri"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-07-16",
+  "sid": 767,
+  "op": "hidden",
+  "sim": 0.7347291313017491,
+  "words": [
+   "EXPLORATORY",
+   "PILOT",
+   "PIPER",
+   "TESTY"
+  ],
+  "transformed": [
+   "rat",
+   "lot",
+   "per",
+   "test"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-07-16",
+  "sid": 764,
+  "op": "hidden",
+  "sim": 0.7347016460429466,
+  "words": [
+   "EXPLORATORY",
+   "PILOT",
+   "PIPER",
+   "RABBIT"
+  ],
+  "transformed": [
+   "rat",
+   "lot",
+   "per",
+   "bit"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-07-16",
+  "sid": 1753,
+  "op": "hidden",
+  "sim": 0.7343408697310854,
+  "words": [
+   "PILOT",
+   "PIPER",
+   "PRELIMINARY",
+   "TESTY"
+  ],
+  "transformed": [
+   "lot",
+   "per",
+   "pre",
+   "test"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-07-19",
+  "sid": 734,
+  "op": "hidden",
+  "sim": 0.7605827097931078,
+  "words": [
+   "COFFEE",
+   "LOVER",
+   "SWEETHEART",
+   "WATER"
+  ],
+  "transformed": [
+   "off",
+   "over",
+   "the",
+   "ate"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-07-19",
+  "sid": 495,
+  "op": "hidden",
+  "sim": 0.7601318385676966,
+  "words": [
+   "COFFEE",
+   "DIESEL",
+   "LOVER",
+   "SWEETHEART"
+  ],
+  "transformed": [
+   "off",
+   "die",
+   "over",
+   "the"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-07-19",
+  "sid": 723,
+  "op": "hidden",
+  "sim": 0.7569979627704332,
+  "words": [
+   "COFFEE",
+   "LOVER",
+   "PREMIUM",
+   "SWEETHEART"
+  ],
+  "transformed": [
+   "off",
+   "over",
+   "pre",
+   "the"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-07-19",
+  "sid": 705,
+  "op": "hidden",
+  "sim": 0.7497354978145981,
+  "words": [
+   "COFFEE",
+   "LOVER",
+   "PERIODIC",
+   "SWEETHEART"
+  ],
+  "transformed": [
+   "off",
+   "over",
+   "per",
+   "the"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-07-19",
+  "sid": 1020,
+  "op": "hidden",
+  "sim": 0.7496493913277421,
+  "words": [
+   "DIESEL",
+   "LOVER",
+   "SWEETHEART",
+   "WATER"
+  ],
+  "transformed": [
+   "die",
+   "over",
+   "the",
+   "ate"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-08-21",
+  "sid": 157,
+  "op": "hidden",
+  "sim": 0.8107718883261313,
+  "words": [
+   "BALLOON",
+   "BASKETBALL",
+   "PLASTER",
+   "SOUR"
+  ],
+  "transformed": [
+   "all",
+   "all",
+   "last",
+   "our"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-08-21",
+  "sid": 135,
+  "op": "hidden",
+  "sim": 0.7902050447122475,
+  "words": [
+   "BALLOON",
+   "BASKETBALL",
+   "FLOATIE",
+   "PLASTER"
+  ],
+  "transformed": [
+   "all",
+   "all",
+   "tie",
+   "last"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-08-21",
+  "sid": 164,
+  "op": "hidden",
+  "sim": 0.7882561081279911,
+  "words": [
+   "BALLOON",
+   "BASKETBALL",
+   "SLING",
+   "SOUR"
+  ],
+  "transformed": [
+   "all",
+   "all",
+   "ing",
+   "our"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-08-21",
+  "sid": 166,
+  "op": "hidden",
+  "sim": 0.7880006061256898,
+  "words": [
+   "BALLOON",
+   "BASKETBALL",
+   "SMEAR",
+   "SOUR"
+  ],
+  "transformed": [
+   "all",
+   "all",
+   "ear",
+   "our"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-08-21",
+  "sid": 156,
+  "op": "hidden",
+  "sim": 0.787874585848405,
+  "words": [
+   "BALLOON",
+   "BASKETBALL",
+   "PLASTER",
+   "SMEAR"
+  ],
+  "transformed": [
+   "all",
+   "all",
+   "last",
+   "ear"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-08-26",
+  "sid": 830,
+  "op": "hidden",
+  "sim": 0.7244881452135631,
+  "words": [
+   "BLESSING",
+   "CONSENT",
+   "LIFESAVER",
+   "LOAF"
+  ],
+  "transformed": [
+   "less",
+   "sent",
+   "life",
+   "loa"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-08-26",
+  "sid": 1325,
+  "op": "hidden",
+  "sim": 0.7219617278972779,
+  "words": [
+   "HOOK",
+   "LIFESAVER",
+   "LOAF",
+   "SHANK"
+  ],
+  "transformed": [
+   "hoo",
+   "life",
+   "loa",
+   "han"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-08-26",
+  "sid": 1286,
+  "op": "hidden",
+  "sim": 0.7219220405764962,
+  "words": [
+   "CONSENT",
+   "SLICE",
+   "TIRE",
+   "WREATH"
+  ],
+  "transformed": [
+   "sent",
+   "ice",
+   "ire",
+   "eat"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-08-26",
+  "sid": 839,
+  "op": "hidden",
+  "sim": 0.721792920508607,
+  "words": [
+   "BLESSING",
+   "CONSENT",
+   "LIFESAVER",
+   "WREATH"
+  ],
+  "transformed": [
+   "less",
+   "sent",
+   "life",
+   "eat"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-08-26",
+  "sid": 1168,
+  "op": "hidden",
+  "sim": 0.7209632706583656,
+  "words": [
+   "CONSENT",
+   "LIFESAVER",
+   "LOAF",
+   "WREATH"
+  ],
+  "transformed": [
+   "sent",
+   "life",
+   "loa",
+   "eat"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-08-27",
+  "sid": 353,
+  "op": "hidden",
+  "sim": 0.7422362772147747,
+  "words": [
+   "BASEBALL",
+   "FIRE",
+   "KICK",
+   "SPICE"
+  ],
+  "transformed": [
+   "all",
+   "fir",
+   "ick",
+   "ice"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-08-27",
+  "sid": 1665,
+  "op": "hidden",
+  "sim": 0.7412729554890823,
+  "words": [
+   "FIRE",
+   "KICK",
+   "ROAR",
+   "SPICE"
+  ],
+  "transformed": [
+   "fir",
+   "ick",
+   "oar",
+   "ice"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-08-27",
+  "sid": 1671,
+  "op": "hidden",
+  "sim": 0.740799532408876,
+  "words": [
+   "FIRE",
+   "KICK",
+   "SPICE",
+   "TAROT"
+  ],
+  "transformed": [
+   "fir",
+   "ick",
+   "ice",
+   "rot"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-08-27",
+  "sid": 717,
+  "op": "hidden",
+  "sim": 0.7404718441561139,
+  "words": [
+   "BOOM",
+   "FIRE",
+   "KICK",
+   "SPICE"
+  ],
+  "transformed": [
+   "boo",
+   "fir",
+   "ick",
+   "ice"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-08-27",
+  "sid": 1508,
+  "op": "hidden",
+  "sim": 0.7396383745321446,
+  "words": [
+   "CRASH",
+   "FIRE",
+   "KICK",
+   "SPICE"
+  ],
+  "transformed": [
+   "ash",
+   "fir",
+   "ick",
+   "ice"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-09-08",
+  "sid": 1134,
+  "op": "hidden",
+  "sim": 0.80997924668171,
+  "words": [
+   "BEAT",
+   "BISHOP",
+   "PET SHOP",
+   "PREHEAT"
+  ],
+  "transformed": [
+   "eat",
+   "shop",
+   "shop",
+   "eat"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-09-08",
+  "sid": 1198,
+  "op": "hidden",
+  "sim": 0.7665854870084551,
+  "words": [
+   "BEAT",
+   "FROST",
+   "PREHEAT",
+   "THROB"
+  ],
+  "transformed": [
+   "eat",
+   "fro",
+   "eat",
+   "rob"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-09-08",
+  "sid": 835,
+  "op": "hidden",
+  "sim": 0.7630709600175768,
+  "words": [
+   "BEACH",
+   "BEAT",
+   "FROST",
+   "PREHEAT"
+  ],
+  "transformed": [
+   "each",
+   "eat",
+   "fro",
+   "eat"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-09-08",
+  "sid": 1110,
+  "op": "hidden",
+  "sim": 0.7630060888306206,
+  "words": [
+   "BEAT",
+   "BISHOP",
+   "FROST",
+   "PREHEAT"
+  ],
+  "transformed": [
+   "eat",
+   "shop",
+   "fro",
+   "eat"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-09-08",
+  "sid": 1179,
+  "op": "hidden",
+  "sim": 0.7630060888306206,
+  "words": [
+   "BEAT",
+   "FROST",
+   "PET SHOP",
+   "PREHEAT"
+  ],
+  "transformed": [
+   "eat",
+   "fro",
+   "shop",
+   "eat"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-09-09",
+  "sid": 700,
+  "op": "drop_first",
+  "sim": 0.7504492156181458,
+  "words": [
+   "BLUSH",
+   "FLIGHT",
+   "FLUSH",
+   "GLOW"
+  ],
+  "transformed": [
+   "lush",
+   "light",
+   "lush",
+   "low"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-09-09",
+  "sid": 702,
+  "op": "drop_first",
+  "sim": 0.7465232611180587,
+  "words": [
+   "BLUSH",
+   "FLIGHT",
+   "FLUSH",
+   "PLATTER"
+  ],
+  "transformed": [
+   "lush",
+   "light",
+   "lush",
+   "latter"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-09-09",
+  "sid": 743,
+  "op": "drop_first",
+  "sim": 0.7453512816004749,
+  "words": [
+   "BLUSH",
+   "FLUSH",
+   "GLOW",
+   "PLATTER"
+  ],
+  "transformed": [
+   "lush",
+   "lush",
+   "low",
+   "latter"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-09-09",
+  "sid": 488,
+  "op": "drop_first",
+  "sim": 0.7451894181171688,
+  "words": [
+   "BLUSH",
+   "BURN",
+   "FLIGHT",
+   "FLUSH"
+  ],
+  "transformed": [
+   "lush",
+   "urn",
+   "light",
+   "lush"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-09-09",
+  "sid": 500,
+  "op": "drop_first",
+  "sim": 0.7418707011795359,
+  "words": [
+   "BLUSH",
+   "BURN",
+   "FLUSH",
+   "PLATTER"
+  ],
+  "transformed": [
+   "lush",
+   "urn",
+   "lush",
+   "latter"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-09-16",
+  "sid": 881,
+  "op": "hidden",
+  "sim": 0.7796297933899635,
+  "words": [
+   "CHEESE",
+   "CHIEF",
+   "PREMIER",
+   "SUPREME"
+  ],
+  "transformed": [
+   "hee",
+   "chi",
+   "pre",
+   "pre"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-09-16",
+  "sid": 1066,
+  "op": "hidden",
+  "sim": 0.7793251948794316,
+  "words": [
+   "CHEESE",
+   "MUSH",
+   "PREMIER",
+   "SUPREME"
+  ],
+  "transformed": [
+   "hee",
+   "mus",
+   "pre",
+   "pre"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-09-16",
+  "sid": 981,
+  "op": "hidden",
+  "sim": 0.7790519335692806,
+  "words": [
+   "CHEESE",
+   "GRADUATE",
+   "PREMIER",
+   "SUPREME"
+  ],
+  "transformed": [
+   "hee",
+   "ate",
+   "pre",
+   "pre"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-09-16",
+  "sid": 447,
+  "op": "hidden",
+  "sim": 0.7754121286520209,
+  "words": [
+   "BOTTLE",
+   "PINEAPPLE",
+   "PREMIER",
+   "SUPREME"
+  ],
+  "transformed": [
+   "bot",
+   "app",
+   "pre",
+   "pre"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-09-16",
+  "sid": 416,
+  "op": "hidden",
+  "sim": 0.7754098100991093,
+  "words": [
+   "BOTTLE",
+   "MUSH",
+   "PREMIER",
+   "SUPREME"
+  ],
+  "transformed": [
+   "bot",
+   "mus",
+   "pre",
+   "pre"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-10-18",
+  "sid": 879,
+  "op": "hidden",
+  "sim": 0.748185723393889,
+  "words": [
+   "CHANCE",
+   "CHARGE",
+   "RIVER",
+   "SHOT"
+  ],
+  "transformed": [
+   "chan",
+   "cha",
+   "ive",
+   "hot"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-10-18",
+  "sid": 854,
+  "op": "hidden",
+  "sim": 0.7476153910139356,
+  "words": [
+   "CHANCE",
+   "CHARGE",
+   "KINDLE",
+   "SHOT"
+  ],
+  "transformed": [
+   "chan",
+   "cha",
+   "kind",
+   "hot"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-10-18",
+  "sid": 1244,
+  "op": "hidden",
+  "sim": 0.7468934519823534,
+  "words": [
+   "CHARGE",
+   "KINDLE",
+   "MISS",
+   "RIVER"
+  ],
+  "transformed": [
+   "cha",
+   "kind",
+   "mis",
+   "ive"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-10-18",
+  "sid": 875,
+  "op": "hidden",
+  "sim": 0.7467041773360729,
+  "words": [
+   "CHANCE",
+   "CHARGE",
+   "RAINFOREST",
+   "RIVER"
+  ],
+  "transformed": [
+   "chan",
+   "cha",
+   "for",
+   "ive"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-10-18",
+  "sid": 1263,
+  "op": "hidden",
+  "sim": 0.7465816722947894,
+  "words": [
+   "CHARGE",
+   "KINDLE",
+   "RIVER",
+   "SHOT"
+  ],
+  "transformed": [
+   "cha",
+   "kind",
+   "ive",
+   "hot"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-10-19",
+  "sid": 1520,
+  "op": "hidden",
+  "sim": 0.7878830356901858,
+  "words": [
+   "INSPIRE",
+   "INSULT",
+   "PROMPT",
+   "PROVOKE"
+  ],
+  "transformed": [
+   "ins",
+   "ins",
+   "pro",
+   "pro"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-10-19",
+  "sid": 1329,
+  "op": "hidden",
+  "sim": 0.7775241245037052,
+  "words": [
+   "INCENSE",
+   "INSPIRE",
+   "INSULT",
+   "NETTLE"
+  ],
+  "transformed": [
+   "inc",
+   "ins",
+   "ins",
+   "net"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-10-19",
+  "sid": 235,
+  "op": "hidden",
+  "sim": 0.77612980385799,
+  "words": [
+   "CANDLE",
+   "INCENSE",
+   "INSPIRE",
+   "INSULT"
+  ],
+  "transformed": [
+   "and",
+   "inc",
+   "ins",
+   "ins"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-10-19",
+  "sid": 1327,
+  "op": "hidden",
+  "sim": 0.7749303903177537,
+  "words": [
+   "INCENSE",
+   "INSPIRE",
+   "INSULT",
+   "MADDEN"
+  ],
+  "transformed": [
+   "inc",
+   "ins",
+   "ins",
+   "add"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-10-19",
+  "sid": 429,
+  "op": "hidden",
+  "sim": 0.7741301030740294,
+  "words": [
+   "CANDLE",
+   "MADDEN",
+   "PROMPT",
+   "PROVOKE"
+  ],
+  "transformed": [
+   "and",
+   "add",
+   "pro",
+   "pro"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-11-09",
+  "sid": 1095,
+  "op": "hidden",
+  "sim": 0.772185741215281,
+  "words": [
+   "EXPONENT",
+   "SHRED",
+   "THRONE",
+   "TRACE"
+  ],
+  "transformed": [
+   "one",
+   "red",
+   "one",
+   "race"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-11-09",
+  "sid": 508,
+  "op": "hidden",
+  "sim": 0.7690116665567807,
+  "words": [
+   "BENT",
+   "EXPONENT",
+   "RADICAL",
+   "THRONE"
+  ],
+  "transformed": [
+   "ben",
+   "one",
+   "cal",
+   "one"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-11-09",
+  "sid": 523,
+  "op": "hidden",
+  "sim": 0.7683242052478779,
+  "words": [
+   "BENT",
+   "EXPONENT",
+   "SHRED",
+   "THRONE"
+  ],
+  "transformed": [
+   "ben",
+   "one",
+   "red",
+   "one"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-11-09",
+  "sid": 528,
+  "op": "hidden",
+  "sim": 0.7682249520308426,
+  "words": [
+   "BENT",
+   "EXPONENT",
+   "THRONE",
+   "TWISTED"
+  ],
+  "transformed": [
+   "ben",
+   "one",
+   "one",
+   "ted"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-11-09",
+  "sid": 501,
+  "op": "hidden",
+  "sim": 0.7647512624770837,
+  "words": [
+   "BENT",
+   "EXPONENT",
+   "POWER",
+   "THRONE"
+  ],
+  "transformed": [
+   "ben",
+   "one",
+   "owe",
+   "one"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-11-10",
+  "sid": 813,
+  "op": "hidden",
+  "sim": 0.8034186766982735,
+  "words": [
+   "COWBOY",
+   "SHEPHERD",
+   "SWING",
+   "USHER"
+  ],
+  "transformed": [
+   "boy",
+   "her",
+   "win",
+   "her"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-11-10",
+  "sid": 1688,
+  "op": "hidden",
+  "sim": 0.7945157379899749,
+  "words": [
+   "PENDULUM",
+   "SHEPHERD",
+   "SWING",
+   "USHER"
+  ],
+  "transformed": [
+   "end",
+   "her",
+   "win",
+   "her"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-11-10",
+  "sid": 1799,
+  "op": "hidden",
+  "sim": 0.7916292645984706,
+  "words": [
+   "RAVEN",
+   "SHEPHERD",
+   "SWING",
+   "USHER"
+  ],
+  "transformed": [
+   "ave",
+   "her",
+   "win",
+   "her"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-11-10",
+  "sid": 1099,
+  "op": "hidden",
+  "sim": 0.791098650126009,
+  "words": [
+   "CYLINDER",
+   "SHEPHERD",
+   "SWING",
+   "USHER"
+  ],
+  "transformed": [
+   "der",
+   "her",
+   "win",
+   "her"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-11-10",
+  "sid": 1816,
+  "op": "hidden",
+  "sim": 0.7905048927032531,
+  "words": [
+   "SHEPHERD",
+   "STEER",
+   "SWING",
+   "USHER"
+  ],
+  "transformed": [
+   "her",
+   "tee",
+   "win",
+   "her"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-11-12",
+  "sid": 552,
+  "op": "hidden",
+  "sim": 0.7496289420495615,
+  "words": [
+   "BLINDFOLD",
+   "CLOVE",
+   "FLORET",
+   "STORAGE"
+  ],
+  "transformed": [
+   "old",
+   "love",
+   "ore",
+   "age"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-11-12",
+  "sid": 465,
+  "op": "hidden",
+  "sim": 0.7472642267242765,
+  "words": [
+   "BLINDFOLD",
+   "CARP",
+   "CLOVE",
+   "STORAGE"
+  ],
+  "transformed": [
+   "old",
+   "car",
+   "love",
+   "age"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-11-12",
+  "sid": 598,
+  "op": "hidden",
+  "sim": 0.7465679072549936,
+  "words": [
+   "BLINDFOLD",
+   "CLOVE",
+   "STORAGE",
+   "SWORD"
+  ],
+  "transformed": [
+   "old",
+   "love",
+   "age",
+   "word"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-11-12",
+  "sid": 594,
+  "op": "hidden",
+  "sim": 0.7458880214118722,
+  "words": [
+   "BLINDFOLD",
+   "CLOVE",
+   "SPEED",
+   "STORAGE"
+  ],
+  "transformed": [
+   "old",
+   "love",
+   "pee",
+   "age"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-11-12",
+  "sid": 582,
+  "op": "hidden",
+  "sim": 0.7451352899460906,
+  "words": [
+   "BLINDFOLD",
+   "CLOVE",
+   "ROBE",
+   "STORAGE"
+  ],
+  "transformed": [
+   "old",
+   "love",
+   "rob",
+   "age"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-11-24",
+  "sid": 881,
+  "op": "hidden",
+  "sim": 0.7413903798494186,
+  "words": [
+   "HEAVE",
+   "HOUSE",
+   "TRANCE",
+   "WEDNESDAY"
+  ],
+  "transformed": [
+   "ave",
+   "use",
+   "ran",
+   "day"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-11-24",
+  "sid": 1102,
+  "op": "hidden",
+  "sim": 0.739408483580858,
+  "words": [
+   "HEAVE",
+   "TRANCE",
+   "TRAY",
+   "WEDNESDAY"
+  ],
+  "transformed": [
+   "ave",
+   "ran",
+   "ray",
+   "day"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-11-24",
+  "sid": 1607,
+  "op": "hidden",
+  "sim": 0.73925256319056,
+  "words": [
+   "JUNGLE",
+   "TRANCE",
+   "TRAY",
+   "WEDNESDAY"
+  ],
+  "transformed": [
+   "jun",
+   "ran",
+   "ray",
+   "day"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-11-24",
+  "sid": 1594,
+  "op": "hidden",
+  "sim": 0.7370173949086104,
+  "words": [
+   "JUNGLE",
+   "REEL",
+   "TRANCE",
+   "TRAY"
+  ],
+  "transformed": [
+   "jun",
+   "eel",
+   "ran",
+   "ray"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-11-24",
+  "sid": 1598,
+  "op": "hidden",
+  "sim": 0.7365209381168828,
+  "words": [
+   "JUNGLE",
+   "REEL",
+   "TRAY",
+   "WEDNESDAY"
+  ],
+  "transformed": [
+   "jun",
+   "eel",
+   "ray",
+   "day"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-12-10",
+  "sid": 189,
+  "op": "hidden",
+  "sim": 0.8089921715564615,
+  "words": [
+   "CALL",
+   "FISH",
+   "INLAND",
+   "WANDA"
+  ],
+  "transformed": [
+   "all",
+   "ish",
+   "and",
+   "and"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-12-10",
+  "sid": 334,
+  "op": "hidden",
+  "sim": 0.8003129456258867,
+  "words": [
+   "CALL",
+   "INLAND",
+   "TOUCHDOWN",
+   "WANDA"
+  ],
+  "transformed": [
+   "all",
+   "and",
+   "down",
+   "and"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-12-10",
+  "sid": 313,
+  "op": "hidden",
+  "sim": 0.7963011530154467,
+  "words": [
+   "CALL",
+   "INLAND",
+   "OLIVIA",
+   "WANDA"
+  ],
+  "transformed": [
+   "all",
+   "and",
+   "via",
+   "and"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-12-10",
+  "sid": 331,
+  "op": "hidden",
+  "sim": 0.794897329228875,
+  "words": [
+   "CALL",
+   "INLAND",
+   "TAKEOFF",
+   "WANDA"
+  ],
+  "transformed": [
+   "all",
+   "and",
+   "off",
+   "and"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-12-10",
+  "sid": 333,
+  "op": "hidden",
+  "sim": 0.7911362216114327,
+  "words": [
+   "CALL",
+   "INLAND",
+   "TAXI",
+   "WANDA"
+  ],
+  "transformed": [
+   "all",
+   "and",
+   "tax",
+   "and"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-12-24",
+  "sid": 407,
+  "op": "hidden",
+  "sim": 0.7807195750368504,
+  "words": [
+   "BEARS",
+   "INTIMATE",
+   "LIONS",
+   "TIGERS"
+  ],
+  "transformed": [
+   "bear",
+   "mate",
+   "lion",
+   "tiger"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-12-24",
+  "sid": 64,
+  "op": "hidden",
+  "sim": 0.775774280047834,
+  "words": [
+   "BEARS",
+   "BEES",
+   "INTIMATE",
+   "LIONS"
+  ],
+  "transformed": [
+   "bear",
+   "bee",
+   "mate",
+   "lion"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-12-24",
+  "sid": 78,
+  "op": "drop_last",
+  "sim": 0.7720937187629983,
+  "words": [
+   "BEARS",
+   "BEES",
+   "LIONS",
+   "TIGERS"
+  ],
+  "transformed": [
+   "bear",
+   "bee",
+   "lion",
+   "tiger"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-12-24",
+  "sid": 78,
+  "op": "hidden",
+  "sim": 0.7720937187629983,
+  "words": [
+   "BEARS",
+   "BEES",
+   "LIONS",
+   "TIGERS"
+  ],
+  "transformed": [
+   "bear",
+   "bee",
+   "lion",
+   "tiger"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2024-12-24",
+  "sid": 408,
+  "op": "hidden",
+  "sim": 0.7658047409447843,
+  "words": [
+   "BEARS",
+   "INTIMATE",
+   "LIONS",
+   "TIGHT"
+  ],
+  "transformed": [
+   "bear",
+   "mate",
+   "lion",
+   "ight"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-01-07",
+  "sid": 1750,
+  "op": "hidden",
+  "sim": 0.7614426404695926,
+  "words": [
+   "DOO-WOP",
+   "ENOUGH",
+   "ESSAYS",
+   "LOVE"
+  ],
+  "transformed": [
+   "o-w",
+   "ugh",
+   "say",
+   "ove"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-01-07",
+  "sid": 1766,
+  "op": "hidden",
+  "sim": 0.759276100261889,
+  "words": [
+   "DOO-WOP",
+   "ESSAYS",
+   "LOVE",
+   "PART ONE"
+  ],
+  "transformed": [
+   "o-w",
+   "say",
+   "ove",
+   "one"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-01-07",
+  "sid": 1756,
+  "op": "hidden",
+  "sim": 0.7587376656114689,
+  "words": [
+   "DOO-WOP",
+   "ENOUGH",
+   "LOVE",
+   "PART ONE"
+  ],
+  "transformed": [
+   "o-w",
+   "ugh",
+   "ove",
+   "one"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-01-07",
+  "sid": 1757,
+  "op": "hidden",
+  "sim": 0.756702873341362,
+  "words": [
+   "DOO-WOP",
+   "ENOUGH",
+   "LOVE",
+   "SOME"
+  ],
+  "transformed": [
+   "o-w",
+   "ugh",
+   "ove",
+   "som"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-01-07",
+  "sid": 1061,
+  "op": "hidden",
+  "sim": 0.7553805148780764,
+  "words": [
+   "A FEW",
+   "DOO-WOP",
+   "LOVE",
+   "PART ONE"
+  ],
+  "transformed": [
+   "few",
+   "o-w",
+   "ove",
+   "one"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-01-09",
+  "sid": 1481,
+  "op": "hidden",
+  "sim": 0.7465874863606361,
+  "words": [
+   "HEEL",
+   "STALL",
+   "STAND",
+   "TABLE"
+  ],
+  "transformed": [
+   "hee",
+   "all",
+   "and",
+   "able"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-01-09",
+  "sid": 810,
+  "op": "hidden",
+  "sim": 0.7440528303282026,
+  "words": [
+   "COME",
+   "STALL",
+   "STAND",
+   "TABLE"
+  ],
+  "transformed": [
+   "com",
+   "all",
+   "and",
+   "able"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-01-09",
+  "sid": 361,
+  "op": "hidden",
+  "sim": 0.7439166237872347,
+  "words": [
+   "BOOTH",
+   "LEGAL",
+   "STALL",
+   "STAND"
+  ],
+  "transformed": [
+   "boot",
+   "leg",
+   "all",
+   "and"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-01-09",
+  "sid": 1424,
+  "op": "hidden",
+  "sim": 0.7438561287886895,
+  "words": [
+   "HEEL",
+   "SALES",
+   "STALL",
+   "STAND"
+  ],
+  "transformed": [
+   "hee",
+   "sale",
+   "all",
+   "and"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-01-09",
+  "sid": 280,
+  "op": "hidden",
+  "sim": 0.743594497998508,
+  "words": [
+   "BOOTH",
+   "HEEL",
+   "STALL",
+   "STAND"
+  ],
+  "transformed": [
+   "boot",
+   "hee",
+   "all",
+   "and"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-01-19",
+  "sid": 336,
+  "op": "hidden",
+  "sim": 0.7603010238124003,
+  "words": [
+   "ACTION",
+   "CLAIM",
+   "GEOMETRY",
+   "PLAIN"
+  ],
+  "transformed": [
+   "act",
+   "aim",
+   "try",
+   "ain"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-01-19",
+  "sid": 48,
+  "op": "hidden",
+  "sim": 0.7594674274595378,
+  "words": [
+   "ACTION",
+   "AQUARIUM",
+   "CLAIM",
+   "PLAIN"
+  ],
+  "transformed": [
+   "act",
+   "ari",
+   "aim",
+   "ain"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-01-19",
+  "sid": 719,
+  "op": "hidden",
+  "sim": 0.759117471292018,
+  "words": [
+   "AQUARIUM",
+   "CLAIM",
+   "PLAIN",
+   "TAMPA BAY"
+  ],
+  "transformed": [
+   "ari",
+   "aim",
+   "ain",
+   "bay"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-01-19",
+  "sid": 700,
+  "op": "hidden",
+  "sim": 0.7562976459879335,
+  "words": [
+   "AQUARIUM",
+   "CLAIM",
+   "GEOMETRY",
+   "PLAIN"
+  ],
+  "transformed": [
+   "ari",
+   "aim",
+   "try",
+   "ain"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-01-19",
+  "sid": 717,
+  "op": "hidden",
+  "sim": 0.7512390703171016,
+  "words": [
+   "AQUARIUM",
+   "CLAIM",
+   "PLAIN",
+   "SUIT"
+  ],
+  "transformed": [
+   "ari",
+   "aim",
+   "ain",
+   "sui"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-01-31",
+  "sid": 1819,
+  "op": "hidden",
+  "sim": 0.7569418675565015,
+  "words": [
+   "SNOB",
+   "SNOOT",
+   "SNOUT",
+   "TRUNK"
+  ],
+  "transformed": [
+   "nob",
+   "noo",
+   "out",
+   "run"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-01-31",
+  "sid": 1321,
+  "op": "hidden",
+  "sim": 0.7563985870023471,
+  "words": [
+   "BUTTER",
+   "SNOB",
+   "SNOOT",
+   "SNOUT"
+  ],
+  "transformed": [
+   "but",
+   "nob",
+   "noo",
+   "out"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-01-31",
+  "sid": 1815,
+  "op": "hidden",
+  "sim": 0.7529820495664786,
+  "words": [
+   "HONKER",
+   "SNOB",
+   "SNOOT",
+   "SNOUT"
+  ],
+  "transformed": [
+   "hon",
+   "nob",
+   "noo",
+   "out"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-01-31",
+  "sid": 1811,
+  "op": "hidden",
+  "sim": 0.7511560267129189,
+  "words": [
+   "FREE",
+   "SNOB",
+   "SNOOT",
+   "SNOUT"
+  ],
+  "transformed": [
+   "ree",
+   "nob",
+   "noo",
+   "out"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-01-31",
+  "sid": 1324,
+  "op": "hidden",
+  "sim": 0.7487227796436203,
+  "words": [
+   "BUTTER",
+   "SNOOT",
+   "SNOUT",
+   "TRUNK"
+  ],
+  "transformed": [
+   "but",
+   "noo",
+   "out",
+   "run"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-02-01",
+  "sid": 613,
+  "op": "hidden",
+  "sim": 0.7523973397226992,
+  "words": [
+   "CHALLENGE",
+   "CONTEST",
+   "DETECTIVE",
+   "QUESTION"
+  ],
+  "transformed": [
+   "all",
+   "test",
+   "detect",
+   "quest"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-02-01",
+  "sid": 622,
+  "op": "hidden",
+  "sim": 0.7483180617134232,
+  "words": [
+   "CHALLENGE",
+   "CONTEST",
+   "DISPUTE",
+   "SHADE"
+  ],
+  "transformed": [
+   "all",
+   "test",
+   "put",
+   "had"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-02-01",
+  "sid": 614,
+  "op": "hidden",
+  "sim": 0.7476673784827548,
+  "words": [
+   "CHALLENGE",
+   "CONTEST",
+   "DETECTIVE",
+   "SHADE"
+  ],
+  "transformed": [
+   "all",
+   "test",
+   "detect",
+   "had"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-02-01",
+  "sid": 609,
+  "op": "hidden",
+  "sim": 0.7459838465492683,
+  "words": [
+   "CHALLENGE",
+   "CONTEST",
+   "DETECTIVE",
+   "DISPUTE"
+  ],
+  "transformed": [
+   "all",
+   "test",
+   "detect",
+   "put"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-02-01",
+  "sid": 1373,
+  "op": "hidden",
+  "sim": 0.7454720533601225,
+  "words": [
+   "CONTEST",
+   "DETECTIVE",
+   "DISPUTE",
+   "QUESTION"
+  ],
+  "transformed": [
+   "test",
+   "detect",
+   "put",
+   "quest"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-02-15",
+  "sid": 1104,
+  "op": "hidden",
+  "sim": 0.7582991127681264,
+  "words": [
+   "CHEESE",
+   "SHORT",
+   "SPILL",
+   "TELL"
+  ],
+  "transformed": [
+   "hee",
+   "sho",
+   "ill",
+   "tel"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-02-15",
+  "sid": 882,
+  "op": "hidden",
+  "sim": 0.754418647864158,
+  "words": [
+   "CHEESE",
+   "COMMAND",
+   "SHORT",
+   "SPILL"
+  ],
+  "transformed": [
+   "hee",
+   "and",
+   "sho",
+   "ill"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-02-15",
+  "sid": 1018,
+  "op": "hidden",
+  "sim": 0.7533054857144154,
+  "words": [
+   "CHEESE",
+   "DISH",
+   "SHORT",
+   "SPILL"
+  ],
+  "transformed": [
+   "hee",
+   "dis",
+   "sho",
+   "ill"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-02-15",
+  "sid": 1069,
+  "op": "hidden",
+  "sim": 0.7457665774482073,
+  "words": [
+   "CHEESE",
+   "OPTION",
+   "SPILL",
+   "TELL"
+  ],
+  "transformed": [
+   "hee",
+   "ion",
+   "ill",
+   "tel"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-02-15",
+  "sid": 1101,
+  "op": "hidden",
+  "sim": 0.7457595538947533,
+  "words": [
+   "CHEESE",
+   "RETURN",
+   "SHORT",
+   "SPILL"
+  ],
+  "transformed": [
+   "hee",
+   "turn",
+   "sho",
+   "ill"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-02-25",
+  "sid": 1685,
+  "op": "hidden",
+  "sim": 0.7334889978987738,
+  "words": [
+   "MICROWAVE",
+   "PASSION",
+   "PICKLE",
+   "SHOEBOX"
+  ],
+  "transformed": [
+   "wave",
+   "pass",
+   "pick",
+   "box"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-02-25",
+  "sid": 1674,
+  "op": "hidden",
+  "sim": 0.7330813059407926,
+  "words": [
+   "MICROWAVE",
+   "MULTI",
+   "PASSION",
+   "PICKLE"
+  ],
+  "transformed": [
+   "wave",
+   "ult",
+   "pass",
+   "pick"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-02-25",
+  "sid": 1011,
+  "op": "hidden",
+  "sim": 0.729676142052866,
+  "words": [
+   "FISH TANK",
+   "MICROWAVE",
+   "PASSION",
+   "PICKLE"
+  ],
+  "transformed": [
+   "fish",
+   "wave",
+   "pass",
+   "pick"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-02-25",
+  "sid": 1096,
+  "op": "hidden",
+  "sim": 0.728765890716149,
+  "words": [
+   "FISH TANK",
+   "PASSION",
+   "PICKLE",
+   "SHOEBOX"
+  ],
+  "transformed": [
+   "fish",
+   "pass",
+   "pick",
+   "box"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-02-25",
+  "sid": 361,
+  "op": "hidden",
+  "sim": 0.727915442082134,
+  "words": [
+   "BEAUCOUP",
+   "MICROWAVE",
+   "PASSION",
+   "PICKLE"
+  ],
+  "transformed": [
+   "coup",
+   "wave",
+   "pass",
+   "pick"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-02-26",
+  "sid": 962,
+  "op": "hidden",
+  "sim": 0.79004534797226,
+  "words": [
+   "CHARGE",
+   "DASH",
+   "LATE",
+   "RATE"
+  ],
+  "transformed": [
+   "cha",
+   "ash",
+   "ate",
+   "ate"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-02-26",
+  "sid": 1058,
+  "op": "hidden",
+  "sim": 0.7893884842343847,
+  "words": [
+   "CHARGE",
+   "LATE",
+   "PAST",
+   "RATE"
+  ],
+  "transformed": [
+   "cha",
+   "ate",
+   "pas",
+   "ate"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-02-26",
+  "sid": 998,
+  "op": "hidden",
+  "sim": 0.7883349207553801,
+  "words": [
+   "CHARGE",
+   "FORMER",
+   "LATE",
+   "RATE"
+  ],
+  "transformed": [
+   "cha",
+   "for",
+   "ate",
+   "ate"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-02-26",
+  "sid": 1570,
+  "op": "hidden",
+  "sim": 0.787058909975249,
+  "words": [
+   "DASH",
+   "LATE",
+   "PRICE",
+   "RATE"
+  ],
+  "transformed": [
+   "ash",
+   "ate",
+   "ice",
+   "ate"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-02-26",
+  "sid": 1065,
+  "op": "hidden",
+  "sim": 0.7864463483800156,
+  "words": [
+   "CHARGE",
+   "LATE",
+   "PRICE",
+   "RATE"
+  ],
+  "transformed": [
+   "cha",
+   "ate",
+   "ice",
+   "ate"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-03-17",
+  "sid": 453,
+  "op": "hidden",
+  "sim": 0.8140888504149791,
+  "words": [
+   "ABANDON",
+   "STRAND",
+   "THREAD",
+   "UNRESTRAINT"
+  ],
+  "transformed": [
+   "and",
+   "and",
+   "read",
+   "rest"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-03-17",
+  "sid": 430,
+  "op": "hidden",
+  "sim": 0.8062260374667048,
+  "words": [
+   "ABANDON",
+   "MONSTER",
+   "STRAND",
+   "THREAD"
+  ],
+  "transformed": [
+   "and",
+   "mon",
+   "and",
+   "read"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-03-17",
+  "sid": 366,
+  "op": "hidden",
+  "sim": 0.8052539133394028,
+  "words": [
+   "ABANDON",
+   "JACKSON",
+   "STRAND",
+   "THREAD"
+  ],
+  "transformed": [
+   "and",
+   "son",
+   "and",
+   "read"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-03-17",
+  "sid": 440,
+  "op": "hidden",
+  "sim": 0.8029041716101463,
+  "words": [
+   "ABANDON",
+   "PICKUP",
+   "STRAND",
+   "THREAD"
+  ],
+  "transformed": [
+   "and",
+   "pick",
+   "and",
+   "read"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-03-17",
+  "sid": 164,
+  "op": "hidden",
+  "sim": 0.80032678063551,
+  "words": [
+   "ABANDON",
+   "DUMP",
+   "STRAND",
+   "THREAD"
+  ],
+  "transformed": [
+   "and",
+   "dum",
+   "and",
+   "read"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-04-11",
+  "sid": 4,
+  "op": "hidden",
+  "sim": 0.7574856355964973,
+  "words": [
+   "ALL OUT",
+   "AMERICAN FLAG",
+   "BETWEEN",
+   "LAND"
+  ],
+  "transformed": [
+   "all",
+   "can",
+   "bet",
+   "and"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-04-11",
+  "sid": 60,
+  "op": "hidden",
+  "sim": 0.7573925311873174,
+  "words": [
+   "ALL OUT",
+   "AMERICAN FLAG",
+   "LAND",
+   "TOWN"
+  ],
+  "transformed": [
+   "all",
+   "can",
+   "and",
+   "own"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-04-11",
+  "sid": 502,
+  "op": "hidden",
+  "sim": 0.755181420107487,
+  "words": [
+   "AMERICAN FLAG",
+   "BETWEEN",
+   "LAND",
+   "TOWN"
+  ],
+  "transformed": [
+   "can",
+   "bet",
+   "and",
+   "own"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-04-11",
+  "sid": 138,
+  "op": "hidden",
+  "sim": 0.7502829558761857,
+  "words": [
+   "ALL OUT",
+   "BETWEEN",
+   "LAND",
+   "TOWN"
+  ],
+  "transformed": [
+   "all",
+   "bet",
+   "and",
+   "own"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-04-11",
+  "sid": 479,
+  "op": "hidden",
+  "sim": 0.7486853951924842,
+  "words": [
+   "AMERICAN FLAG",
+   "BETWEEN",
+   "GALAXY",
+   "LAND"
+  ],
+  "transformed": [
+   "can",
+   "bet",
+   "gal",
+   "and"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-04-13",
+  "sid": 325,
+  "op": "hidden",
+  "sim": 0.8082337348163954,
+  "words": [
+   "ABSENT",
+   "GOTHIC",
+   "PRESENT",
+   "ROMAN"
+  ],
+  "transformed": [
+   "sent",
+   "got",
+   "sent",
+   "man"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-04-13",
+  "sid": 294,
+  "op": "hidden",
+  "sim": 0.7951417420769685,
+  "words": [
+   "ABSENT",
+   "GOTHIC",
+   "LATE",
+   "PRESENT"
+  ],
+  "transformed": [
+   "sent",
+   "got",
+   "ate",
+   "sent"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-04-13",
+  "sid": 447,
+  "op": "hidden",
+  "sim": 0.7948689650342594,
+  "words": [
+   "ABSENT",
+   "PRESENT",
+   "ROMAN",
+   "TYPEWRITER"
+  ],
+  "transformed": [
+   "sent",
+   "sent",
+   "man",
+   "type"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-04-13",
+  "sid": 446,
+  "op": "hidden",
+  "sim": 0.7947534695237625,
+  "words": [
+   "ABSENT",
+   "PRESENT",
+   "ROMAN",
+   "SWIPE"
+  ],
+  "transformed": [
+   "sent",
+   "sent",
+   "man",
+   "wipe"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-04-13",
+  "sid": 389,
+  "op": "hidden",
+  "sim": 0.7945727657942067,
+  "words": [
+   "ABSENT",
+   "LOGAN",
+   "PRESENT",
+   "ROMAN"
+  ],
+  "transformed": [
+   "sent",
+   "log",
+   "sent",
+   "man"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-04-27",
+  "sid": 1383,
+  "op": "hidden",
+  "sim": 0.7608464817320143,
+  "words": [
+   "GOLDFISH",
+   "MASSAGE",
+   "MINUS",
+   "TIMES"
+  ],
+  "transformed": [
+   "old",
+   "age",
+   "min",
+   "time"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-04-27",
+  "sid": 854,
+  "op": "hidden",
+  "sim": 0.7517338682742757,
+  "words": [
+   "EQUALS",
+   "FISH",
+   "MEATBALL",
+   "THATCH"
+  ],
+  "transformed": [
+   "equal",
+   "ish",
+   "all",
+   "that"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-04-27",
+  "sid": 1376,
+  "op": "hidden",
+  "sim": 0.7477177078619555,
+  "words": [
+   "GOLDFISH",
+   "MASSAGE",
+   "MEATBALL",
+   "TIMES"
+  ],
+  "transformed": [
+   "old",
+   "age",
+   "all",
+   "time"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-04-27",
+  "sid": 1378,
+  "op": "hidden",
+  "sim": 0.7470660899060277,
+  "words": [
+   "GOLDFISH",
+   "MASSAGE",
+   "MINUS",
+   "PERCENT"
+  ],
+  "transformed": [
+   "old",
+   "age",
+   "min",
+   "per"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-04-27",
+  "sid": 1122,
+  "op": "hidden",
+  "sim": 0.7470065270877565,
+  "words": [
+   "FISH",
+   "GOLDFISH",
+   "MASSAGE",
+   "TIMES"
+  ],
+  "transformed": [
+   "ish",
+   "old",
+   "age",
+   "time"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-05-08",
+  "sid": 644,
+  "op": "hidden",
+  "sim": 0.7350273223293847,
+  "words": [
+   "BOND",
+   "COMPOSE",
+   "PENCIL",
+   "SCORECARD"
+  ],
+  "transformed": [
+   "bon",
+   "com",
+   "pen",
+   "car"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-05-08",
+  "sid": 621,
+  "op": "hidden",
+  "sim": 0.7347693770078583,
+  "words": [
+   "BOND",
+   "COMPOSE",
+   "JONES",
+   "PENCIL"
+  ],
+  "transformed": [
+   "bon",
+   "com",
+   "one",
+   "pen"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-05-08",
+  "sid": 733,
+  "op": "drop_last",
+  "sim": 0.7322609092399791,
+  "words": [
+   "BOND",
+   "DICE",
+   "WICK",
+   "YARD"
+  ],
+  "transformed": [
+   "bon",
+   "dic",
+   "wic",
+   "yar"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-05-08",
+  "sid": 137,
+  "op": "hidden",
+  "sim": 0.7319384080565544,
+  "words": [
+   "AUTHOR",
+   "CANDLE",
+   "JONES",
+   "SCORECARD"
+  ],
+  "transformed": [
+   "tho",
+   "and",
+   "one",
+   "car"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-05-08",
+  "sid": 473,
+  "op": "hidden",
+  "sim": 0.7314601265078551,
+  "words": [
+   "BOND",
+   "CANDLE",
+   "COMPOSE",
+   "PENCIL"
+  ],
+  "transformed": [
+   "bon",
+   "and",
+   "com",
+   "pen"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-05-11",
+  "sid": 1600,
+  "op": "hidden",
+  "sim": 0.7191961945349323,
+  "words": [
+   "GOOSE",
+   "SHAKE",
+   "SKIRT",
+   "SUIT"
+  ],
+  "transformed": [
+   "goo",
+   "sha",
+   "ski",
+   "sui"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-05-11",
+  "sid": 1795,
+  "op": "hidden",
+  "sim": 0.7164085946846245,
+  "words": [
+   "PLEASE",
+   "SHAKE",
+   "SKIRT",
+   "SUIT"
+  ],
+  "transformed": [
+   "ease",
+   "sha",
+   "ski",
+   "sui"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-05-11",
+  "sid": 1740,
+  "op": "hidden",
+  "sim": 0.7161833065658194,
+  "words": [
+   "LEVEL",
+   "SHAKE",
+   "SKIRT",
+   "SUIT"
+  ],
+  "transformed": [
+   "eve",
+   "sha",
+   "ski",
+   "sui"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-05-11",
+  "sid": 1545,
+  "op": "hidden",
+  "sim": 0.7153548711779351,
+  "words": [
+   "GOOSE",
+   "LEVEL",
+   "SHAKE",
+   "SUIT"
+  ],
+  "transformed": [
+   "goo",
+   "eve",
+   "sha",
+   "sui"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-05-11",
+  "sid": 582,
+  "op": "hidden",
+  "sim": 0.71508594799106,
+  "words": [
+   "DELIGHT",
+   "DUCK",
+   "PLEASE",
+   "SUPERIOR"
+  ],
+  "transformed": [
+   "light",
+   "duc",
+   "ease",
+   "per"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-05-12",
+  "sid": 1156,
+  "op": "hidden",
+  "sim": 0.7357907793873365,
+  "words": [
+   "CAROM",
+   "CASH REGISTER",
+   "SMACK",
+   "WALLET"
+  ],
+  "transformed": [
+   "car",
+   "cash",
+   "mac",
+   "all"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-05-12",
+  "sid": 1159,
+  "op": "hidden",
+  "sim": 0.7292238237172347,
+  "words": [
+   "CAROM",
+   "CASH REGISTER",
+   "VISIT",
+   "WALLET"
+  ],
+  "transformed": [
+   "car",
+   "cash",
+   "sit",
+   "all"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-05-12",
+  "sid": 1111,
+  "op": "hidden",
+  "sim": 0.7239258134012684,
+  "words": [
+   "CAROM",
+   "CASH REGISTER",
+   "CLICK",
+   "SMACK"
+  ],
+  "transformed": [
+   "car",
+   "cash",
+   "lick",
+   "mac"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-05-12",
+  "sid": 1155,
+  "op": "hidden",
+  "sim": 0.7239037387266172,
+  "words": [
+   "CAROM",
+   "CASH REGISTER",
+   "SMACK",
+   "VISIT"
+  ],
+  "transformed": [
+   "car",
+   "cash",
+   "mac",
+   "sit"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-05-12",
+  "sid": 1609,
+  "op": "hidden",
+  "sim": 0.7236318335041111,
+  "words": [
+   "CLICK",
+   "TIP JAR",
+   "VISIT",
+   "WALLET"
+  ],
+  "transformed": [
+   "lick",
+   "tip",
+   "sit",
+   "all"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-05-27",
+  "sid": 457,
+  "op": "hidden",
+  "sim": 0.7439123181058213,
+  "words": [
+   "BEND",
+   "CANDELABRA",
+   "CAROUSEL",
+   "FOOD COURT"
+  ],
+  "transformed": [
+   "end",
+   "and",
+   "use",
+   "our"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-05-27",
+  "sid": 995,
+  "op": "hidden",
+  "sim": 0.7418237205917849,
+  "words": [
+   "CANDELABRA",
+   "FOOD COURT",
+   "GATE",
+   "PICK"
+  ],
+  "transformed": [
+   "and",
+   "our",
+   "ate",
+   "pic"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-05-27",
+  "sid": 489,
+  "op": "hidden",
+  "sim": 0.7399748071588839,
+  "words": [
+   "BEND",
+   "CANDELABRA",
+   "FOOD COURT",
+   "GATE"
+  ],
+  "transformed": [
+   "end",
+   "and",
+   "our",
+   "ate"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-05-27",
+  "sid": 841,
+  "op": "hidden",
+  "sim": 0.7397443801907309,
+  "words": [
+   "CANDELABRA",
+   "CAROUSEL",
+   "FOOD COURT",
+   "GATE"
+  ],
+  "transformed": [
+   "and",
+   "use",
+   "our",
+   "ate"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-05-27",
+  "sid": 492,
+  "op": "hidden",
+  "sim": 0.7395854544271914,
+  "words": [
+   "BEND",
+   "CANDELABRA",
+   "FOOD COURT",
+   "PICK"
+  ],
+  "transformed": [
+   "end",
+   "and",
+   "our",
+   "pic"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-04",
+  "sid": 1359,
+  "op": "hidden",
+  "sim": 0.7539512564163221,
+  "words": [
+   "CHEER",
+   "CHORUS",
+   "HOOK",
+   "WHISTLE"
+  ],
+  "transformed": [
+   "hee",
+   "cho",
+   "hoo",
+   "his"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-04",
+  "sid": 279,
+  "op": "hidden",
+  "sim": 0.7513966786075202,
+  "words": [
+   "APPLE",
+   "CHEER",
+   "HOOK",
+   "WHISTLE"
+  ],
+  "transformed": [
+   "app",
+   "hee",
+   "hoo",
+   "his"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-04",
+  "sid": 1423,
+  "op": "hidden",
+  "sim": 0.7512126309191304,
+  "words": [
+   "CHEER",
+   "CLOUD",
+   "HOOK",
+   "WHISTLE"
+  ],
+  "transformed": [
+   "hee",
+   "loud",
+   "hoo",
+   "his"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-04",
+  "sid": 1149,
+  "op": "hidden",
+  "sim": 0.7493654544799496,
+  "words": [
+   "BRIDGE",
+   "CHEER",
+   "HOOK",
+   "WHISTLE"
+  ],
+  "transformed": [
+   "rid",
+   "hee",
+   "hoo",
+   "his"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-04",
+  "sid": 1476,
+  "op": "hidden",
+  "sim": 0.7486359914466991,
+  "words": [
+   "CHEER",
+   "HOOK",
+   "REFRAIN",
+   "WHISTLE"
+  ],
+  "transformed": [
+   "hee",
+   "hoo",
+   "rain",
+   "his"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-10",
+  "sid": 1,
+  "op": "drop_last",
+  "sim": 0.7272797404442447,
+  "words": [
+   "CHAIR",
+   "CHART",
+   "CHILL",
+   "CUSTOMS"
+  ],
+  "transformed": [
+   "chai",
+   "char",
+   "chil",
+   "custom"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-10",
+  "sid": 110,
+  "op": "hidden",
+  "sim": 0.7261432743329141,
+  "words": [
+   "CHAIR",
+   "CHILL",
+   "CUSTOMS",
+   "RADICAL"
+  ],
+  "transformed": [
+   "air",
+   "hill",
+   "tom",
+   "cal"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-10",
+  "sid": 74,
+  "op": "hidden",
+  "sim": 0.7248374445410118,
+  "words": [
+   "CHAIR",
+   "CHART",
+   "MEDIATE",
+   "TEXT BOX"
+  ],
+  "transformed": [
+   "air",
+   "art",
+   "media",
+   "box"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-10",
+  "sid": 29,
+  "op": "hidden",
+  "sim": 0.723759470701085,
+  "words": [
+   "CHAIR",
+   "CHART",
+   "CUSTOMS",
+   "MEDIATE"
+  ],
+  "transformed": [
+   "air",
+   "art",
+   "tom",
+   "media"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-10",
+  "sid": 88,
+  "op": "hidden",
+  "sim": 0.7231101899775668,
+  "words": [
+   "CHAIR",
+   "CHART",
+   "TABLE",
+   "TEXT BOX"
+  ],
+  "transformed": [
+   "air",
+   "art",
+   "able",
+   "box"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-11",
+  "sid": 1468,
+  "op": "hidden",
+  "sim": 0.7347340320795884,
+  "words": [
+   "CROW",
+   "LEPRECHAUN",
+   "ROOSTER",
+   "STRUT"
+  ],
+  "transformed": [
+   "row",
+   "pre",
+   "ter",
+   "str"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-11",
+  "sid": 1588,
+  "op": "hidden",
+  "sim": 0.7330194970851119,
+  "words": [
+   "DAGGER",
+   "LEPRECHAUN",
+   "ROOSTER",
+   "STRUT"
+  ],
+  "transformed": [
+   "ger",
+   "pre",
+   "ter",
+   "str"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-11",
+  "sid": 1368,
+  "op": "hidden",
+  "sim": 0.7302847834416495,
+  "words": [
+   "CROW",
+   "DAGGER",
+   "ROOSTER",
+   "STRUT"
+  ],
+  "transformed": [
+   "row",
+   "ger",
+   "ter",
+   "str"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-11",
+  "sid": 1404,
+  "op": "hidden",
+  "sim": 0.7285504843082017,
+  "words": [
+   "CROW",
+   "ELVES",
+   "ROOSTER",
+   "STRUT"
+  ],
+  "transformed": [
+   "row",
+   "ves",
+   "ter",
+   "str"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-11",
+  "sid": 1672,
+  "op": "hidden",
+  "sim": 0.7274136194547038,
+  "words": [
+   "ELVES",
+   "LEPRECHAUN",
+   "ROOSTER",
+   "STRUT"
+  ],
+  "transformed": [
+   "ves",
+   "pre",
+   "ter",
+   "str"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-13",
+  "sid": 582,
+  "op": "hidden",
+  "sim": 0.7765077171893527,
+  "words": [
+   "BENT",
+   "CONE",
+   "ONE WEEK",
+   "TOO CLOSE"
+  ],
+  "transformed": [
+   "ben",
+   "one",
+   "one",
+   "too"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-13",
+  "sid": 1298,
+  "op": "hidden",
+  "sim": 0.7754401897786952,
+  "words": [
+   "CONE",
+   "ONE WEEK",
+   "POTATO",
+   "WATER BOTTLE"
+  ],
+  "transformed": [
+   "one",
+   "one",
+   "pot",
+   "water"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-13",
+  "sid": 1297,
+  "op": "hidden",
+  "sim": 0.7752593883377665,
+  "words": [
+   "CONE",
+   "ONE WEEK",
+   "POTATO",
+   "TOO CLOSE"
+  ],
+  "transformed": [
+   "one",
+   "one",
+   "pot",
+   "too"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-13",
+  "sid": 1270,
+  "op": "hidden",
+  "sim": 0.7741593194779518,
+  "words": [
+   "CONE",
+   "LITTLE SPOON",
+   "ONE WEEK",
+   "POTATO"
+  ],
+  "transformed": [
+   "one",
+   "little",
+   "one",
+   "pot"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-13",
+  "sid": 1302,
+  "op": "hidden",
+  "sim": 0.7740959996384195,
+  "words": [
+   "CONE",
+   "ONE WEEK",
+   "SCOOP",
+   "TOO CLOSE"
+  ],
+  "transformed": [
+   "one",
+   "one",
+   "coop",
+   "too"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-15",
+  "sid": 294,
+  "op": "hidden",
+  "sim": 0.7492970115536352,
+  "words": [
+   "ACTION",
+   "CURSES",
+   "FATHER",
+   "NUDITY"
+  ],
+  "transformed": [
+   "act",
+   "curse",
+   "the",
+   "dit"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-15",
+  "sid": 365,
+  "op": "hidden",
+  "sim": 0.7491047940186696,
+  "words": [
+   "ACTION",
+   "FATHER",
+   "POPULAR",
+   "ROCKET FUEL"
+  ],
+  "transformed": [
+   "act",
+   "the",
+   "pop",
+   "rock"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-15",
+  "sid": 451,
+  "op": "hidden",
+  "sim": 0.7447690444265471,
+  "words": [
+   "ACTION",
+   "POPULAR",
+   "ROCKET FUEL",
+   "SMOKING"
+  ],
+  "transformed": [
+   "act",
+   "pop",
+   "rock",
+   "king"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-15",
+  "sid": 297,
+  "op": "hidden",
+  "sim": 0.7446322236946058,
+  "words": [
+   "ACTION",
+   "CURSES",
+   "FATHER",
+   "SMOKING"
+  ],
+  "transformed": [
+   "act",
+   "curse",
+   "the",
+   "king"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-15",
+  "sid": 296,
+  "op": "hidden",
+  "sim": 0.7442822881896771,
+  "words": [
+   "ACTION",
+   "CURSES",
+   "FATHER",
+   "ROCKET FUEL"
+  ],
+  "transformed": [
+   "act",
+   "curse",
+   "the",
+   "rock"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-18",
+  "sid": 969,
+  "op": "hidden",
+  "sim": 0.7532092480831816,
+  "words": [
+   "COFFEE",
+   "EXACTLY",
+   "RANKLE",
+   "WINDY"
+  ],
+  "transformed": [
+   "off",
+   "act",
+   "ran",
+   "win"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-18",
+  "sid": 355,
+  "op": "hidden",
+  "sim": 0.7522519236849456,
+  "words": [
+   "ASTRONAUT",
+   "GRAY",
+   "RANKLE",
+   "WINDY"
+  ],
+  "transformed": [
+   "ron",
+   "ray",
+   "ran",
+   "win"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-18",
+  "sid": 698,
+  "op": "hidden",
+  "sim": 0.7516921841856874,
+  "words": [
+   "BARM",
+   "EXACTLY",
+   "WHALE",
+   "WINDY"
+  ],
+  "transformed": [
+   "bar",
+   "act",
+   "ale",
+   "win"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-18",
+  "sid": 1510,
+  "op": "hidden",
+  "sim": 0.7497377406606048,
+  "words": [
+   "EXACTLY",
+   "GRAY",
+   "RANKLE",
+   "WINDY"
+  ],
+  "transformed": [
+   "act",
+   "ray",
+   "ran",
+   "win"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-18",
+  "sid": 1538,
+  "op": "hidden",
+  "sim": 0.7481992059611547,
+  "words": [
+   "EXACTLY",
+   "LEAR",
+   "RANKLE",
+   "WINDY"
+  ],
+  "transformed": [
+   "act",
+   "ear",
+   "ran",
+   "win"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-30",
+  "sid": 1497,
+  "op": "hidden",
+  "sim": 0.7858027818717632,
+  "words": [
+   "DRIVE",
+   "FILLING",
+   "HIGHWAY",
+   "WHIRLWIND"
+  ],
+  "transformed": [
+   "ive",
+   "ill",
+   "way",
+   "win"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-30",
+  "sid": 1729,
+  "op": "hidden",
+  "sim": 0.7844766954823451,
+  "words": [
+   "HIGHWAY",
+   "NFL PLAYER",
+   "VENEER",
+   "WHIRLWIND"
+  ],
+  "transformed": [
+   "way",
+   "play",
+   "nee",
+   "win"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-30",
+  "sid": 1553,
+  "op": "hidden",
+  "sim": 0.7833855950765133,
+  "words": [
+   "DRIVE",
+   "HIGHWAY",
+   "VENEER",
+   "WHIRLWIND"
+  ],
+  "transformed": [
+   "ive",
+   "way",
+   "nee",
+   "win"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-30",
+  "sid": 1622,
+  "op": "hidden",
+  "sim": 0.7827574222336859,
+  "words": [
+   "FILLING",
+   "HIGHWAY",
+   "NFL PLAYER",
+   "WHIRLWIND"
+  ],
+  "transformed": [
+   "ill",
+   "way",
+   "play",
+   "win"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-06-30",
+  "sid": 1341,
+  "op": "hidden",
+  "sim": 0.7816766607527131,
+  "words": [
+   "CROWN",
+   "DRIVE",
+   "HIGHWAY",
+   "WHIRLWIND"
+  ],
+  "transformed": [
+   "own",
+   "ive",
+   "way",
+   "win"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-07-04",
+  "sid": 1711,
+  "op": "hidden",
+  "sim": 0.745644344827184,
+  "words": [
+   "INSIDE",
+   "LANTHANUM",
+   "MUSICAL NOTE",
+   "TRENDY"
+  ],
+  "transformed": [
+   "side",
+   "than",
+   "not",
+   "end"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-07-04",
+  "sid": 1529,
+  "op": "hidden",
+  "sim": 0.7346455651689747,
+  "words": [
+   "INCH",
+   "INSIDE",
+   "LANTHANUM",
+   "MUSICAL NOTE"
+  ],
+  "transformed": [
+   "inc",
+   "side",
+   "than",
+   "not"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-07-04",
+  "sid": 738,
+  "op": "hidden",
+  "sim": 0.7345102774759776,
+  "words": [
+   "DRIVER LICENSE",
+   "INSIDE",
+   "LANTHANUM",
+   "MUSICAL NOTE"
+  ],
+  "transformed": [
+   "drive",
+   "side",
+   "than",
+   "not"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-07-04",
+  "sid": 1571,
+  "op": "hidden",
+  "sim": 0.7340048703852625,
+  "words": [
+   "INCH",
+   "LANTHANUM",
+   "MUSICAL NOTE",
+   "TRENDY"
+  ],
+  "transformed": [
+   "inc",
+   "than",
+   "not",
+   "end"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-07-04",
+  "sid": 1761,
+  "op": "hidden",
+  "sim": 0.7336421462799919,
+  "words": [
+   "LANTHANUM",
+   "LOS ANGELES",
+   "MUSICAL NOTE",
+   "TRENDY"
+  ],
+  "transformed": [
+   "than",
+   "san",
+   "not",
+   "end"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-07-11",
+  "sid": 1110,
+  "op": "hidden",
+  "sim": 0.9105234168814844,
+  "words": [
+   "GOOF",
+   "GOOGLE",
+   "GOOSE",
+   "SWAN"
+  ],
+  "transformed": [
+   "goo",
+   "goo",
+   "goo",
+   "wan"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-07-11",
+  "sid": 1113,
+  "op": "hidden",
+  "sim": 0.8836277631862693,
+  "words": [
+   "GOOF",
+   "GOOGLE",
+   "GOOSE",
+   "YAHOO"
+  ],
+  "transformed": [
+   "goo",
+   "goo",
+   "goo",
+   "yah"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-07-11",
+  "sid": 1109,
+  "op": "hidden",
+  "sim": 0.8805844391941715,
+  "words": [
+   "GOOF",
+   "GOOGLE",
+   "GOOSE",
+   "SIREN"
+  ],
+  "transformed": [
+   "goo",
+   "goo",
+   "goo",
+   "sir"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-07-11",
+  "sid": 1108,
+  "op": "hidden",
+  "sim": 0.8685723213427837,
+  "words": [
+   "GOOF",
+   "GOOGLE",
+   "GOOSE",
+   "PHOTOSHOP"
+  ],
+  "transformed": [
+   "goo",
+   "goo",
+   "goo",
+   "hot"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-07-11",
+  "sid": 819,
+  "op": "hidden",
+  "sim": 0.867103167162174,
+  "words": [
+   "FOWL",
+   "GOOF",
+   "GOOGLE",
+   "GOOSE"
+  ],
+  "transformed": [
+   "owl",
+   "goo",
+   "goo",
+   "goo"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-07-28",
+  "sid": 242,
+  "op": "hidden",
+  "sim": 0.7416381362476779,
+  "words": [
+   "BUDDY",
+   "DATE",
+   "EVIDENCE",
+   "SILENT"
+  ],
+  "transformed": [
+   "bud",
+   "ate",
+   "den",
+   "lent"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-07-28",
+  "sid": 243,
+  "op": "hidden",
+  "sim": 0.7400496613747555,
+  "words": [
+   "BUDDY",
+   "DATE",
+   "EVIDENCE",
+   "STAMP"
+  ],
+  "transformed": [
+   "bud",
+   "ate",
+   "den",
+   "amp"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-07-28",
+  "sid": 287,
+  "op": "hidden",
+  "sim": 0.7395609546258509,
+  "words": [
+   "BUDDY",
+   "DATE",
+   "SILENT",
+   "STAMP"
+  ],
+  "transformed": [
+   "bud",
+   "ate",
+   "lent",
+   "amp"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-07-28",
+  "sid": 161,
+  "op": "hidden",
+  "sim": 0.7392809470820367,
+  "words": [
+   "BUDDY",
+   "COMIC",
+   "RECORD",
+   "STAMP"
+  ],
+  "transformed": [
+   "bud",
+   "com",
+   "cord",
+   "amp"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-07-28",
+  "sid": 277,
+  "op": "hidden",
+  "sim": 0.7391794233410319,
+  "words": [
+   "BUDDY",
+   "DATE",
+   "PRIMARY",
+   "SILENT"
+  ],
+  "transformed": [
+   "bud",
+   "ate",
+   "mary",
+   "lent"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-08-03",
+  "sid": 1808,
+  "op": "hidden",
+  "sim": 0.7386256551494479,
+  "words": [
+   "GORILLA",
+   "MIRROR",
+   "PARROT",
+   "POLO"
+  ],
+  "transformed": [
+   "ill",
+   "mir",
+   "par",
+   "pol"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-08-03",
+  "sid": 1791,
+  "op": "hidden",
+  "sim": 0.7351579402512529,
+  "words": [
+   "GOLF",
+   "GORILLA",
+   "MONKEY",
+   "SQUASH"
+  ],
+  "transformed": [
+   "gol",
+   "ill",
+   "key",
+   "ash"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-08-03",
+  "sid": 812,
+  "op": "hidden",
+  "sim": 0.7334425424430977,
+  "words": [
+   "BIRD",
+   "MIRROR",
+   "PARROT",
+   "POLO"
+  ],
+  "transformed": [
+   "bir",
+   "mir",
+   "par",
+   "pol"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-08-03",
+  "sid": 784,
+  "op": "hidden",
+  "sim": 0.7330421010753531,
+  "words": [
+   "BIRD",
+   "GOLF",
+   "GORILLA",
+   "MIRROR"
+  ],
+  "transformed": [
+   "bir",
+   "gol",
+   "ill",
+   "mir"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-08-03",
+  "sid": 1792,
+  "op": "hidden",
+  "sim": 0.7328693747504063,
+  "words": [
+   "GOLF",
+   "GORILLA",
+   "PARROT",
+   "POLO"
+  ],
+  "transformed": [
+   "gol",
+   "ill",
+   "par",
+   "pol"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-09-06",
+  "sid": 257,
+  "op": "hidden",
+  "sim": 0.7509556749471425,
+  "words": [
+   "AMERICANA",
+   "CALL",
+   "FORECAST",
+   "SHADE"
+  ],
+  "transformed": [
+   "can",
+   "all",
+   "for",
+   "had"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-09-06",
+  "sid": 907,
+  "op": "hidden",
+  "sim": 0.7484222243246427,
+  "words": [
+   "BROKE",
+   "CALL",
+   "FORECAST",
+   "SHADE"
+  ],
+  "transformed": [
+   "bro",
+   "all",
+   "for",
+   "had"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-09-06",
+  "sid": 621,
+  "op": "hidden",
+  "sim": 0.7467715457221181,
+  "words": [
+   "BLEW",
+   "CALL",
+   "FORECAST",
+   "SHADE"
+  ],
+  "transformed": [
+   "lew",
+   "all",
+   "for",
+   "had"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-09-06",
+  "sid": 1337,
+  "op": "hidden",
+  "sim": 0.7457717552090743,
+  "words": [
+   "CALL",
+   "CHORAL",
+   "FORECAST",
+   "SHADE"
+  ],
+  "transformed": [
+   "all",
+   "oral",
+   "for",
+   "had"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-09-06",
+  "sid": 465,
+  "op": "hidden",
+  "sim": 0.7429305679507392,
+  "words": [
+   "BLEW",
+   "BROKE",
+   "BURST",
+   "SPLIT"
+  ],
+  "transformed": [
+   "lew",
+   "bro",
+   "urs",
+   "lit"
+  ],
+  "is_true": true
+ },
+ {
+  "pid": "2025-09-09",
+  "sid": 1008,
+  "op": "hidden",
+  "sim": 0.7554957369492471,
+  "words": [
+   "COMPLETE",
+   "HARD TACO",
+   "SHOT",
+   "THROUGH"
+  ],
+  "transformed": [
+   "let",
+   "hard",
+   "hot",
+   "rough"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-09-09",
+  "sid": 130,
+  "op": "hidden",
+  "sim": 0.7550238809407855,
+  "words": [
+   "BELT",
+   "COMPLETE",
+   "HARD TACO",
+   "THROUGH"
+  ],
+  "transformed": [
+   "bel",
+   "let",
+   "hard",
+   "rough"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-09-09",
+  "sid": 358,
+  "op": "hidden",
+  "sim": 0.7520698244246277,
+  "words": [
+   "BELT",
+   "HARD TACO",
+   "SHOT",
+   "THROUGH"
+  ],
+  "transformed": [
+   "bel",
+   "hard",
+   "hot",
+   "rough"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-09-09",
+  "sid": 1682,
+  "op": "hidden",
+  "sim": 0.7506463918560761,
+  "words": [
+   "HARD TACO",
+   "SHOT",
+   "THROUGH",
+   "WATCH"
+  ],
+  "transformed": [
+   "hard",
+   "hot",
+   "rough",
+   "wat"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-09-09",
+  "sid": 123,
+  "op": "hidden",
+  "sim": 0.7488120819489481,
+  "words": [
+   "BELT",
+   "COMPLETE",
+   "GULP",
+   "WATCH"
+  ],
+  "transformed": [
+   "bel",
+   "let",
+   "gul",
+   "wat"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-09-22",
+  "sid": 21,
+  "op": "drop_first",
+  "sim": 0.7681657727948448,
+  "words": [
+   "AREA",
+   "ARIA",
+   "AYES",
+   "OREO"
+  ],
+  "transformed": [
+   "rea",
+   "ria",
+   "yes",
+   "reo"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-09-22",
+  "sid": 81,
+  "op": "drop_first",
+  "sim": 0.7652482239429025,
+  "words": [
+   "AREA",
+   "ARIA",
+   "ORCA",
+   "OREO"
+  ],
+  "transformed": [
+   "rea",
+   "ria",
+   "rca",
+   "reo"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-09-22",
+  "sid": 85,
+  "op": "drop_first",
+  "sim": 0.7562831373363924,
+  "words": [
+   "AREA",
+   "ARIA",
+   "OREO",
+   "OWES"
+  ],
+  "transformed": [
+   "rea",
+   "ria",
+   "reo",
+   "wes"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-09-22",
+  "sid": 51,
+  "op": "drop_first",
+  "sim": 0.7558414835816407,
+  "words": [
+   "AREA",
+   "ARIA",
+   "EASE",
+   "OREO"
+  ],
+  "transformed": [
+   "rea",
+   "ria",
+   "ase",
+   "reo"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-09-22",
+  "sid": 1599,
+  "op": "hidden",
+  "sim": 0.7516152806875276,
+  "words": [
+   "DOMINO",
+   "LUXOR",
+   "PERIMETER",
+   "VOLUME"
+  ],
+  "transformed": [
+   "min",
+   "lux",
+   "per",
+   "vol"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-09-23",
+  "sid": 1029,
+  "op": "hidden",
+  "sim": 0.812722556097169,
+  "words": [
+   "BRIGHT",
+   "FERRIS",
+   "HEATHER",
+   "MERRY"
+  ],
+  "transformed": [
+   "right",
+   "err",
+   "the",
+   "err"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-09-23",
+  "sid": 952,
+  "op": "hidden",
+  "sim": 0.8118091356103688,
+  "words": [
+   "BRIGHT",
+   "CARRY-ON",
+   "FERRIS",
+   "MERRY"
+  ],
+  "transformed": [
+   "right",
+   "-on",
+   "err",
+   "err"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-09-23",
+  "sid": 1023,
+  "op": "hidden",
+  "sim": 0.8104213191385293,
+  "words": [
+   "BRIGHT",
+   "FERRIS",
+   "HARD-SHELL",
+   "MERRY"
+  ],
+  "transformed": [
+   "right",
+   "err",
+   "she",
+   "err"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-09-23",
+  "sid": 852,
+  "op": "hidden",
+  "sim": 0.8100607075697474,
+  "words": [
+   "BRIGHT",
+   "BUGGY",
+   "FERRIS",
+   "MERRY"
+  ],
+  "transformed": [
+   "right",
+   "bug",
+   "err",
+   "err"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-09-23",
+  "sid": 1040,
+  "op": "hidden",
+  "sim": 0.8032675562972457,
+  "words": [
+   "BRIGHT",
+   "FERRIS",
+   "MERRY",
+   "ROLLER"
+  ],
+  "transformed": [
+   "right",
+   "err",
+   "err",
+   "roll"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-09-24",
+  "sid": 719,
+  "op": "hidden",
+  "sim": 0.7610738165487919,
+  "words": [
+   "CREPE PAPER",
+   "PEPPER",
+   "PRUNE",
+   "TOOTH"
+  ],
+  "transformed": [
+   "per",
+   "per",
+   "run",
+   "too"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-09-24",
+  "sid": 726,
+  "op": "hidden",
+  "sim": 0.7606134977556344,
+  "words": [
+   "CREPE PAPER",
+   "PEPPER",
+   "SHAR PEI",
+   "SPRINKLE"
+  ],
+  "transformed": [
+   "per",
+   "per",
+   "sharp",
+   "ink"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-09-24",
+  "sid": 734,
+  "op": "hidden",
+  "sim": 0.7595067849576361,
+  "words": [
+   "CREPE PAPER",
+   "PEPPER",
+   "TALK",
+   "TOOTH"
+  ],
+  "transformed": [
+   "per",
+   "per",
+   "tal",
+   "too"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-09-24",
+  "sid": 711,
+  "op": "hidden",
+  "sim": 0.7594175992791506,
+  "words": [
+   "CREPE PAPER",
+   "PEPPER",
+   "POTATO",
+   "SPRINKLE"
+  ],
+  "transformed": [
+   "per",
+   "per",
+   "pot",
+   "ink"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-09-24",
+  "sid": 490,
+  "op": "hidden",
+  "sim": 0.7591832056975357,
+  "words": [
+   "CREPE PAPER",
+   "FEATURE",
+   "PEPPER",
+   "PRUNE"
+  ],
+  "transformed": [
+   "per",
+   "eat",
+   "per",
+   "run"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-10-18",
+  "sid": 1762,
+  "op": "hidden",
+  "sim": 0.7380845236603965,
+  "words": [
+   "FORD",
+   "HAND",
+   "RACQUET",
+   "SKATE"
+  ],
+  "transformed": [
+   "for",
+   "and",
+   "que",
+   "ate"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-10-18",
+  "sid": 402,
+  "op": "hidden",
+  "sim": 0.7373599650548356,
+  "words": [
+   "BACON",
+   "FORD",
+   "HAND",
+   "RACQUET"
+  ],
+  "transformed": [
+   "con",
+   "for",
+   "and",
+   "que"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-10-18",
+  "sid": 403,
+  "op": "hidden",
+  "sim": 0.7349889027238543,
+  "words": [
+   "BACON",
+   "FORD",
+   "HAND",
+   "SKATE"
+  ],
+  "transformed": [
+   "con",
+   "for",
+   "and",
+   "ate"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-10-18",
+  "sid": 1760,
+  "op": "hidden",
+  "sim": 0.7330116316602538,
+  "words": [
+   "FORD",
+   "HAND",
+   "PICKLE",
+   "SKATE"
+  ],
+  "transformed": [
+   "for",
+   "and",
+   "pick",
+   "ate"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-10-18",
+  "sid": 407,
+  "op": "hidden",
+  "sim": 0.7321943698609771,
+  "words": [
+   "BACON",
+   "FORD",
+   "HOCK",
+   "RACQUET"
+  ],
+  "transformed": [
+   "con",
+   "for",
+   "hoc",
+   "que"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-10-22",
+  "sid": 282,
+  "op": "hidden",
+  "sim": 0.7415051568013123,
+  "words": [
+   "ARMY",
+   "FASHION",
+   "SHAPE",
+   "WATER"
+  ],
+  "transformed": [
+   "arm",
+   "ash",
+   "ape",
+   "ate"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-10-22",
+  "sid": 446,
+  "op": "hidden",
+  "sim": 0.7384242420323748,
+  "words": [
+   "ARMY",
+   "SHAPE",
+   "TAILOR",
+   "WATER"
+  ],
+  "transformed": [
+   "arm",
+   "ape",
+   "tail",
+   "ate"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-10-22",
+  "sid": 427,
+  "op": "hidden",
+  "sim": 0.7379044834567262,
+  "words": [
+   "ARMY",
+   "PHARAOH",
+   "SHAPE",
+   "WATER"
+  ],
+  "transformed": [
+   "arm",
+   "hara",
+   "ape",
+   "ate"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-10-22",
+  "sid": 448,
+  "op": "hidden",
+  "sim": 0.7368196003383188,
+  "words": [
+   "ARMY",
+   "SHAPE",
+   "TELEPHONE",
+   "WATER"
+  ],
+  "transformed": [
+   "arm",
+   "ape",
+   "one",
+   "ate"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-10-22",
+  "sid": 1481,
+  "op": "hidden",
+  "sim": 0.7353438861450746,
+  "words": [
+   "FASHION",
+   "SHAPE",
+   "TAILOR",
+   "WATER"
+  ],
+  "transformed": [
+   "ash",
+   "ape",
+   "tail",
+   "ate"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-10-25",
+  "sid": 1389,
+  "op": "hidden",
+  "sim": 0.7374767200005251,
+  "words": [
+   "DATE",
+   "GRANT",
+   "LIGHT",
+   "STOPWATCH"
+  ],
+  "transformed": [
+   "ate",
+   "ran",
+   "ight",
+   "top"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-10-25",
+  "sid": 611,
+  "op": "hidden",
+  "sim": 0.7368968355506599,
+  "words": [
+   "ALARM",
+   "DATE",
+   "GRANT",
+   "LIGHT"
+  ],
+  "transformed": [
+   "arm",
+   "ate",
+   "ran",
+   "ight"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-10-25",
+  "sid": 1388,
+  "op": "hidden",
+  "sim": 0.7356914230928059,
+  "words": [
+   "DATE",
+   "GRANT",
+   "LIGHT",
+   "SHAFT"
+  ],
+  "transformed": [
+   "ate",
+   "ran",
+   "ight",
+   "aft"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-10-25",
+  "sid": 1386,
+  "op": "hidden",
+  "sim": 0.7348958643713314,
+  "words": [
+   "DATE",
+   "GRANT",
+   "LIGHT",
+   "MILK"
+  ],
+  "transformed": [
+   "ate",
+   "ran",
+   "ight",
+   "mil"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-10-25",
+  "sid": 897,
+  "op": "hidden",
+  "sim": 0.7342236479880322,
+  "words": [
+   "AWARD",
+   "DATE",
+   "GRANT",
+   "LIGHT"
+  ],
+  "transformed": [
+   "war",
+   "ate",
+   "ran",
+   "ight"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-10-29",
+  "sid": 849,
+  "op": "hidden",
+  "sim": 0.7539324053763257,
+  "words": [
+   "COMPUTER KEYBOARD",
+   "COURAGE",
+   "OUTLET",
+   "PLATFORM"
+  ],
+  "transformed": [
+   "put",
+   "our",
+   "out",
+   "for"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-10-29",
+  "sid": 459,
+  "op": "hidden",
+  "sim": 0.7503492811227224,
+  "words": [
+   "BACKBONE",
+   "COMPUTER KEYBOARD",
+   "COURAGE",
+   "PLATFORM"
+  ],
+  "transformed": [
+   "one",
+   "put",
+   "our",
+   "for"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-10-29",
+  "sid": 563,
+  "op": "hidden",
+  "sim": 0.7483733574150774,
+  "words": [
+   "BACKBONE",
+   "COURAGE",
+   "OUTLET",
+   "PLATFORM"
+  ],
+  "transformed": [
+   "one",
+   "our",
+   "out",
+   "for"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-10-29",
+  "sid": 1205,
+  "op": "hidden",
+  "sim": 0.7461177979468329,
+  "words": [
+   "COURAGE",
+   "OUIJA BOARD",
+   "OUTLET",
+   "PLATFORM"
+  ],
+  "transformed": [
+   "our",
+   "board",
+   "out",
+   "for"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-10-29",
+  "sid": 497,
+  "op": "hidden",
+  "sim": 0.7450665052729825,
+  "words": [
+   "BACKBONE",
+   "COMPUTER KEYBOARD",
+   "OUTLET",
+   "PLATFORM"
+  ],
+  "transformed": [
+   "one",
+   "put",
+   "out",
+   "for"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-11-02",
+  "sid": 571,
+  "op": "hidden",
+  "sim": 0.7179626746281409,
+  "words": [
+   "CAMEL",
+   "CARGO",
+   "HAUL",
+   "KHAKI"
+  ],
+  "transformed": [
+   "came",
+   "car",
+   "hau",
+   "aki"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-11-02",
+  "sid": 63,
+  "op": "hidden",
+  "sim": 0.7161321448959072,
+  "words": [
+   "AQUA",
+   "CAMEL",
+   "HAUL",
+   "KHAKI"
+  ],
+  "transformed": [
+   "qua",
+   "came",
+   "hau",
+   "aki"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-11-02",
+  "sid": 207,
+  "op": "hidden",
+  "sim": 0.7156822221544846,
+  "words": [
+   "AQUA",
+   "CARGO",
+   "HAUL",
+   "KHAKI"
+  ],
+  "transformed": [
+   "qua",
+   "car",
+   "hau",
+   "aki"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-11-02",
+  "sid": 17,
+  "op": "hidden",
+  "sim": 0.7154934802280414,
+  "words": [
+   "AQUA",
+   "CAMEL",
+   "CARGO",
+   "HAUL"
+  ],
+  "transformed": [
+   "qua",
+   "came",
+   "car",
+   "hau"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-11-02",
+  "sid": 576,
+  "op": "hidden",
+  "sim": 0.7142395543602201,
+  "words": [
+   "CAMEL",
+   "CARGO",
+   "HAUL",
+   "SWEAT"
+  ],
+  "transformed": [
+   "came",
+   "car",
+   "hau",
+   "eat"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-11-03",
+  "sid": 1394,
+  "op": "hidden",
+  "sim": 0.7482911283175495,
+  "words": [
+   "FIRE ENGINE",
+   "JIGSAW PUZZLE",
+   "MARASCHINO CHERRY",
+   "WATER WINGS"
+  ],
+  "transformed": [
+   "fire",
+   "saw",
+   "her",
+   "water"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-11-03",
+  "sid": 278,
+  "op": "hidden",
+  "sim": 0.7476905038714289,
+  "words": [
+   "BALLOON ANIMAL",
+   "FIRE ENGINE",
+   "MARASCHINO CHERRY",
+   "WATER WINGS"
+  ],
+  "transformed": [
+   "all",
+   "fire",
+   "her",
+   "water"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-11-03",
+  "sid": 252,
+  "op": "hidden",
+  "sim": 0.7467227479093695,
+  "words": [
+   "BALLOON ANIMAL",
+   "FIRE ENGINE",
+   "JIGSAW PUZZLE",
+   "WATER WINGS"
+  ],
+  "transformed": [
+   "all",
+   "fire",
+   "saw",
+   "water"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-11-03",
+  "sid": 902,
+  "op": "hidden",
+  "sim": 0.7466774083527801,
+  "words": [
+   "CLOWN NOSE",
+   "FIRE ENGINE",
+   "JIGSAW PUZZLE",
+   "WATER WINGS"
+  ],
+  "transformed": [
+   "own",
+   "fire",
+   "saw",
+   "water"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-11-03",
+  "sid": 248,
+  "op": "hidden",
+  "sim": 0.744421465562771,
+  "words": [
+   "BALLOON ANIMAL",
+   "FIRE ENGINE",
+   "JIGSAW PUZZLE",
+   "MARASCHINO CHERRY"
+  ],
+  "transformed": [
+   "all",
+   "fire",
+   "saw",
+   "her"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-11-09",
+  "sid": 1749,
+  "op": "hidden",
+  "sim": 0.7582215893772856,
+  "words": [
+   "MIRROR",
+   "THICK",
+   "TIGHT",
+   "TWEEZERS"
+  ],
+  "transformed": [
+   "mir",
+   "thi",
+   "ight",
+   "wee"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-11-09",
+  "sid": 1818,
+  "op": "hidden",
+  "sim": 0.753904374053433,
+  "words": [
+   "PUFNSTUF",
+   "THICK",
+   "TIGHT",
+   "TWEEZERS"
+  ],
+  "transformed": [
+   "stu",
+   "thi",
+   "ight",
+   "wee"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-11-09",
+  "sid": 6,
+  "op": "hidden",
+  "sim": 0.7513287137509806,
+  "words": [
+   "BRUSH",
+   "COMPACT",
+   "CRANIUM",
+   "NAIL FILE"
+  ],
+  "transformed": [
+   "rush",
+   "act",
+   "ran",
+   "file"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-11-09",
+  "sid": 5,
+  "op": "hidden",
+  "sim": 0.7510346439143097,
+  "words": [
+   "BRUSH",
+   "COMPACT",
+   "CRANIUM",
+   "MUSE"
+  ],
+  "transformed": [
+   "rush",
+   "act",
+   "ran",
+   "use"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-11-09",
+  "sid": 9,
+  "op": "hidden",
+  "sim": 0.7493345333949284,
+  "words": [
+   "BRUSH",
+   "COMPACT",
+   "CRANIUM",
+   "REFLECT"
+  ],
+  "transformed": [
+   "rush",
+   "act",
+   "ran",
+   "ref"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-11-16",
+  "sid": 231,
+  "op": "hidden",
+  "sim": 0.7294549372676332,
+  "words": [
+   "APPROACH",
+   "BARCODE",
+   "RUGBY SHIRT",
+   "ZEBRA"
+  ],
+  "transformed": [
+   "pro",
+   "code",
+   "shirt",
+   "bra"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-11-16",
+  "sid": 881,
+  "op": "hidden",
+  "sim": 0.7269320287880966,
+  "words": [
+   "BANAL",
+   "BARCODE",
+   "RUGBY SHIRT",
+   "ZEBRA"
+  ],
+  "transformed": [
+   "ban",
+   "code",
+   "shirt",
+   "bra"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-11-16",
+  "sid": 1317,
+  "op": "hidden",
+  "sim": 0.7247640821457031,
+  "words": [
+   "BARCODE",
+   "RAILROAD",
+   "RUGBY SHIRT",
+   "ZEBRA"
+  ],
+  "transformed": [
+   "code",
+   "road",
+   "shirt",
+   "bra"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-11-16",
+  "sid": 1201,
+  "op": "hidden",
+  "sim": 0.7247408991718496,
+  "words": [
+   "BARCODE",
+   "HUMDRUM",
+   "RUGBY SHIRT",
+   "ZEBRA"
+  ],
+  "transformed": [
+   "code",
+   "drum",
+   "shirt",
+   "bra"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-11-16",
+  "sid": 1280,
+  "op": "hidden",
+  "sim": 0.7241607511925953,
+  "words": [
+   "BARCODE",
+   "PARKING",
+   "RAILROAD",
+   "RUGBY SHIRT"
+  ],
+  "transformed": [
+   "code",
+   "king",
+   "road",
+   "shirt"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-11-17",
+  "sid": 990,
+  "op": "hidden",
+  "sim": 0.7948099295200358,
+  "words": [
+   "FADEAWAY",
+   "OF COURSE",
+   "OFF-LIMITS",
+   "SURE THING"
+  ],
+  "transformed": [
+   "way",
+   "our",
+   "its",
+   "thing"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-11-17",
+  "sid": 1625,
+  "op": "hidden",
+  "sim": 0.7850640164104224,
+  "words": [
+   "OF COURSE",
+   "OFF-LIMITS",
+   "SCATTERGORIES",
+   "SURE THING"
+  ],
+  "transformed": [
+   "our",
+   "its",
+   "cat",
+   "thing"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-11-17",
+  "sid": 704,
+  "op": "hidden",
+  "sim": 0.7825772694306169,
+  "words": [
+   "ALLEY-OOP",
+   "OF COURSE",
+   "OFF-LIMITS",
+   "SURE THING"
+  ],
+  "transformed": [
+   "all",
+   "our",
+   "its",
+   "thing"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-11-17",
+  "sid": 1629,
+  "op": "hidden",
+  "sim": 0.7819818450416293,
+  "words": [
+   "OF COURSE",
+   "OFF-LIMITS",
+   "SHOO-IN",
+   "SURE THING"
+  ],
+  "transformed": [
+   "our",
+   "its",
+   "-in",
+   "thing"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-11-17",
+  "sid": 1375,
+  "op": "hidden",
+  "sim": 0.7816149500458923,
+  "words": [
+   "GO-GETTER",
+   "OF COURSE",
+   "OFF-LIMITS",
+   "SURE THING"
+  ],
+  "transformed": [
+   "get",
+   "our",
+   "its",
+   "thing"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-12-28",
+  "sid": 1285,
+  "op": "hidden",
+  "sim": 0.7321013699467405,
+  "words": [
+   "ENVELOPE",
+   "PERRIER",
+   "STATIC",
+   "STILL"
+  ],
+  "transformed": [
+   "elo",
+   "per",
+   "stat",
+   "till"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-12-28",
+  "sid": 1414,
+  "op": "hidden",
+  "sim": 0.7286057586761467,
+  "words": [
+   "GEAR",
+   "PAWL",
+   "RATCHET",
+   "SPRING"
+  ],
+  "transformed": [
+   "ear",
+   "paw",
+   "rat",
+   "ring"
+  ],
+  "is_true": true
+ },
+ {
+  "pid": "2025-12-28",
+  "sid": 1760,
+  "op": "hidden",
+  "sim": 0.7283817422552209,
+  "words": [
+   "PERRIER",
+   "RATCHET",
+   "STATIC",
+   "STILL"
+  ],
+  "transformed": [
+   "per",
+   "rat",
+   "stat",
+   "till"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-12-28",
+  "sid": 1216,
+  "op": "hidden",
+  "sim": 0.7263610236844773,
+  "words": [
+   "ENVELOPE",
+   "NOODLE",
+   "PERRIER",
+   "STATIC"
+  ],
+  "transformed": [
+   "elo",
+   "noo",
+   "per",
+   "stat"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2025-12-28",
+  "sid": 1715,
+  "op": "hidden",
+  "sim": 0.7262218101385187,
+  "words": [
+   "PAWL",
+   "RATCHET",
+   "SOXER",
+   "SPRING"
+  ],
+  "transformed": [
+   "paw",
+   "rat",
+   "sox",
+   "ring"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-01-03",
+  "sid": 764,
+  "op": "hidden",
+  "sim": 0.7481899432526111,
+  "words": [
+   "BLANKET",
+   "NURSE",
+   "OVERALL",
+   "SLACK"
+  ],
+  "transformed": [
+   "blank",
+   "urs",
+   "all",
+   "lack"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-01-03",
+  "sid": 784,
+  "op": "hidden",
+  "sim": 0.7476839658443253,
+  "words": [
+   "BLANKET",
+   "OVERALL",
+   "PRIVATE",
+   "SLACK"
+  ],
+  "transformed": [
+   "blank",
+   "all",
+   "ate",
+   "lack"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-01-03",
+  "sid": 743,
+  "op": "hidden",
+  "sim": 0.7472472507790302,
+  "words": [
+   "BLANKET",
+   "MAJOR",
+   "OVERALL",
+   "SLACK"
+  ],
+  "transformed": [
+   "blank",
+   "maj",
+   "all",
+   "lack"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-01-03",
+  "sid": 791,
+  "op": "hidden",
+  "sim": 0.7445319515414773,
+  "words": [
+   "BLANKET",
+   "OVERALL",
+   "SLACK",
+   "WILLY"
+  ],
+  "transformed": [
+   "blank",
+   "all",
+   "lack",
+   "will"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-01-03",
+  "sid": 737,
+  "op": "hidden",
+  "sim": 0.7403638211632012,
+  "words": [
+   "BLANKET",
+   "MAJOR",
+   "NURSE",
+   "SLACK"
+  ],
+  "transformed": [
+   "blank",
+   "maj",
+   "urs",
+   "lack"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-01-16",
+  "sid": 834,
+  "op": "hidden",
+  "sim": 0.7341362910678689,
+  "words": [
+   "BANANARAMA",
+   "BATH",
+   "CANYON",
+   "PANAMA"
+  ],
+  "transformed": [
+   "ban",
+   "bat",
+   "can",
+   "pan"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-01-16",
+  "sid": 685,
+  "op": "hidden",
+  "sim": 0.7337124940312227,
+  "words": [
+   "BAHAMA",
+   "CANYON",
+   "PANAMA",
+   "PORKPIE"
+  ],
+  "transformed": [
+   "ham",
+   "can",
+   "pan",
+   "pie"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-01-16",
+  "sid": 482,
+  "op": "hidden",
+  "sim": 0.7327562639325955,
+  "words": [
+   "BAHAMA",
+   "BANANARAMA",
+   "CANYON",
+   "PANAMA"
+  ],
+  "transformed": [
+   "ham",
+   "ban",
+   "can",
+   "pan"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-01-16",
+  "sid": 687,
+  "op": "hidden",
+  "sim": 0.7321115965194084,
+  "words": [
+   "BAHAMA",
+   "CANYON",
+   "PANAMA",
+   "SLAM"
+  ],
+  "transformed": [
+   "ham",
+   "can",
+   "pan",
+   "lam"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-01-16",
+  "sid": 749,
+  "op": "hidden",
+  "sim": 0.7319284990103091,
+  "words": [
+   "BAHAMA",
+   "FEDORA",
+   "PANAMA",
+   "PORKPIE"
+  ],
+  "transformed": [
+   "ham",
+   "fed",
+   "pan",
+   "pie"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-01-18",
+  "sid": 44,
+  "op": "hidden",
+  "sim": 0.7876690842744818,
+  "words": [
+   "AUTHOR",
+   "BILL",
+   "FEATHERS",
+   "WINGS"
+  ],
+  "transformed": [
+   "tho",
+   "ill",
+   "the",
+   "win"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-01-18",
+  "sid": 297,
+  "op": "hidden",
+  "sim": 0.7803410452984814,
+  "words": [
+   "AUTHOR",
+   "FEATHERS",
+   "GRANT",
+   "WINGS"
+  ],
+  "transformed": [
+   "tho",
+   "the",
+   "ran",
+   "win"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-01-18",
+  "sid": 53,
+  "op": "hidden",
+  "sim": 0.7753437596363559,
+  "words": [
+   "AUTHOR",
+   "BILL",
+   "GRANT",
+   "WINGS"
+  ],
+  "transformed": [
+   "tho",
+   "ill",
+   "ran",
+   "win"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-01-18",
+  "sid": 318,
+  "op": "hidden",
+  "sim": 0.774997654355177,
+  "words": [
+   "AUTHOR",
+   "FEATHERS",
+   "QUOTE",
+   "WINGS"
+  ],
+  "transformed": [
+   "tho",
+   "the",
+   "quo",
+   "win"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-01-18",
+  "sid": 327,
+  "op": "hidden",
+  "sim": 0.7739233193247257,
+  "words": [
+   "AUTHOR",
+   "FEATHERS",
+   "TITLE",
+   "WINGS"
+  ],
+  "transformed": [
+   "tho",
+   "the",
+   "tit",
+   "win"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-02-17",
+  "sid": 1422,
+  "op": "hidden",
+  "sim": 0.7592487341043882,
+  "words": [
+   "FLIP",
+   "LEAF",
+   "PLUM",
+   "THUMB"
+  ],
+  "transformed": [
+   "lip",
+   "lea",
+   "lum",
+   "hum"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-02-17",
+  "sid": 1126,
+  "op": "hidden",
+  "sim": 0.7509889386756389,
+  "words": [
+   "FLASH",
+   "FLIP",
+   "LEAF",
+   "PLUM"
+  ],
+  "transformed": [
+   "las",
+   "lip",
+   "lea",
+   "lum"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-02-17",
+  "sid": 1737,
+  "op": "hidden",
+  "sim": 0.7508948714175588,
+  "words": [
+   "LEAF",
+   "PLUM",
+   "SPEED",
+   "THUMB"
+  ],
+  "transformed": [
+   "lea",
+   "lum",
+   "pee",
+   "hum"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-02-17",
+  "sid": 1703,
+  "op": "hidden",
+  "sim": 0.7488370897544415,
+  "words": [
+   "LEAF",
+   "MISSUS",
+   "PLUM",
+   "THUMB"
+  ],
+  "transformed": [
+   "lea",
+   "miss",
+   "lum",
+   "hum"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-02-17",
+  "sid": 1419,
+  "op": "hidden",
+  "sim": 0.7478263481497205,
+  "words": [
+   "FLIP",
+   "LEAF",
+   "PLUM",
+   "SKIM"
+  ],
+  "transformed": [
+   "lip",
+   "lea",
+   "lum",
+   "kim"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-02-20",
+  "sid": 59,
+  "op": "hidden",
+  "sim": 0.7640479948220716,
+  "words": [
+   "BOOT",
+   "CHEESE",
+   "MAGIC WAND",
+   "THIMBLE"
+  ],
+  "transformed": [
+   "boo",
+   "hee",
+   "and",
+   "him"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-02-20",
+  "sid": 70,
+  "op": "hidden",
+  "sim": 0.7630758593509545,
+  "words": [
+   "BOOT",
+   "CHEESE",
+   "PLAYING CARD",
+   "SILVER BULLET"
+  ],
+  "transformed": [
+   "boo",
+   "hee",
+   "play",
+   "let"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-02-20",
+  "sid": 864,
+  "op": "hidden",
+  "sim": 0.7630398253885847,
+  "words": [
+   "DONKEY",
+   "EASY ANSWER",
+   "PLAYING CARD",
+   "SILVER BULLET"
+  ],
+  "transformed": [
+   "key",
+   "easy",
+   "play",
+   "let"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-02-20",
+  "sid": 77,
+  "op": "hidden",
+  "sim": 0.7628363457277776,
+  "words": [
+   "BOOT",
+   "CHEESE",
+   "SILVER BULLET",
+   "THIMBLE"
+  ],
+  "transformed": [
+   "boo",
+   "hee",
+   "let",
+   "him"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-02-20",
+  "sid": 785,
+  "op": "hidden",
+  "sim": 0.7621956672503757,
+  "words": [
+   "CHEESE",
+   "PLAYING CARD",
+   "SILVER BULLET",
+   "THIMBLE"
+  ],
+  "transformed": [
+   "hee",
+   "play",
+   "let",
+   "him"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-03",
+  "sid": 230,
+  "op": "hidden",
+  "sim": 0.7852904049171437,
+  "words": [
+   "ABUT",
+   "BROTHER",
+   "QUICKSAND",
+   "SHELF"
+  ],
+  "transformed": [
+   "but",
+   "the",
+   "and",
+   "she"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-03",
+  "sid": 203,
+  "op": "hidden",
+  "sim": 0.7742134718987361,
+  "words": [
+   "ABUT",
+   "BROTHER",
+   "FLEETWOOD",
+   "QUICKSAND"
+  ],
+  "transformed": [
+   "but",
+   "the",
+   "two",
+   "and"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-03",
+  "sid": 1264,
+  "op": "hidden",
+  "sim": 0.7726459799907627,
+  "words": [
+   "BROTHER",
+   "FLEETWOOD",
+   "QUICKSAND",
+   "SHELF"
+  ],
+  "transformed": [
+   "the",
+   "two",
+   "and",
+   "she"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-03",
+  "sid": 205,
+  "op": "hidden",
+  "sim": 0.7674156496532903,
+  "words": [
+   "ABUT",
+   "BROTHER",
+   "FLEETWOOD",
+   "SHELF"
+  ],
+  "transformed": [
+   "but",
+   "the",
+   "two",
+   "she"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-03",
+  "sid": 394,
+  "op": "hidden",
+  "sim": 0.7642272397800699,
+  "words": [
+   "ABUT",
+   "FLEETWOOD",
+   "QUICKSAND",
+   "SHELF"
+  ],
+  "transformed": [
+   "but",
+   "two",
+   "and",
+   "she"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-05",
+  "sid": 409,
+  "op": "hidden",
+  "sim": 0.7704816201342611,
+  "words": [
+   "ALTERNATE",
+   "SANDBOX",
+   "SEESAW",
+   "WASHER"
+  ],
+  "transformed": [
+   "ate",
+   "and",
+   "see",
+   "was"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-05",
+  "sid": 1276,
+  "op": "hidden",
+  "sim": 0.7690787856648617,
+  "words": [
+   "HERO",
+   "SANDBOX",
+   "SEESAW",
+   "SWITCH"
+  ],
+  "transformed": [
+   "her",
+   "and",
+   "see",
+   "witch"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-05",
+  "sid": 1309,
+  "op": "hidden",
+  "sim": 0.7677095867721447,
+  "words": [
+   "HERO",
+   "SEESAW",
+   "SWITCH",
+   "TEST BED"
+  ],
+  "transformed": [
+   "her",
+   "see",
+   "witch",
+   "test"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-05",
+  "sid": 1277,
+  "op": "hidden",
+  "sim": 0.76758314546317,
+  "words": [
+   "HERO",
+   "SANDBOX",
+   "SEESAW",
+   "TEST BED"
+  ],
+  "transformed": [
+   "her",
+   "and",
+   "see",
+   "test"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-05",
+  "sid": 1773,
+  "op": "hidden",
+  "sim": 0.7671861150586975,
+  "words": [
+   "SANDBOX",
+   "SEESAW",
+   "TEST BED",
+   "WASHER"
+  ],
+  "transformed": [
+   "and",
+   "see",
+   "test",
+   "was"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-10",
+  "sid": 1584,
+  "op": "hidden",
+  "sim": 0.785002218214261,
+  "words": [
+   "MASS",
+   "ROAST",
+   "SOCK",
+   "TOAST"
+  ],
+  "transformed": [
+   "ass",
+   "ast",
+   "soc",
+   "ast"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-10",
+  "sid": 681,
+  "op": "hidden",
+  "sim": 0.7768675323868605,
+  "words": [
+   "BROWN",
+   "MASS",
+   "ROAST",
+   "TOAST"
+  ],
+  "transformed": [
+   "own",
+   "ass",
+   "ast",
+   "ast"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-10",
+  "sid": 1588,
+  "op": "hidden",
+  "sim": 0.776524795934238,
+  "words": [
+   "MASS",
+   "ROAST",
+   "TOAST",
+   "WASH"
+  ],
+  "transformed": [
+   "ass",
+   "ast",
+   "ast",
+   "was"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-10",
+  "sid": 1789,
+  "op": "hidden",
+  "sim": 0.7735518721245863,
+  "words": [
+   "ROAST",
+   "SEAR",
+   "SOCK",
+   "TOAST"
+  ],
+  "transformed": [
+   "ast",
+   "sea",
+   "soc",
+   "ast"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-10",
+  "sid": 1508,
+  "op": "hidden",
+  "sim": 0.7726213872226605,
+  "words": [
+   "MASS",
+   "MISS",
+   "ROAST",
+   "TOAST"
+  ],
+  "transformed": [
+   "ass",
+   "mis",
+   "ast",
+   "ast"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-15",
+  "sid": 1623,
+  "op": "hidden",
+  "sim": 0.7522593691825419,
+  "words": [
+   "FROG",
+   "GEAR",
+   "MONOPOLIZE",
+   "MOTEL"
+  ],
+  "transformed": [
+   "fro",
+   "ear",
+   "mon",
+   "tel"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-15",
+  "sid": 356,
+  "op": "hidden",
+  "sim": 0.7495514465529872,
+  "words": [
+   "BLOG",
+   "FROG",
+   "MONOPOLIZE",
+   "MOTEL"
+  ],
+  "transformed": [
+   "log",
+   "fro",
+   "mon",
+   "tel"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-15",
+  "sid": 384,
+  "op": "hidden",
+  "sim": 0.7447200045427866,
+  "words": [
+   "BLOG",
+   "GEAR",
+   "MONOPOLIZE",
+   "MOTEL"
+  ],
+  "transformed": [
+   "log",
+   "ear",
+   "mon",
+   "tel"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-15",
+  "sid": 1659,
+  "op": "hidden",
+  "sim": 0.7431283325202983,
+  "words": [
+   "FROG",
+   "HORN",
+   "MONOPOLIZE",
+   "MOTEL"
+  ],
+  "transformed": [
+   "fro",
+   "hor",
+   "mon",
+   "tel"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-15",
+  "sid": 1715,
+  "op": "hidden",
+  "sim": 0.7418932970436125,
+  "words": [
+   "GEAR",
+   "HORN",
+   "MONOPOLIZE",
+   "MOTEL"
+  ],
+  "transformed": [
+   "ear",
+   "hor",
+   "mon",
+   "tel"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-25",
+  "sid": 1629,
+  "op": "hidden",
+  "sim": 0.7624644839568518,
+  "words": [
+   "FORTUNE",
+   "GALLOP",
+   "PING",
+   "SPIN"
+  ],
+  "transformed": [
+   "for",
+   "all",
+   "pin",
+   "pin"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-25",
+  "sid": 1675,
+  "op": "hidden",
+  "sim": 0.7578435025183645,
+  "words": [
+   "FORTUNE",
+   "PEOPLE",
+   "PING",
+   "SPIN"
+  ],
+  "transformed": [
+   "for",
+   "ple",
+   "pin",
+   "pin"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-25",
+  "sid": 1012,
+  "op": "hidden",
+  "sim": 0.7549723552587708,
+  "words": [
+   "CHARGE",
+   "FORTUNE",
+   "PING",
+   "SPIN"
+  ],
+  "transformed": [
+   "cha",
+   "for",
+   "pin",
+   "pin"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-25",
+  "sid": 1086,
+  "op": "hidden",
+  "sim": 0.753089206948712,
+  "words": [
+   "CHARGE",
+   "PEOPLE",
+   "PING",
+   "SPIN"
+  ],
+  "transformed": [
+   "cha",
+   "ple",
+   "pin",
+   "pin"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-25",
+  "sid": 362,
+  "op": "hidden",
+  "sim": 0.752940284572403,
+  "words": [
+   "BLUR",
+   "FORTUNE",
+   "PING",
+   "SPIN"
+  ],
+  "transformed": [
+   "blu",
+   "for",
+   "pin",
+   "pin"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-30",
+  "sid": 1273,
+  "op": "hidden",
+  "sim": 0.7585472440477857,
+  "words": [
+   "DUMMY",
+   "HERTZ",
+   "MESS",
+   "TRUFFLES"
+  ],
+  "transformed": [
+   "umm",
+   "her",
+   "mes",
+   "les"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-30",
+  "sid": 1182,
+  "op": "hidden",
+  "sim": 0.757876689744693,
+  "words": [
+   "DUMMY",
+   "FAUX",
+   "HERTZ",
+   "TRUFFLES"
+  ],
+  "transformed": [
+   "umm",
+   "aux",
+   "her",
+   "les"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-30",
+  "sid": 539,
+  "op": "hidden",
+  "sim": 0.7570927081060702,
+  "words": [
+   "BUDGET",
+   "DUMMY",
+   "ERSATZ",
+   "PLAYS"
+  ],
+  "transformed": [
+   "get",
+   "umm",
+   "sat",
+   "play"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-30",
+  "sid": 1134,
+  "op": "hidden",
+  "sim": 0.7546712635998981,
+  "words": [
+   "DUMMY",
+   "ERSATZ",
+   "HERTZ",
+   "PLAYS"
+  ],
+  "transformed": [
+   "umm",
+   "sat",
+   "her",
+   "play"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-03-30",
+  "sid": 536,
+  "op": "hidden",
+  "sim": 0.7545246049503964,
+  "words": [
+   "BUDGET",
+   "DUMMY",
+   "ERSATZ",
+   "HERTZ"
+  ],
+  "transformed": [
+   "get",
+   "umm",
+   "sat",
+   "her"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-04-06",
+  "sid": 308,
+  "op": "hidden",
+  "sim": 0.7908557266801378,
+  "words": [
+   "BALL",
+   "HOEDOWN",
+   "MALLET",
+   "OLIVES"
+  ],
+  "transformed": [
+   "all",
+   "down",
+   "all",
+   "live"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-04-06",
+  "sid": 145,
+  "op": "hidden",
+  "sim": 0.7902347136248533,
+  "words": [
+   "BALL",
+   "CLAIM",
+   "MALLET",
+   "STAKE"
+  ],
+  "transformed": [
+   "all",
+   "aim",
+   "all",
+   "take"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-04-06",
+  "sid": 311,
+  "op": "hidden",
+  "sim": 0.7902149356631097,
+  "words": [
+   "BALL",
+   "HOEDOWN",
+   "MALLET",
+   "STAKE"
+  ],
+  "transformed": [
+   "all",
+   "down",
+   "all",
+   "take"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-04-06",
+  "sid": 407,
+  "op": "hidden",
+  "sim": 0.7886658222939219,
+  "words": [
+   "BALL",
+   "MALLET",
+   "OLIVES",
+   "STAKE"
+  ],
+  "transformed": [
+   "all",
+   "all",
+   "live",
+   "take"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-04-06",
+  "sid": 142,
+  "op": "hidden",
+  "sim": 0.7860802277382773,
+  "words": [
+   "BALL",
+   "CLAIM",
+   "MALLET",
+   "OLIVES"
+  ],
+  "transformed": [
+   "all",
+   "aim",
+   "all",
+   "live"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-04-07",
+  "sid": 613,
+  "op": "hidden",
+  "sim": 0.8833812741905804,
+  "words": [
+   "ANOTHER",
+   "CONTEST",
+   "EITHER",
+   "NEITHER"
+  ],
+  "transformed": [
+   "the",
+   "test",
+   "the",
+   "the"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-04-07",
+  "sid": 658,
+  "op": "hidden",
+  "sim": 0.8821520531367465,
+  "words": [
+   "ANOTHER",
+   "DOWN",
+   "EITHER",
+   "NEITHER"
+  ],
+  "transformed": [
+   "the",
+   "own",
+   "the",
+   "the"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-04-07",
+  "sid": 50,
+  "op": "hidden",
+  "sim": 0.8726319156690989,
+  "words": [
+   "AFTER",
+   "ANOTHER",
+   "EITHER",
+   "NEITHER"
+  ],
+  "transformed": [
+   "aft",
+   "the",
+   "the",
+   "the"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-04-07",
+  "sid": 725,
+  "op": "hidden",
+  "sim": 0.8680570763236767,
+  "words": [
+   "ANOTHER",
+   "EITHER",
+   "NEITHER",
+   "NIGHT"
+  ],
+  "transformed": [
+   "the",
+   "the",
+   "the",
+   "nigh"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-04-07",
+  "sid": 728,
+  "op": "hidden",
+  "sim": 0.8668837168745663,
+  "words": [
+   "ANOTHER",
+   "EITHER",
+   "NEITHER",
+   "WILLING"
+  ],
+  "transformed": [
+   "the",
+   "the",
+   "the",
+   "will"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-04-21",
+  "sid": 1787,
+  "op": "hidden",
+  "sim": 0.7376210636845144,
+  "words": [
+   "MOON",
+   "MOSEY",
+   "OCTOPUS",
+   "THUNDER"
+  ],
+  "transformed": [
+   "moo",
+   "mos",
+   "top",
+   "under"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-04-21",
+  "sid": 1750,
+  "op": "hidden",
+  "sim": 0.7374288110371295,
+  "words": [
+   "MESSENGER",
+   "MOON",
+   "MOSEY",
+   "OCTOPUS"
+  ],
+  "transformed": [
+   "mess",
+   "moo",
+   "mos",
+   "top"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-04-21",
+  "sid": 446,
+  "op": "hidden",
+  "sim": 0.7361101965968181,
+  "words": [
+   "BALONEY",
+   "OCTOPUS",
+   "SADDLE",
+   "THUNDER"
+  ],
+  "transformed": [
+   "one",
+   "top",
+   "add",
+   "under"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-04-21",
+  "sid": 421,
+  "op": "hidden",
+  "sim": 0.734953143114304,
+  "words": [
+   "BALONEY",
+   "MOON",
+   "MOSEY",
+   "SADDLE"
+  ],
+  "transformed": [
+   "one",
+   "moo",
+   "mos",
+   "add"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-04-21",
+  "sid": 399,
+  "op": "hidden",
+  "sim": 0.7344325684626348,
+  "words": [
+   "BALONEY",
+   "MESSENGER",
+   "MOON",
+   "MOSEY"
+  ],
+  "transformed": [
+   "one",
+   "mess",
+   "moo",
+   "mos"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-04-22",
+  "sid": 672,
+  "op": "hidden",
+  "sim": 0.7739372209444043,
+  "words": [
+   "CLAY",
+   "HERB",
+   "POLISH",
+   "READING"
+  ],
+  "transformed": [
+   "lay",
+   "her",
+   "ish",
+   "read"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-04-22",
+  "sid": 763,
+  "op": "hidden",
+  "sim": 0.766747600507669,
+  "words": [
+   "CLAY",
+   "POLISH",
+   "PUNCH",
+   "READING"
+  ],
+  "transformed": [
+   "lay",
+   "ish",
+   "pun",
+   "read"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-04-22",
+  "sid": 736,
+  "op": "hidden",
+  "sim": 0.766063449572011,
+  "words": [
+   "CLAY",
+   "NICE",
+   "POLISH",
+   "READING"
+  ],
+  "transformed": [
+   "lay",
+   "ice",
+   "ish",
+   "read"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-04-22",
+  "sid": 572,
+  "op": "hidden",
+  "sim": 0.7644791893538915,
+  "words": [
+   "CLAY",
+   "GAME",
+   "POLISH",
+   "READING"
+  ],
+  "transformed": [
+   "lay",
+   "ame",
+   "ish",
+   "read"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-04-22",
+  "sid": 678,
+  "op": "hidden",
+  "sim": 0.7641269193591097,
+  "words": [
+   "CLAY",
+   "HERB",
+   "PUNCH",
+   "READING"
+  ],
+  "transformed": [
+   "lay",
+   "her",
+   "pun",
+   "read"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-05-26",
+  "sid": 1552,
+  "op": "hidden",
+  "sim": 0.7593652770145344,
+  "words": [
+   "ENLIST",
+   "LISTEN",
+   "SUBJECT",
+   "TWINS"
+  ],
+  "transformed": [
+   "list",
+   "list",
+   "sub",
+   "win"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-05-26",
+  "sid": 306,
+  "op": "hidden",
+  "sim": 0.7587293492832102,
+  "words": [
+   "AIRPLANE",
+   "ENLIST",
+   "LISTEN",
+   "TWINS"
+  ],
+  "transformed": [
+   "air",
+   "list",
+   "list",
+   "win"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-05-26",
+  "sid": 1538,
+  "op": "hidden",
+  "sim": 0.7553880846135717,
+  "words": [
+   "ENLIST",
+   "LISTEN",
+   "PENNANT",
+   "TWINS"
+  ],
+  "transformed": [
+   "list",
+   "list",
+   "pen",
+   "win"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-05-26",
+  "sid": 1176,
+  "op": "hidden",
+  "sim": 0.7550412801037769,
+  "words": [
+   "CONCERN",
+   "ENLIST",
+   "LISTEN",
+   "TWINS"
+  ],
+  "transformed": [
+   "once",
+   "list",
+   "list",
+   "win"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-05-26",
+  "sid": 1497,
+  "op": "hidden",
+  "sim": 0.7516161899290851,
+  "words": [
+   "ENLIST",
+   "FOCUS",
+   "LISTEN",
+   "TWINS"
+  ],
+  "transformed": [
+   "list",
+   "cus",
+   "list",
+   "win"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-06-30",
+  "sid": 1634,
+  "op": "hidden",
+  "sim": 0.7780141684421307,
+  "words": [
+   "GATE",
+   "HEDGE",
+   "SKATE",
+   "WALL"
+  ],
+  "transformed": [
+   "ate",
+   "edge",
+   "ate",
+   "all"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-06-30",
+  "sid": 1670,
+  "op": "hidden",
+  "sim": 0.777697050515322,
+  "words": [
+   "GATE",
+   "NEWSPAPER",
+   "SKATE",
+   "WALL"
+  ],
+  "transformed": [
+   "ate",
+   "new",
+   "ate",
+   "all"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-06-30",
+  "sid": 1691,
+  "op": "hidden",
+  "sim": 0.7752272469487874,
+  "words": [
+   "GATE",
+   "SKATE",
+   "SKETCH",
+   "WALL"
+  ],
+  "transformed": [
+   "ate",
+   "ate",
+   "etc",
+   "all"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-06-30",
+  "sid": 1522,
+  "op": "hidden",
+  "sim": 0.773641374308249,
+  "words": [
+   "FENCE",
+   "GATE",
+   "SKATE",
+   "WALL"
+  ],
+  "transformed": [
+   "fen",
+   "ate",
+   "ate",
+   "all"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-06-30",
+  "sid": 1619,
+  "op": "hidden",
+  "sim": 0.7719677461810285,
+  "words": [
+   "GATE",
+   "HEDGE",
+   "NEWSPAPER",
+   "SKATE"
+  ],
+  "transformed": [
+   "ate",
+   "edge",
+   "new",
+   "ate"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-07-05",
+  "sid": 1704,
+  "op": "drop_last",
+  "sim": 0.7549729165140707,
+  "words": [
+   "NUTS",
+   "OATS",
+   "SEEDS",
+   "WITH"
+  ],
+  "transformed": [
+   "nut",
+   "oat",
+   "seed",
+   "wit"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-07-05",
+  "sid": 1258,
+  "op": "hidden",
+  "sim": 0.7540350344628255,
+  "words": [
+   "CHECK",
+   "NUTS",
+   "SEEDS",
+   "WITH"
+  ],
+  "transformed": [
+   "heck",
+   "nut",
+   "see",
+   "wit"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-07-05",
+  "sid": 851,
+  "op": "hidden",
+  "sim": 0.7537185540485988,
+  "words": [
+   "CENTURION",
+   "CHECK",
+   "NUTS",
+   "SEEDS"
+  ],
+  "transformed": [
+   "cent",
+   "heck",
+   "nut",
+   "see"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-07-05",
+  "sid": 1038,
+  "op": "hidden",
+  "sim": 0.7533844922187475,
+  "words": [
+   "CENTURION",
+   "NUTS",
+   "SEEDS",
+   "WITH"
+  ],
+  "transformed": [
+   "cent",
+   "nut",
+   "see",
+   "wit"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-07-05",
+  "sid": 135,
+  "op": "hidden",
+  "sim": 0.7478602999155726,
+  "words": [
+   "CARD",
+   "CENTURION",
+   "NUTS",
+   "SEEDS"
+  ],
+  "transformed": [
+   "car",
+   "cent",
+   "nut",
+   "see"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-07-17",
+  "sid": 149,
+  "op": "hidden",
+  "sim": 0.7751255424904668,
+  "words": [
+   "CARDINAL DIRECTIONS",
+   "CRANE GAME",
+   "SATIRES",
+   "SUITS"
+  ],
+  "transformed": [
+   "car",
+   "game",
+   "sat",
+   "its"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-07-17",
+  "sid": 1076,
+  "op": "hidden",
+  "sim": 0.7742888074142877,
+  "words": [
+   "CRANE GAME",
+   "SATIRES",
+   "SUITS",
+   "TICKETS"
+  ],
+  "transformed": [
+   "game",
+   "sat",
+   "its",
+   "ticket"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-07-17",
+  "sid": 1001,
+  "op": "hidden",
+  "sim": 0.7738141740494626,
+  "words": [
+   "CRANE GAME",
+   "PINBALL",
+   "SATIRES",
+   "SUITS"
+  ],
+  "transformed": [
+   "game",
+   "all",
+   "sat",
+   "its"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-07-17",
+  "sid": 1029,
+  "op": "hidden",
+  "sim": 0.7718359558346228,
+  "words": [
+   "CRANE GAME",
+   "PLOT SPOILER",
+   "SATIRES",
+   "SUITS"
+  ],
+  "transformed": [
+   "game",
+   "lot",
+   "sat",
+   "its"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-07-17",
+  "sid": 513,
+  "op": "hidden",
+  "sim": 0.7684460466451158,
+  "words": [
+   "CLASSICAL ELEMENTS",
+   "CRANE GAME",
+   "SATIRES",
+   "SUITS"
+  ],
+  "transformed": [
+   "men",
+   "game",
+   "sat",
+   "its"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-07-23",
+  "sid": 1601,
+  "op": "hidden",
+  "sim": 0.7755138825490868,
+  "words": [
+   "FEBRILE",
+   "JANGLE",
+   "MARBLE",
+   "RUNWAY"
+  ],
+  "transformed": [
+   "feb",
+   "jan",
+   "mar",
+   "way"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-07-23",
+  "sid": 1544,
+  "op": "hidden",
+  "sim": 0.7634414446811473,
+  "words": [
+   "FEBRILE",
+   "FRENETIC",
+   "JANGLE",
+   "MARBLE"
+  ],
+  "transformed": [
+   "feb",
+   "net",
+   "jan",
+   "mar"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-07-23",
+  "sid": 1360,
+  "op": "hidden",
+  "sim": 0.762777848293228,
+  "words": [
+   "EXCITED",
+   "FEBRILE",
+   "JANGLE",
+   "MARBLE"
+  ],
+  "transformed": [
+   "cited",
+   "feb",
+   "jan",
+   "mar"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-07-23",
+  "sid": 1580,
+  "op": "hidden",
+  "sim": 0.7625566431824223,
+  "words": [
+   "FEBRILE",
+   "HANGAR",
+   "JANGLE",
+   "MARBLE"
+  ],
+  "transformed": [
+   "feb",
+   "hang",
+   "jan",
+   "mar"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-07-23",
+  "sid": 975,
+  "op": "hidden",
+  "sim": 0.7622160194659536,
+  "words": [
+   "BASEBALL",
+   "FEBRILE",
+   "JANGLE",
+   "MARBLE"
+  ],
+  "transformed": [
+   "all",
+   "feb",
+   "jan",
+   "mar"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-08-29",
+  "sid": 403,
+  "op": "hidden",
+  "sim": 0.7320443647255604,
+  "words": [
+   "ALTERNATOR",
+   "HERALD",
+   "HOUSE",
+   "TRITONE"
+  ],
+  "transformed": [
+   "alter",
+   "her",
+   "use",
+   "one"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-08-29",
+  "sid": 767,
+  "op": "hidden",
+  "sim": 0.7317056225551511,
+  "words": [
+   "AT LAST",
+   "HERALD",
+   "HOUSE",
+   "TRITONE"
+  ],
+  "transformed": [
+   "last",
+   "her",
+   "use",
+   "one"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-08-29",
+  "sid": 1753,
+  "op": "hidden",
+  "sim": 0.7310785971575567,
+  "words": [
+   "HERALD",
+   "HOUSE",
+   "HYDRANT",
+   "TRITONE"
+  ],
+  "transformed": [
+   "her",
+   "use",
+   "ran",
+   "one"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-08-29",
+  "sid": 763,
+  "op": "hidden",
+  "sim": 0.7287321192987237,
+  "words": [
+   "AT LAST",
+   "HERALD",
+   "HOUSE",
+   "HYDRANT"
+  ],
+  "transformed": [
+   "last",
+   "her",
+   "use",
+   "ran"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-08-29",
+  "sid": 399,
+  "op": "hidden",
+  "sim": 0.7286847131825258,
+  "words": [
+   "ALTERNATOR",
+   "HERALD",
+   "HOUSE",
+   "HYDRANT"
+  ],
+  "transformed": [
+   "alter",
+   "her",
+   "use",
+   "ran"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-09-05",
+  "sid": 24,
+  "op": "hidden",
+  "sim": 0.7534320051387812,
+  "words": [
+   "BOBBLE",
+   "COBBLE",
+   "GOBBLE",
+   "WOBBLE"
+  ],
+  "transformed": [
+   "bob",
+   "cobb",
+   "bbl",
+   "bbl"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-09-05",
+  "sid": 233,
+  "op": "hidden",
+  "sim": 0.7500594606439365,
+  "words": [
+   "BOBBLE",
+   "GOBBLE",
+   "TOTTER",
+   "WOBBLE"
+  ],
+  "transformed": [
+   "bob",
+   "bbl",
+   "otter",
+   "bbl"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-09-05",
+  "sid": 179,
+  "op": "hidden",
+  "sim": 0.7497348478105422,
+  "words": [
+   "BOBBLE",
+   "GOBBLE",
+   "HAMMER",
+   "WOBBLE"
+  ],
+  "transformed": [
+   "bob",
+   "bbl",
+   "ham",
+   "bbl"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-09-05",
+  "sid": 219,
+  "op": "hidden",
+  "sim": 0.7431292903433926,
+  "words": [
+   "BOBBLE",
+   "GOBBLE",
+   "SWAY",
+   "WOBBLE"
+  ],
+  "transformed": [
+   "bob",
+   "bbl",
+   "way",
+   "bbl"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-09-05",
+  "sid": 189,
+  "op": "hidden",
+  "sim": 0.7414907275943229,
+  "words": [
+   "BOBBLE",
+   "GOBBLE",
+   "HONK",
+   "WOBBLE"
+  ],
+  "transformed": [
+   "bob",
+   "bbl",
+   "hon",
+   "bbl"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-09-14",
+  "sid": 1613,
+  "op": "hidden",
+  "sim": 0.7497632249793424,
+  "words": [
+   "GOOSE",
+   "LEMON",
+   "LOON",
+   "STOOLIE"
+  ],
+  "transformed": [
+   "goo",
+   "mon",
+   "loo",
+   "too"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-09-14",
+  "sid": 985,
+  "op": "hidden",
+  "sim": 0.7452129710829496,
+  "words": [
+   "CANARY",
+   "GOOSE",
+   "LEMON",
+   "LOON"
+  ],
+  "transformed": [
+   "can",
+   "goo",
+   "mon",
+   "loo"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-09-14",
+  "sid": 1205,
+  "op": "hidden",
+  "sim": 0.743195938107733,
+  "words": [
+   "COOT",
+   "GOOSE",
+   "LEMON",
+   "LOON"
+  ],
+  "transformed": [
+   "coo",
+   "goo",
+   "mon",
+   "loo"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-09-14",
+  "sid": 1612,
+  "op": "hidden",
+  "sim": 0.7418539084172613,
+  "words": [
+   "GOOSE",
+   "LEMON",
+   "LOON",
+   "STIRRER"
+  ],
+  "transformed": [
+   "goo",
+   "mon",
+   "loo",
+   "stir"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-09-14",
+  "sid": 699,
+  "op": "hidden",
+  "sim": 0.7417872673783766,
+  "words": [
+   "BLUE",
+   "GOOSE",
+   "LEMON",
+   "LOON"
+  ],
+  "transformed": [
+   "blu",
+   "goo",
+   "mon",
+   "loo"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-09-23",
+  "sid": 392,
+  "op": "hidden",
+  "sim": 0.8074318862134788,
+  "words": [
+   "AGE VERIFICATION",
+   "PAYWALL",
+   "SHAVING CREAM",
+   "WALLET"
+  ],
+  "transformed": [
+   "ever",
+   "all",
+   "having",
+   "all"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-09-23",
+  "sid": 1733,
+  "op": "hidden",
+  "sim": 0.8037530654304259,
+  "words": [
+   "PAYWALL",
+   "RUB-A-DUB",
+   "SHAVING CREAM",
+   "WALLET"
+  ],
+  "transformed": [
+   "all",
+   "-a-",
+   "having",
+   "all"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-09-23",
+  "sid": 1738,
+  "op": "hidden",
+  "sim": 0.8006447275716516,
+  "words": [
+   "PAYWALL",
+   "RUB-A-DUB",
+   "SUNGLASSES",
+   "WALLET"
+  ],
+  "transformed": [
+   "all",
+   "-a-",
+   "ass",
+   "all"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-09-23",
+  "sid": 388,
+  "op": "hidden",
+  "sim": 0.7968764411522186,
+  "words": [
+   "AGE VERIFICATION",
+   "PAYWALL",
+   "RUB-A-DUB",
+   "WALLET"
+  ],
+  "transformed": [
+   "ever",
+   "all",
+   "-a-",
+   "all"
+  ],
+  "is_true": false
+ },
+ {
+  "pid": "2026-09-23",
+  "sid": 1744,
+  "op": "hidden",
+  "sim": 0.7912901732216381,
+  "words": [
+   "PAYWALL",
+   "SHAVING CREAM",
+   "SUNGLASSES",
+   "WALLET"
+  ],
+  "transformed": [
+   "all",
+   "having",
+   "ass",
+   "all"
+  ],
+  "is_true": false
+ }
+]

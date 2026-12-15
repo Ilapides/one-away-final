@@ -1,0 +1,53 @@
+{
+ "pid": "2026-08-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AYE",
+    "BRAVO",
+    "DONE",
+    "TOAST"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DONE",
+    "ONCE",
+    "SUNK",
+    "TWICE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AYE",
+    "DONE",
+    "ONCE",
+    "TWICE"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HARE",
+    "SOLD",
+    "SUNK",
+    "TUNG"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

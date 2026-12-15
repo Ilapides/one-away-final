@@ -1,0 +1,78 @@
+{
+ "pid": "2025-02-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BLOCK",
+    "BUD",
+    "HUB",
+    "KNEE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1825,
+   "q": 0.229,
+   "q_map": 0.2261,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7937,
+   "nodes": 18780
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "JERK",
+    "STRAP",
+    "TUG",
+    "YANK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5579,
+   "q": 0.0876,
+   "q_map": 0.0876,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.713,
+   "nodes": 6547
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "JERK",
+    "MAD",
+    "STRAP",
+    "YANK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3274,
+   "q": 0.0235,
+   "q_map": 0.0235,
+   "deviates_from_map": false,
+   "n_alive": 235200,
+   "trunc_mass": 0.8058,
+   "nodes": 1589
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUB",
+    "JERK",
+    "TUG",
+    "YANK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1809,
+   "q": 0.0057,
+   "q_map": 0.0057,
+   "deviates_from_map": false,
+   "n_alive": 162540,
+   "trunc_mass": 0.7866,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.128
+}

@@ -1,0 +1,50 @@
+{
+ "pid": "2024-07-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "KINKY",
+    "SURLY",
+    "TESTY",
+    "TRIAL"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "PAN",
+    "PARKER",
+    "PILOT",
+    "PIPER"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "KINKY",
+    "MERRILY",
+    "SURLY",
+    "TESTY"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CROSS",
+    "PAN",
+    "PARKER",
+    "PILOT"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

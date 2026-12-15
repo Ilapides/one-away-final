@@ -1,0 +1,72 @@
+{
+ "pid": "2024-06-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "LO",
+    "POP",
+    "QUAD",
+    "TRI"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1266,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AB",
+    "BY",
+    "BYE",
+    "OFF"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0886,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BI",
+    "BUY",
+    "BY",
+    "BYE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.045,
+   "n_alive": 2104830
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HI",
+    "LO",
+    "MED",
+    "QUAD"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0995,
+   "n_alive": 4620
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HI",
+    "LO",
+    "QUAD",
+    "TRAP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3509,
+   "n_alive": 920
+  }
+ ],
+ "seconds": 0.473
+}

@@ -1,0 +1,53 @@
+{
+ "pid": "2024-05-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUTTON",
+    "KINK",
+    "POCKET",
+    "RIVET"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FLY",
+    "PLANE",
+    "SOLID",
+    "SUPREME"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FLY",
+    "PLANE",
+    "SOLID",
+    "VIEW"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FLY",
+    "PLANE",
+    "SUPREME",
+    "VIEW"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "pid": "2026-05-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FIRST BASE",
+    "HOME PLATE",
+    "LEFT FIELD",
+    "PITCHER'S MOUND"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BURGER KING WHOPPER",
+    "FIRST BASE",
+    "HOME PLATE",
+    "LEFT FIELD"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "NOWHERE",
+    "THE BLUE",
+    "THE PENTAGON",
+    "THIN AIR"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BURGER KING WHOPPER",
+    "HOME PLATE",
+    "LEFT FIELD",
+    "PITCHER'S MOUND"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "pid": "2025-11-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COMO",
+    "POCO",
+    "ROJO",
+    "YOLO"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COMO",
+    "LOCO",
+    "POCO",
+    "ROJO"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GOLF",
+    "JUDO",
+    "POLO",
+    "YO-YO"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOGO",
+    "DODO",
+    "YO-YO",
+    "YOLO"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "JUDO",
+    "SUMO",
+    "YO-YO",
+    "YOLO"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

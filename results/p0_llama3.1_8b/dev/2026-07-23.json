@@ -1,0 +1,53 @@
+{
+ "pid": "2026-07-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DEPLANE",
+    "HANGAR",
+    "RUNWAY",
+    "TERMINAL"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FEBRILE",
+    "FELINE",
+    "MARBLE",
+    "ORANGE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FELINE",
+    "GLOBE",
+    "MARBLE",
+    "ORANGE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "APRON",
+    "FELINE",
+    "FRENETIC",
+    "INTENSE"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

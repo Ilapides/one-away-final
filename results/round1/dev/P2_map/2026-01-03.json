@@ -1,0 +1,85 @@
+{
+ "pid": "2026-01-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CAPTAIN",
+    "GENERAL",
+    "MAJOR",
+    "PRIVATE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8976,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLANKET",
+    "OVERALL",
+    "SLACK",
+    "UMBRELLA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4877,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "JEAN",
+    "OVERALL",
+    "SLACK",
+    "WORK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2208,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "JEAN",
+    "JOGGER",
+    "OVERALL",
+    "SLACK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2228,
+   "n_alive": 920
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BAR",
+    "DIAMONDS",
+    "SOS",
+    "UMBRELLA"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.28,
+   "n_alive": 35
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "DIAMONDS",
+    "SOS",
+    "UMBRELLA",
+    "WILLY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3538,
+   "n_alive": 16
+  }
+ ],
+ "seconds": 0.315
+}

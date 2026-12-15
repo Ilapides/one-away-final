@@ -1,0 +1,66 @@
+{
+ "pid": "2026-04-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DARK HORSE",
+    "LONG SHOT",
+    "SLEEPER",
+    "UNDERDOG"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "MARVEL",
+    "POWER",
+    "VOLTAGE",
+    "WONDER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FANTAGRAPHICS",
+    "FRESCADE",
+    "MARVEL",
+    "WONDER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CRUSHWORTHY",
+    "MARVEL",
+    "POWER",
+    "WONDER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CRUSHWORTHY",
+    "POWER",
+    "STARE",
+    "WONDER"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

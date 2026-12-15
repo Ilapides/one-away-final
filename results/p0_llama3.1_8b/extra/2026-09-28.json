@@ -1,0 +1,50 @@
+{
+ "pid": "2026-09-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words all seem to be related to types of peppers or spicy condiments, which are often associated with the Southwest or Latin American cuisine.\",\n  \"group\": [\"TABASCO\", \"MIGNONETTE\", \"HORSERADISH\", \"TABASCO\"]\n}"
+  },
+  {
+   "turn": 1,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words all seem to be related to types of peppers or spicy condiments, which are often associated with the Southwest or Latin American cuisine.\",\n  \"group\": [\"TABASCO\", \"MIGNONETTE\", \"HORSERADISH\", \"CHILI\"]\n}"
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words all seem to be related to types of peppers or spicy condiments, which are often associated with specific regions or cuisines.\",\n  \"group\": [\"TABASCO\", \"MIGNONETTE\", \"HORSERADISH\", \"CHILI\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HORSERADISH",
+    "LEMON",
+    "MIGNONETTE",
+    "TABASCO"
+   ],
+   "feedback": "correct",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The solved groups are all types of hot sauce, so I'm looking for words related to hot sauce or condiments.\",\n  \"group\": [\"TABASCO\", \"HORSERADISH\", \"CELERY\", \"CORN\"]\n}"
+  }
+ ]
+}

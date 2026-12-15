@@ -1,0 +1,115 @@
+{
+ "pid": "2024-03-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ANISE",
+    "FENNEL",
+    "LICORICE",
+    "TARRAGON"
+   ],
+   "feedback": "correct",
+   "marginal": 0.144,
+   "q": 0.1122,
+   "q_map": 0.1122,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4013,
+   "nodes": 22587
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BAGUETTE",
+    "COSTUME",
+    "DECORATIONS",
+    "PRINCESS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1144,
+   "q": 0.1992,
+   "q_map": 0.1992,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8410
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CANDY",
+    "EMERALD",
+    "PRINCESS",
+    "RADIANT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0768,
+   "q": 0.0577,
+   "q_map": 0.0577,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2901
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "EMERALD",
+    "PRINCESS",
+    "PUMPKIN",
+    "RADIANT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1576,
+   "q": 0.0568,
+   "q_map": 0.0568,
+   "deviates_from_map": false,
+   "n_alive": 945,
+   "trunc_mass": 1.0,
+   "nodes": 597
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BAGUETTE",
+    "EMERALD",
+    "PRINCESS",
+    "RADIANT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0968,
+   "q": 0.0353,
+   "q_map": 0.01,
+   "deviates_from_map": true,
+   "n_alive": 303,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "COSTUME",
+    "DECORATIONS",
+    "NOODLE",
+    "PUMPKIN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3647,
+   "q": 0.3647,
+   "q_map": 0.3647,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.604
+}

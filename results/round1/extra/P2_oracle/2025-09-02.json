@@ -1,0 +1,98 @@
+{
+ "pid": "2025-09-02",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  2,
+  1,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHRISTMAS",
+    "HERRING",
+    "HOUSE",
+    "MOUSE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4417,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "EXPLETIVES",
+    "PROFANITY",
+    "STIRRING",
+    "SWEARING"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3646,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "EXPLETIVES",
+    "FOUR-LETTER WORDS",
+    "PROFANITY",
+    "SWEARING"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4829,
+   "n_alive": 40880
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "EARRING",
+    "MESH SHIRT",
+    "NECKLACE",
+    "PLEATHER VEST"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4123,
+   "n_alive": 1120
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHRISTMAS",
+    "HERRING",
+    "HISTAMINE",
+    "HOUSE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5241,
+   "n_alive": 16
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CHRISTMAS",
+    "HOUSE",
+    "MOUSE",
+    "STIRRING"
+   ],
+   "feedback": "correct",
+   "marginal": 0.472,
+   "n_alive": 9
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "HERRING",
+    "HISTAMINE",
+    "MYSTERY",
+    "OUROBOROS"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.204
+}

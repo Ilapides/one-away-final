@@ -1,0 +1,58 @@
+{
+ "pid": "2025-09-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ABLE",
+    "EAGER",
+    "READY",
+    "WILLING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.7261,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "NASA",
+    "NOAA",
+    "PARAMOUNT",
+    "SUBARU"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1432,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "N.F.L.",
+    "NASA",
+    "NOAA",
+    "SUBARU"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2872,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "N.F.L.",
+    "NASA",
+    "NOAA",
+    "PARAMOUNT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.7107,
+   "n_alive": 68040
+  }
+ ],
+ "seconds": 0.345
+}

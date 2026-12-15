@@ -1,0 +1,53 @@
+{
+ "pid": "2025-11-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DELIVER",
+    "GIVE",
+    "PRESENT",
+    "ROBOT"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BEAM",
+    "SEAL",
+    "SIGN",
+    "STOP"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BEAM",
+    "BODY",
+    "CHING",
+    "SIGN"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHING",
+    "DELIVER",
+    "GIVE",
+    "SIGN"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

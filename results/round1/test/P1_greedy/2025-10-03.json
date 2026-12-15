@@ -1,0 +1,62 @@
+{
+ "pid": "2025-10-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BORDER",
+    "EDGE",
+    "EXTREMITY",
+    "LIMIT"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "EDDY",
+    "EDWARD",
+    "MEMORY",
+    "TORNADO"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "EDITOR",
+    "EDUCATION",
+    "MEMORY",
+    "PAST TENSE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "EDDY",
+    "EDWARD",
+    "MEMORY",
+    "PAST TENSE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FOOTBALL",
+    "MEMORY",
+    "PAST TENSE",
+    "TORNADO"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

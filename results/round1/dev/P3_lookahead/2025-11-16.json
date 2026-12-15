@@ -1,0 +1,78 @@
+{
+ "pid": "2025-11-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AVENUE",
+    "PARKING",
+    "PEDESTRIAN",
+    "RAILROAD"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4801,
+   "q": 0.3725,
+   "q_map": 0.3725,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6689,
+   "nodes": 19320
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AVENUE",
+    "PARKING",
+    "RAILROAD",
+    "SCHOOL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1438,
+   "q": 0.135,
+   "q_map": 0.1325,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.7307,
+   "nodes": 6974
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "APPROACH",
+    "EVERYDAY",
+    "METHOD",
+    "PHILOSOPHY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.253,
+   "q": 0.1345,
+   "q_map": 0.1343,
+   "deviates_from_map": true,
+   "n_alive": 80850,
+   "trunc_mass": 0.9009,
+   "nodes": 1463
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AVENUE",
+    "PEDESTRIAN",
+    "RAILROAD",
+    "SCHOOL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4606,
+   "q": 0.1138,
+   "q_map": 0.1138,
+   "deviates_from_map": false,
+   "n_alive": 12460,
+   "trunc_mass": 1.0,
+   "nodes": 110
+  }
+ ],
+ "seconds": 2.842
+}

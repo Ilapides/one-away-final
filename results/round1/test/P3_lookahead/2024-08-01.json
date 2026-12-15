@@ -1,0 +1,78 @@
+{
+ "pid": "2024-08-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FICTION",
+    "FLING",
+    "HUMOR",
+    "ROMANCE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1407,
+   "q": 0.098,
+   "q_map": 0.098,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.3952,
+   "nodes": 21841
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHUCK",
+    "FICTION",
+    "HUMOR",
+    "ROMANCE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2248,
+   "q": 0.0521,
+   "q_map": 0.0521,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.6772,
+   "nodes": 7110
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FICTION",
+    "HUMOR",
+    "ROMANCE",
+    "TUBE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2488,
+   "q": 0.0232,
+   "q_map": 0.0232,
+   "deviates_from_map": false,
+   "n_alive": 80850,
+   "trunc_mass": 0.8081,
+   "nodes": 1611
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FICTION",
+    "HUMOR",
+    "MARKET",
+    "ROMANCE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2054,
+   "q": 0.006,
+   "q_map": 0.006,
+   "deviates_from_map": false,
+   "n_alive": 57750,
+   "trunc_mass": 0.8526,
+   "nodes": 156
+  }
+ ],
+ "seconds": 2.831
+}

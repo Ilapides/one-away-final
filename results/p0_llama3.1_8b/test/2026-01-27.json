@@ -1,0 +1,53 @@
+{
+ "pid": "2026-01-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BATMOBILE",
+    "JOKER",
+    "ROBIN",
+    "SHERIFF"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CARD",
+    "CHARACTER",
+    "FRIAR",
+    "MAID"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FLYER",
+    "PENGUIN",
+    "RANGER",
+    "ROBIN"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FRIAR",
+    "MAID",
+    "PENGUIN",
+    "ROBIN"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

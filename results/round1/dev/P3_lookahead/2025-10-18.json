@@ -1,0 +1,78 @@
+{
+ "pid": "2025-10-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BACON",
+    "HOCK",
+    "PICKLE",
+    "TRAYED"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1164,
+   "q": 0.1724,
+   "q_map": 0.1724,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4251,
+   "nodes": 22634
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BACON",
+    "BREEZE",
+    "COAST",
+    "PICKLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0361,
+   "q": 0.0471,
+   "q_map": 0.0469,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.3136,
+   "nodes": 7198
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BACON",
+    "DODGE",
+    "FORD",
+    "HOCK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0379,
+   "q": 0.0145,
+   "q_map": 0.0145,
+   "deviates_from_map": false,
+   "n_alive": 2091075,
+   "trunc_mass": 0.3001,
+   "nodes": 1618
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COAST",
+    "CRUISE",
+    "DODGE",
+    "FORD"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0358,
+   "q": 0.002,
+   "q_map": 0.0009,
+   "deviates_from_map": true,
+   "n_alive": 1856400,
+   "trunc_mass": 0.2986,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.604
+}

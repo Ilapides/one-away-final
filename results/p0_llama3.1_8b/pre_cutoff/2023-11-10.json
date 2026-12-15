@@ -1,0 +1,66 @@
+{
+ "pid": "2023-11-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AXE",
+    "MACE",
+    "SPEAR",
+    "SWORD"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ANISE",
+    "DILL",
+    "NUTMEG",
+    "SAGE"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "OLD SPICE",
+    "SECRET",
+    "SHARP",
+    "SMART"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CLUB",
+    "DEGREE",
+    "QUICK",
+    "SMART"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "AXE",
+    "CLUB",
+    "MACE",
+    "SPEAR"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

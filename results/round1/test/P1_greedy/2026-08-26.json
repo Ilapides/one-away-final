@@ -1,0 +1,50 @@
+{
+ "pid": "2026-08-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GIFT",
+    "SIGNATURE",
+    "STRENGTH",
+    "TALENT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FORTE",
+    "LARGO",
+    "PIANO",
+    "PRESTO"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BEHOLD",
+    "FORTE",
+    "LARGO",
+    "PRESTO"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BEHOLD",
+    "SHAZAM",
+    "TALENT",
+    "VOIL\u00c0"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

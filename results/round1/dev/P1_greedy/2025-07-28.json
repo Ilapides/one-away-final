@@ -1,0 +1,62 @@
+{
+ "pid": "2025-07-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FIRST",
+    "INITIAL",
+    "ORIGINAL",
+    "PRIMARY"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DATE",
+    "EVIDENCE",
+    "RECORD",
+    "TRACE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUDDY",
+    "COIN",
+    "DATE",
+    "STAMP"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HINT",
+    "SIGN",
+    "STAMP",
+    "TRACE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DATE",
+    "RECORD",
+    "STAMP",
+    "TRACE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

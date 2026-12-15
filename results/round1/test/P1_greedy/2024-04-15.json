@@ -1,0 +1,62 @@
+{
+ "pid": "2024-04-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AD-LIB",
+    "BABBLE",
+    "FREESTYLE",
+    "IMPROV"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COSMETIC",
+    "EXTERNAL",
+    "SHALLOW",
+    "SURFACE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AD-LIB",
+    "BABBLE",
+    "COO",
+    "CRAWL"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AD-LIB",
+    "DOMINO",
+    "FREESTYLE",
+    "IMPROV"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "AD-LIB",
+    "BUTTERFLY",
+    "CRAWL",
+    "DOMINO"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

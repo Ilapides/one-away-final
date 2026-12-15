@@ -1,0 +1,62 @@
+{
+ "pid": "2024-05-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MEADOW",
+    "PLAIN",
+    "PRAIRIE",
+    "SAVANNA"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BILL",
+    "BUCK",
+    "FRANK",
+    "HODA"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BILL",
+    "BUCK",
+    "DIRECT",
+    "FRANK"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ACT",
+    "DIRECT",
+    "OPEN",
+    "RESOLUTION"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BILL",
+    "BUCK",
+    "FRANK",
+    "MEASURE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

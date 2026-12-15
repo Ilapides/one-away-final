@@ -1,0 +1,53 @@
+{
+ "pid": "2025-10-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CRUISE",
+    "DODGE",
+    "FORD",
+    "SKATE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BREEZE",
+    "COAST",
+    "CRUISE",
+    "SKATE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BACON",
+    "HAND",
+    "HOCK",
+    "PICKLE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DODGE",
+    "FLOAT",
+    "PEDAL",
+    "SKATE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

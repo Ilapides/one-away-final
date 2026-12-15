@@ -1,0 +1,73 @@
+{
+ "pid": "2026-02-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "KENT",
+    "SALEM",
+    "STARK",
+    "WAYNE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BANNER",
+    "COLORS",
+    "FLAG",
+    "STANDARD"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "KENT",
+    "PARLIAMENT",
+    "SALEM",
+    "WAYNE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "PURE",
+    "SHEER",
+    "STARK",
+    "UTTER"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "LESSON",
+    "PARLIAMENT",
+    "SALEM",
+    "WAYNE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CAMEL",
+    "KENT",
+    "SALEM",
+    "WAYNE"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

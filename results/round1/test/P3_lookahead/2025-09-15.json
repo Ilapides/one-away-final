@@ -1,0 +1,94 @@
+{
+ "pid": "2025-09-15",
+ "won": true,
+ "mistakes": 1,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  0,
+  2,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BANSHEE",
+    "FIREWORKS",
+    "HEARTBREAKER",
+    "WAILER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.127,
+   "q": 0.5785,
+   "q_map": 0.576,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8884,
+   "nodes": 19868
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BANK",
+    "COAST",
+    "SHORE",
+    "STRAND"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4222,
+   "q": 0.5429,
+   "q_map": 0.5399,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.9734,
+   "nodes": 6475
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CARPET",
+    "LAMINATE",
+    "TILE",
+    "WOOD"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7439,
+   "q": 0.8345,
+   "q_map": 0.8345,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2560
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHEMISTRY",
+    "CONNECTION",
+    "FIREWORKS",
+    "SPARK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4404,
+   "q": 0.9301,
+   "q_map": 0.9301,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BANSHEE",
+    "HEARTBREAKER",
+    "PIP",
+    "WAILER"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 2.448
+}

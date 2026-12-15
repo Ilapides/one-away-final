@@ -1,0 +1,74 @@
+{
+ "pid": "2024-06-07",
+ "won": true,
+ "mistakes": 1,
+ "groups_solved": 4,
+ "solved_levels": [
+  3,
+  0,
+  2,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRUSH",
+    "COAT",
+    "LAYER",
+    "WIPE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2574,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CODE",
+    "DEVELOP",
+    "HACK",
+    "PROGRAM"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1635,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CONCEIVE",
+    "ENVISION",
+    "IMAGINE",
+    "PICTURE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4101,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BRUSH",
+    "FLICK",
+    "SWEEP",
+    "WIPE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6946,
+   "n_alive": 18
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "COAT",
+    "FILM",
+    "LAYER",
+    "SKIN"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.382
+}

@@ -1,0 +1,74 @@
+{
+ "pid": "2024-02-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CACTUS",
+    "LIME",
+    "MINT",
+    "OLIVE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DEMOCRATIC",
+    "EROTIC",
+    "NOBLE",
+    "SAD"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CARAVAN",
+    "FOREST",
+    "PARADE",
+    "TRAIN"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CARAVAN",
+    "FLEET",
+    "PARADE",
+    "TRAIN"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BOOK",
+    "CACTUS",
+    "FOREST",
+    "HEDGEHOG"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 5,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the remaining words, I'll look for a connection between 'BOOK', 'CACTUS', 'FOREST', and 'HEDGEHOG'. Since 'HEDGEHOG' is often found in a forest, I'll try to find a connection that links these words.\",\n  \"group\": [\"BOOK\", \"CACTUS\", \"FOREST\", \"HEDGEHOG\"]\n}"
+  }
+ ]
+}

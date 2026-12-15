@@ -1,0 +1,66 @@
+{
+ "pid": "2024-02-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUILT",
+    "JACKED",
+    "RIPPED",
+    "SWOLE"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLIP",
+    "CUT",
+    "PRUNE",
+    "TRIM"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRAIN",
+    "LOVER",
+    "NUT",
+    "WALNUT"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CUT",
+    "PARE",
+    "PRUNE",
+    "TRIM"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BRAIN",
+    "NUT",
+    "PUG",
+    "WALNUT"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

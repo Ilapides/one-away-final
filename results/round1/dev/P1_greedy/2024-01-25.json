@@ -1,0 +1,73 @@
+{
+ "pid": "2024-01-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ASSESS",
+    "CHARGE",
+    "FINE",
+    "LEVY"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GLYPH",
+    "ICON",
+    "LEGEND",
+    "SYMBOL"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHARACTER",
+    "GLYPH",
+    "ICON",
+    "SYMBOL"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BIG",
+    "HIPPO",
+    "HOT",
+    "IN"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HANDSOME",
+    "HIPPO",
+    "LIPID",
+    "POPULAR"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BIG",
+    "HANDSOME",
+    "HIPPO",
+    "HOT"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

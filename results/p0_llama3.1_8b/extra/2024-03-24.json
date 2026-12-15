@@ -1,0 +1,74 @@
+{
+ "pid": "2024-03-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BLOWOUT",
+    "COLOR",
+    "CUT",
+    "KHAKI"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLOWOUT",
+    "ROMP",
+    "ROUT",
+    "SWEEP"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BEIGE",
+    "CAMEL",
+    "COLOR",
+    "KHAKI"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BEIGE",
+    "COLOR",
+    "KHAKI",
+    "TAN"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BEIGE",
+    "CAMEL",
+    "KHAKI",
+    "TAN"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 5,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"I noticed that the words BEIGE, CAMEL, KHAKI, and TAN are all related to colors or shades, which is a common theme among the solved groups.\",\n  \"group\": [\"BEIGE\", \"CAMEL\", \"KHAKI\", \"TAN\"]\n}"
+  }
+ ]
+}

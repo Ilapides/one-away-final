@@ -1,0 +1,85 @@
+{
+ "pid": "2025-09-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BLACK",
+    "BLONDE",
+    "BROWN",
+    "POLAR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.8346,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DIM",
+    "FAINT",
+    "LIGHT",
+    "PALE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3717,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BEAT",
+    "POOL",
+    "WHIP",
+    "WHISK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2049,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLACK",
+    "BROWN",
+    "CREAM",
+    "POLAR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1819,
+   "n_alive": 336
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BLACK",
+    "BROWN",
+    "POLAR",
+    "SUN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3371,
+   "n_alive": 116
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CREAM",
+    "POOL",
+    "WHIP",
+    "WHISK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3055,
+   "n_alive": 16
+  }
+ ],
+ "seconds": 0.206
+}

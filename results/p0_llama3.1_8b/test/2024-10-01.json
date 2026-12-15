@@ -1,0 +1,49 @@
+{
+ "pid": "2024-10-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CASCADE",
+    "LATHER",
+    "RINSE",
+    "SANITIZE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words in this group are all related to a state of being or feeling, and the connection is that they are all nouns.\",\n  \"group\": [\"TIZZY\", \"SWEAT\", \"STEAM\", \"STRESS\"]\n}"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CONDITION",
+    "NORMAL",
+    "QUICK",
+    "RAPID"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CASCADE",
+    "STEW",
+    "SWEAT",
+    "TIZZY"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

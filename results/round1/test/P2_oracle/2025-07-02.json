@@ -1,0 +1,98 @@
+{
+ "pid": "2025-07-02",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  3,
+  2,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "OEDIPUS",
+    "REX",
+    "SENECA",
+    "SOPHOCLES"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.7856,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOOTLEG",
+    "COPY",
+    "FAKE",
+    "REPLICA"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3258,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FRESHWATER",
+    "JUNIPER",
+    "REX",
+    "SENECA"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1253,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FRESHWATER",
+    "JUNIPER",
+    "SENECA",
+    "SOPHOCLES"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1436,
+   "n_alive": 920
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ID",
+    "MOBILE",
+    "SHIRT",
+    "SLIP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2137,
+   "n_alive": 35
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "MOBILE",
+    "PAIN",
+    "REX",
+    "SHIRT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2525,
+   "n_alive": 18
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "DREAMS",
+    "ID",
+    "OEDIPUS",
+    "SLIP"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.333
+}

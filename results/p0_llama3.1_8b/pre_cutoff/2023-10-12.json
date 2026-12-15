@@ -1,0 +1,53 @@
+{
+ "pid": "2023-10-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CROWN",
+    "MASK",
+    "SHIELD",
+    "TIARA"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CROWN",
+    "MASK",
+    "SHIELD",
+    "STRAP"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DIAL",
+    "FAUCET",
+    "HAND",
+    "NOSE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLOCK",
+    "LASSO",
+    "STRAP",
+    "SWORD"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "pid": "2024-06-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOXER",
+    "BRIEF",
+    "SHORT",
+    "SLACK"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DRAWER",
+    "SATCHEL",
+    "SLACK",
+    "TOTE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CUE",
+    "DRAWER",
+    "SATCHEL",
+    "TOTE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CLUTCH",
+    "CUE",
+    "PROMPT",
+    "SIGNAL"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

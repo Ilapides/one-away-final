@@ -1,0 +1,85 @@
+{
+ "pid": "2024-06-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHAIN",
+    "LINK",
+    "RING",
+    "STRING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4348,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHAIN",
+    "IRON",
+    "RING",
+    "WEDGE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1572,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BIRDS",
+    "FOG",
+    "OMEN",
+    "WEDGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.036,
+   "n_alive": 2091075
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BIRDS",
+    "FOG",
+    "OMEN",
+    "RING"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0723,
+   "n_alive": 218645
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BRAT",
+    "DOG",
+    "FRANK",
+    "LINK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0635,
+   "n_alive": 5145
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CHAIN",
+    "DRIVER",
+    "SERIES",
+    "TRAIN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2502,
+   "n_alive": 30
+  }
+ ],
+ "seconds": 0.479
+}

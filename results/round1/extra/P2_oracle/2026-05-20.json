@@ -1,0 +1,58 @@
+{
+ "pid": "2026-05-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HIGH",
+    "MEDIUM",
+    "MODE",
+    "SIMMER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0706,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HIGH",
+    "KEY",
+    "MEDIUM",
+    "MODE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1918,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MEDIUM",
+    "MODE",
+    "OFF",
+    "SIMMER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1768,
+   "n_alive": 190575
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "MEDIUM",
+    "MODE",
+    "SCALE",
+    "SIMMER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3449,
+   "n_alive": 69300
+  }
+ ],
+ "seconds": 0.27
+}

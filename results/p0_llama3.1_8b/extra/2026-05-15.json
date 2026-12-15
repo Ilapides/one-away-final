@@ -1,0 +1,53 @@
+{
+ "pid": "2026-05-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FORD",
+    "JAMES",
+    "JORDAN",
+    "PITT"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ABLE",
+    "FORD",
+    "JORDAN",
+    "PITT"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ABLE",
+    "SAW",
+    "TRAVERSE",
+    "WADE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CIAO",
+    "CURRY",
+    "ELBA",
+    "PALM"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

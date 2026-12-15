@@ -1,0 +1,62 @@
+{
+ "pid": "2025-11-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BAKER",
+    "BUTCHER",
+    "KNIFE",
+    "MAKER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BAKER",
+    "BUTCHER",
+    "KNIGHT",
+    "MAKER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BAKER",
+    "BUTCHER",
+    "COAT",
+    "MAKER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLOW",
+    "BOTCH",
+    "BUTCHER",
+    "SPOIL"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "COAT",
+    "KNIFE",
+    "ROPE",
+    "WRENCH"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

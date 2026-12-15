@@ -1,0 +1,62 @@
+{
+ "pid": "2026-08-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHOKED UP",
+    "EMOTIONAL",
+    "OVERCOME",
+    "SPUNK"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ASH",
+    "DOVE",
+    "PEWTER",
+    "SLATE"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BROCK",
+    "ELECTRIC EEL",
+    "NEMO",
+    "PIKACHU"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "LIGHTNING",
+    "LIVE WIRE",
+    "MISTY",
+    "WRAP"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words LIGHTNING, LIVE WIRE, MISTY, and WRAP all relate to weather or atmospheric conditions.\",\n  \"group\": [\"LIGHTNING\", \"LIVE WIRE\", \"MISTY\", \"WRAP\"]\n}"
+  }
+ ]
+}

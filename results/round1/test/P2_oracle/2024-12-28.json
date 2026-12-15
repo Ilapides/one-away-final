@@ -1,0 +1,85 @@
+{
+ "pid": "2024-12-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "APPLE OF DISCORD",
+    "GOLDEN FLEECE",
+    "HORNETS\u2019 NEST",
+    "PANDORA\u2019S BOX"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2308,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AEGIS",
+    "APPLE OF DISCORD",
+    "GOLDEN FLEECE",
+    "PANDORA\u2019S BOX"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4314,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "EASY",
+    "NO SWEAT",
+    "PIECE OF CAKE",
+    "SURE THING"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1767,
+   "n_alive": 5775
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CAN",
+    "HORNETS\u2019 NEST",
+    "MINEFIELD",
+    "TIRES"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2196,
+   "n_alive": 35
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HABIT",
+    "HERSHEY",
+    "HISTAMINE",
+    "HORNETS\u2019 NEST"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2784,
+   "n_alive": 16
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "HABIT",
+    "HORNETS\u2019 NEST",
+    "MINEFIELD",
+    "TIRES"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6109,
+   "n_alive": 9
+  }
+ ],
+ "seconds": 0.206
+}

@@ -1,0 +1,73 @@
+{
+ "pid": "2024-04-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUD",
+    "CHUM",
+    "MATE",
+    "PAL"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COLD",
+    "DANK",
+    "DARK",
+    "MUSTY"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FUZZ",
+    "KITTY",
+    "SCRUFF",
+    "WHISKERS"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "KITTY",
+    "POOL",
+    "SCRUFF",
+    "WHISKERS"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "KITTY",
+    "SCRUFF",
+    "SHADOW",
+    "WHISKERS"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "POOL",
+    "POT",
+    "SCRUFF",
+    "SHADOW"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

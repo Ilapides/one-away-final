@@ -1,0 +1,85 @@
+{
+ "pid": "2025-07-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FIRST",
+    "INITIAL",
+    "ORIGINAL",
+    "PRIMARY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3194,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DATE",
+    "EVIDENCE",
+    "RECORD",
+    "TRACE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1778,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HINT",
+    "SIGN",
+    "STAMP",
+    "TRACE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0858,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "EVIDENCE",
+    "HINT",
+    "SIGN",
+    "TRACE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.257,
+   "n_alive": 945
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BUDDY",
+    "COIN",
+    "DATE",
+    "STAMP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3303,
+   "n_alive": 35
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BUDDY",
+    "COMIC",
+    "RECORD",
+    "STAMP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0556,
+   "n_alive": 18
+  }
+ ],
+ "seconds": 0.346
+}

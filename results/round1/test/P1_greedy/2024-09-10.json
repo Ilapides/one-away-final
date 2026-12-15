@@ -1,0 +1,62 @@
+{
+ "pid": "2024-09-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHECKERS",
+    "KINDS",
+    "SORTS",
+    "TYPES"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DELIVER",
+    "GIVE",
+    "HAND",
+    "PASS"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "KINDS",
+    "PERCENTAGE",
+    "SORTS",
+    "TYPES"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHECKERS",
+    "STARS",
+    "STRIPES",
+    "THUMBS"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHECKERS",
+    "DECK OF CARDS",
+    "KINDS",
+    "MONARCHY"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

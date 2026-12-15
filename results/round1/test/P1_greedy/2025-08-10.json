@@ -1,0 +1,62 @@
+{
+ "pid": "2025-08-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLUSTER",
+    "COLLECT",
+    "CONCENTRATE",
+    "GROUP"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CALCIUM",
+    "PULP",
+    "TRIGLYCERIDE",
+    "WEIGHT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CALCIUM",
+    "SCIENCE",
+    "TRIGLYCERIDE",
+    "WEIGHT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CALCIUM",
+    "CHEMISE",
+    "TRIGLYCERIDE",
+    "WEIGHT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CALCIUM",
+    "JUICE",
+    "PULP",
+    "TRIGLYCERIDE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

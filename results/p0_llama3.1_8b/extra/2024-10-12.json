@@ -1,0 +1,62 @@
+{
+ "pid": "2024-10-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COO",
+    "GOBBLE",
+    "HONK",
+    "HOOT"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BEAR",
+    "GOO",
+    "SAM",
+    "SWALLOW"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "APP",
+    "GOO",
+    "SCARF",
+    "SHAWL"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The connection between the solved groups is a type of bird sound, so I'll look for words related to bird sounds or calls. The words GOO and SWALLOW seem related to bird sounds.\",\n  \"group\": [\"GOO\", \"SWALLOW\", \"COO\", \"HOO\"]\n}"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "APP",
+    "GOO",
+    "STOLE",
+    "SWALLOW"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

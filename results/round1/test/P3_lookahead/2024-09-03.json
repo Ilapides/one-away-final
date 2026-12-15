@@ -1,0 +1,111 @@
+{
+ "pid": "2024-09-03",
+ "won": true,
+ "mistakes": 2,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  3,
+  2,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ARROW",
+    "BLOCK",
+    "KNUCKLE",
+    "POUND"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1638,
+   "q": 0.3648,
+   "q_map": 0.3585,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8121,
+   "nodes": 17511
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "EXCUSE",
+    "PARDON",
+    "SAVE",
+    "SPARE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8367,
+   "q": 0.3356,
+   "q_map": 0.3356,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.9384,
+   "nodes": 6015
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ARROW",
+    "BLOCK",
+    "FORE",
+    "KNUCKLE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.179,
+   "q": 0.3735,
+   "q_map": 0.3735,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2685
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BEYOND",
+    "OVER",
+    "REAL",
+    "TOO"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2479,
+   "q": 0.8872,
+   "q_map": 0.8865,
+   "deviates_from_map": true,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "POUND",
+    "REAL",
+    "WON",
+    "YEN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4046,
+   "q": 0.828,
+   "q_map": 0.828,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BEYOND",
+    "EXTRA",
+    "OVER",
+    "TOO"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 2.227
+}

@@ -1,0 +1,62 @@
+{
+ "pid": "2025-09-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BISHOP",
+    "POPE",
+    "SAINT PATRICK",
+    "SAINT VALENTINE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DEBUT",
+    "INTRODUCTION",
+    "LAUNCH",
+    "PREMIERE"
+   ],
+   "feedback": "correct",
+   "retries": 2
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BISHOP",
+    "CLERGY MEMBER",
+    "POPE",
+    "SAINT VALENTINE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BIRD",
+    "M.L.B. PLAYER",
+    "MOTHER",
+    "N.F.L. PLAYER"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The previous group was one away, so I'll try to build on that. The connection between the words is related to sports, and the group I'm submitting includes an M.L.B. player and an N.F.L. player.\",\n  \"group\": [\"M.L.B. PLAYER\", \"N.F.L. PLAYER\", \"BIRD\", \"MOTHER\"]\n}"
+  }
+ ]
+}

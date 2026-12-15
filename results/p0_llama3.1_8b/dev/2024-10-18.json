@@ -1,0 +1,49 @@
+{
+ "pid": "2024-10-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DUD",
+    "FLOP",
+    "MISS",
+    "SHOT"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CARD",
+    "CHANCE",
+    "CHARGE",
+    "CREDIT"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHANCE",
+    "RIVER",
+    "TIME",
+    "TURN"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words RIVER, TIME, TURN, and CHANCE all relate to concepts of movement or progression.\",\n  \"group\": [\"RIVER\", \"TIME\", \"TURN\", \"CHANCE\"]\n}"
+  }
+ ]
+}

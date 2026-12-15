@@ -1,0 +1,78 @@
+{
+ "pid": "2024-06-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CRUX",
+    "ESSENCE",
+    "HEART",
+    "SUBSTANCE"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BAROQUE",
+    "COMPLEX",
+    "CRUCIFIX",
+    "ELABORATE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ARROW",
+    "BULLET",
+    "COMPLEX",
+    "HYBRID"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARROW",
+    "BULLET",
+    "HYBRID",
+    "HYPHEN"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ARROW",
+    "BULLET",
+    "CHECKBOX",
+    "HYPHEN"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "ANGRY",
+    "BAROQUE",
+    "CRUCIFIX",
+    "HYBRID"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

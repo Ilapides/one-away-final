@@ -1,0 +1,72 @@
+{
+ "pid": "2024-11-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GRAIN",
+    "POWDER",
+    "SAP",
+    "SYRUP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1257,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "POWDER",
+    "SAP",
+    "SHRED",
+    "SYRUP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1445,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "EXHAUST",
+    "GRAIN",
+    "POWDER",
+    "SYRUP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1955,
+   "n_alive": 190575
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CUBE",
+    "GRAIN",
+    "POWDER",
+    "SYRUP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3204,
+   "n_alive": 69300
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DRAIN",
+    "EXHAUST",
+    "SAP",
+    "SHRED"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1775,
+   "n_alive": 5775
+  }
+ ],
+ "seconds": 0.246
+}

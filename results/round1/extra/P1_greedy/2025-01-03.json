@@ -1,0 +1,50 @@
+{
+ "pid": "2025-01-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ARCH",
+    "BUCK",
+    "HEEL",
+    "SOLE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARCH",
+    "CLAM",
+    "OYSTER",
+    "SOLE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ARCH",
+    "CLAM",
+    "HEEL",
+    "OYSTER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARCH",
+    "CLAM",
+    "HEEL",
+    "SOLE"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

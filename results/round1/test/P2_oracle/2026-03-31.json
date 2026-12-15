@@ -1,0 +1,72 @@
+{
+ "pid": "2026-03-31",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CRUNCH",
+    "PINCH",
+    "PLANK",
+    "PUSH-UP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1503,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CRUNCH",
+    "PLUNGE",
+    "PUSH-UP",
+    "SPORTS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1448,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ABSENCE",
+    "DEFICIT",
+    "PINCH",
+    "PLANK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1064,
+   "n_alive": 247800
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ABSENCE",
+    "CRUNCH",
+    "DEFICIT",
+    "PINCH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1485,
+   "n_alive": 38360
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CANNON",
+    "PLUNGE",
+    "PUSH-UP",
+    "SPORTS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3525,
+   "n_alive": 315
+  }
+ ],
+ "seconds": 0.35
+}

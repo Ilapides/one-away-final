@@ -1,0 +1,115 @@
+{
+ "pid": "2026-08-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ARCH",
+    "EYELET",
+    "HEEL",
+    "SOLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1749,
+   "q": 0.1631,
+   "q_map": 0.1631,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4555,
+   "nodes": 21961
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHIEF",
+    "EX-LOVE",
+    "JOBBER",
+    "KAYFABE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1088,
+   "q": 0.0772,
+   "q_map": 0.0772,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.3844,
+   "nodes": 7045
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FACE",
+    "HEEL",
+    "JOBBER",
+    "KAYFABE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0166,
+   "q": 0.0076,
+   "q_map": 0.0063,
+   "deviates_from_map": true,
+   "n_alive": 2104830,
+   "trunc_mass": 0.3254,
+   "nodes": 1608
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "MULLET",
+    "PIKE",
+    "SOLE",
+    "TANG"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1738,
+   "q": 0.1236,
+   "q_map": 0.1236,
+   "deviates_from_map": false,
+   "n_alive": 5460,
+   "trunc_mass": 1.0,
+   "nodes": 612
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHIEF",
+    "EX-LOVE",
+    "MAIN",
+    "PRIME"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1992,
+   "q": 0.5209,
+   "q_map": 0.499,
+   "deviates_from_map": true,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "ARCH",
+    "BESET",
+    "EX-LOVE",
+    "EYELET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.46,
+   "q": 0.46,
+   "q_map": 0.46,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.987
+}

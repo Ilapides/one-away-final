@@ -1,0 +1,85 @@
+{
+ "pid": "2025-03-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "REMARKABLE",
+    "SINGULAR",
+    "SPECIAL",
+    "UNIQUE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8066,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DEER",
+    "MICE",
+    "OXEN",
+    "SHEEP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5599,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DEER",
+    "OXEN",
+    "SHRIMP",
+    "SQUID"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2314,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DEER",
+    "SHEEP",
+    "SHRIMP",
+    "SQUID"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4227,
+   "n_alive": 920
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DICE",
+    "DIE",
+    "LICE",
+    "MICE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4676,
+   "n_alive": 35
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "ANGST",
+    "DICE",
+    "LICE",
+    "MICE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3519,
+   "n_alive": 16
+  }
+ ],
+ "seconds": 0.184
+}

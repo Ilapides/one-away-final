@@ -1,0 +1,62 @@
+{
+ "pid": "2023-10-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COLONY",
+    "HERD",
+    "PRIDE",
+    "SCHOOL"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLASSIC",
+    "MODEL",
+    "RAGTAG",
+    "TEXTBOOK"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CRANNY",
+    "DOWNTOWN",
+    "NICHE",
+    "NOOK"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BIGWIG",
+    "CLASSIC",
+    "RAGTAG",
+    "TEXTBOOK"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words BIGWIG, CLASSIC, RAGTAG, and TEXTBOOK all relate to words that can be used to describe something or someone, but only one of them fits the solved groups' theme.\",\n  \"group\": [\"BIGWIG\", \"CLASSIC\", \"RAGTAG\", \"TEXTBOOK\"]\n}"
+  }
+ ]
+}

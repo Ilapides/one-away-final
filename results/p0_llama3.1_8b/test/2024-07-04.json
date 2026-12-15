@@ -1,0 +1,53 @@
+{
+ "pid": "2024-07-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHEMISTRY",
+    "COOKIES",
+    "FIREWORKS",
+    "SPARKS"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CACHE",
+    "LAP",
+    "LIBERTY",
+    "REVOLUTION"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CACHE",
+    "CYCLE",
+    "LAP",
+    "TURN"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ATTRACTION",
+    "HISTORY",
+    "LIBERTY",
+    "REVOLUTION"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

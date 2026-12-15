@@ -1,0 +1,72 @@
+{
+ "pid": "2025-11-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ENAMEL",
+    "KISS",
+    "PASTE",
+    "PLASTER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1135,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARTY",
+    "BRUSH",
+    "ENAMEL",
+    "STROKE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1316,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CROWN",
+    "ENAMEL",
+    "PLASTER",
+    "ROOT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0703,
+   "n_alive": 2081835
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CROWN",
+    "ENAMEL",
+    "PULP",
+    "ROOT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2521,
+   "n_alive": 229635
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BRUSH",
+    "PASTE",
+    "PLASTER",
+    "STICK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0906,
+   "n_alive": 5175
+  }
+ ],
+ "seconds": 0.585
+}

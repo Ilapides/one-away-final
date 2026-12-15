@@ -1,0 +1,53 @@
+{
+ "pid": "2024-06-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ERASER",
+    "ESSAY",
+    "PAPER",
+    "PENCIL"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CARNATION",
+    "FLAMINGO",
+    "HOTEL",
+    "SILVER MEDAL"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CARNATION",
+    "DEREK JETER",
+    "FLAMINGO",
+    "YANKEE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CARNATION",
+    "FLAMINGO",
+    "FOXTROT",
+    "PAPER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

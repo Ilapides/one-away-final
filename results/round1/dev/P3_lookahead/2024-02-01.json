@@ -1,0 +1,97 @@
+{
+ "pid": "2024-02-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRAIN",
+    "LOVER",
+    "NUT",
+    "WALNUT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6767,
+   "q": 0.7138,
+   "q_map": 0.7138,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9132,
+   "nodes": 18436
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUILT",
+    "JACKED",
+    "RIPPED",
+    "SWOLE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2321,
+   "q": 0.1632,
+   "q_map": 0.1632,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.6018,
+   "nodes": 6924
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CLIP",
+    "PARE",
+    "PRUNE",
+    "TRIM"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1583,
+   "q": 0.3185,
+   "q_map": 0.3097,
+   "deviates_from_map": true,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2847
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CLIP",
+    "CUT",
+    "PRUNE",
+    "TRIM"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4049,
+   "q": 0.3188,
+   "q_map": 0.3188,
+   "deviates_from_map": false,
+   "n_alive": 768,
+   "trunc_mass": 1.0,
+   "nodes": 564
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CUT",
+    "PARE",
+    "PRUNE",
+    "TRIM"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.8607,
+   "q": 0.2018,
+   "q_map": 0.2018,
+   "deviates_from_map": false,
+   "n_alive": 228,
+   "trunc_mass": 1.0,
+   "nodes": 9
+  }
+ ],
+ "seconds": 3.059
+}

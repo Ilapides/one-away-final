@@ -1,0 +1,73 @@
+{
+ "pid": "2026-09-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HERCULE POIROT",
+    "MIKE HAMMER",
+    "SAM SPADE",
+    "SHERLOCK HOLMES"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CROSS MY HEART",
+    "FOR REAL",
+    "ON GOD",
+    "PINKY SWEAR"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ARROW",
+    "GOLF CLUB",
+    "HOPE DIAMOND",
+    "SPAGHETTO"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GOLF CLUB",
+    "HOPE DIAMOND",
+    "PICK-UP STICK",
+    "PLANETARIUM"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GOLF CLUB",
+    "HOPE DIAMOND",
+    "PICK-UP STICK",
+    "SPAGHETTO"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "ARROW",
+    "GOLF CLUB",
+    "HOPE DIAMOND",
+    "PICK-UP STICK"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,62 @@
+{
+ "pid": "2025-02-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ALTERNATIVE",
+    "COMMAND",
+    "OPTION",
+    "RETURN"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ALTERNATIVE",
+    "CONTROL",
+    "OPTION",
+    "RETURN"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COMMAND",
+    "CONTROL",
+    "OPTION",
+    "RETURN"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHEESE",
+    "CUP",
+    "DISH",
+    "PAN"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CUP",
+    "DISH",
+    "PAN",
+    "SPILL"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

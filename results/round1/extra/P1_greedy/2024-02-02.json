@@ -1,0 +1,50 @@
+{
+ "pid": "2024-02-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUCKLE",
+    "LOOP",
+    "SANDAL",
+    "STRAP"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HOLE",
+    "HOLEY",
+    "HOLY",
+    "WHOLLY"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BREAK",
+    "BUCKLE",
+    "SANDAL",
+    "STRAP"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HOLI",
+    "HOLIDAY",
+    "HOLLY",
+    "HOLY"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.001
+}

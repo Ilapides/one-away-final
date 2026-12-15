@@ -1,0 +1,78 @@
+{
+ "pid": "2024-09-19",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HYPER",
+    "MASTERPIECE",
+    "NOVA",
+    "SUPER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1826,
+   "q": 0.2138,
+   "q_map": 0.2138,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5841,
+   "nodes": 22596
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BIRTHDAY",
+    "NOVA",
+    "REUNION",
+    "SURPRISE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1245,
+   "q": 0.1123,
+   "q_map": 0.112,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.4492,
+   "nodes": 7122
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BIRTHDAY",
+    "FRONTLINE",
+    "MASTERPIECE",
+    "NATURE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0372,
+   "q": 0.0342,
+   "q_map": 0.0337,
+   "deviates_from_map": true,
+   "n_alive": 2081835,
+   "trunc_mass": 0.3757,
+   "nodes": 1613
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "EXTRA",
+    "NICE",
+    "OVER",
+    "SUPER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1799,
+   "q": 0.0218,
+   "q_map": 0.0218,
+   "deviates_from_map": false,
+   "n_alive": 237930,
+   "trunc_mass": 0.7357,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.556
+}

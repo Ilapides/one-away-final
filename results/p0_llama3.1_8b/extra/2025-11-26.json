@@ -1,0 +1,62 @@
+{
+ "pid": "2025-11-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "APR",
+    "JAN",
+    "MAR",
+    "MAY"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CFO",
+    "IRA",
+    "SEC",
+    "TAB"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "APR",
+    "CAN",
+    "MAY",
+    "MIGHT"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CAN",
+    "COULD",
+    "MAY",
+    "MIGHT"
+   ],
+   "feedback": "correct",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Since CFO, IRA, SEC, TAB was one away, and one of the words in the correct group CAN, COULD, MAY, MIGHT is 'MAY', I'll try to find a connection with 'MAY' and the remaining words.\",\n  \"group\": [\"MAY\", \"IRA\", \"CFO\", \"SEC\"]\n}"
+  }
+ ]
+}

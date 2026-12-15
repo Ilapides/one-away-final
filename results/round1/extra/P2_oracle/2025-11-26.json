@@ -1,0 +1,58 @@
+{
+ "pid": "2025-11-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "APR",
+    "JAN",
+    "MAR",
+    "MAY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.8403,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CFO",
+    "IRA",
+    "SEC",
+    "TAB"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5036,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "APR",
+    "COULD",
+    "MAY",
+    "MIGHT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2726,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COULD",
+    "FLOW",
+    "MAY",
+    "MIGHT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2702,
+   "n_alive": 34960
+  }
+ ],
+ "seconds": 0.362
+}

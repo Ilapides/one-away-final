@@ -1,0 +1,50 @@
+{
+ "pid": "2025-01-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BANGER",
+    "HIT",
+    "KNOCK",
+    "TAP"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHROME",
+    "EDGE",
+    "ROSEBUD",
+    "SAFARI"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BANGER",
+    "BOP",
+    "HIT",
+    "KNOCK"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BRAT",
+    "PEPPERONI",
+    "SAFARI",
+    "SAUSAGE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

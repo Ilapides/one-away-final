@@ -1,0 +1,97 @@
+{
+ "pid": "2026-07-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CENTURION",
+    "GOLD",
+    "PLATINUM",
+    "TUNGSTEN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3464,
+   "q": 0.5711,
+   "q_map": 0.5548,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9047,
+   "nodes": 17422
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HONEY",
+    "NUTS",
+    "OATS",
+    "SEEDS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8001,
+   "q": 0.5016,
+   "q_map": 0.5016,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.9675,
+   "nodes": 5869
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GOLD",
+    "PLATINUM",
+    "TUNGSTEN",
+    "WEST"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2072,
+   "q": 0.5867,
+   "q_map": 0.5594,
+   "deviates_from_map": true,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2511
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CARD",
+    "CASH",
+    "CHECK",
+    "WITH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5833,
+   "q": 0.4842,
+   "q_map": 0.4842,
+   "deviates_from_map": false,
+   "n_alive": 735,
+   "trunc_mass": 1.0,
+   "nodes": 560
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CASH",
+    "CHECK",
+    "WIN",
+    "WITH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2814,
+   "q": 0.1337,
+   "q_map": 0.1337,
+   "deviates_from_map": false,
+   "n_alive": 204,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.538
+}

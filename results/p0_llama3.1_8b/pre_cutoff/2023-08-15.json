@@ -1,0 +1,66 @@
+{
+ "pid": "2023-08-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AIR",
+    "EARTH",
+    "FIRE",
+    "WATER"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "PLASMA",
+    "SPIRIT",
+    "STEAM",
+    "VIGOR"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CIRCUS",
+    "GAS",
+    "JUICE",
+    "SATURN"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "LIQUID",
+    "SATURN",
+    "SOLID",
+    "TREE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GAS",
+    "LIQUID",
+    "SPIRIT",
+    "STEAM"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

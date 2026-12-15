@@ -1,0 +1,30 @@
+{
+ "win": {
+  "P2_map": 0.21,
+  "P2_resuggest": 0.26,
+  "P3_lookahead": 0.18,
+  "P3_resuggest": 0.27
+ },
+ "groups_solved": {
+  "P2_map": 1.55,
+  "P2_resuggest": 1.68,
+  "P3_lookahead": 1.36,
+  "P3_resuggest": 1.65
+ },
+ "residual_recall": {
+  "12": 0.6741666666666666,
+  "8": 0.885
+ },
+ "diff": {
+  "P2": [
+   0.05,
+   -0.02,
+   0.12
+  ],
+  "P3": [
+   0.09,
+   0.03,
+   0.15
+  ]
+ }
+}

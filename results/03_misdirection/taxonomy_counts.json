@@ -1,0 +1,309 @@
+{
+ "wrong_guesses": 350,
+ "shapes": {
+  "3+1": 186,
+  "2+2": 77,
+  "1+1+1+1": 5,
+  "2+1+1": 82
+ },
+ "one_away_decoy_word_level": {
+  "0": 31,
+  "1": 41,
+  "2": 35,
+  "3": 79
+ },
+ "two_and_two_rated_above_half": [
+  {
+   "pid": "2024-02-01",
+   "guess": [
+    "BRAIN",
+    "LOVER",
+    "NUT",
+    "WALNUT"
+   ],
+   "rated": 0.6767
+  },
+  {
+   "pid": "2024-02-26",
+   "guess": [
+    "EXPRESSION",
+    "FACE",
+    "MANNER",
+    "MEET"
+   ],
+   "rated": 0.6517
+  },
+  {
+   "pid": "2024-06-26",
+   "guess": [
+    "APPETITE",
+    "ATTACK",
+    "DEMAND",
+    "WANT"
+   ],
+   "rated": 0.5304
+  },
+  {
+   "pid": "2024-08-27",
+   "guess": [
+    "CAPE",
+    "CLIPPERS",
+    "MAGIC",
+    "TAROT"
+   ],
+   "rated": 0.5001
+  },
+  {
+   "pid": "2024-12-24",
+   "guess": [
+    "BEARS",
+    "BEES",
+    "JAYS",
+    "LIONS"
+   ],
+   "rated": 0.5566
+  },
+  {
+   "pid": "2025-01-31",
+   "guess": [
+    "BACK",
+    "BREAST",
+    "CHEST",
+    "TRUNK"
+   ],
+   "rated": 0.6833
+  },
+  {
+   "pid": "2025-02-25",
+   "guess": [
+    "LIME",
+    "PICKLE",
+    "RELISH",
+    "ZEST"
+   ],
+   "rated": 0.6128
+  },
+  {
+   "pid": "2025-04-27",
+   "guess": [
+    "CHEF",
+    "COMBO",
+    "GOLDFISH",
+    "MEATBALL"
+   ],
+   "rated": 0.5588
+  }
+ ],
+ "example_boards_suggested": {
+  "2024-04-06": [
+   {
+    "group": [
+     "DESIRE",
+     "DRIVE",
+     "RESOLVE",
+     "WILL"
+    ],
+    "level": 0,
+    "suggested": false
+   },
+   {
+    "group": [
+     "HAT",
+     "SHORTS",
+     "SUNGLASSES",
+     "TEE"
+    ],
+    "level": 1,
+    "suggested": false
+   },
+   {
+    "group": [
+     "ARRAY",
+     "BATTERY",
+     "SERIES",
+     "SET"
+    ],
+    "level": 2,
+    "suggested": false
+   },
+   {
+    "group": [
+     "FLY",
+     "POWER",
+     "RADISH",
+     "SHOE"
+    ],
+    "level": 3,
+    "suggested": false
+   }
+  ],
+  "2024-02-01": [
+   {
+    "group": [
+     "CLIP",
+     "CUT",
+     "PARE",
+     "TRIM"
+    ],
+    "level": 0,
+    "suggested": false
+   },
+   {
+    "group": [
+     "BUILT",
+     "JACKED",
+     "RIPPED",
+     "SWOLE"
+    ],
+    "level": 1,
+    "suggested": true
+   },
+   {
+    "group": [
+     "BUFF",
+     "FAN",
+     "LOVER",
+     "NUT"
+    ],
+    "level": 2,
+    "suggested": false
+   },
+   {
+    "group": [
+     "BRAIN",
+     "PRUNE",
+     "PUG",
+     "WALNUT"
+    ],
+    "level": 3,
+    "suggested": false
+   }
+  ],
+  "2024-01-25": [
+   {
+    "group": [
+     "BIG",
+     "HOT",
+     "IN",
+     "POPULAR"
+    ],
+    "level": 0,
+    "suggested": false
+   },
+   {
+    "group": [
+     "CHARACTER",
+     "GLYPH",
+     "ICON",
+     "SYMBOL"
+    ],
+    "level": 1,
+    "suggested": true
+   },
+   {
+    "group": [
+     "ASSESS",
+     "CHARGE",
+     "FINE",
+     "LEVY"
+    ],
+    "level": 2,
+    "suggested": true
+   },
+   {
+    "group": [
+     "HANDSOME",
+     "HIPPO",
+     "LEGEND",
+     "LIPID"
+    ],
+    "level": 3,
+    "suggested": false
+   }
+  ],
+  "2025-01-31": [
+   {
+    "group": [
+     "CASE",
+     "CHEST",
+     "CRATE",
+     "TRUNK"
+    ],
+    "level": 0,
+    "suggested": true
+   },
+   {
+    "group": [
+     "BEAK",
+     "HONKER",
+     "SNOOT",
+     "SNOUT"
+    ],
+    "level": 1,
+    "suggested": true
+   },
+   {
+    "group": [
+     "CONNOISSEUR",
+     "CRITIC",
+     "EXPERT",
+     "SNOB"
+    ],
+    "level": 2,
+    "suggested": true
+   },
+   {
+    "group": [
+     "BACK",
+     "BREAST",
+     "BUTTER",
+     "FREE"
+    ],
+    "level": 3,
+    "suggested": false
+   }
+  ],
+  "2024-09-09": [
+   {
+    "group": [
+     "BLUSH",
+     "BURN",
+     "FLUSH",
+     "GLOW"
+    ],
+    "level": 0,
+    "suggested": true
+   },
+   {
+    "group": [
+     "CONSECUTIVE",
+     "NONSTOP",
+     "SOLID",
+     "STRAIGHT"
+    ],
+    "level": 1,
+    "suggested": true
+   },
+   {
+    "group": [
+     "FLIGHT",
+     "PLATTER",
+     "SAMPLER",
+     "TASTING"
+    ],
+    "level": 2,
+    "suggested": true
+   },
+   {
+    "group": [
+     "BLOSSOM",
+     "COACH",
+     "COMMUNITY",
+     "FULL HOUSE"
+    ],
+    "level": 3,
+    "suggested": false
+   }
+  ]
+ }
+}

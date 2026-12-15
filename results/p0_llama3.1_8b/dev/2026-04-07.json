@@ -1,0 +1,78 @@
+{
+ "pid": "2026-04-07",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BATTLE",
+    "CONTEST",
+    "GAME",
+    "MATCH"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ANOTHER",
+    "EITHER",
+    "NEITHER",
+    "ONE"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BATTLE",
+    "CLASH",
+    "CONTEST",
+    "MATCH"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DOWN",
+    "IN",
+    "LOW",
+    "NIGHT"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "AFTER",
+    "DOWN",
+    "WILD",
+    "WILLING"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "AFTER",
+    "GAME",
+    "NIGHT",
+    "WILLING"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

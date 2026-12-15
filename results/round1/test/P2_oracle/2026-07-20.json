@@ -1,0 +1,85 @@
+{
+ "pid": "2026-07-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MEADOW",
+    "OYSTER",
+    "PORTOBELLO",
+    "SAKES"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3069,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ALEXA",
+    "BUTTON",
+    "LINK",
+    "MENU"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2892,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BLARE",
+    "HERALD",
+    "SOUND",
+    "TRUMPET"
+   ],
+   "feedback": "correct",
+   "marginal": 0.242,
+   "n_alive": 40880
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUTTON",
+    "ICON",
+    "LINK",
+    "MENU"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3309,
+   "n_alive": 336
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "OYSTER",
+    "PORTOBELLO",
+    "SAKES",
+    "SWINE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2962,
+   "n_alive": 16
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BUBBLE TEA",
+    "MEADOW",
+    "OYSTER",
+    "SAKES"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3371,
+   "n_alive": 9
+  }
+ ],
+ "seconds": 0.21
+}

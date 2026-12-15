@@ -1,0 +1,97 @@
+{
+ "pid": "2024-06-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CAPTAIN",
+    "GENERAL",
+    "MAJOR",
+    "PRIVATE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5367,
+   "q": 0.4796,
+   "q_map": 0.4796,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7906,
+   "nodes": 18292
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "OUTLET",
+    "POP-UP",
+    "PORT",
+    "SOCKET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2007,
+   "q": 0.5745,
+   "q_map": 0.5743,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7848
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "APPETITE",
+    "ATTACK",
+    "DEMAND",
+    "WANT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5905,
+   "q": 0.6181,
+   "q_map": 0.6181,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2565
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "MARKET",
+    "OUTLET",
+    "POP-UP",
+    "SOCKET"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1925,
+   "q": 0.125,
+   "q_map": 0.1062,
+   "deviates_from_map": true,
+   "n_alive": 768,
+   "trunc_mass": 1.0,
+   "nodes": 589
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ATTACK",
+    "OUTLET",
+    "PORT",
+    "SOCKET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1581,
+   "q": 0.0278,
+   "q_map": 0.0278,
+   "deviates_from_map": false,
+   "n_alive": 522,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.448
+}

@@ -1,0 +1,78 @@
+{
+ "pid": "2024-10-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FERTILIZE",
+    "PRUNE",
+    "PUNCH",
+    "SMITE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3541,
+   "q": 0.4822,
+   "q_map": 0.4796,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9453,
+   "nodes": 15529
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLOUSE",
+    "PANT",
+    "SOCK",
+    "STICK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1234,
+   "q": 0.1546,
+   "q_map": 0.1527,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.8987,
+   "nodes": 5894
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "JUICE",
+    "MILK",
+    "SODA",
+    "WATER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.8584,
+   "q": 0.1336,
+   "q_map": 0.1336,
+   "deviates_from_map": false,
+   "n_alive": 235200,
+   "trunc_mass": 0.96,
+   "nodes": 1491
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "JUICE",
+    "POT",
+    "SODA",
+    "WATER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1939,
+   "q": 0.005,
+   "q_map": 0.0041,
+   "deviates_from_map": true,
+   "n_alive": 31968,
+   "trunc_mass": 0.9618,
+   "nodes": 156
+  }
+ ],
+ "seconds": 2.576
+}

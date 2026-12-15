@@ -1,0 +1,62 @@
+{
+ "pid": "2024-08-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MONKEY BARS",
+    "SLIDE",
+    "SWINGS",
+    "TEETER-TOTTER"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOOMER",
+    "MARTINI",
+    "PENDULUM",
+    "YO-YO"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BLUES",
+    "HUMOR",
+    "STEPS",
+    "TEA BAG"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLUES",
+    "STEPS",
+    "TEA BAG",
+    "TEETOTALER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the solved groups are all related to playground equipment, I'll try to find another group related to this theme, focusing on words that are actually on the board.\",\n  \"group\": [\"SLIDE\", \"SWINGS\", \"MONKEY BARS\", \"TEETOTALER\"]\n}"
+  }
+ ]
+}

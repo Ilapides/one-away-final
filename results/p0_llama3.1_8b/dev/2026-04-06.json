@@ -1,0 +1,53 @@
+{
+ "pid": "2026-04-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CAROUSER",
+    "EVITE",
+    "HOEDOWN",
+    "RAVE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HOLES",
+    "HOP",
+    "OLIVES",
+    "TIMER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BALL",
+    "HOEDOWN",
+    "HOLES",
+    "RAVE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BALL",
+    "HOEDOWN",
+    "RAVE",
+    "STAKE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

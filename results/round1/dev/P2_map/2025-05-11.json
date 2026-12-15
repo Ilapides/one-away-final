@@ -1,0 +1,58 @@
+{
+ "pid": "2025-05-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOSS",
+    "SKIRT",
+    "SUIT",
+    "SUPERIOR"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1804,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DUCK",
+    "GOOSE",
+    "SHAKE",
+    "TICKLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1463,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOSS",
+    "DODGE",
+    "DUCK",
+    "GOOSE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1881,
+   "n_alive": 2104830
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DUCK",
+    "GOOSE",
+    "SKIRT",
+    "SUIT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1285,
+   "n_alive": 1868055
+  }
+ ],
+ "seconds": 0.717
+}

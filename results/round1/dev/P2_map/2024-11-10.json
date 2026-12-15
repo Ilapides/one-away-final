@@ -1,0 +1,72 @@
+{
+ "pid": "2024-11-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COWBOY",
+    "RAM",
+    "SHEPHERD",
+    "STEER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3961,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CASK",
+    "CYLINDER",
+    "DRUM",
+    "TANK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1733,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "JET",
+    "PENDULUM",
+    "RAM",
+    "SWING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0964,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COWBOY",
+    "GOLFER",
+    "STEER",
+    "SWING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0674,
+   "n_alive": 3645
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GOLFER",
+    "JET",
+    "PENDULUM",
+    "PILOT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0748,
+   "n_alive": 2843
+  }
+ ],
+ "seconds": 0.522
+}

@@ -1,0 +1,97 @@
+{
+ "pid": "2024-02-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HAMMER",
+    "POLE",
+    "STILETTO",
+    "WEDGE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.282,
+   "q": 0.5126,
+   "q_map": 0.5091,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9656,
+   "nodes": 15369
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DATE",
+    "HAMMER",
+    "HURDLE",
+    "JAVELIN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1653,
+   "q": 0.1534,
+   "q_map": 0.1501,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.9251,
+   "nodes": 5854
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HAMMER",
+    "HURDLE",
+    "JAVELIN",
+    "POLE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1858,
+   "q": 0.0905,
+   "q_map": 0.0898,
+   "deviates_from_map": true,
+   "n_alive": 257355,
+   "trunc_mass": 0.9666,
+   "nodes": 1587
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AMERICAN",
+    "CUBAN",
+    "DUTCH",
+    "SWISS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.905,
+   "q": 0.2931,
+   "q_map": 0.2931,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 612
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "AMERICAN",
+    "CUBAN",
+    "DATE",
+    "JEOPARDY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0796,
+   "q": 0.0117,
+   "q_map": 0.0117,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.946
+}

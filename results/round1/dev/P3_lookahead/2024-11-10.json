@@ -1,0 +1,97 @@
+{
+ "pid": "2024-11-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CASK",
+    "CYLINDER",
+    "DRUM",
+    "TANK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3249,
+   "q": 0.3507,
+   "q_map": 0.3506,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7254,
+   "nodes": 20242
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COWBOY",
+    "RAM",
+    "SHEPHERD",
+    "STEER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.483,
+   "q": 0.5891,
+   "q_map": 0.5891,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8083
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "JET",
+    "PENDULUM",
+    "RAM",
+    "SWING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0964,
+   "q": 0.1455,
+   "q_map": 0.1455,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2875
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COWBOY",
+    "RAVEN",
+    "SALOON DOORS",
+    "SHEPHERD"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0431,
+   "q": 0.0548,
+   "q_map": 0.0534,
+   "deviates_from_map": true,
+   "n_alive": 3645,
+   "trunc_mass": 1.0,
+   "nodes": 612
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "COWBOY",
+    "GOLFER",
+    "STEER",
+    "SWING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0762,
+   "q": 0.0159,
+   "q_map": 0.0159,
+   "deviates_from_map": false,
+   "n_alive": 3003,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.53
+}

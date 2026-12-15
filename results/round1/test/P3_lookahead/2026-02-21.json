@@ -1,0 +1,97 @@
+{
+ "pid": "2026-02-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ABSENT",
+    "EXCUSED",
+    "LATE",
+    "PAST"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1865,
+   "q": 0.0958,
+   "q_map": 0.0958,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4227,
+   "nodes": 21215
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ABSENT",
+    "LATE",
+    "PAST",
+    "PRESENT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2267,
+   "q": 0.0441,
+   "q_map": 0.0441,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.7319,
+   "nodes": 6987
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AUDITS",
+    "BACKGROUND",
+    "INFINITIVE",
+    "PERFECT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0557,
+   "q": 0.0215,
+   "q_map": 0.021,
+   "deviates_from_map": true,
+   "n_alive": 80850,
+   "trunc_mass": 0.9087,
+   "nodes": 1490
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ABSENT",
+    "EXCUSED",
+    "LATE",
+    "PRESENT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.473,
+   "q": 0.0048,
+   "q_map": 0.0048,
+   "deviates_from_map": false,
+   "n_alive": 68040,
+   "trunc_mass": 0.9195,
+   "nodes": 121
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DODGERS",
+    "INFINITIVE",
+    "MINION",
+    "SOLID"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0432,
+   "q": 0.0094,
+   "q_map": 0.0088,
+   "deviates_from_map": true,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.681
+}

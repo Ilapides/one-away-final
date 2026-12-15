@@ -1,0 +1,111 @@
+{
+ "pid": "2025-05-17",
+ "won": true,
+ "mistakes": 2,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  1,
+  3,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ANIMAL",
+    "BACTERIA",
+    "FUNGUS",
+    "PLANT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8203,
+   "q": 0.7154,
+   "q_map": 0.7154,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9479,
+   "nodes": 15289
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BEAKER",
+    "PROTRACTOR",
+    "RULER",
+    "SYRINGE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8399,
+   "q": 0.7864,
+   "q_map": 0.7864,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 6986
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "EMPEROR",
+    "KING",
+    "MAIL",
+    "SIGNATURE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3599,
+   "q": 0.9094,
+   "q_map": 0.9094,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 1710
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COMMERCE",
+    "EMPEROR",
+    "KING",
+    "MACARONI"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6828,
+   "q": 0.8821,
+   "q_map": 0.8821,
+   "deviates_from_map": false,
+   "n_alive": 18,
+   "trunc_mass": 1.0,
+   "nodes": 582
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "COMMERCE",
+    "MAIL",
+    "SCOOTER",
+    "SIGNATURE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5344,
+   "q": 0.6674,
+   "q_map": 0.6674,
+   "deviates_from_map": false,
+   "n_alive": 8,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CHINSTRAP",
+    "EMPEROR",
+    "KING",
+    "MACARONI"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 1.866
+}

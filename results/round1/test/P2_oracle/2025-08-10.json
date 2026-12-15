@@ -1,0 +1,72 @@
+{
+ "pid": "2025-08-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLUSTER",
+    "COLLECT",
+    "CONCENTRATE",
+    "GROUP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4627,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BIOPIC",
+    "CHEMISE",
+    "HISTORICAL",
+    "SCIENCE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1494,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CALCIUM",
+    "CHEMISE",
+    "TRIGLYCERIDE",
+    "WEIGHT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0947,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CALCIUM",
+    "CHEMISE",
+    "SCIENCE",
+    "TRIGLYCERIDE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2489,
+   "n_alive": 945
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CALCIUM",
+    "SCIENCE",
+    "TRIGLYCERIDE",
+    "WEIGHT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6067,
+   "n_alive": 320
+  }
+ ],
+ "seconds": 0.219
+}

@@ -1,0 +1,53 @@
+{
+ "pid": "2025-10-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "PREAMP",
+    "SPEAKER",
+    "TAPE",
+    "TURNTABLE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AMP",
+    "PEA",
+    "THREAD",
+    "WIRE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "PREAMP",
+    "SPEAKER",
+    "TAPE",
+    "TRENCH"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AMP",
+    "HELONIUM",
+    "PREAMP",
+    "SPEAKER"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  }
+ ]
+}

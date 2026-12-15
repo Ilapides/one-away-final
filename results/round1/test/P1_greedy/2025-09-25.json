@@ -1,0 +1,50 @@
+{
+ "pid": "2025-09-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DEPARTED",
+    "LEFT",
+    "SHAKE",
+    "SPLIT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DEPARTED",
+    "LEFT",
+    "LIBERAL",
+    "PROGRESSIVE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GOOD SHEPHERD",
+    "LEFT",
+    "LIBERAL",
+    "PROGRESSIVE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "LEFT",
+    "MARTIAN",
+    "SHAKE",
+    "SPACECRAFT"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

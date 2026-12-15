@@ -1,0 +1,72 @@
+{
+ "pid": "2024-01-31",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BARBECUE",
+    "FIRE",
+    "FRYER",
+    "TAR"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4681,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BAND",
+    "CHOIR",
+    "GLEE",
+    "ORCHESTRA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2704,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHEER",
+    "FESTIVITY",
+    "GLEE",
+    "MIRTH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3206,
+   "n_alive": 2104830
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BARBECUE",
+    "FIRE",
+    "LIAR",
+    "SNAKE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1443,
+   "n_alive": 4410
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BAND",
+    "BARBECUE",
+    "ORCHESTRA",
+    "SNAKE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0896,
+   "n_alive": 3528
+  }
+ ],
+ "seconds": 0.967
+}

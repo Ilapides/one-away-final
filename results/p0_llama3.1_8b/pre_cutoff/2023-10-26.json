@@ -1,0 +1,66 @@
+{
+ "pid": "2023-10-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUBBLE",
+    "FOAM",
+    "FROTH",
+    "LATHER"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "KEEN",
+    "NEATO",
+    "NIFTY",
+    "PEARL"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ACES",
+    "GLOBE",
+    "MARBLE",
+    "PEARL"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ACES",
+    "KEEN",
+    "NEATO",
+    "NIFTY"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GLOBE",
+    "HEAD",
+    "MARBLE",
+    "PEARL"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "pid": "2024-10-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CUTE",
+    "LUX",
+    "SMART",
+    "WISE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CUTE",
+    "QUALITY",
+    "SMART",
+    "WISE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "LUX",
+    "MOLE",
+    "RASCALS",
+    "TRAMP"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AIR",
+    "FRESH",
+    "LUX",
+    "PRINCE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

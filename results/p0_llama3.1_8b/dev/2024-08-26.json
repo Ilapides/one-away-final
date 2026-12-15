@@ -1,0 +1,62 @@
+{
+ "pid": "2024-08-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "APPROVAL",
+    "BAGEL",
+    "LOAF",
+    "SLICE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HOOK",
+    "SLICE",
+    "SLIP",
+    "SNEAK"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HOOK",
+    "SLIP",
+    "SNEAK",
+    "WADE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "APPROVAL",
+    "BLESSING",
+    "CONSENT",
+    "SUPPORT"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the previous correct group was related to concepts of agreement or endorsement, and the word 'HOOK' was close to being correct in a previous attempt, I'm looking for words that relate to concepts of agreement or endorsement, and 'HOOK' is a good fit.\",\n  \"group\": [\"HOOK"
+  }
+ ]
+}

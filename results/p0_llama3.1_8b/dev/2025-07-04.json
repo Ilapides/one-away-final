@@ -1,0 +1,53 @@
+{
+ "pid": "2025-07-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "IDAHO",
+    "INDIANA",
+    "LOUISIANA",
+    "OKLAHOMA"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GREENLIGHT",
+    "INSIDE",
+    "MUSICAL NOTE",
+    "RECOGNIZE"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GREENLIGHT",
+    "INCH",
+    "LANTHANUM",
+    "MUSICAL NOTE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GREENLIGHT",
+    "MEDIOCRE",
+    "MUSICAL NOTE",
+    "RECOGNIZE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

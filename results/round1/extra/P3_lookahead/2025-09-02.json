@@ -1,0 +1,97 @@
+{
+ "pid": "2025-09-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHRISTMAS",
+    "HERRING",
+    "HOUSE",
+    "MOUSE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4358,
+   "q": 0.3948,
+   "q_map": 0.3948,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7198,
+   "nodes": 18409
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HERRING",
+    "HISTAMINE",
+    "HOUSE",
+    "MOUSE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1496,
+   "q": 0.2049,
+   "q_map": 0.2034,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.8358,
+   "nodes": 6656
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "EXPLETIVES",
+    "PROFANITY",
+    "STIRRING",
+    "SWEARING"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2959,
+   "q": 0.0637,
+   "q_map": 0.0637,
+   "deviates_from_map": false,
+   "n_alive": 190575,
+   "trunc_mass": 0.8148,
+   "nodes": 1575
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "EXPLETIVES",
+    "FOUR-LETTER WORDS",
+    "PROFANITY",
+    "SWEARING"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4253,
+   "q": 0.0537,
+   "q_map": 0.0537,
+   "deviates_from_map": false,
+   "n_alive": 27300,
+   "trunc_mass": 0.9897,
+   "nodes": 156
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHRISTMAS",
+    "HERRING",
+    "HOUSE",
+    "STIRRING"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3648,
+   "q": 0.125,
+   "q_map": 0.125,
+   "deviates_from_map": false,
+   "n_alive": 735,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.608
+}

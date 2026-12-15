@@ -1,0 +1,53 @@
+{
+ "pid": "2025-09-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOND",
+    "DAWN",
+    "DAY",
+    "START"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BIRTH",
+    "DAWN",
+    "DAY",
+    "START"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOND",
+    "FUSE",
+    "POLE",
+    "START"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ALF",
+    "FLOWER",
+    "NES",
+    "POLE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

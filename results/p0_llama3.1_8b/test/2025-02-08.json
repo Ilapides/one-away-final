@@ -1,0 +1,53 @@
+{
+ "pid": "2025-02-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUNCH",
+    "FINGER",
+    "PUCKER",
+    "RUFFLE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FAST",
+    "LATER",
+    "NOW",
+    "SOON"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUNCH",
+    "GATHER",
+    "STAT",
+    "TEAM"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FINGER",
+    "PUCKER",
+    "RUFFLE",
+    "SOUL"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "pid": "2024-03-07",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AMERICAN",
+    "COLLECTIVE",
+    "COMMON",
+    "MUTUAL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3207,
+   "q": 0.2674,
+   "q_map": 0.2674,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5994,
+   "nodes": 22421
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLEAR",
+    "DRAIN",
+    "EMPTY",
+    "FLUSH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1371,
+   "q": 0.1191,
+   "q_map": 0.1191,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.7922,
+   "nodes": 7098
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COLLECTIVE",
+    "COMMON",
+    "LUCID",
+    "MUTUAL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.271,
+   "q": 0.4327,
+   "q_map": 0.4327,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2744
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AMERICAN",
+    "COLLECTIVE",
+    "LUCID",
+    "MUTUAL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5001,
+   "q": 0.289,
+   "q_map": 0.289,
+   "deviates_from_map": false,
+   "n_alive": 350,
+   "trunc_mass": 1.0,
+   "nodes": 465
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "COLLECTIVE",
+    "COMMON",
+    "JOINT",
+    "MUTUAL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4098,
+   "q": 0.0744,
+   "q_map": 0.0744,
+   "deviates_from_map": false,
+   "n_alive": 245,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CIGARETTE",
+    "PENCIL",
+    "PIPE",
+    "TICKET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1816,
+   "q": 0.1816,
+   "q_map": 0.1816,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.804
+}

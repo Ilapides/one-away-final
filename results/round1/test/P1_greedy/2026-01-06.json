@@ -1,0 +1,62 @@
+{
+ "pid": "2026-01-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FLUSH",
+    "FULL",
+    "RICH",
+    "STUFFED"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FLUSH",
+    "FULL",
+    "QUADS",
+    "STUFFED"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BALLOON",
+    "FLUSH",
+    "PARTY",
+    "STUFFED"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BALLOON",
+    "PACK",
+    "PARTY",
+    "STUFFED"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DEEP",
+    "FULL",
+    "RICH",
+    "STRAIGHT"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

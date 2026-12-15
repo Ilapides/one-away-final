@@ -1,0 +1,98 @@
+{
+ "pid": "2026-07-11",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  2,
+  0,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CALM",
+    "EBBING",
+    "FLAT",
+    "STILL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6265,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CALM",
+    "FLAT",
+    "GLASSY",
+    "STILL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.297,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BO PEEP",
+    "CANNON",
+    "JESSIE",
+    "WOODY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2883,
+   "n_alive": 5775
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AARDVARK",
+    "BO PEEP",
+    "JESSIE",
+    "WOODY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4037,
+   "n_alive": 1120
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BO PEEP",
+    "JESSIE",
+    "SLINKY",
+    "WOODY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3268,
+   "n_alive": 350
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CANNON",
+    "STILTS",
+    "TRAPEZE",
+    "UNICYCLE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2267,
+   "n_alive": 35
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "AARDVARK",
+    "BOCCE",
+    "EBBING",
+    "TWIDDLE"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.239
+}

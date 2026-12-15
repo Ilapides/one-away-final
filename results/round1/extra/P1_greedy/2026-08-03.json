@@ -1,0 +1,62 @@
+{
+ "pid": "2026-08-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ALLEY",
+    "BACKSTREET",
+    "BYWAY",
+    "LANE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "MINT",
+    "MYRRH",
+    "NAG CHAMPA",
+    "SAGE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HUNTER",
+    "MINT",
+    "NAG CHAMPA",
+    "SAGE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "MINT",
+    "MYRRH",
+    "NAG CHAMPA",
+    "TEA SET"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BUG FIX",
+    "FOREST",
+    "HUNTER",
+    "RHYTHM"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

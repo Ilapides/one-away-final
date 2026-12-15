@@ -1,0 +1,50 @@
+{
+ "pid": "2025-09-30",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "WOOD",
+    "WOODCHUCK",
+    "WOODEN",
+    "WOODY"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AWKWARD",
+    "STIFF",
+    "STILTED",
+    "WOODY"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "WOOD",
+    "WOODEN",
+    "WOODSTOCK",
+    "WOODY"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AWKWARD",
+    "GUTHRIE",
+    "STIFF",
+    "STILTED"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

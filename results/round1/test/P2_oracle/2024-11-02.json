@@ -1,0 +1,85 @@
+{
+ "pid": "2024-11-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COUNTER",
+    "FRIDGE",
+    "RANGE",
+    "SINK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3188,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOARD",
+    "BOAT",
+    "HOOP",
+    "PLANK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2167,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOARD",
+    "CABINET",
+    "PANEL",
+    "PLANK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1813,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOARD",
+    "PANEL",
+    "PLANK",
+    "STUD"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3554,
+   "n_alive": 920
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BOARD",
+    "CABINET",
+    "COUNCIL",
+    "PANEL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2633,
+   "n_alive": 615
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CRUNCH",
+    "DROP",
+    "HOOP",
+    "STUD"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3313,
+   "n_alive": 30
+  }
+ ],
+ "seconds": 0.201
+}

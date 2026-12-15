@@ -1,0 +1,58 @@
+{
+ "pid": "2025-06-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DROVE",
+    "HOST",
+    "LOAD",
+    "TOW"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.099,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DIESEL",
+    "DROVE",
+    "LOAD",
+    "TOW"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.178,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DROVE",
+    "HOST",
+    "LOAD",
+    "TICKET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1972,
+   "n_alive": 190575
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DROVE",
+    "HOST",
+    "TICKET",
+    "TOW"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4018,
+   "n_alive": 69300
+  }
+ ],
+ "seconds": 0.228
+}

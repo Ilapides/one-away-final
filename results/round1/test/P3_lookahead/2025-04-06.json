@@ -1,0 +1,115 @@
+{
+ "pid": "2025-04-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COOL",
+    "DISTANT",
+    "REMOTE",
+    "RESERVED"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4883,
+   "q": 0.5352,
+   "q_map": 0.5333,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8187,
+   "nodes": 19132
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CABLE",
+    "CHARGE",
+    "CURRENT",
+    "VOLTAGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.7414,
+   "q": 0.8104,
+   "q_map": 0.8104,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7432
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CABLE",
+    "CURRENT",
+    "RESISTANCE",
+    "VOLTAGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1218,
+   "q": 0.51,
+   "q_map": 0.5088,
+   "deviates_from_map": true,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2629
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHARGE",
+    "CURRENT",
+    "RESISTANCE",
+    "VOLTAGE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.9025,
+   "q": 0.4832,
+   "q_map": 0.4832,
+   "deviates_from_map": false,
+   "n_alive": 350,
+   "trunc_mass": 1.0,
+   "nodes": 471
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DOVETAIL",
+    "HIP",
+    "SPIKE LEE",
+    "WATER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2204,
+   "q": 0.5111,
+   "q_map": 0.5111,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "GAS",
+    "PIZZA",
+    "TRASH",
+    "WATER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4899,
+   "q": 0.4899,
+   "q_map": 0.4899,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.535
+}

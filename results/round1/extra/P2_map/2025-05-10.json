@@ -1,0 +1,85 @@
+{
+ "pid": "2025-05-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ABSENT",
+    "MINUS",
+    "SANS",
+    "ZIP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2142,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ABSENT",
+    "MINUS",
+    "SANS",
+    "WANTING"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4537,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHEERS",
+    "LOVE",
+    "PEP",
+    "SINCERELY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0811,
+   "n_alive": 5775
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHEERS",
+    "LOVE",
+    "PEP",
+    "ZIP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1504,
+   "n_alive": 1120
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BEST",
+    "CHEERS",
+    "LOVE",
+    "SINCERELY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1902,
+   "n_alive": 735
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BACON",
+    "BEANS",
+    "COMIC",
+    "ZIP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4046,
+   "n_alive": 35
+  }
+ ],
+ "seconds": 0.257
+}

@@ -1,0 +1,98 @@
+{
+ "pid": "2026-08-25",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  2,
+  0,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HYPERSPACE",
+    "PARALLEL UNIVERSE",
+    "TELEPORTATION",
+    "TIME WARP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8927,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COSMETIC",
+    "INSIDE SCOOP",
+    "SKIN-DEEP",
+    "SUPERFICIAL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.9016,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GREEN MILE",
+    "HARLEM SHAKE",
+    "RUNNING MAN",
+    "SHAWSHANK REDEMPTION"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.234,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GREEN MILE",
+    "LONG WALK",
+    "RUNNING MAN",
+    "SHAWSHANK REDEMPTION"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3975,
+   "n_alive": 336
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "INSIDE SCOOP",
+    "LICKETY-SPLIT",
+    "SKIN-DEEP",
+    "SUPERFICIAL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2072,
+   "n_alive": 16
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "COSMETIC",
+    "ONE-DIMENSIONAL",
+    "SKIN-DEEP",
+    "SUPERFICIAL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3266,
+   "n_alive": 9
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "HARLEM SHAKE",
+    "INSIDE SCOOP",
+    "LICKETY-SPLIT",
+    "TRAFFIC CONE"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.218
+}

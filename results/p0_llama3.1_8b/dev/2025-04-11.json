@@ -1,0 +1,53 @@
+{
+ "pid": "2025-04-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AMERICAN FLAG",
+    "CITRUS",
+    "STEADY",
+    "UBER RATING"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ALL OUT",
+    "CITRUS",
+    "KART",
+    "UBER RATING"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ALL OUT",
+    "AMERICAN FLAG",
+    "STEADY",
+    "UBER RATING"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ALL OUT",
+    "AMERICAN FLAG",
+    "RED CARPET",
+    "STEADY"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "pid": "2025-04-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CITY",
+    "LAND",
+    "TOWN",
+    "WORLD"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ALL OUT",
+    "BETWEEN",
+    "STEADY",
+    "SUNSHINE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CITRUS",
+    "LEAFY GREENS",
+    "SUNSHINE",
+    "SUPPLEMENTS"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ALL OUT",
+    "AMERICAN FLAG",
+    "RED CARPET",
+    "STEADY"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ALL OUT",
+    "BETWEEN",
+    "GALAXY",
+    "STEADY"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "ALL OUT",
+    "BETWEEN",
+    "GALAXY",
+    "UBER RATING"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

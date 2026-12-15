@@ -1,0 +1,58 @@
+{
+ "pid": "2026-02-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOOT",
+    "IRON",
+    "SOCKET",
+    "THIMBLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1019,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOOT",
+    "SOCKET",
+    "THIMBLE",
+    "TOP HAT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1498,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "IRON",
+    "SOCKET",
+    "THIMBLE",
+    "TOP HAT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3072,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOOT",
+    "IRON",
+    "SOCKET",
+    "TOP HAT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5101,
+   "n_alive": 11550
+  }
+ ],
+ "seconds": 0.231
+}

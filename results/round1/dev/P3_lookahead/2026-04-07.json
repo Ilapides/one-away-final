@@ -1,0 +1,97 @@
+{
+ "pid": "2026-04-07",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DOWN",
+    "NIGHT",
+    "WILD",
+    "WILLING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1236,
+   "q": 0.6901,
+   "q_map": 0.6861,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9862,
+   "nodes": 15398
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ANOTHER",
+    "EITHER",
+    "NEITHER",
+    "ONE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8196,
+   "q": 0.5922,
+   "q_map": 0.5922,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.9727,
+   "nodes": 5957
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AFTER",
+    "DOWN",
+    "LOW",
+    "WILLING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1776,
+   "q": 0.684,
+   "q_map": 0.6836,
+   "deviates_from_map": true,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2740
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AFTER",
+    "DOWN",
+    "IN",
+    "WILD"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4387,
+   "q": 0.5804,
+   "q_map": 0.5799,
+   "deviates_from_map": true,
+   "n_alive": 3665,
+   "trunc_mass": 1.0,
+   "nodes": 609
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BATTLE",
+    "CONTEST",
+    "GAME",
+    "MATCH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.394,
+   "q": 0.0985,
+   "q_map": 0.0985,
+   "deviates_from_map": false,
+   "n_alive": 2860,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.744
+}

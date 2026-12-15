@@ -1,0 +1,53 @@
+{
+ "pid": "2023-10-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOMB",
+    "BOO",
+    "DUD",
+    "FLOP"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOMB",
+    "DUD",
+    "FLOP",
+    "IGNORE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOMB",
+    "CANDY",
+    "DUD",
+    "FLOP"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOO",
+    "HISS",
+    "IGNORE",
+    "JEER"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

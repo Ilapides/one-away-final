@@ -1,0 +1,58 @@
+{
+ "pid": "2025-11-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DELIVER",
+    "GIVE",
+    "PRESENT",
+    "SPOKEN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1729,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DELIVER",
+    "GIVE",
+    "PLUG",
+    "PRESENT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.153,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DELIVER",
+    "GIVE",
+    "PRESENT",
+    "STOP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1974,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DELIVER",
+    "GIVE",
+    "PRESENT",
+    "SIGN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2404,
+   "n_alive": 57750
+  }
+ ],
+ "seconds": 0.202
+}

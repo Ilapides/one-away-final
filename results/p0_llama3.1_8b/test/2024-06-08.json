@@ -1,0 +1,53 @@
+{
+ "pid": "2024-06-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "PENNY",
+    "PLEATS",
+    "RIVET",
+    "STAPLE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HOLD",
+    "RIVET",
+    "STAPLE",
+    "TAPE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FILM",
+    "PASTEL",
+    "PETALS",
+    "PLEATS"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ABSORB",
+    "ENGROSS",
+    "HOLD",
+    "PLEASE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "pid": "2025-11-15",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FLAVOR",
+    "SALT",
+    "SEASON",
+    "SPICE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3936,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUFFER",
+    "COLON",
+    "DASH",
+    "SLASH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1266,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COLON",
+    "DASH",
+    "PERIOD",
+    "SLASH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2038,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHARACTER",
+    "METHOD",
+    "STAGE",
+    "TIME"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1643,
+   "n_alive": 35
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FILM",
+    "METHOD",
+    "STAGE",
+    "TIME"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0625,
+   "n_alive": 16
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CHARACTER",
+    "FILM",
+    "METHOD",
+    "STAGE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1667,
+   "n_alive": 6
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "BUFFER",
+    "COMFORT",
+    "TIME",
+    "TWILIGHT"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.22
+}

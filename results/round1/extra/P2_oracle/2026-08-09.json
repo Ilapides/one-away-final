@@ -1,0 +1,98 @@
+{
+ "pid": "2026-08-09",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  2,
+  3,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHANGE TACK",
+    "COURSE-CORRECT",
+    "RECALIBRATE",
+    "SHIFT GEARS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7545,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUDDY COP",
+    "NEO-NOIR",
+    "SPACE OPERA",
+    "SPAGHETTI WESTERN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6587,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BAD DREAM",
+    "CAPS FOR SALE",
+    "ESCAPE ROOM",
+    "LABYRINTH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1438,
+   "n_alive": 35
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CAPS FOR SALE",
+    "ESCAPE ROOM",
+    "GOODNIGHT MOON",
+    "LABYRINTH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1956,
+   "n_alive": 16
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BAD DREAM",
+    "ESCAPE ROOM",
+    "LABYRINTH",
+    "MADELINE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3169,
+   "n_alive": 9
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BAD DREAM",
+    "ESCAPE ROOM",
+    "JURY DUTY",
+    "LABYRINTH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6449,
+   "n_alive": 4
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "CAPS FOR SALE",
+    "CORDUROY",
+    "GOODNIGHT MOON",
+    "MADELINE"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.208
+}

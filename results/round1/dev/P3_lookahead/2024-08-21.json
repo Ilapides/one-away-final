@@ -1,0 +1,78 @@
+{
+ "pid": "2024-08-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FIZZ",
+    "PUNCH",
+    "SMEAR",
+    "SOUR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1485,
+   "q": 0.2175,
+   "q_map": 0.2175,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.572,
+   "nodes": 22841
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "PUNCH",
+    "SLING",
+    "SMEAR",
+    "SOUR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2056,
+   "q": 0.1124,
+   "q_map": 0.1124,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.8484,
+   "nodes": 7025
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BALLOON",
+    "BUBBLE",
+    "FIZZ",
+    "FLOATIE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1317,
+   "q": 0.0777,
+   "q_map": 0.0586,
+   "deviates_from_map": true,
+   "n_alive": 80850,
+   "trunc_mass": 0.9574,
+   "nodes": 1531
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FIZZ",
+    "PUNCH",
+    "SLING",
+    "SMEAR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4716,
+   "q": 0.0104,
+   "q_map": 0.0104,
+   "deviates_from_map": false,
+   "n_alive": 69720,
+   "trunc_mass": 0.9552,
+   "nodes": 137
+  }
+ ],
+ "seconds": 3.084
+}

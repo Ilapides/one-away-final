@@ -1,0 +1,78 @@
+{
+ "pid": "2024-11-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BALL",
+    "CAN",
+    "CURL",
+    "INCH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0311,
+   "q": 0.1355,
+   "q_map": 0.1324,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8297,
+   "nodes": 17062
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BALL",
+    "DOMINO",
+    "HALO",
+    "INCH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.044,
+   "q": 0.0804,
+   "q_map": 0.0742,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.8047,
+   "nodes": 6423
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CRAWL",
+    "CREEP",
+    "DRAFT",
+    "DRAG"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6826,
+   "q": 0.0446,
+   "q_map": 0.0446,
+   "deviates_from_map": false,
+   "n_alive": 2091075,
+   "trunc_mass": 0.7849,
+   "nodes": 1562
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CRAWL",
+    "CREEP",
+    "CURL",
+    "DRAG"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3241,
+   "q": 0.0057,
+   "q_map": 0.0057,
+   "deviates_from_map": false,
+   "n_alive": 199120,
+   "trunc_mass": 0.7791,
+   "nodes": 156
+  }
+ ],
+ "seconds": 2.85
+}

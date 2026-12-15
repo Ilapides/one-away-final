@@ -1,0 +1,115 @@
+{
+ "pid": "2025-11-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "JIGSAW PUZZLE",
+    "LEGO SET",
+    "LITE-BRITE",
+    "PICK-UP STICKS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2035,
+   "q": 0.1649,
+   "q_map": 0.1649,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.3276,
+   "nodes": 21986
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FUNKY CHICKEN",
+    "JUMBO SHRIMP",
+    "MARASCHINO CHERRY",
+    "SEA MONKEY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0698,
+   "q": 0.2399,
+   "q_map": 0.2362,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8504
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FIRE ENGINE",
+    "JUMBO SHRIMP",
+    "MARASCHINO CHERRY",
+    "SEA MONKEY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2343,
+   "q": 0.3098,
+   "q_map": 0.3098,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2713
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DARK HORSE",
+    "FUNKY CHICKEN",
+    "JUMBO SHRIMP",
+    "SEA MONKEY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2161,
+   "q": 0.1294,
+   "q_map": 0.1294,
+   "deviates_from_map": false,
+   "n_alive": 735,
+   "trunc_mass": 1.0,
+   "nodes": 608
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BOUNCY CASTLE",
+    "MARASCHINO CHERRY",
+    "STOP SIGN",
+    "WATER WINGS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1286,
+   "q": 0.3207,
+   "q_map": 0.3207,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BOUNCY CASTLE",
+    "FIRE ENGINE",
+    "STOP SIGN",
+    "WHOOPEE CUSHION"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2724,
+   "q": 0.2724,
+   "q_map": 0.2724,
+   "deviates_from_map": false,
+   "n_alive": 18,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.759
+}

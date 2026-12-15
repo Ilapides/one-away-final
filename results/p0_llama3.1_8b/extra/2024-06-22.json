@@ -1,0 +1,53 @@
+{
+ "pid": "2024-06-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHAIN",
+    "LINK",
+    "RING",
+    "WEDGE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHAIN",
+    "IRON",
+    "LINK",
+    "RING"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHAIN",
+    "LINK",
+    "RING",
+    "STRING"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHAIN",
+    "DRIVER",
+    "SERIES",
+    "TRAIN"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

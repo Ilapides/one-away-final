@@ -1,0 +1,66 @@
+{
+ "pid": "2024-11-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ANGLE",
+    "COVERAGE",
+    "LENS",
+    "SHUTTER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COVERAGE",
+    "EXPOSURE",
+    "PERSPECTIVE",
+    "POSITION"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ATTENTION",
+    "COVERAGE",
+    "EXPOSURE",
+    "PRESS"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ANGLE",
+    "LENS",
+    "SHUTTER",
+    "ZOOM"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FANTASY",
+    "LOVE",
+    "SLACK",
+    "TREASURE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

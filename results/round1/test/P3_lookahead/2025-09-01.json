@@ -1,0 +1,115 @@
+{
+ "pid": "2025-09-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BISHOP",
+    "POPE",
+    "SAINT PATRICK",
+    "SAINT VALENTINE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1929,
+   "q": 0.4746,
+   "q_map": 0.4543,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9805,
+   "nodes": 15283
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "M.L.B. PLAYER",
+    "N.F.L. PLAYER",
+    "SAINT PATRICK",
+    "SAINT VALENTINE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3549,
+   "q": 0.4379,
+   "q_map": 0.4025,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.979,
+   "nodes": 5794
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BURNS",
+    "LORDE",
+    "SAINT PATRICK",
+    "SAINT VALENTINE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1877,
+   "q": 0.2005,
+   "q_map": 0.1898,
+   "deviates_from_map": true,
+   "n_alive": 2091075,
+   "trunc_mass": 0.9659,
+   "nodes": 1542
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DEBUT",
+    "INTRODUCTION",
+    "LAUNCH",
+    "PREMIERE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8927,
+   "q": 0.1532,
+   "q_map": 0.1532,
+   "deviates_from_map": false,
+   "n_alive": 1866900,
+   "trunc_mass": 0.9431,
+   "nodes": 150
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "MOTHER",
+    "PRESIDENT",
+    "SAINT PATRICK",
+    "SAINT VALENTINE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2971,
+   "q": 0.1619,
+   "q_map": 0.1619,
+   "deviates_from_map": false,
+   "n_alive": 2910,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BISHOP",
+    "M.L.B. PLAYER",
+    "N.F.L. PLAYER",
+    "POPE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5449,
+   "q": 0.5449,
+   "q_map": 0.5449,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.789
+}

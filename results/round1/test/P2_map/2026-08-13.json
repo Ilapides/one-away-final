@@ -1,0 +1,72 @@
+{
+ "pid": "2026-08-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "EDGE",
+    "FEET",
+    "INCH",
+    "MILES"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6494,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CARRY ON",
+    "CONTINUE",
+    "MAKE IT",
+    "PERSIST"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4099,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHECKED BAGS",
+    "MILES",
+    "TURKEY",
+    "UPGRADE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.109,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CREEP",
+    "EDGE",
+    "FEET",
+    "SHOULDER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1406,
+   "n_alive": 945
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "COMFORT",
+    "CREEP",
+    "EASE",
+    "EDGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2173,
+   "n_alive": 647
+  }
+ ],
+ "seconds": 0.369
+}

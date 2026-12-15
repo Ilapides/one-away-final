@@ -1,0 +1,58 @@
+{
+ "pid": "2026-08-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "SUBWAY STATION",
+    "SWAN BOAT",
+    "TAXI CAB",
+    "UNICYCLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0796,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FOAM ROLLER",
+    "PIANO",
+    "SEWING MACHINE",
+    "UNICYCLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0303,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FOAM ROLLER",
+    "SEWING MACHINE",
+    "SWAN BOAT",
+    "UNICYCLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1506,
+   "n_alive": 257355
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FOAM ROLLER",
+    "POOL NOODLE",
+    "SEWING MACHINE",
+    "UNICYCLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.207,
+   "n_alive": 77700
+  }
+ ],
+ "seconds": 0.345
+}

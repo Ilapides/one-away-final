@@ -1,0 +1,58 @@
+{
+ "pid": "2024-04-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "OUTAGE",
+    "SPIKE",
+    "SURGE",
+    "WANE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4111,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ACCEPT",
+    "BELIEVE",
+    "BUY",
+    "KNEEL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4233,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DIGEST",
+    "OUTAGE",
+    "SPIKE",
+    "SURGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3882,
+   "n_alive": 40880
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "OUTAGE",
+    "SPIKE",
+    "SURGE",
+    "SWALLOW"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6356,
+   "n_alive": 12460
+  }
+ ],
+ "seconds": 0.214
+}

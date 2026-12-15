@@ -1,0 +1,53 @@
+{
+ "run": "E_assume_and_split",
+ "n_puzzles": 100,
+ "recall": {
+  "all": 0.755,
+  "purple": 0.56
+ },
+ "best-guess": {
+  "win": 0.3,
+  "groups_solved": 1.85,
+  "diff_vs_baseline": {
+   "diff": -0.03,
+   "lo": -0.07,
+   "hi": 0.0
+  }
+ },
+ "look-ahead": {
+  "win": 0.33,
+  "groups_solved": 1.98,
+  "diff_vs_baseline": {
+   "diff": -0.01,
+   "lo": -0.05,
+   "hi": 0.02
+  }
+ },
+ "passes_inclusion_rule": false,
+ "split_stats": {
+  "trainfit": {
+   "valid_splits": 414,
+   "new_candidates": 524,
+   "new_candidates_true": 1
+  },
+  "dev": {
+   "valid_splits": 299,
+   "new_candidates": 358,
+   "new_candidates_true": 2
+  }
+ },
+ "gpu": {
+  "trainfit": {
+   "model_calls_recorded": 1200,
+   "skipped_by_deadline": 0,
+   "errors": 0
+  },
+  "dev": {
+   "model_calls_recorded": 999,
+   "skipped_by_deadline": 0,
+   "errors": 1
+  }
+ },
+ "gpu_seconds_sum_of_call_latencies": 5801.475299835205,
+ "note": "llama3.1:8b; for each of the baseline scorer's top 10 candidates, split the other 12 words into three named groups. Valid splits only (three groups of four covering the 12). Features: mean baseline probability of the induced groups (out of fold on train-fit), has a valid split, induced votes / 10."
+}

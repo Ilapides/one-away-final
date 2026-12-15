@@ -1,0 +1,78 @@
+{
+ "pid": "2025-06-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BENCH",
+    "COAT RACK",
+    "CONSOLE",
+    "HOOK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2227,
+   "q": 0.3225,
+   "q_map": 0.3102,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8193,
+   "nodes": 19838
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COAT RACK",
+    "CONSOLE",
+    "HOOK",
+    "PIPE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.24,
+   "q": 0.2292,
+   "q_map": 0.2263,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.9566,
+   "nodes": 6714
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOWLER",
+    "PIPE",
+    "ROOT",
+    "RUNNER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1331,
+   "q": 0.1392,
+   "q_map": 0.129,
+   "deviates_from_map": true,
+   "n_alive": 190575,
+   "trunc_mass": 0.9648,
+   "nodes": 1575
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHEER",
+    "CLAP",
+    "REFRAIN",
+    "WHISTLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6022,
+   "q": 0.0564,
+   "q_map": 0.0564,
+   "deviates_from_map": false,
+   "n_alive": 160020,
+   "trunc_mass": 0.949,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.151
+}

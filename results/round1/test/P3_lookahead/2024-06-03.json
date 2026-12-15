@@ -1,0 +1,78 @@
+{
+ "pid": "2024-06-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COIL",
+    "PLUCK",
+    "SPOOL",
+    "WRAP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.065,
+   "q": 0.1102,
+   "q_map": 0.1,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4092,
+   "nodes": 23252
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COIL",
+    "SPOOL",
+    "THREAD",
+    "WRAP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2282,
+   "q": 0.0789,
+   "q_map": 0.0789,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.6614,
+   "nodes": 7193
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BALL",
+    "COIL",
+    "SPOOL",
+    "WRAP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2651,
+   "q": 0.0226,
+   "q_map": 0.0226,
+   "deviates_from_map": false,
+   "n_alive": 80850,
+   "trunc_mass": 0.8347,
+   "nodes": 1609
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COIL",
+    "SPOOL",
+    "WAX",
+    "WRAP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4642,
+   "q": 0.0082,
+   "q_map": 0.0082,
+   "deviates_from_map": false,
+   "n_alive": 57750,
+   "trunc_mass": 0.869,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.871
+}

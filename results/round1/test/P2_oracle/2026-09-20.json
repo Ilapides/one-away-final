@@ -1,0 +1,72 @@
+{
+ "pid": "2026-09-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COASTER",
+    "DERBY",
+    "HOVER",
+    "SKATE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0763,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HOVER",
+    "SKATE",
+    "SNOW",
+    "SURF"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0608,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BLUEGRASS",
+    "BOURBON",
+    "FRIED CHICKEN",
+    "TORTILLA"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0555,
+   "n_alive": 5775
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLADE",
+    "BLUEGRASS",
+    "FRIED CHICKEN",
+    "TORTILLA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2008,
+   "n_alive": 1120
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BLU-RAY",
+    "BOURBON",
+    "FRIED CHICKEN",
+    "TORTILLA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.231,
+   "n_alive": 735
+  }
+ ],
+ "seconds": 0.283
+}

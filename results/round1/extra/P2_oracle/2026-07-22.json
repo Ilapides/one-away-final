@@ -1,0 +1,72 @@
+{
+ "pid": "2026-07-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HIVES",
+    "ITCHING",
+    "RASH",
+    "REDNESS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6491,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "PAR",
+    "PINS",
+    "SCORE",
+    "STROKES"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0949,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "PINS",
+    "SCORE",
+    "SNAPS",
+    "STROKES"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.155,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "PAR",
+    "PINS",
+    "SCORE",
+    "TWEETS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2263,
+   "n_alive": 735
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HOLE",
+    "PAR",
+    "PINS",
+    "STROKES"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2944,
+   "n_alive": 420
+  }
+ ],
+ "seconds": 0.207
+}

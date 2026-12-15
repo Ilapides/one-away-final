@@ -1,0 +1,73 @@
+{
+ "pid": "2024-02-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BADGERS",
+    "CATS",
+    "FISH",
+    "HOUNDS"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ANNIE",
+    "CABARET",
+    "CATS",
+    "COMPANY"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BADGERS",
+    "FISH",
+    "HOUNDS",
+    "NAGS"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BADGERS",
+    "BUGS",
+    "HOUNDS",
+    "NAGS"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ROCK",
+    "SUPER",
+    "TESTS",
+    "THOUGHT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "COMPUTER",
+    "HARD KNOCKS",
+    "SUPER",
+    "TESTS"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

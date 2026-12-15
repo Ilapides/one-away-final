@@ -1,0 +1,66 @@
+{
+ "pid": "2026-06-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COMPACT",
+    "DENSE",
+    "FRANCIUM",
+    "POLONIUM"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COMPACT",
+    "COMPRESSED",
+    "DENSE",
+    "SQUASHED"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DUCTILE",
+    "FRANCIUM",
+    "LEAD",
+    "MERCURY"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CRANIUM",
+    "LEAD",
+    "MERCURY",
+    "POLONIUM"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CRANIUM",
+    "CROQUETTE",
+    "LEAD",
+    "MERCURY"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

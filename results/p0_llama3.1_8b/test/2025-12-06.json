@@ -1,0 +1,53 @@
+{
+ "pid": "2025-12-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AVERAGE",
+    "MONSTER",
+    "PAR",
+    "TOADY"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AVERAGE",
+    "MONITORSHIP",
+    "PAR",
+    "STANDARD"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AVERAGE",
+    "MEAN",
+    "MODERATE",
+    "STANDARD"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ADDERALL",
+    "INCREDIBLE",
+    "MONSTER",
+    "TOADY"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

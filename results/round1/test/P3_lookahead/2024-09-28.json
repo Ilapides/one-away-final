@@ -1,0 +1,78 @@
+{
+ "pid": "2024-09-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BIRTH",
+    "HOTEL",
+    "HOUSE",
+    "LODGE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2166,
+   "q": 0.1812,
+   "q_map": 0.1812,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.505,
+   "nodes": 22402
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLEND",
+    "COMPOUND",
+    "HYBRID",
+    "PLANT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0805,
+   "q": 0.0598,
+   "q_map": 0.0598,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.3313,
+   "nodes": 7107
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CRUISE",
+    "HOTEL",
+    "LODGE",
+    "REMOTE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0861,
+   "q": 0.0183,
+   "q_map": 0.0183,
+   "deviates_from_map": false,
+   "n_alive": 235200,
+   "trunc_mass": 0.6204,
+   "nodes": 1617
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COMPOUND",
+    "HOUSE",
+    "HYBRID",
+    "PLANT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0436,
+   "q": 0.0024,
+   "q_map": 0.0008,
+   "deviates_from_map": true,
+   "n_alive": 199120,
+   "trunc_mass": 0.586,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.232
+}

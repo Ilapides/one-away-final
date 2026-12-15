@@ -1,0 +1,62 @@
+{
+ "pid": "2026-08-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BIRDIE",
+    "HUDDLE",
+    "TEAMS",
+    "WILLIE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DOLLY",
+    "JOHNNY",
+    "PATSY",
+    "WILLIE"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The solved group DOLLY, JOHNNY, PATSY, WILLIE suggests that the connection is related to nicknames, and the remaining words seem to fit this pattern.\",\n  \"group\": [\"WILLIE\", \"DOLLY\", \"JOHNNY\", \"PATSY\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BIRDIE",
+    "DOGIE",
+    "FISHEYE",
+    "HUDDLE"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FORMULA",
+    "FUNCTION",
+    "MACRO",
+    "MEET"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

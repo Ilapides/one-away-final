@@ -1,0 +1,72 @@
+{
+ "pid": "2024-01-19",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CURSES",
+    "DARN",
+    "DITCH",
+    "SHOOT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.131,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CURSES",
+    "DARN",
+    "DITCH",
+    "MAROON"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1524,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DARN",
+    "DITCH",
+    "FUDGE",
+    "SHOOT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1715,
+   "n_alive": 190575
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CURSES",
+    "DARN",
+    "RATS",
+    "SHOOT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2596,
+   "n_alive": 115500
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DESERT",
+    "DITCH",
+    "SEASHELLS",
+    "STRAND"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2328,
+   "n_alive": 5775
+  }
+ ],
+ "seconds": 0.273
+}

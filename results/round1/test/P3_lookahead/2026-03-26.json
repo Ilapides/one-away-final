@@ -1,0 +1,97 @@
+{
+ "pid": "2026-03-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HARDWARE STORE",
+    "LEVER",
+    "LOCK",
+    "PISTON"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3434,
+   "q": 0.4908,
+   "q_map": 0.4897,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8647,
+   "nodes": 20042
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BALLOT",
+    "BOOTH",
+    "CURTAIN",
+    "LOCK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3885,
+   "q": 0.2822,
+   "q_map": 0.2822,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.7799,
+   "nodes": 6744
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AGRICULTURE",
+    "FISHING",
+    "GATHERING",
+    "HUNTING"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4629,
+   "q": 0.1614,
+   "q_map": 0.1614,
+   "deviates_from_map": false,
+   "n_alive": 257355,
+   "trunc_mass": 0.9169,
+   "nodes": 1551
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FRANKENSTEIN'S MONSTER",
+    "LION",
+    "RED WING",
+    "TIGER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2284,
+   "q": 0.3047,
+   "q_map": 0.3004,
+   "deviates_from_map": true,
+   "n_alive": 945,
+   "trunc_mass": 1.0,
+   "nodes": 546
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BOOTH",
+    "CURTAIN",
+    "LEVER",
+    "LOCK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3671,
+   "q": 0.1182,
+   "q_map": 0.1182,
+   "deviates_from_map": false,
+   "n_alive": 252,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 3.129
+}

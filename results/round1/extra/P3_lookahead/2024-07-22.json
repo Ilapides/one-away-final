@@ -1,0 +1,78 @@
+{
+ "pid": "2024-07-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FIDDLE",
+    "FLARE",
+    "HORN",
+    "RECORDER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.7153,
+   "q": 0.832,
+   "q_map": 0.8269,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9737,
+   "nodes": 14334
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CONE",
+    "PYRAMID",
+    "SPHERE",
+    "TRIANGLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.9282,
+   "q": 0.596,
+   "q_map": 0.596,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.9852,
+   "nodes": 5849
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FIDDLE",
+    "FLAG",
+    "FLARE",
+    "HORN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1498,
+   "q": 0.0249,
+   "q_map": 0.0207,
+   "deviates_from_map": true,
+   "n_alive": 235200,
+   "trunc_mass": 0.6973,
+   "nodes": 1590
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHAIN",
+    "FIDDLE",
+    "HORN",
+    "RECORDER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2632,
+   "q": 0.0057,
+   "q_map": 0.0057,
+   "deviates_from_map": false,
+   "n_alive": 162540,
+   "trunc_mass": 0.7124,
+   "nodes": 156
+  }
+ ],
+ "seconds": 2.223
+}

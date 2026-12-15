@@ -1,0 +1,53 @@
+{
+ "pid": "2025-03-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOGUS",
+    "FAKE",
+    "IMITATION",
+    "SHADOW"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARTIFICIAL",
+    "COTTON",
+    "DELICATE",
+    "EXCELLENT"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOGUS",
+    "FAKE",
+    "IMITATION",
+    "SOAP"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BULKY",
+    "COTTON",
+    "DELICATE",
+    "EXCELLENT"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

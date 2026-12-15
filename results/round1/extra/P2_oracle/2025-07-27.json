@@ -1,0 +1,62 @@
+{
+ "pid": "2025-07-27",
+ "won": true,
+ "mistakes": 0,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  2,
+  0,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BLOCK PARTY",
+    "FESTIVAL",
+    "PICNIC",
+    "TAILGATE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1933,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ELEMENTARY",
+    "GRADE",
+    "GRAMMAR",
+    "PRIMARY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2114,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHILD\u2019S PLAY",
+    "EASY",
+    "NO SWEAT",
+    "PIECE OF CAKE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2107,
+   "n_alive": 35
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CON GAME",
+    "HALLOWEEN",
+    "HEARTS",
+    "MAGIC SHOW"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.205
+}

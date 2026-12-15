@@ -1,0 +1,62 @@
+{
+ "pid": "2025-09-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ALF",
+    "MTV",
+    "NES",
+    "VHS"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DAWN",
+    "DAY",
+    "START",
+    "WED"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DAWN",
+    "DAY",
+    "FLY",
+    "START"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BIRTH",
+    "DAWN",
+    "FLOWER",
+    "GENESIS"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BOND",
+    "DAY",
+    "FUSE",
+    "WED"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

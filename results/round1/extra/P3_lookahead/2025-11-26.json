@@ -1,0 +1,78 @@
+{
+ "pid": "2025-11-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CFO",
+    "IRA",
+    "SEC",
+    "TAB"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6281,
+   "q": 0.6033,
+   "q_map": 0.6032,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9592,
+   "nodes": 15154
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CAN",
+    "DEB",
+    "KAT",
+    "SUE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1903,
+   "q": 0.3935,
+   "q_map": 0.3899,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.9702,
+   "nodes": 5934
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CFO",
+    "GOD",
+    "IRA",
+    "SEC"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5941,
+   "q": 0.5602,
+   "q_map": 0.5572,
+   "deviates_from_map": true,
+   "n_alive": 40880,
+   "trunc_mass": 0.998,
+   "nodes": 1445
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "APR",
+    "JAN",
+    "MAR",
+    "MAY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.8847,
+   "q": 0.1131,
+   "q_map": 0.1131,
+   "deviates_from_map": false,
+   "n_alive": 12460,
+   "trunc_mass": 1.0,
+   "nodes": 126
+  }
+ ],
+ "seconds": 2.22
+}

@@ -1,0 +1,62 @@
+{
+ "pid": "2023-07-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BLUES",
+    "FUNK",
+    "ROCK",
+    "SCISSORS"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOAR",
+    "BOUQUET",
+    "BUCK",
+    "BULL"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AROMA",
+    "BOUQUET",
+    "FRAGRANCE",
+    "SCENT"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLUES",
+    "FUNK",
+    "ROCK",
+    "SOUL"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the previous 'one away' result for BOAR, BOUQUET, BUCK, BULL, and the solved group AROMA, BOUQUET, FRAGRANCE, SCENT, I'm going to try a new group that includes BOAR and BUCK, which are both types of animals.\",\n  \"group\": [\"BOAR\", \"BUCK\", \"BULL\", \"BOAR\"]\n}"
+  }
+ ]
+}

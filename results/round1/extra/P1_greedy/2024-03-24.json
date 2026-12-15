@@ -1,0 +1,73 @@
+{
+ "pid": "2024-03-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BEIGE",
+    "COLOR",
+    "KHAKI",
+    "TAN"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BEIGE",
+    "CAMEL",
+    "KHAKI",
+    "TAN"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CUT",
+    "DITCH",
+    "SKIP",
+    "SWEEP"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CUT",
+    "DITCH",
+    "MISS",
+    "SKIP"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BLOWOUT",
+    "CHEESE",
+    "COLOR",
+    "SWEEP"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BLOWOUT",
+    "CHEESE",
+    "COLOR",
+    "ROMP"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

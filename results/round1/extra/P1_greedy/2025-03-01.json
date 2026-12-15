@@ -1,0 +1,50 @@
+{
+ "pid": "2025-03-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MIDNIGHT",
+    "PHANTOM",
+    "RHINESTONE",
+    "SHAMROCK"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FIDDLER",
+    "LADYBUG",
+    "PHANTOM",
+    "RHINESTONE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MIDNIGHT",
+    "PENNY",
+    "SPACE",
+    "SUNSET"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HORSESHOE",
+    "MIDNIGHT",
+    "PHANTOM",
+    "SHAMROCK"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

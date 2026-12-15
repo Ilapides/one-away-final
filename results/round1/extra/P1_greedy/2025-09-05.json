@@ -1,0 +1,50 @@
+{
+ "pid": "2025-09-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUCK",
+    "MING",
+    "RAM",
+    "STAG"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "KICK",
+    "PUNCH",
+    "TANG",
+    "ZING"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUCK",
+    "MING",
+    "STAG",
+    "TANG"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FREE",
+    "SINGLE",
+    "SOLO",
+    "SONG"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

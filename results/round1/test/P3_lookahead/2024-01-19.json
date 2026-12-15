@@ -1,0 +1,78 @@
+{
+ "pid": "2024-01-19",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CURSES",
+    "DARN",
+    "DITCH",
+    "SHOOT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1328,
+   "q": 0.1708,
+   "q_map": 0.1708,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5092,
+   "nodes": 23193
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "RATS",
+    "SEASHELLS",
+    "STRAND",
+    "WOODCHUCK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1096,
+   "q": 0.0924,
+   "q_map": 0.0917,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.7906,
+   "nodes": 7215
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DESERT",
+    "PEPPERS",
+    "SEASHELLS",
+    "STRAND"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0862,
+   "q": 0.0297,
+   "q_map": 0.027,
+   "deviates_from_map": true,
+   "n_alive": 235200,
+   "trunc_mass": 0.7586,
+   "nodes": 1595
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CURSES",
+    "DARN",
+    "DITCH",
+    "RATS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1007,
+   "q": 0.0057,
+   "q_map": 0.0032,
+   "deviates_from_map": true,
+   "n_alive": 199120,
+   "trunc_mass": 0.7276,
+   "nodes": 156
+  }
+ ],
+ "seconds": 2.939
+}

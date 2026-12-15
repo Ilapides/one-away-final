@@ -1,0 +1,85 @@
+{
+ "pid": "2025-04-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CORKSCREW",
+    "SPRING",
+    "TWIST",
+    "WRENCH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1925,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CELL",
+    "COLUMN",
+    "ROW",
+    "SHEET"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1404,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOMBSHELL",
+    "CURVEBALL",
+    "SPRING",
+    "TWIST"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2566,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DNA",
+    "IRON",
+    "PROTEIN",
+    "SODIUM"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2499,
+   "n_alive": 920
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FAT",
+    "IRON",
+    "PROTEIN",
+    "SODIUM"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3246,
+   "n_alive": 240
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BOMBSHELL",
+    "FUSILLI",
+    "SPRING",
+    "TWIST"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.125,
+   "n_alive": 8
+  }
+ ],
+ "seconds": 0.317
+}

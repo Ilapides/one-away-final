@@ -1,0 +1,53 @@
+{
+ "pid": "2024-12-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HAIR",
+    "SWOOSH",
+    "TRUMPET",
+    "XYLOPHONE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CROCODILE",
+    "CROQUET",
+    "POLO PLAYER",
+    "WHAC-A-MOLE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CROQUET",
+    "LAUREL",
+    "POLO PLAYER",
+    "WHAC-A-MOLE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CROQUET",
+    "LAUREL",
+    "POLO PLAYER",
+    "TRUMPET"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

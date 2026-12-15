@@ -1,0 +1,66 @@
+{
+ "pid": "2025-04-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BIT",
+    "MUZZLE",
+    "PAW",
+    "TAIL"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BIT",
+    "FUR",
+    "PAW",
+    "TAIL"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRANCH",
+    "LEAF",
+    "ROOT",
+    "TRUNK"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ACT",
+    "BEAN",
+    "TAD",
+    "TAIL"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BEAN",
+    "BIT",
+    "PAW",
+    "TAIL"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

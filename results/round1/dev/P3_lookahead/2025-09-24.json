@@ -1,0 +1,97 @@
+{
+ "pid": "2025-09-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRAIN",
+    "PEPPER",
+    "POTATO",
+    "PRUNE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3254,
+   "q": 0.553,
+   "q_map": 0.5461,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9258,
+   "nodes": 17460
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BRAIN",
+    "PEPPER",
+    "SHAR PEI",
+    "TOOTH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3653,
+   "q": 0.3695,
+   "q_map": 0.3549,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.869,
+   "nodes": 6177
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "PEPPER",
+    "PRUNE",
+    "SHAR PEI",
+    "SIXTEEN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0525,
+   "q": 0.0489,
+   "q_map": 0.0439,
+   "deviates_from_map": true,
+   "n_alive": 2091075,
+   "trunc_mass": 0.7786,
+   "nodes": 1555
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FEATURE",
+    "FILM",
+    "FLICK",
+    "PICTURE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5983,
+   "q": 0.0125,
+   "q_map": 0.0125,
+   "deviates_from_map": false,
+   "n_alive": 1860180,
+   "trunc_mass": 0.7591,
+   "nodes": 153
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CREPE PAPER",
+    "PEPPER",
+    "PRUNE",
+    "TOOTH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0616,
+   "q": 0.0159,
+   "q_map": 0.0077,
+   "deviates_from_map": true,
+   "n_alive": 2860,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 3.292
+}

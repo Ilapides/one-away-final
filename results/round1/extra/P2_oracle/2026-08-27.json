@@ -1,0 +1,58 @@
+{
+ "pid": "2026-08-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHOKED UP",
+    "EMOTIONAL",
+    "OVERCOME",
+    "SPUNK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3241,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DOVE",
+    "ELECTRIC EEL",
+    "NEMO",
+    "PIKACHU"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1337,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ELECTRIC EEL",
+    "LIGHTNING",
+    "LIVE WIRE",
+    "WRAP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1466,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ASH",
+    "ELECTRIC EEL",
+    "LIGHTNING",
+    "LIVE WIRE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2254,
+   "n_alive": 36540
+  }
+ ],
+ "seconds": 0.203
+}

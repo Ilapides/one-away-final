@@ -1,0 +1,98 @@
+{
+ "pid": "2024-02-21",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  0,
+  2,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ANNIE",
+    "CABARET",
+    "CATS",
+    "COMPANY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6536,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BADGERS",
+    "FISH",
+    "HOUNDS",
+    "NAGS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4392,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BADGERS",
+    "BUGS",
+    "HOUNDS",
+    "NAGS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4286,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HARD KNOCKS",
+    "SUPER",
+    "TESTS",
+    "THOUGHT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1869,
+   "n_alive": 35
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "COMPUTER",
+    "HARD KNOCKS",
+    "PIANO",
+    "SUPER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3701,
+   "n_alive": 18
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "COMPUTER",
+    "PIANO",
+    "SUPER",
+    "TESTS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3671,
+   "n_alive": 8
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "FISH",
+    "HARD KNOCKS",
+    "ROCK",
+    "THOUGHT"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.201
+}

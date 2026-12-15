@@ -1,0 +1,97 @@
+{
+ "pid": "2025-01-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CALM",
+    "MUTE",
+    "QUIET",
+    "SLEEPY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2024,
+   "q": 0.1291,
+   "q_map": 0.1291,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5987,
+   "nodes": 22160
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CALM",
+    "MUTE",
+    "QUIET",
+    "VOLUME"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2623,
+   "q": 0.0665,
+   "q_map": 0.0665,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.8172,
+   "nodes": 7069
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CALM",
+    "MUTE",
+    "SLEEPY",
+    "SLOW"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.452,
+   "q": 0.0357,
+   "q_map": 0.0357,
+   "deviates_from_map": false,
+   "n_alive": 190575,
+   "trunc_mass": 0.8779,
+   "nodes": 1556
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CALM",
+    "QUIET",
+    "SLEEPY",
+    "SLOW"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7867,
+   "q": 0.0276,
+   "q_map": 0.0276,
+   "deviates_from_map": false,
+   "n_alive": 69300,
+   "trunc_mass": 0.9613,
+   "nodes": 112
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HOME",
+    "KETTLE",
+    "MAKE",
+    "OIL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0803,
+   "q": 0.0337,
+   "q_map": 0.009,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 3.061
+}

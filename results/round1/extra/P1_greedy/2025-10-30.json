@@ -1,0 +1,50 @@
+{
+ "pid": "2025-10-30",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FANTASY",
+    "HORROR",
+    "MURDER",
+    "MYSTERY"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ANGEL",
+    "CHARM",
+    "LOVE",
+    "ROMANCE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHARM",
+    "LOVE",
+    "ROMANCE",
+    "SUGAR"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUTLER",
+    "GUTHRIE",
+    "LEVY",
+    "PARLIAMENT"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

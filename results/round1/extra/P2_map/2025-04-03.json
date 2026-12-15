@@ -1,0 +1,72 @@
+{
+ "pid": "2025-04-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ANNOUNCEMENT",
+    "BULLETIN",
+    "NOTICE",
+    "POSTER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8017,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BEACH",
+    "SCALE",
+    "SUNDAY",
+    "TREE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4942,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BEACH",
+    "SCALE",
+    "SODA CAN",
+    "TREE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6454,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BROWSER",
+    "KEYBOARD",
+    "REGISTER",
+    "SCANNER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4558,
+   "n_alive": 735
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BROWSER",
+    "SCALE",
+    "SUNDAY",
+    "TREE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2002,
+   "n_alive": 522
+  }
+ ],
+ "seconds": 0.266
+}

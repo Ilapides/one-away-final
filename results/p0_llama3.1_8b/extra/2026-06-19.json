@@ -1,0 +1,53 @@
+{
+ "pid": "2026-06-19",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHOPSTICKS",
+    "DIM SUM",
+    "MISO PASTE",
+    "SOY SAUCE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DIM SUM",
+    "FORTUNE COOKIE",
+    "MISO PASTE",
+    "PARMESAN"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DIM SUM",
+    "FORTUNE COOKIE",
+    "MISO PASTE",
+    "VEGEMITE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "F\u00dcR ELISE",
+    "HEART AND SOUL",
+    "THE ENTERTAINER",
+    "TIME MACHINE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

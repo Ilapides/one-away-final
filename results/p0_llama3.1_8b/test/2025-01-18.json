@@ -1,0 +1,53 @@
+{
+ "pid": "2025-01-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ALBUM",
+    "LABEL",
+    "SPINE",
+    "TRACK"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ITCH",
+    "SPUR",
+    "STICKER",
+    "THORN"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ITCH",
+    "SPUR",
+    "THORN",
+    "URGE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CORNER",
+    "SPUR",
+    "TABLES",
+    "THORN"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

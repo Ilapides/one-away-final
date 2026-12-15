@@ -1,0 +1,49 @@
+{
+ "pid": "2026-09-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words all relate to types of music or genres of music, which are often associated with specific geographic regions or cultural traditions.\",\n  \"group\": [\"BLUEGRASS\", \"DERBY\", \"SURF\", \"BLUEGRASS\"]\n}"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLU-RAY",
+    "BLUEGRASS",
+    "DERBY",
+    "SINNERS"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BLADE",
+    "DERBY",
+    "HOVER",
+    "SKATE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLADE",
+    "BLUEGRASS",
+    "DERBY",
+    "SURF"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

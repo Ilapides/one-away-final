@@ -1,0 +1,53 @@
+{
+ "pid": "2023-09-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CIDER",
+    "SAKE",
+    "SCOTCH",
+    "SPIRIT"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BRAVE",
+    "HEART",
+    "SOUL",
+    "SPIRIT"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CIDER",
+    "SAKE",
+    "SCOTCH",
+    "STOUT"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CARS",
+    "DEMO",
+    "PORT",
+    "TICKER"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "pid": "2024-06-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "PASTEL",
+    "PENNY",
+    "PETALS",
+    "PLEATS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4425,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ABSORB",
+    "ENGROSS",
+    "GOOD",
+    "PLEASE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2667,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GOOD",
+    "PASTEL",
+    "PENNY",
+    "PETALS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2097,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "PASTEL",
+    "PETALS",
+    "PLEATS",
+    "WOMAN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2274,
+   "n_alive": 160020
+  }
+ ],
+ "seconds": 0.233
+}

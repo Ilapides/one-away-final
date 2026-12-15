@@ -1,0 +1,58 @@
+{
+ "pid": "2025-02-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ALIEN",
+    "GIANT",
+    "JUMBO",
+    "SUPER"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GIANT",
+    "JUMBO",
+    "MONSTER",
+    "SUPER"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the theme of large or oversized entities, I'll try to build upon the correct previous guess 'GIANT, JUMBO, MONSTER, SUPER'.\",\n  \"group\": [\"GIANT\", \"MONSTER\", \"SUPER\", \"ALIEN\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ALIEN",
+    "AVATAR",
+    "CHARACTER",
+    "INDIVIDUAL"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The solved groups are related to size or magnitude, and the word ALIEN fits this connection.\",\n  \"group\": [\"ALIEN\", \"GIANT\", \"MONSTER\", \"SUPER\"]\n}"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "pid": "2024-02-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GENIE",
+    "MIME",
+    "MONKEY",
+    "PARROT"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "PRINCESS",
+    "REFEREE",
+    "SAILOR",
+    "SAMURAI"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DROP",
+    "FREEZE",
+    "LAG",
+    "PRISONER"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "APOLLO",
+    "GENIE",
+    "PRINCESS",
+    "SAMURAI"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

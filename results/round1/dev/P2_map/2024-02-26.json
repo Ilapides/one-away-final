@@ -1,0 +1,72 @@
+{
+ "pid": "2024-02-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BITTER",
+    "SALTY",
+    "SOUR",
+    "SWEET"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8871,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CONFRONT",
+    "EXPRESSION",
+    "FACE",
+    "MEET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.327,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "EXPRESSION",
+    "FACE",
+    "MANNER",
+    "MEET"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6517,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BRAVE",
+    "KIND",
+    "ROMANTIC",
+    "SURREAL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2471,
+   "n_alive": 735
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CONFRONT",
+    "EXPRESSION",
+    "FACE",
+    "SURREAL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1113,
+   "n_alive": 522
+  }
+ ],
+ "seconds": 0.623
+}

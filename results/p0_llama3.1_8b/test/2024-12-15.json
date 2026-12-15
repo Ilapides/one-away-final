@@ -1,0 +1,53 @@
+{
+ "pid": "2024-12-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLOVE",
+    "MACE",
+    "SPEAR",
+    "STYLE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLOVE",
+    "MAR",
+    "NUTMEG",
+    "PEPPER"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FLAIL",
+    "FLIP",
+    "FLOP",
+    "FLOUNDER"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FLAIL",
+    "FLIP",
+    "FLOP",
+    "SPEAR"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "pid": "2025-03-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CONCRETE",
+    "METAL",
+    "SOLID",
+    "STONE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BRICK",
+    "CONCRETE",
+    "METAL",
+    "STONE"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MICROPHONE",
+    "MOUSE",
+    "SCANNER",
+    "TABLET"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CENTERFOLD",
+    "KINDNESS",
+    "PHYSICAL",
+    "SOLID"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ABRACADABRA",
+    "FAVOR",
+    "MICKEY",
+    "SERVICE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CENTERFOLD",
+    "MICKEY",
+    "SERVICE",
+    "SOLID"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

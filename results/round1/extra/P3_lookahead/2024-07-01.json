@@ -1,0 +1,97 @@
+{
+ "pid": "2024-07-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRITISH",
+    "PRINCE",
+    "USHER",
+    "WASHINGTON"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1066,
+   "q": 0.1211,
+   "q_map": 0.1206,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.3804,
+   "nodes": 22348
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CON",
+    "DIRECT",
+    "GUIDE",
+    "LEAD"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1046,
+   "q": 0.0433,
+   "q_map": 0.0433,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.2898,
+   "nodes": 7176
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "EAGLE",
+    "RACKET",
+    "SEAL",
+    "STING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0343,
+   "q": 0.0134,
+   "q_map": 0.0134,
+   "deviates_from_map": true,
+   "n_alive": 235200,
+   "trunc_mass": 0.6471,
+   "nodes": 1611
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DIRECT",
+    "GUIDE",
+    "LEAD",
+    "USHER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1692,
+   "q": 0.0029,
+   "q_map": 0.0029,
+   "deviates_from_map": false,
+   "n_alive": 202464,
+   "trunc_mass": 0.6608,
+   "nodes": 156
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "EAGLE",
+    "PRINCE",
+    "SEAL",
+    "WASHINGTON"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0911,
+   "q": 0.0112,
+   "q_map": 0.0112,
+   "deviates_from_map": false,
+   "n_alive": 4410,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 3.065
+}

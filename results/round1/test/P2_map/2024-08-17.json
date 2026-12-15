@@ -1,0 +1,98 @@
+{
+ "pid": "2024-08-17",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  2,
+  3,
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BANDAGE",
+    "DRESSING",
+    "SCISSORS",
+    "TAPE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.9828,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DIALECT",
+    "FRENCH",
+    "LANGUAGE",
+    "SPEECH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.9488,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COTTAGE",
+    "NECK",
+    "PRAIRIE",
+    "RANCH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3049,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COTTAGE",
+    "CRAFTSMAN",
+    "PRAIRIE",
+    "RANCH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.42,
+   "n_alive": 336
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "KISS",
+    "MAKE OUT",
+    "SPEECH",
+    "TONGUE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2914,
+   "n_alive": 16
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "DIALECT",
+    "LANGUAGE",
+    "SPEECH",
+    "TONGUE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6489,
+   "n_alive": 9
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "FRENCH",
+    "KISS",
+    "MAKE OUT",
+    "NECK"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.176
+}

@@ -1,0 +1,97 @@
+{
+ "pid": "2024-06-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHAIR",
+    "DRYER",
+    "MIRROR",
+    "SINK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.132,
+   "q": 0.3327,
+   "q_map": 0.3212,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6489,
+   "nodes": 22603
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HOOK",
+    "LINE",
+    "ROD",
+    "SINKER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3308,
+   "q": 0.5305,
+   "q_map": 0.5305,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7917
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HOOK",
+    "LINE",
+    "SINKER",
+    "STRIKE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0862,
+   "q": 0.5363,
+   "q_map": 0.5178,
+   "deviates_from_map": true,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2555
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOLT",
+    "NUT",
+    "SCREW",
+    "WASHER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4436,
+   "q": 0.5919,
+   "q_map": 0.5861,
+   "deviates_from_map": true,
+   "n_alive": 350,
+   "trunc_mass": 1.0,
+   "nodes": 432
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HOOK",
+    "LINE",
+    "ROD",
+    "STRIKE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6924,
+   "q": 0.4093,
+   "q_map": 0.4093,
+   "deviates_from_map": false,
+   "n_alive": 116,
+   "trunc_mass": 1.0,
+   "nodes": 7
+  }
+ ],
+ "seconds": 2.848
+}

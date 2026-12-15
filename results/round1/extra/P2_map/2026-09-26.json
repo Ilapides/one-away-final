@@ -1,0 +1,72 @@
+{
+ "pid": "2026-09-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FOLD",
+    "KNOTS",
+    "PRESS",
+    "RINGS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1807,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "MOUTHWASH",
+    "SPRAY",
+    "STARCH",
+    "WASH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1209,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FOLD",
+    "PRESS",
+    "SPRAY",
+    "STARCH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1783,
+   "n_alive": 2104830
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FOLD",
+    "PRESS",
+    "STARCH",
+    "WASH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3628,
+   "n_alive": 220920
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BEANS",
+    "BURL",
+    "CUCUMBER",
+    "GRAIN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1047,
+   "n_alive": 5775
+  }
+ ],
+ "seconds": 0.532
+}

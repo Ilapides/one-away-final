@@ -1,0 +1,58 @@
+{
+ "pid": "2025-02-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BABY",
+    "BAE",
+    "BOO",
+    "SEE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1689,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HUMOR",
+    "INDULGE",
+    "PAMPER",
+    "SURPRISE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0738,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "INDULGE",
+    "PAMPER",
+    "STRAIGHT",
+    "SURPRISE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1587,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CREAK",
+    "HUMOR",
+    "INDULGE",
+    "PAMPER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1553,
+   "n_alive": 162540
+  }
+ ],
+ "seconds": 0.393
+}

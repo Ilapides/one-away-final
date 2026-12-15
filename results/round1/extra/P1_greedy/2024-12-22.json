@@ -1,0 +1,50 @@
+{
+ "pid": "2024-12-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BONES",
+    "CROWN",
+    "DOME",
+    "SKULL"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ABBOTT",
+    "ELEMENTARY",
+    "LAUREL",
+    "MONK"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BONES",
+    "DOME",
+    "FRY",
+    "SKULL"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ABBOTT",
+    "ELEMENTARY",
+    "KOJAK",
+    "MONK"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

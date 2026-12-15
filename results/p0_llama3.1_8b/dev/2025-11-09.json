@@ -1,0 +1,66 @@
+{
+ "pid": "2025-11-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRUSH",
+    "MIRROR",
+    "NAIL FILE",
+    "TWEEZERS"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COMPACT",
+    "CRONUT",
+    "LUNAR",
+    "PUFNSTUF"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COMPACT",
+    "CRONUT",
+    "DENSE",
+    "LUNAR"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COMPACT",
+    "CRONUT",
+    "DENSE",
+    "THICK"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "COMPACT",
+    "CRONUT",
+    "DENSE",
+    "PUFNSTUF"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

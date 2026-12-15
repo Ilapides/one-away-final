@@ -1,0 +1,62 @@
+{
+ "pid": "2024-12-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BITTER",
+    "BOCK",
+    "SOUR",
+    "STOUT"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to beer styles, which is a connection to the previously solved groups.\",\n  \"group\": [\"BOCK\", \"SOUR\", \"STOUT\", \"CAPITOL\"]\n}"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CAPITOL",
+    "CHROME",
+    "HANDLE",
+    "TEAPOT"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CAPITOL",
+    "HANDLE",
+    "HEDGE",
+    "TEAPOT"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHROME",
+    "HANDLE",
+    "TACKLE",
+    "TEAPOT"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

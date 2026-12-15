@@ -1,0 +1,62 @@
+{
+ "pid": "2026-01-31",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRUSH",
+    "COMPUTER KEY",
+    "MIXER",
+    "PALETTE KNIFE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BRUSH",
+    "MIXER",
+    "PALETTE KNIFE",
+    "ROLLER"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRUSH",
+    "PALETTE KNIFE",
+    "ROLLER",
+    "SPRAY CAN"
+   ],
+   "feedback": "correct",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BALL",
+    "DRESS",
+    "SHOWER",
+    "WISHBONE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the solved group is related to art supplies, and the previous 'one away' guess included BRUSH, I'll try to find a connection between art supplies and the remaining words.\",\n  \"group\": [\"BRUSH\", \"ROLLER\", \"PALETTE KNIFE\", \"SPRAY CAN\"]\n}"
+  }
+ ]
+}

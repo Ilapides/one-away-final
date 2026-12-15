@@ -1,0 +1,50 @@
+{
+ "pid": "2026-04-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CAST",
+    "POSITION",
+    "PROJECT",
+    "STANCE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BELT LOOP",
+    "CAST",
+    "CUFF",
+    "POCKET"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BELT LOOP",
+    "CUFF",
+    "POCKET",
+    "RAG"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ANGLE",
+    "CUFF",
+    "POSITION",
+    "STANCE"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,97 @@
+{
+ "pid": "2025-12-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FINAL",
+    "QUALIFIER",
+    "QUARTER",
+    "SEMI"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1455,
+   "q": 0.2162,
+   "q_map": 0.2057,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5332,
+   "nodes": 21156
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUMPER",
+    "DIVE",
+    "DUMP",
+    "HOLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3186,
+   "q": 0.4956,
+   "q_map": 0.4907,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8269
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUMPER",
+    "COLD",
+    "DUMP",
+    "HOLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3261,
+   "q": 0.4571,
+   "q_map": 0.4516,
+   "deviates_from_map": true,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2622
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GIANT",
+    "MONSTER",
+    "ONE HUNDRED",
+    "TITANIC"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3078,
+   "q": 0.3006,
+   "q_map": 0.3006,
+   "deviates_from_map": false,
+   "n_alive": 735,
+   "trunc_mass": 1.0,
+   "nodes": 551
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DIVE",
+    "DUMP",
+    "HOLE",
+    "SEE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3347,
+   "q": 0.1272,
+   "q_map": 0.1272,
+   "deviates_from_map": false,
+   "n_alive": 204,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.283
+}

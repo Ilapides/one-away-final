@@ -1,0 +1,62 @@
+{
+ "pid": "2026-02-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CROSSROADS",
+    "LANDMARK",
+    "STATUE OF LIBERTY",
+    "WATERSHED"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ATTENTION",
+    "CALLBACK",
+    "CHECK",
+    "TIMING"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ATTENTION",
+    "CHECK",
+    "SETUP",
+    "TIMING"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CROSSROADS",
+    "LANDMARK",
+    "MILESTONE",
+    "WATERSHED"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ATTENTION",
+    "CALLBACK",
+    "SETUP",
+    "TIMING"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

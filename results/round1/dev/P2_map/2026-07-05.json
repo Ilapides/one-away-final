@@ -1,0 +1,72 @@
+{
+ "pid": "2026-07-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HONEY",
+    "NUTS",
+    "OATS",
+    "SEEDS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7525,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CARD",
+    "CASH",
+    "CHECK",
+    "WITH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4364,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CENTURION",
+    "GOLD",
+    "PLATINUM",
+    "TUNGSTEN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3688,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GOLD",
+    "GREEN",
+    "PLATINUM",
+    "TUNGSTEN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4009,
+   "n_alive": 336
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GOLD",
+    "PLATINUM",
+    "TUNGSTEN",
+    "WEST"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4154,
+   "n_alive": 116
+  }
+ ],
+ "seconds": 0.203
+}

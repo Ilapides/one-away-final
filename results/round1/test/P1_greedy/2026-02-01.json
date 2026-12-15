@@ -1,0 +1,50 @@
+{
+ "pid": "2026-02-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "PLUG",
+    "SHARP",
+    "THORN",
+    "WEDGE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOOST",
+    "BOP",
+    "JAM",
+    "PLUG"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BANGER",
+    "BOP",
+    "HYPE",
+    "JAM"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BANGER",
+    "BOOST",
+    "BOP",
+    "HYPE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

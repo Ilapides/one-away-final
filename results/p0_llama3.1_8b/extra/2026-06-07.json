@@ -1,0 +1,66 @@
+{
+ "pid": "2026-06-07",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GAUZY",
+    "GOSSAMER",
+    "SHEER",
+    "THIN"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "LEVEL",
+    "POP",
+    "STATE",
+    "STEP"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CORE",
+    "GUT",
+    "TRASH",
+    "UTTER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "POP",
+    "STEP",
+    "VOICE",
+    "WAVE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "POP",
+    "STEP",
+    "TRASH",
+    "VOICE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

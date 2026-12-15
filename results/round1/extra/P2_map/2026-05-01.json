@@ -1,0 +1,85 @@
+{
+ "pid": "2026-05-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUFF",
+    "POLISH",
+    "SHINE",
+    "WAX"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2868,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ALE",
+    "AMBER",
+    "CITRINE",
+    "WIGHT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4539,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HIVE",
+    "HONEY",
+    "MIX",
+    "POUR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2448,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BEAK",
+    "COMB",
+    "CREST",
+    "WATTLE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4017,
+   "n_alive": 336
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "AMBER",
+    "CITRINE",
+    "MIX",
+    "WIGHT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2865,
+   "n_alive": 16
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "ALE",
+    "AMBER",
+    "HONEY",
+    "WIGHT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1111,
+   "n_alive": 9
+  }
+ ],
+ "seconds": 0.183
+}

@@ -1,0 +1,97 @@
+{
+ "n": 300,
+ "counts": {
+  "fill-in compound (___ X, X ___, words before/after)": 98,
+  "homophone / sounds like": 21,
+  "letter edit (plus/minus/changed letter, anagram)": 35,
+  "knowledge / trivia / other": 84,
+  "hidden / starts / ends with a word": 38,
+  "polysemy (what X might mean, things with/called)": 24
+ },
+ "examples": {
+  "fill-in compound (___ X, X ___, words before/after)": [
+   "___ BALL",
+   "___ TOOTH",
+   "___ YEAR",
+   "___ BUNNY",
+   "BEAR ___",
+   "___CAST",
+   "___ LADDER",
+   "___ BAT",
+   "SPACE ___",
+   "PLAY ___",
+   "SECOND ___",
+   "___ BEAR"
+  ],
+  "homophone / sounds like": [
+   "COLOR HOMOPHONES",
+   "CITY HOMOPHONES",
+   "VEGETABLE HOMOPHONES",
+   "HOMOPHONES OF UNITS OF MEASURE",
+   "FRUIT HOMOPHONES",
+   "PHILOSOPHER HOMOPHONES",
+   "NAME HOMOPHONES",
+   "CAPITAL CITY HOMOPHONES",
+   "NAMES THAT SOUND LIKE TWO LETTERS",
+   "COMPLAINT HOMOPHONES",
+   "HOMOPHONES OF PARTS OF THE FOOT",
+   "HOMOPHONES OF SLANG FOR MONEY"
+  ],
+  "letter edit (plus/minus/changed letter, anagram)": [
+   "SILENT \"W\"",
+   "COLORS WITH THEIR FIRST LETTERS CHANGED",
+   "BODY PARTS PLUS \"Y\"",
+   "NUMBERS WITH FIRST LETTERS REPLACED BY \u201cS\u201d",
+   "SEVEN DWARFS MINUS LAST LETTER",
+   "CARTOON DOGS MINUS \u201cY\u201d",
+   "RETAIL CHAINS WITH A LETTER CHANGED",
+   "SYNONYMS FOR REAR END MINUS LAST LETTER",
+   "WORDS MISSPELLED IN NU METAL BAND NAMES",
+   "BIRD PLUS LETTER",
+   "DANCE EVENTS PLUS A LETTER",
+   "PERSONAL PROPERTY MINUS \u201cS\u201d"
+  ],
+  "knowledge / trivia / other": [
+   "POWER-UPS IN SUPER MARIO WORLD",
+   "MARTINI SPECIFICATIONS",
+   "BRITPOP BANDS",
+   "WEIGHTS IN BOXING",
+   "EXPERIENCE A MEMORY LAPSE",
+   "PASTA SHAPES",
+   "ACCESSORIES FOR MR. PEANUT",
+   "THEATER SECTIONS",
+   "TOM HANKS MOVIES",
+   "TRADEMARKS OF A PLATYPUS",
+   "ACTION MOVIE DIRECTORS",
+   "MEASURED IN DEGREES"
+  ],
+  "hidden / starts / ends with a word": [
+   "WORDS BEGINNING WITH INSTRUMENTS",
+   "BEGINNING WITH DAY ABBREVIATIONS",
+   "WORDS WITH \u201cHILL\u201d",
+   "STARTS OF MONSTERS",
+   "STARTING WITH PIXAR MOVIES",
+   "ENDING WITH CHEMICAL ELEMENTS",
+   "ENDING WITH UNITS OF MEASURE",
+   "STARTING WITH CONSTELLATIONS",
+   "STARTS OF AFRICAN COUNTRIES",
+   "ENDING WITH BUILDING MATERIALS",
+   "STARTING WITH METHODS OF TRANSPORTATION",
+   "STARTS OF TEENAGE MUTANT NINJA TURTLES"
+  ],
+  "polysemy (what X might mean, things with/called)": [
+   "WHAT \u201cK\u201d MIGHT MEAN",
+   "THINGS YOU CAN SET",
+   "THINGS WITH SLOTS",
+   "KEY TO SUCCESS, SO TO SPEAK",
+   "WHAT \u201cPOP\u201d MIGHT MEAN",
+   "WHAT \u201cGREEN\u201d MIGHT MEAN",
+   "THINGS WITH BITS",
+   "THINGS THAT ARE PURPLE",
+   "WHAT AN APOSTROPHE MIGHT INDICATE",
+   "THINGS CALLED \u201cOSCAR\u201d",
+   "WHAT \u201cFORD\u201d MIGHT REFER TO",
+   "THEY HAVE LITERAL/IDIOMATIC EARS"
+  ]
+ }
+}

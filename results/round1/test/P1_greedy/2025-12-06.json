@@ -1,0 +1,50 @@
+{
+ "pid": "2025-12-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MINION",
+    "MONSTER",
+    "NEWTON",
+    "TOADY"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COOL",
+    "MINION",
+    "MONSTER",
+    "TOADY"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AVERAGE",
+    "MEAN",
+    "MODERATE",
+    "STANDARD"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "MINION",
+    "MONITORSHIP",
+    "MONSTER",
+    "TOADY"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

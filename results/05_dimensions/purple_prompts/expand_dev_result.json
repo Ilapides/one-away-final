@@ -1,0 +1,24 @@
+{
+ "boards": 100,
+ "recall_by_level": [
+  0.02,
+  0.01,
+  0.03,
+  0.01
+ ],
+ "new_vs_all_other_sources": [
+  0,
+  0,
+  0,
+  0
+ ],
+ "cands_per_board_mean": 0.56,
+ "cands_per_board_median": 0,
+ "purple_examples": [
+  [
+   "___FLOWER",
+   "flower",
+   "post"
+  ]
+ ]
+}

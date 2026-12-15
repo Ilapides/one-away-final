@@ -1,0 +1,50 @@
+{
+ "pid": "2026-06-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOLSTER",
+    "RECLINER",
+    "ROCKER",
+    "STOOL"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BACK",
+    "RECLINER",
+    "ROCKER",
+    "STOOL"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BEANBAG",
+    "BOLSTER",
+    "RECLINER",
+    "ROCKER"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHAMPION",
+    "KNICKS",
+    "LOUIE",
+    "NEW YORK"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

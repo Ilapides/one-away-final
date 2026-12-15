@@ -1,0 +1,85 @@
+{
+ "pid": "2024-05-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  3,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "LIT",
+    "SCENTED",
+    "WAXY",
+    "WICKED"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2144,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "EVIL",
+    "LIVE",
+    "VEIL",
+    "VILE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0913,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BEGINNER",
+    "EASY",
+    "FLEXIBLE",
+    "RECEPTIVE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1603,
+   "n_alive": 35
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AMAZING",
+    "GENIUS",
+    "OPEN",
+    "RECEPTIVE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.178,
+   "n_alive": 16
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BEGINNER",
+    "EASY",
+    "OPEN",
+    "RECEPTIVE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.321,
+   "n_alive": 9
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BEGINNER",
+    "EASY",
+    "GENIUS",
+    "RECEPTIVE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5803,
+   "n_alive": 4
+  }
+ ],
+ "seconds": 0.192
+}

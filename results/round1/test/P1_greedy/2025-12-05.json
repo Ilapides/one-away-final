@@ -1,0 +1,50 @@
+{
+ "pid": "2025-12-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "SMALL",
+    "SORRY",
+    "STICKY",
+    "TOUGH"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "SORRY",
+    "STICKY",
+    "SWEET",
+    "TOUGH"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BABY",
+    "SMALL",
+    "SORRY",
+    "SWEET"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DELICATE",
+    "SORRY",
+    "STICKY",
+    "SWEET"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

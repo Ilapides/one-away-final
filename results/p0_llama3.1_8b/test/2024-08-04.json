@@ -1,0 +1,49 @@
+{
+ "pid": "2024-08-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BLUE",
+    "BRINY",
+    "DEEP",
+    "OOZE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AMENABLE",
+    "CHAMP",
+    "SPORT",
+    "WILLING"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHAMP",
+    "GAME",
+    "SPORT",
+    "TIGER"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words AMENABLE, WILLING, BUDDY, and FRIEND are all related to being agreeable or having a positive relationship with someone.\",\n  \"group\": [\"AMENABLE\", \"WILLING\", \"BUDDY\", \"FRIEND\"]\n}"
+  }
+ ]
+}

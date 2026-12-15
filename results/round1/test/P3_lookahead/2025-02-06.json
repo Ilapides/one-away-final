@@ -1,0 +1,115 @@
+{
+ "pid": "2025-02-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DIZZY",
+    "FAINT",
+    "MILD",
+    "SOFT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.7775,
+   "q": 0.6161,
+   "q_map": 0.6161,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9433,
+   "nodes": 17253
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FAINT",
+    "LIGHT",
+    "MILD",
+    "SOFT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3146,
+   "q": 0.2883,
+   "q_map": 0.2862,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.9509,
+   "nodes": 6610
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GRAND",
+    "GREAT",
+    "LOFTY",
+    "NOBLE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3974,
+   "q": 0.4556,
+   "q_map": 0.4556,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 2860
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOTTLE",
+    "COUNT",
+    "DUKE",
+    "LAMP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0373,
+   "q": 0.8375,
+   "q_map": 0.7834,
+   "deviates_from_map": true,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BOTTLE",
+    "DIZZY",
+    "GIRAFFE",
+    "LAMP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2134,
+   "q": 0.5572,
+   "q_map": 0.546,
+   "deviates_from_map": true,
+   "n_alive": 18,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BOTTLE",
+    "CAB",
+    "DUKE",
+    "GUITAR"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6264,
+   "q": 0.6264,
+   "q_map": 0.6264,
+   "deviates_from_map": false,
+   "n_alive": 8,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.488
+}

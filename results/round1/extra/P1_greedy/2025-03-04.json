@@ -1,0 +1,62 @@
+{
+ "pid": "2025-03-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DEWY",
+    "FRESH",
+    "GLOWING",
+    "SMOOTH"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUCKET",
+    "MAT",
+    "MOP",
+    "MOUNTAIN"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUCKET",
+    "MAT",
+    "MOP",
+    "TWIST"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUCKET",
+    "MAT",
+    "MOP",
+    "THATCH"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "SCROOGE",
+    "TANGLE",
+    "THATCH",
+    "TWIST"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

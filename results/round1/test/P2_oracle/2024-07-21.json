@@ -1,0 +1,72 @@
+{
+ "pid": "2024-07-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLAMP",
+    "LOG",
+    "SAW",
+    "STUMP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1381,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLAMP",
+    "FILE",
+    "LEVEL",
+    "SAW"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0477,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "LOG",
+    "MAX",
+    "MOD",
+    "STUMP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0946,
+   "n_alive": 5775
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "LOG",
+    "MAKEUP",
+    "MAX",
+    "MOD"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2066,
+   "n_alive": 1120
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FABRIC",
+    "LOG",
+    "MAX",
+    "MOD"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4637,
+   "n_alive": 350
+  }
+ ],
+ "seconds": 0.334
+}

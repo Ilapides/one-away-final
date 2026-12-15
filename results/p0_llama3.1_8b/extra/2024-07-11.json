@@ -1,0 +1,53 @@
+{
+ "pid": "2024-07-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "PEN",
+    "SCISSORS",
+    "STAPLE",
+    "TAPE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "EXIT",
+    "GIVE",
+    "RECORDING",
+    "SEND"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "APPLAUSE",
+    "HAND",
+    "KEY",
+    "PASS"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "APPLAUSE",
+    "GIVE",
+    "HAND",
+    "KEY"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

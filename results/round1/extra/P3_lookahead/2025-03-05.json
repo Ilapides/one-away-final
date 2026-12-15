@@ -1,0 +1,97 @@
+{
+ "pid": "2025-03-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ALLERGY",
+    "ONION",
+    "PICKLE",
+    "SOFT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4519,
+   "q": 0.6014,
+   "q_map": 0.6014,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7035,
+   "nodes": 20392
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BORDER",
+    "EDGE",
+    "FRINGE",
+    "SKIRT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1914,
+   "q": 0.0595,
+   "q_map": 0.0595,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.4547,
+   "nodes": 7095
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BITE",
+    "KICK",
+    "ONION",
+    "PICKLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0802,
+   "q": 0.0982,
+   "q_map": 0.0957,
+   "deviates_from_map": true,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2891
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BITE",
+    "DODGE",
+    "FILE",
+    "KICK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0886,
+   "q": 0.0261,
+   "q_map": 0.0261,
+   "deviates_from_map": false,
+   "n_alive": 3665,
+   "trunc_mass": 1.0,
+   "nodes": 611
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BITE",
+    "FILE",
+    "PICKLE",
+    "SOFT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0573,
+   "q": 0.0096,
+   "q_map": 0.0096,
+   "deviates_from_map": false,
+   "n_alive": 3039,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.896
+}

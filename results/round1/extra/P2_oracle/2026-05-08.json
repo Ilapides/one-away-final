@@ -1,0 +1,72 @@
+{
+ "pid": "2026-05-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FIRST BASE",
+    "HOME PLATE",
+    "LEFT FIELD",
+    "PITCHER'S MOUND"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.8764,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "NOWHERE",
+    "THE BLUE",
+    "THIN AIR",
+    "TONSIL HOCKEY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.041,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "NOWHERE",
+    "THE BLUE",
+    "THE PENTAGON",
+    "THIN AIR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2015,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "LEFT FIELD",
+    "NOWHERE",
+    "THE BLUE",
+    "THIN AIR"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2896,
+   "n_alive": 68040
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BURGER KING WHOPPER",
+    "JEANS BACK POCKET",
+    "MEMENTO",
+    "NECKING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0467,
+   "n_alive": 5460
+  }
+ ],
+ "seconds": 0.341
+}

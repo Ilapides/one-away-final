@@ -1,0 +1,78 @@
+{
+ "pid": "2024-12-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BELT",
+    "SHOEHORN",
+    "SOCK",
+    "WRAP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1204,
+   "q": 0.1258,
+   "q_map": 0.1172,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5313,
+   "nodes": 22731
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BELT",
+    "GREYHOUND",
+    "INDY",
+    "PUMA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1665,
+   "q": 0.0606,
+   "q_map": 0.0606,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.5099,
+   "nodes": 7140
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BELT",
+    "BLOW",
+    "SQUEEZE",
+    "WRAP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.091,
+   "q": 0.0385,
+   "q_map": 0.0385,
+   "deviates_from_map": false,
+   "n_alive": 2081835,
+   "trunc_mass": 0.3986,
+   "nodes": 1611
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CATERPILLAR",
+    "DOVE",
+    "PUMA",
+    "SLUG"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.05,
+   "q": 0.0039,
+   "q_map": 0.0012,
+   "deviates_from_map": true,
+   "n_alive": 1846740,
+   "trunc_mass": 0.3208,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.288
+}

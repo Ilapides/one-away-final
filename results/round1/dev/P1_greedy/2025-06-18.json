@@ -1,0 +1,62 @@
+{
+ "pid": "2025-06-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COLD",
+    "GRAY",
+    "WET",
+    "WINDY"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COFFEE",
+    "DEAD",
+    "EXACTLY",
+    "RIGHT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ASTRONAUT",
+    "LEAR",
+    "SHIP",
+    "WHALE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ASTRONAUT",
+    "DEAD",
+    "EXACTLY",
+    "RIGHT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DEAD",
+    "RANKLE",
+    "RIGHT",
+    "SMACK"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

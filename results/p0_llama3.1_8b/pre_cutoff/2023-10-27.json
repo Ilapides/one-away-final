@@ -1,0 +1,62 @@
+{
+ "pid": "2023-10-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRASS",
+    "COPPER",
+    "GOLD",
+    "MERCURY"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BRASS",
+    "COPPER",
+    "NICKEL",
+    "SILVER"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GALL",
+    "LIBERTY",
+    "SKY",
+    "TREES"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CARS",
+    "ELEPHANTS",
+    "SWIMMERS",
+    "TREES"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the previous correct guess of CARS, ELEPHANTS, SWIMMERS, TREES, and the remaining words, I'm looking for a group related to animals, but not the ones already solved. The word TREES in the previous correct guess suggests a connection to the natural world, so I'll try to "
+  }
+ ]
+}

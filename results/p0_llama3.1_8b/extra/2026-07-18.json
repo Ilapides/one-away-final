@@ -1,0 +1,49 @@
+{
+ "pid": "2026-07-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CARRY",
+    "DOUBLE DRIBBLE",
+    "GOALTEND",
+    "SCORE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ATTITUDE",
+    "HEALTH",
+    "MIND",
+    "OPINION"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ATTITUDE",
+    "CULTURE",
+    "TIME",
+    "TRAVEL"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words CULTURE, ATTITUDE, TRAVEL, and TIME all relate to concepts that can be experienced or encountered in different ways, so I'll try to group them together.\",\n  \"group\": [\"CULTURE\", \"ATTITUDE\", \"TRAVEL\", \"TIME\"]\n}"
+  }
+ ]
+}

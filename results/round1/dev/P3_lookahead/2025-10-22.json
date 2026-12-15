@@ -1,0 +1,78 @@
+{
+ "pid": "2025-10-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ELECTRIC",
+    "FIRE",
+    "GAS",
+    "WATER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3369,
+   "q": 0.272,
+   "q_map": 0.2715,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7347,
+   "nodes": 18887
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CARPENTER",
+    "PHARAOH",
+    "TAILOR",
+    "WRITER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4869,
+   "q": 0.1607,
+   "q_map": 0.1607,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.8297,
+   "nodes": 6888
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CARPENTER",
+    "MOLD",
+    "TELEPHONE",
+    "WRITER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0519,
+   "q": 0.0127,
+   "q_map": 0.0124,
+   "deviates_from_map": true,
+   "n_alive": 235200,
+   "trunc_mass": 0.6223,
+   "nodes": 1617
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ELECTRIC",
+    "FIRE",
+    "RIGHT",
+    "WATER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1642,
+   "q": 0.0019,
+   "q_map": 0.0019,
+   "deviates_from_map": false,
+   "n_alive": 199120,
+   "trunc_mass": 0.6404,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.223
+}

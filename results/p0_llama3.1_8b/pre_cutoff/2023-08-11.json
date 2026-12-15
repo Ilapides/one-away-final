@@ -1,0 +1,62 @@
+{
+ "pid": "2023-08-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "EINSTEIN",
+    "FEYNMAN",
+    "HAWKING",
+    "OPPENHEIMER"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CRIKEY",
+    "GIFT",
+    "MATE",
+    "SELLING"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUSH",
+    "GENIUS",
+    "MATCH",
+    "MOOT"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The solved groups are all names of famous physicists, so I'm looking for a group of words related to physics or scientists.\",\n  \"group\": [\"GENIUS\", \"HAWKING\", \"OPPENHEIMER\", \"BUSH\"]\n}"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CRIKEY",
+    "GIFT",
+    "MATE",
+    "MOOT"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

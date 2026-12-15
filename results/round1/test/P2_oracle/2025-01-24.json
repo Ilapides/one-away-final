@@ -1,0 +1,74 @@
+{
+ "pid": "2025-01-24",
+ "won": true,
+ "mistakes": 1,
+ "groups_solved": 4,
+ "solved_levels": [
+  2,
+  0,
+  3,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MUSE",
+    "PONDER",
+    "REFLECT",
+    "SOUL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2042,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CRAFT",
+    "LINE",
+    "TRADE",
+    "WORK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.227,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BROOD",
+    "MUSE",
+    "PONDER",
+    "REFLECT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3552,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CABBAGE",
+    "NICOTINE",
+    "ROUGH",
+    "SOUL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6192,
+   "n_alive": 35
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "INTERRUPT",
+    "LITTER",
+    "POINT",
+    "STARE"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.225
+}

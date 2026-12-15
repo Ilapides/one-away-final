@@ -1,0 +1,97 @@
+{
+ "pid": "2026-05-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BEAK",
+    "COMB",
+    "CREST",
+    "WATTLE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2338,
+   "q": 0.4095,
+   "q_map": 0.4078,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6734,
+   "nodes": 21831
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ALE",
+    "AMBER",
+    "CITRINE",
+    "WIGHT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5595,
+   "q": 0.6801,
+   "q_map": 0.6801,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8195
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ALE",
+    "AMBER",
+    "BUFF",
+    "CITRINE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2287,
+   "q": 0.4046,
+   "q_map": 0.4046,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2634
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AMBER",
+    "BUFF",
+    "CITRINE",
+    "WIGHT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4616,
+   "q": 0.3293,
+   "q_map": 0.3293,
+   "deviates_from_map": false,
+   "n_alive": 350,
+   "trunc_mass": 1.0,
+   "nodes": 469
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ALE",
+    "AMBER",
+    "CITRINE",
+    "HIVE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2641,
+   "q": 0.1438,
+   "q_map": 0.0482,
+   "deviates_from_map": true,
+   "n_alive": 245,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.328
+}

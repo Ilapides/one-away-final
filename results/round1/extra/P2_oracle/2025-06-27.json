@@ -1,0 +1,58 @@
+{
+ "pid": "2025-06-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHEMICAL",
+    "COUNT",
+    "CURRENT",
+    "MARX"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0901,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLUES",
+    "COUNT",
+    "CURRENT",
+    "HAPPENING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0724,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BLOOD",
+    "CHEMICAL",
+    "CURRENT",
+    "FRESH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0436,
+   "n_alive": 2091075
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BIRD",
+    "BLOOD",
+    "BLUES",
+    "WINGS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0292,
+   "n_alive": 1856400
+  }
+ ],
+ "seconds": 0.66
+}

@@ -1,0 +1,78 @@
+{
+ "pid": "2025-01-31",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BEAK",
+    "BREAST",
+    "SNOUT",
+    "TRUNK"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CONNOISSEUR",
+    "CRITIC",
+    "EXPERT",
+    "SNOB"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CASE",
+    "CHEST",
+    "CRATE",
+    "TRUNK"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BACK",
+    "BREAST",
+    "FREE",
+    "SNOUT"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BEAK",
+    "BREAST",
+    "HONKER",
+    "SNOUT"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BACK",
+    "BEAK",
+    "BREAST",
+    "SNOUT"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "pid": "2025-02-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "LATER",
+    "NOW",
+    "SOON",
+    "THEN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.9517,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUNCH",
+    "GATHER",
+    "PLAYER",
+    "TEAM"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5581,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FAST",
+    "GATHER",
+    "SOUL",
+    "STAT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0584,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUNCH",
+    "FAST",
+    "GATHER",
+    "JUNK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0725,
+   "n_alive": 3645
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BIO",
+    "GATHER",
+    "JUNK",
+    "SOUL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0647,
+   "n_alive": 2870
+  }
+ ],
+ "seconds": 0.184
+}

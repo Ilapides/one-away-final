@@ -1,0 +1,58 @@
+{
+ "pid": "2025-03-10",
+ "won": true,
+ "mistakes": 0,
+ "groups_solved": 4,
+ "solved_levels": [
+  2,
+  1,
+  0,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "LIBERTY BELL",
+    "STATUE OF LIBERTY",
+    "TOWER OF PISA",
+    "VENUS DE MILO"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHESHIRE CAT",
+    "COMEDY MASK",
+    "JOKER",
+    "MONA LISA"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "RAGAMUFFIN",
+    "RUSSIAN BLUE",
+    "SPHYNX",
+    "TURKISH ANGORA"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BATHROBE",
+    "BOWLING",
+    "RUG",
+    "WHITE RUSSIAN"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ]
+}

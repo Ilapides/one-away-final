@@ -1,0 +1,72 @@
+{
+ "pid": "2024-07-31",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GRUFF",
+    "HOARSE",
+    "ROUGH",
+    "SOUR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4451,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GRUFF",
+    "HOARSE",
+    "ROUGH",
+    "STOUT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2923,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GRUFF",
+    "HOARSE",
+    "HORN",
+    "ROUGH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5106,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GRUFF",
+    "HOARSE",
+    "HUSKY",
+    "ROUGH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4243,
+   "n_alive": 57750
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "KISS",
+    "LITTLE",
+    "MIDDLE",
+    "RING"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0892,
+   "n_alive": 5775
+  }
+ ],
+ "seconds": 0.332
+}

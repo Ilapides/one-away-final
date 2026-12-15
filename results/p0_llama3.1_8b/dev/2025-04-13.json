@@ -1,0 +1,49 @@
+{
+ "pid": "2025-04-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ABSENT",
+    "EXCUSED",
+    "LATE",
+    "SANS"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CAPER",
+    "PINCH",
+    "POCKET",
+    "SWIPE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ELDER",
+    "GOTHIC",
+    "LOGAN",
+    "ROMAN"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words ELDER, GOTHIC, ROMAN, and LOGAN all seem to have a connection to architectural or design styles.\",\n  \"group\": [\"ELDER\", \"GOTHIC\", \"ROMAN\", \"LOGAN\"]\n}"
+  }
+ ]
+}

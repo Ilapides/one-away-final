@@ -1,0 +1,53 @@
+{
+ "pid": "2026-08-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHEVRON",
+    "POOL NOODLE",
+    "SUBWAY STATION",
+    "SWAN BOAT"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BODEGA",
+    "PIANO",
+    "SUBWAY STATION",
+    "TAXI CAB"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ANGLE BRACKET",
+    "CHEVRON",
+    "POOL NOODLE",
+    "PRETZEL ROD"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "SUBWAY STATION",
+    "SWAN BOAT",
+    "TAXI CAB",
+    "UNICYCLE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

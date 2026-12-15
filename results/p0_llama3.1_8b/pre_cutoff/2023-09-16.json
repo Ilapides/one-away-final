@@ -1,0 +1,41 @@
+{
+ "pid": "2023-09-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words are all related to the Peanuts comic strip by Charles M. Schulz, with each word being a character's name or a reference to the strip.\",\n  \"group\": [\"PEPPERMINT PATTY\", \"PIGPEN\", \"LUCY\", \"SCHARLIE\"]\n}"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHARLIE",
+    "LUCY",
+    "PEPPERMINT PATTY",
+    "PIGPEN"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to characters from the Peanuts comic strip, which is a popular comic strip by Charles M. Schulz.\",\n  \"group\": [\"CHARLIE\", \"LUCY\", \"PIGPEN\", \"SNOOPY\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to characters from the Peanuts comic strip, which is a popular comic strip by Charles M. Schulz.\",\n  \"group\": [\"CHARLIE\", \"LUCY\", \"PIGPEN\", \"SCHROEDER\"]\n}"
+  }
+ ]
+}

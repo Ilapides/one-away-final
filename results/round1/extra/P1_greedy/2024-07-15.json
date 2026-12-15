@@ -1,0 +1,62 @@
+{
+ "pid": "2024-07-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ACCEPT",
+    "BELIEVE",
+    "BUY",
+    "TRUST"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BASE",
+    "BRACKET",
+    "HANDLE",
+    "MOUNT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BASE",
+    "BRACKET",
+    "MOUNT",
+    "PINT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BASE",
+    "FIFTH",
+    "LITER",
+    "PINT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BLUFF",
+    "BRACKET",
+    "MOUNT",
+    "SHAM"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

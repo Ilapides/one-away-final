@@ -1,0 +1,62 @@
+{
+ "pid": "2025-07-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "OEDIPUS",
+    "REX",
+    "SENECA",
+    "SOPHOCLES"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOOTLEG",
+    "COPY",
+    "FAKE",
+    "REPLICA"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "OEDIPUS",
+    "PAIN",
+    "SENECA",
+    "SOPHOCLES"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "OEDIPUS",
+    "PAIN",
+    "REX",
+    "SOPHOCLES"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "JUNIPER",
+    "OEDIPUS",
+    "SENECA",
+    "SOPHOCLES"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

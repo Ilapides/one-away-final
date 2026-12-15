@@ -1,0 +1,97 @@
+{
+ "pid": "2025-02-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "LIME",
+    "PICKLE",
+    "RELISH",
+    "ZEST"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5885,
+   "q": 0.44,
+   "q_map": 0.44,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8577,
+   "nodes": 16368
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BRICK",
+    "FISH TANK",
+    "MICROWAVE",
+    "SHOEBOX"
+   ],
+   "feedback": "correct",
+   "marginal": 0.078,
+   "q": 0.1042,
+   "q_map": 0.1015,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.6323,
+   "nodes": 6132
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "JENNY",
+    "MORTAR",
+    "PICKLE",
+    "RELISH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5174,
+   "q": 0.6419,
+   "q_map": 0.6407,
+   "deviates_from_map": true,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2867
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BEAUCOUP",
+    "GUSTO",
+    "MOLTO",
+    "MUCHO"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6455,
+   "q": 0.2502,
+   "q_map": 0.2502,
+   "deviates_from_map": false,
+   "n_alive": 920,
+   "trunc_mass": 1.0,
+   "nodes": 562
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "LIME",
+    "MULTI",
+    "PASSION",
+    "ZEST"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1419,
+   "q": 0.0292,
+   "q_map": 0.0238,
+   "deviates_from_map": true,
+   "n_alive": 240,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.739
+}

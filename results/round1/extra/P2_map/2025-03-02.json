@@ -1,0 +1,72 @@
+{
+ "pid": "2025-03-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DRAW",
+    "LOSE",
+    "SHAKE",
+    "WIN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2026,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "SHAKE",
+    "TUNGSTEN",
+    "VIBRATE",
+    "WATT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1055,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DODGE",
+    "ESCAPE",
+    "SHAKE",
+    "VIBRATE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0965,
+   "n_alive": 2081835
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DODGE",
+    "ESCAPE",
+    "LOSE",
+    "SHAKE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3299,
+   "n_alive": 229635
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HAM",
+    "HEART",
+    "RING",
+    "SHOE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0998,
+   "n_alive": 5460
+  }
+ ],
+ "seconds": 0.478
+}

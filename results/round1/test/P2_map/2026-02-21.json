@@ -1,0 +1,85 @@
+{
+ "pid": "2026-02-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ABSENT",
+    "EXCUSED",
+    "LATE",
+    "PAST"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1865,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ABSENT",
+    "LATE",
+    "PAST",
+    "PRESENT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2267,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ABSENT",
+    "EXCUSED",
+    "LATE",
+    "PRESENT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4755,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GREAT",
+    "PAST",
+    "PERFECT",
+    "PHEW"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0579,
+   "n_alive": 5775
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GREAT",
+    "PERFECT",
+    "PHEW",
+    "SOLID"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1398,
+   "n_alive": 1120
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BACKGROUND",
+    "DODGERS",
+    "HISTORY",
+    "PAST"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1394,
+   "n_alive": 35
+  }
+ ],
+ "seconds": 0.257
+}

@@ -1,0 +1,58 @@
+{
+ "pid": "2025-11-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FREQUENCY",
+    "GRADE",
+    "RATE",
+    "SPEED"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1076,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARMAGEDDON",
+    "DISASTER",
+    "HEAT",
+    "RATE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1203,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHANNEL",
+    "FREQUENCY",
+    "RATE",
+    "STATION"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0972,
+   "n_alive": 2081835
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHANNEL",
+    "GRADE",
+    "RATE",
+    "STATION"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1689,
+   "n_alive": 229635
+  }
+ ],
+ "seconds": 0.509
+}

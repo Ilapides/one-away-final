@@ -1,0 +1,115 @@
+{
+ "pid": "2025-01-19",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AQUARIUM",
+    "BASIN",
+    "POOL",
+    "POT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2903,
+   "q": 0.2589,
+   "q_map": 0.248,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7988,
+   "nodes": 17255
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ACTION",
+    "CASE",
+    "CLAIM",
+    "SUIT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5546,
+   "q": 0.167,
+   "q_map": 0.167,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.6951,
+   "nodes": 6130
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BASIN",
+    "BLUFF",
+    "CAPE",
+    "PLAIN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3425,
+   "q": 0.1999,
+   "q_map": 0.1999,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2881
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AQUARIUM",
+    "KITTY",
+    "POOL",
+    "PURSE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0916,
+   "q": 0.4964,
+   "q_map": 0.4291,
+   "deviates_from_map": true,
+   "n_alive": 30,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GEOMETRY",
+    "POOL",
+    "POT",
+    "SUN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2623,
+   "q": 0.3758,
+   "q_map": 0.3758,
+   "deviates_from_map": false,
+   "n_alive": 14,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "POT",
+    "PURSE",
+    "SUN",
+    "TAMPA BAY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1429,
+   "q": 0.1429,
+   "q_map": 0.1429,
+   "deviates_from_map": false,
+   "n_alive": 7,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 3.964
+}

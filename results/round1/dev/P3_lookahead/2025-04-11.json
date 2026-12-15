@@ -1,0 +1,115 @@
+{
+ "pid": "2025-04-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CITY",
+    "LAND",
+    "TOWN",
+    "WORLD"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1694,
+   "q": 0.1146,
+   "q_map": 0.1146,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.3861,
+   "nodes": 22265
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CITRUS",
+    "LEAFY GREENS",
+    "STEADY",
+    "SUNSHINE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0608,
+   "q": 0.2022,
+   "q_map": 0.1996,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8419
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CITRUS",
+    "LEAFY GREENS",
+    "SUNSHINE",
+    "SUPPLEMENTS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2724,
+   "q": 0.253,
+   "q_map": 0.253,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2702
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BETWEEN",
+    "GALAXY",
+    "KART",
+    "UBER RATING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1911,
+   "q": 0.5544,
+   "q_map": 0.5544,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "AMERICAN FLAG",
+    "KART",
+    "RED CARPET",
+    "UBER RATING"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2692,
+   "q": 0.5217,
+   "q_map": 0.5217,
+   "deviates_from_map": false,
+   "n_alive": 18,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BETWEEN",
+    "GALAXY",
+    "RED CARPET",
+    "STEADY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3488,
+   "q": 0.3488,
+   "q_map": 0.3488,
+   "deviates_from_map": false,
+   "n_alive": 8,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.585
+}

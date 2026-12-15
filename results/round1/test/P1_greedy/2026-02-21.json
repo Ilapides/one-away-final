@@ -1,0 +1,62 @@
+{
+ "pid": "2026-02-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ABSENT",
+    "EXCUSED",
+    "LATE",
+    "PAST"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ABSENT",
+    "LATE",
+    "PAST",
+    "PRESENT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ABSENT",
+    "EXCUSED",
+    "LATE",
+    "PRESENT"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GREAT",
+    "PAST",
+    "PERFECT",
+    "PHEW"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GREAT",
+    "LIFE",
+    "MINION",
+    "PHEW"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

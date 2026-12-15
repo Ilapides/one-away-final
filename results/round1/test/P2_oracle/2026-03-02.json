@@ -1,0 +1,72 @@
+{
+ "pid": "2026-03-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "POSITION",
+    "RANK",
+    "STANDING",
+    "STATION"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1149,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BALL",
+    "FOUL",
+    "FUNKY",
+    "STRIKE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0555,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BALL",
+    "BEAM",
+    "FOUL",
+    "STRIKE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1587,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BALL",
+    "FOUL",
+    "HORSE",
+    "STRIKE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.26,
+   "n_alive": 350
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BALL",
+    "FOUL",
+    "RUBBER",
+    "STRIKE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2542,
+   "n_alive": 210
+  }
+ ],
+ "seconds": 0.19
+}

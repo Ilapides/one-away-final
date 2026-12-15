@@ -1,0 +1,72 @@
+{
+ "pid": "2026-01-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DEEP",
+    "FULL",
+    "RICH",
+    "STRAIGHT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0536,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLEAR",
+    "DEEP",
+    "FULL",
+    "RICH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1503,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FLAT",
+    "FLUSH",
+    "QUADS",
+    "QUARTERS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1365,
+   "n_alive": 5775
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DIGS",
+    "FLAT",
+    "FLUSH",
+    "STUFFED"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1054,
+   "n_alive": 4620
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BALLOON",
+    "FLUSH",
+    "PAD",
+    "STUFFED"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0886,
+   "n_alive": 3665
+  }
+ ],
+ "seconds": 0.196
+}

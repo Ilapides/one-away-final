@@ -1,0 +1,54 @@
+{
+ "pid": "2026-01-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DERBY",
+    "FEDORA",
+    "PANAMA",
+    "PORKPIE"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words all seem to be related to types of hats, which fits with the solved groups.\",\n  \"group\": [\"PANAMA\", \"DERBY\", \"PORKPIE\", \"FEDORA\"]\n}"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ALABAMA",
+    "BAHAMA",
+    "BANANARAMA",
+    "SANTANA"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The connection between the solved groups is a type of hat, and the remaining words seem to fit this pattern. The words ALABAMA, BAHAMA, PANAMA, and BANANARAMA are all names of types of hats.\",\n  \"group\": [\"ALABAMA\", \"BAHAMA\", \"PANAMA\", \"BANANARAMA\"]\n}"
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The connection between the solved groups is a type of hat, and the remaining words seem to fit this pattern. I'll try to find four words that are types of hats.\",\n  \"group\": [\"ALABAMA\", \"BAHAMA\", \"PANAMA\", \"BATH\"]\n}"
+  }
+ ]
+}

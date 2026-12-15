@@ -1,0 +1,49 @@
+{
+ "pid": "2025-02-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CREAK",
+    "HISS",
+    "HUMOR",
+    "RATTLE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CREAK",
+    "HISS",
+    "RATTLE",
+    "SLITHER"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BAE",
+    "BOO",
+    "GOTCHA",
+    "SURPRISE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the words related to sounds or noises, I'll try to find a group that includes HISS, RATTLE, SLITHER, and another word that fits this category, such as CREAK.\",\n  \"group\": [\"HISS\", \"RATTLE\", \"SLITHER\", \"CREAK\"]\n}"
+  }
+ ]
+}

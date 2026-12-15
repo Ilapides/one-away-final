@@ -1,0 +1,97 @@
+{
+ "pid": "2026-09-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COO",
+    "GOBBLE",
+    "HONK",
+    "WARBLE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2585,
+   "q": 0.1601,
+   "q_map": 0.1601,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.3941,
+   "nodes": 21089
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HAMMER",
+    "JUG",
+    "PI",
+    "TAR"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0869,
+   "q": 0.2202,
+   "q_map": 0.2202,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8506
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HAMMER",
+    "JUG",
+    "TODDLE",
+    "TORT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1323,
+   "q": 0.1346,
+   "q_map": 0.1346,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2874
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HAMMER",
+    "SLEEPY",
+    "TAR",
+    "TORT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0896,
+   "q": 0.0616,
+   "q_map": 0.0616,
+   "deviates_from_map": false,
+   "n_alive": 3665,
+   "trunc_mass": 1.0,
+   "nodes": 611
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BOBBLE",
+    "COBBLE",
+    "HAMMER",
+    "JUG"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0572,
+   "q": 0.0088,
+   "q_map": 0.0088,
+   "deviates_from_map": false,
+   "n_alive": 2860,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.77
+}

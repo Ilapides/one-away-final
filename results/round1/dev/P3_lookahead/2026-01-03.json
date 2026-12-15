@@ -1,0 +1,97 @@
+{
+ "pid": "2026-01-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BLANKET",
+    "OVERALL",
+    "SLACK",
+    "UMBRELLA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4795,
+   "q": 0.4531,
+   "q_map": 0.4425,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9568,
+   "nodes": 15117
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BAR",
+    "DIAMONDS",
+    "SOS",
+    "UMBRELLA"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1421,
+   "q": 0.1888,
+   "q_map": 0.1876,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.8956,
+   "nodes": 5767
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CAPTAIN",
+    "GENERAL",
+    "MAJOR",
+    "PRIVATE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.9026,
+   "q": 0.2105,
+   "q_map": 0.2105,
+   "deviates_from_map": false,
+   "n_alive": 257355,
+   "trunc_mass": 0.9617,
+   "nodes": 1483
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "JEAN",
+    "OVERALL",
+    "SLACK",
+    "WORK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3556,
+   "q": 0.2217,
+   "q_map": 0.2217,
+   "deviates_from_map": false,
+   "n_alive": 945,
+   "trunc_mass": 1.0,
+   "nodes": 569
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DIAMONDS",
+    "SOS",
+    "UMBRELLA",
+    "WILLY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2806,
+   "q": 0.0813,
+   "q_map": 0.0813,
+   "deviates_from_map": false,
+   "n_alive": 282,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.849
+}

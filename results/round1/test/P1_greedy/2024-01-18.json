@@ -1,0 +1,73 @@
+{
+ "pid": "2024-01-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BLUE",
+    "GREEN",
+    "WHITE",
+    "YELLOW"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "MAIN",
+    "PARAMOUNT",
+    "PRIME",
+    "SUPREME"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHAIN",
+    "COVER",
+    "POSTURE",
+    "STRUT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHAIN",
+    "COVER",
+    "GRANDSTAND",
+    "POSTURE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHAIN",
+    "COVER",
+    "PEACOCK",
+    "STRUT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CHAIN",
+    "GRANDSTAND",
+    "POSTURE",
+    "STRUT"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.001
+}

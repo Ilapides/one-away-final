@@ -1,0 +1,8 @@
+/cache
+/cache_replication
+/data/connections-data
+/data/precomputed
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/

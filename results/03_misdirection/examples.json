@@ -1,0 +1,8558 @@
+[
+ {
+  "pid": "2024-01-25",
+  "won": false,
+  "guess": [
+   "GLYPH",
+   "ICON",
+   "LEGEND",
+   "SYMBOL"
+  ],
+  "real_group": "PICTOGRAPH",
+  "real_words": [
+   "CHARACTER",
+   "GLYPH",
+   "ICON",
+   "SYMBOL"
+  ],
+  "missing": "CHARACTER",
+  "decoy_word": "LEGEND",
+  "decoy_belongs_to": "WORDS BEGINNING WITH BODY PARTS",
+  "board": {
+   "OF-THE-MOMENT": [
+    "BIG",
+    "HOT",
+    "IN",
+    "POPULAR"
+   ],
+   "PICTOGRAPH": [
+    "CHARACTER",
+    "GLYPH",
+    "ICON",
+    "SYMBOL"
+   ],
+   "IMPOSE, AS A PENALTY": [
+    "ASSESS",
+    "CHARGE",
+    "FINE",
+    "LEVY"
+   ],
+   "WORDS BEGINNING WITH BODY PARTS": [
+    "HANDSOME",
+    "HIPPO",
+    "LEGEND",
+    "LIPID"
+   ]
+  }
+ },
+ {
+  "pid": "2024-01-25",
+  "won": false,
+  "guess": [
+   "CHARACTER",
+   "ICON",
+   "LEGEND",
+   "SYMBOL"
+  ],
+  "real_group": "PICTOGRAPH",
+  "real_words": [
+   "CHARACTER",
+   "GLYPH",
+   "ICON",
+   "SYMBOL"
+  ],
+  "missing": "GLYPH",
+  "decoy_word": "LEGEND",
+  "decoy_belongs_to": "WORDS BEGINNING WITH BODY PARTS",
+  "board": {
+   "OF-THE-MOMENT": [
+    "BIG",
+    "HOT",
+    "IN",
+    "POPULAR"
+   ],
+   "PICTOGRAPH": [
+    "CHARACTER",
+    "GLYPH",
+    "ICON",
+    "SYMBOL"
+   ],
+   "IMPOSE, AS A PENALTY": [
+    "ASSESS",
+    "CHARGE",
+    "FINE",
+    "LEVY"
+   ],
+   "WORDS BEGINNING WITH BODY PARTS": [
+    "HANDSOME",
+    "HIPPO",
+    "LEGEND",
+    "LIPID"
+   ]
+  }
+ },
+ {
+  "pid": "2024-01-25",
+  "won": false,
+  "guess": [
+   "BIG",
+   "HIPPO",
+   "HOT",
+   "IN"
+  ],
+  "real_group": "OF-THE-MOMENT",
+  "real_words": [
+   "BIG",
+   "HOT",
+   "IN",
+   "POPULAR"
+  ],
+  "missing": "POPULAR",
+  "decoy_word": "HIPPO",
+  "decoy_belongs_to": "WORDS BEGINNING WITH BODY PARTS",
+  "board": {
+   "OF-THE-MOMENT": [
+    "BIG",
+    "HOT",
+    "IN",
+    "POPULAR"
+   ],
+   "PICTOGRAPH": [
+    "CHARACTER",
+    "GLYPH",
+    "ICON",
+    "SYMBOL"
+   ],
+   "IMPOSE, AS A PENALTY": [
+    "ASSESS",
+    "CHARGE",
+    "FINE",
+    "LEVY"
+   ],
+   "WORDS BEGINNING WITH BODY PARTS": [
+    "HANDSOME",
+    "HIPPO",
+    "LEGEND",
+    "LIPID"
+   ]
+  }
+ },
+ {
+  "pid": "2024-01-25",
+  "won": false,
+  "guess": [
+   "HANDSOME",
+   "HIPPO",
+   "LIPID",
+   "POPULAR"
+  ],
+  "real_group": "WORDS BEGINNING WITH BODY PARTS",
+  "real_words": [
+   "HANDSOME",
+   "HIPPO",
+   "LEGEND",
+   "LIPID"
+  ],
+  "missing": "LEGEND",
+  "decoy_word": "POPULAR",
+  "decoy_belongs_to": "OF-THE-MOMENT",
+  "board": {
+   "OF-THE-MOMENT": [
+    "BIG",
+    "HOT",
+    "IN",
+    "POPULAR"
+   ],
+   "PICTOGRAPH": [
+    "CHARACTER",
+    "GLYPH",
+    "ICON",
+    "SYMBOL"
+   ],
+   "IMPOSE, AS A PENALTY": [
+    "ASSESS",
+    "CHARGE",
+    "FINE",
+    "LEVY"
+   ],
+   "WORDS BEGINNING WITH BODY PARTS": [
+    "HANDSOME",
+    "HIPPO",
+    "LEGEND",
+    "LIPID"
+   ]
+  }
+ },
+ {
+  "pid": "2024-01-31",
+  "won": false,
+  "guess": [
+   "BAND",
+   "BARBECUE",
+   "ORCHESTRA",
+   "SNAKE"
+  ],
+  "real_group": "___ PIT",
+  "real_words": [
+   "BARBECUE",
+   "ORCHESTRA",
+   "SNAKE",
+   "TAR"
+  ],
+  "missing": "TAR",
+  "decoy_word": "BAND",
+  "decoy_belongs_to": "BOOKED FOR A WEDDING",
+  "board": {
+   "MERRIMENT": [
+    "CHEER",
+    "GLEE",
+    "FESTIVITY",
+    "MIRTH"
+   ],
+   "BOOKED FOR A WEDDING": [
+    "BAND",
+    "CATERER",
+    "FLORIST",
+    "OFFICIANT"
+   ],
+   "RHYMES": [
+    "CHOIR",
+    "FIRE",
+    "LIAR",
+    "FRYER"
+   ],
+   "___ PIT": [
+    "BARBECUE",
+    "ORCHESTRA",
+    "SNAKE",
+    "TAR"
+   ]
+  }
+ },
+ {
+  "pid": "2024-02-01",
+  "won": false,
+  "guess": [
+   "CLIP",
+   "CUT",
+   "PRUNE",
+   "TRIM"
+  ],
+  "real_group": "MAKE SHORTER",
+  "real_words": [
+   "CLIP",
+   "CUT",
+   "PARE",
+   "TRIM"
+  ],
+  "missing": "PARE",
+  "decoy_word": "PRUNE",
+  "decoy_belongs_to": "WRINKLY THINGS",
+  "board": {
+   "MAKE SHORTER": [
+    "CLIP",
+    "CUT",
+    "PARE",
+    "TRIM"
+   ],
+   "MUSCULAR": [
+    "BUILT",
+    "JACKED",
+    "RIPPED",
+    "SWOLE"
+   ],
+   "ENTHUSIAST": [
+    "BUFF",
+    "FAN",
+    "LOVER",
+    "NUT"
+   ],
+   "WRINKLY THINGS": [
+    "BRAIN",
+    "PRUNE",
+    "PUG",
+    "WALNUT"
+   ]
+  }
+ },
+ {
+  "pid": "2024-02-01",
+  "won": false,
+  "guess": [
+   "CLIP",
+   "PARE",
+   "PRUNE",
+   "TRIM"
+  ],
+  "real_group": "MAKE SHORTER",
+  "real_words": [
+   "CLIP",
+   "CUT",
+   "PARE",
+   "TRIM"
+  ],
+  "missing": "CUT",
+  "decoy_word": "PRUNE",
+  "decoy_belongs_to": "WRINKLY THINGS",
+  "board": {
+   "MAKE SHORTER": [
+    "CLIP",
+    "CUT",
+    "PARE",
+    "TRIM"
+   ],
+   "MUSCULAR": [
+    "BUILT",
+    "JACKED",
+    "RIPPED",
+    "SWOLE"
+   ],
+   "ENTHUSIAST": [
+    "BUFF",
+    "FAN",
+    "LOVER",
+    "NUT"
+   ],
+   "WRINKLY THINGS": [
+    "BRAIN",
+    "PRUNE",
+    "PUG",
+    "WALNUT"
+   ]
+  }
+ },
+ {
+  "pid": "2024-02-01",
+  "won": false,
+  "guess": [
+   "CUT",
+   "PARE",
+   "PRUNE",
+   "TRIM"
+  ],
+  "real_group": "MAKE SHORTER",
+  "real_words": [
+   "CLIP",
+   "CUT",
+   "PARE",
+   "TRIM"
+  ],
+  "missing": "CLIP",
+  "decoy_word": "PRUNE",
+  "decoy_belongs_to": "WRINKLY THINGS",
+  "board": {
+   "MAKE SHORTER": [
+    "CLIP",
+    "CUT",
+    "PARE",
+    "TRIM"
+   ],
+   "MUSCULAR": [
+    "BUILT",
+    "JACKED",
+    "RIPPED",
+    "SWOLE"
+   ],
+   "ENTHUSIAST": [
+    "BUFF",
+    "FAN",
+    "LOVER",
+    "NUT"
+   ],
+   "WRINKLY THINGS": [
+    "BRAIN",
+    "PRUNE",
+    "PUG",
+    "WALNUT"
+   ]
+  }
+ },
+ {
+  "pid": "2024-02-26",
+  "won": false,
+  "guess": [
+   "CONFRONT",
+   "EXPRESSION",
+   "FACE",
+   "MEET"
+  ],
+  "real_group": "STAND UP TO, AS A CHALLENGE",
+  "real_words": [
+   "BRAVE",
+   "CONFRONT",
+   "FACE",
+   "MEET"
+  ],
+  "missing": "BRAVE",
+  "decoy_word": "EXPRESSION",
+  "decoy_belongs_to": "ART MOVEMENTS, WITH -ISM",
+  "board": {
+   "BASIC TASTES": [
+    "BITTER",
+    "SALTY",
+    "SOUR",
+    "SWEET"
+   ],
+   "STAND UP TO, AS A CHALLENGE": [
+    "BRAVE",
+    "CONFRONT",
+    "FACE",
+    "MEET"
+   ],
+   "ILK": [
+    "KIND",
+    "SORT",
+    "TYPE",
+    "VARIETY"
+   ],
+   "ART MOVEMENTS, WITH -ISM": [
+    "EXPRESSION",
+    "MANNER",
+    "ROMANTIC",
+    "SURREAL"
+   ]
+  }
+ },
+ {
+  "pid": "2024-02-28",
+  "won": false,
+  "guess": [
+   "DATE",
+   "HAMMER",
+   "HURDLE",
+   "JAVELIN"
+  ],
+  "real_group": "TRACK AND FIELD EQUIPMENT",
+  "real_words": [
+   "HAMMER",
+   "HURDLE",
+   "JAVELIN",
+   "POLE"
+  ],
+  "missing": "POLE",
+  "decoy_word": "DATE",
+  "decoy_belongs_to": "DOUBLE ___",
+  "board": {
+   "CHEESES, FAMILIARLY": [
+    "AMERICAN",
+    "BLUE",
+    "JACK",
+    "SWISS"
+   ],
+   "TRACK AND FIELD EQUIPMENT": [
+    "HAMMER",
+    "HURDLE",
+    "JAVELIN",
+    "POLE"
+   ],
+   "KINDS OF HEELS": [
+    "CUBAN",
+    "KITTEN",
+    "STILETTO",
+    "WEDGE"
+   ],
+   "DOUBLE ___": [
+    "DATE",
+    "DUTCH",
+    "JEOPARDY",
+    "SPACE"
+   ]
+  }
+ },
+ {
+  "pid": "2024-04-06",
+  "won": false,
+  "guess": [
+   "SHOE",
+   "SHORTS",
+   "SUNGLASSES",
+   "TEE"
+  ],
+  "real_group": "SUMMER GEAR",
+  "real_words": [
+   "HAT",
+   "SHORTS",
+   "SUNGLASSES",
+   "TEE"
+  ],
+  "missing": "HAT",
+  "decoy_word": "SHOE",
+  "decoy_belongs_to": "HORSE___",
+  "board": {
+   "INTRINSIC MOTIVATORS": [
+    "DESIRE",
+    "DRIVE",
+    "RESOLVE",
+    "WILL"
+   ],
+   "SUMMER GEAR": [
+    "HAT",
+    "SHORTS",
+    "SUNGLASSES",
+    "TEE"
+   ],
+   "COLLECTION": [
+    "ARRAY",
+    "BATTERY",
+    "SET",
+    "SERIES"
+   ],
+   "HORSE___": [
+    "FLY",
+    "POWER",
+    "RADISH",
+    "SHOE"
+   ]
+  }
+ },
+ {
+  "pid": "2024-04-06",
+  "won": false,
+  "guess": [
+   "HAT",
+   "SHOE",
+   "SUNGLASSES",
+   "TEE"
+  ],
+  "real_group": "SUMMER GEAR",
+  "real_words": [
+   "HAT",
+   "SHORTS",
+   "SUNGLASSES",
+   "TEE"
+  ],
+  "missing": "SHORTS",
+  "decoy_word": "SHOE",
+  "decoy_belongs_to": "HORSE___",
+  "board": {
+   "INTRINSIC MOTIVATORS": [
+    "DESIRE",
+    "DRIVE",
+    "RESOLVE",
+    "WILL"
+   ],
+   "SUMMER GEAR": [
+    "HAT",
+    "SHORTS",
+    "SUNGLASSES",
+    "TEE"
+   ],
+   "COLLECTION": [
+    "ARRAY",
+    "BATTERY",
+    "SET",
+    "SERIES"
+   ],
+   "HORSE___": [
+    "FLY",
+    "POWER",
+    "RADISH",
+    "SHOE"
+   ]
+  }
+ },
+ {
+  "pid": "2024-04-06",
+  "won": false,
+  "guess": [
+   "HAT",
+   "SHOE",
+   "SHORTS",
+   "SUNGLASSES"
+  ],
+  "real_group": "SUMMER GEAR",
+  "real_words": [
+   "HAT",
+   "SHORTS",
+   "SUNGLASSES",
+   "TEE"
+  ],
+  "missing": "TEE",
+  "decoy_word": "SHOE",
+  "decoy_belongs_to": "HORSE___",
+  "board": {
+   "INTRINSIC MOTIVATORS": [
+    "DESIRE",
+    "DRIVE",
+    "RESOLVE",
+    "WILL"
+   ],
+   "SUMMER GEAR": [
+    "HAT",
+    "SHORTS",
+    "SUNGLASSES",
+    "TEE"
+   ],
+   "COLLECTION": [
+    "ARRAY",
+    "BATTERY",
+    "SET",
+    "SERIES"
+   ],
+   "HORSE___": [
+    "FLY",
+    "POWER",
+    "RADISH",
+    "SHOE"
+   ]
+  }
+ },
+ {
+  "pid": "2024-04-09",
+  "won": false,
+  "guess": [
+   "EAR",
+   "EXTENT",
+   "REACH",
+   "SCOPE"
+  ],
+  "real_group": "BREADTH",
+  "real_words": [
+   "EXTENT",
+   "RANGE",
+   "REACH",
+   "SCOPE"
+  ],
+  "missing": "RANGE",
+  "decoy_word": "EAR",
+  "decoy_belongs_to": "WORDS BEFORE \u201cDRUM\u201d",
+  "board": {
+   "BREADTH": [
+    "EXTENT",
+    "RANGE",
+    "REACH",
+    "SCOPE"
+   ],
+   "HAIR TOOLS": [
+    "BRUSH",
+    "COMB",
+    "DRYER",
+    "IRON"
+   ],
+   "HERALDRY TERMS": [
+    "ARMS",
+    "COAT",
+    "CREST",
+    "SHIELD"
+   ],
+   "WORDS BEFORE \u201cDRUM\u201d": [
+    "EAR",
+    "KETTLE",
+    "OIL",
+    "STEEL"
+   ]
+  }
+ },
+ {
+  "pid": "2024-04-09",
+  "won": false,
+  "guess": [
+   "BRUSH",
+   "DRYER",
+   "IRON",
+   "OIL"
+  ],
+  "real_group": "HAIR TOOLS",
+  "real_words": [
+   "BRUSH",
+   "COMB",
+   "DRYER",
+   "IRON"
+  ],
+  "missing": "COMB",
+  "decoy_word": "OIL",
+  "decoy_belongs_to": "WORDS BEFORE \u201cDRUM\u201d",
+  "board": {
+   "BREADTH": [
+    "EXTENT",
+    "RANGE",
+    "REACH",
+    "SCOPE"
+   ],
+   "HAIR TOOLS": [
+    "BRUSH",
+    "COMB",
+    "DRYER",
+    "IRON"
+   ],
+   "HERALDRY TERMS": [
+    "ARMS",
+    "COAT",
+    "CREST",
+    "SHIELD"
+   ],
+   "WORDS BEFORE \u201cDRUM\u201d": [
+    "EAR",
+    "KETTLE",
+    "OIL",
+    "STEEL"
+   ]
+  }
+ },
+ {
+  "pid": "2024-04-20",
+  "won": false,
+  "guess": [
+   "BATON",
+   "GOATEE",
+   "HORNS",
+   "TAIL"
+  ],
+  "real_group": "PARTS OF A DEVIL COSTUME",
+  "real_words": [
+   "GOATEE",
+   "HORNS",
+   "PITCHFORK",
+   "TAIL"
+  ],
+  "missing": "PITCHFORK",
+  "decoy_word": "BATON",
+  "decoy_belongs_to": "TRACK AND FIELD EQUIPMENT",
+  "board": {
+   "BALDERDASH": [
+    "BUNK",
+    "CROCK",
+    "HOGWASH",
+    "HORSEFEATHERS"
+   ],
+   "TRACK AND FIELD EQUIPMENT": [
+    "BATON",
+    "HAMMER",
+    "HURDLE",
+    "POLE"
+   ],
+   "PARTS OF A DEVIL COSTUME": [
+    "GOATEE",
+    "HORNS",
+    "PITCHFORK",
+    "TAIL"
+   ],
+   "TYPES OF KNOTS": [
+    "BEND",
+    "BOWLINE",
+    "HITCH",
+    "SHEEPSHANK"
+   ]
+  }
+ },
+ {
+  "pid": "2024-04-20",
+  "won": false,
+  "guess": [
+   "BATON",
+   "HURDLE",
+   "PITCHFORK",
+   "POLE"
+  ],
+  "real_group": "TRACK AND FIELD EQUIPMENT",
+  "real_words": [
+   "BATON",
+   "HAMMER",
+   "HURDLE",
+   "POLE"
+  ],
+  "missing": "HAMMER",
+  "decoy_word": "PITCHFORK",
+  "decoy_belongs_to": "PARTS OF A DEVIL COSTUME",
+  "board": {
+   "BALDERDASH": [
+    "BUNK",
+    "CROCK",
+    "HOGWASH",
+    "HORSEFEATHERS"
+   ],
+   "TRACK AND FIELD EQUIPMENT": [
+    "BATON",
+    "HAMMER",
+    "HURDLE",
+    "POLE"
+   ],
+   "PARTS OF A DEVIL COSTUME": [
+    "GOATEE",
+    "HORNS",
+    "PITCHFORK",
+    "TAIL"
+   ],
+   "TYPES OF KNOTS": [
+    "BEND",
+    "BOWLINE",
+    "HITCH",
+    "SHEEPSHANK"
+   ]
+  }
+ },
+ {
+  "pid": "2024-04-20",
+  "won": false,
+  "guess": [
+   "BATON",
+   "HAMMER",
+   "PITCHFORK",
+   "POLE"
+  ],
+  "real_group": "TRACK AND FIELD EQUIPMENT",
+  "real_words": [
+   "BATON",
+   "HAMMER",
+   "HURDLE",
+   "POLE"
+  ],
+  "missing": "HURDLE",
+  "decoy_word": "PITCHFORK",
+  "decoy_belongs_to": "PARTS OF A DEVIL COSTUME",
+  "board": {
+   "BALDERDASH": [
+    "BUNK",
+    "CROCK",
+    "HOGWASH",
+    "HORSEFEATHERS"
+   ],
+   "TRACK AND FIELD EQUIPMENT": [
+    "BATON",
+    "HAMMER",
+    "HURDLE",
+    "POLE"
+   ],
+   "PARTS OF A DEVIL COSTUME": [
+    "GOATEE",
+    "HORNS",
+    "PITCHFORK",
+    "TAIL"
+   ],
+   "TYPES OF KNOTS": [
+    "BEND",
+    "BOWLINE",
+    "HITCH",
+    "SHEEPSHANK"
+   ]
+  }
+ },
+ {
+  "pid": "2024-05-10",
+  "won": true,
+  "guess": [
+   "CAROUSEL",
+   "GLOBE",
+   "PLANT",
+   "RECORD"
+  ],
+  "real_group": "THINGS THAT SPIN",
+  "real_words": [
+   "CAROUSEL",
+   "GLOBE",
+   "RECORD",
+   "TOP"
+  ],
+  "missing": "TOP",
+  "decoy_word": "PLANT",
+  "decoy_belongs_to": "LEAD SINGERS OF \u201970S ROCK BANDS",
+  "board": {
+   "CHUTZPAH": [
+    "BRASS",
+    "CHEEK",
+    "GALL",
+    "NERVE"
+   ],
+   "ACCESSORIES FOR DOG WALKING": [
+    "COLLAR",
+    "HALTER",
+    "HARNESS",
+    "LEAD"
+   ],
+   "THINGS THAT SPIN": [
+    "CAROUSEL",
+    "GLOBE",
+    "RECORD",
+    "TOP"
+   ],
+   "LEAD SINGERS OF \u201970S ROCK BANDS": [
+    "FERRY",
+    "MERCURY",
+    "NICKS",
+    "PLANT"
+   ]
+  }
+ },
+ {
+  "pid": "2024-05-14",
+  "won": true,
+  "guess": [
+   "ELLA",
+   "JIM",
+   "ME",
+   "YO"
+  ],
+  "real_group": "SPANISH PRONOUNS/POSSESSIVES",
+  "real_words": [
+   "ELLA",
+   "ME",
+   "SUS",
+   "YO"
+  ],
+  "missing": "SUS",
+  "decoy_word": "JIM",
+  "decoy_belongs_to": "SLIM ___",
+  "board": {
+   "EARLY ITERATION": [
+    "DRAFT",
+    "OUTLINE",
+    "PLAN",
+    "SKETCH"
+   ],
+   "ENJOY A MEAL": [
+    "DINE",
+    "FEAST",
+    "FEED",
+    "SUP"
+   ],
+   "SPANISH PRONOUNS/POSSESSIVES": [
+    "ELLA",
+    "ME",
+    "SUS",
+    "YO"
+   ],
+   "SLIM ___": [
+    "FIT",
+    "JIM",
+    "PICKINGS",
+    "SHADY"
+   ]
+  }
+ },
+ {
+  "pid": "2024-05-14",
+  "won": true,
+  "guess": [
+   "JIM",
+   "ME",
+   "SUS",
+   "YO"
+  ],
+  "real_group": "SPANISH PRONOUNS/POSSESSIVES",
+  "real_words": [
+   "ELLA",
+   "ME",
+   "SUS",
+   "YO"
+  ],
+  "missing": "ELLA",
+  "decoy_word": "JIM",
+  "decoy_belongs_to": "SLIM ___",
+  "board": {
+   "EARLY ITERATION": [
+    "DRAFT",
+    "OUTLINE",
+    "PLAN",
+    "SKETCH"
+   ],
+   "ENJOY A MEAL": [
+    "DINE",
+    "FEAST",
+    "FEED",
+    "SUP"
+   ],
+   "SPANISH PRONOUNS/POSSESSIVES": [
+    "ELLA",
+    "ME",
+    "SUS",
+    "YO"
+   ],
+   "SLIM ___": [
+    "FIT",
+    "JIM",
+    "PICKINGS",
+    "SHADY"
+   ]
+  }
+ },
+ {
+  "pid": "2024-05-14",
+  "won": true,
+  "guess": [
+   "FIT",
+   "OUTLINE",
+   "PLAN",
+   "SKETCH"
+  ],
+  "real_group": "EARLY ITERATION",
+  "real_words": [
+   "DRAFT",
+   "OUTLINE",
+   "PLAN",
+   "SKETCH"
+  ],
+  "missing": "DRAFT",
+  "decoy_word": "FIT",
+  "decoy_belongs_to": "SLIM ___",
+  "board": {
+   "EARLY ITERATION": [
+    "DRAFT",
+    "OUTLINE",
+    "PLAN",
+    "SKETCH"
+   ],
+   "ENJOY A MEAL": [
+    "DINE",
+    "FEAST",
+    "FEED",
+    "SUP"
+   ],
+   "SPANISH PRONOUNS/POSSESSIVES": [
+    "ELLA",
+    "ME",
+    "SUS",
+    "YO"
+   ],
+   "SLIM ___": [
+    "FIT",
+    "JIM",
+    "PICKINGS",
+    "SHADY"
+   ]
+  }
+ },
+ {
+  "pid": "2024-05-31",
+  "won": false,
+  "guess": [
+   "CANON",
+   "INSERT",
+   "OEUVRE",
+   "WORKS"
+  ],
+  "real_group": "CORPUS",
+  "real_words": [
+   "BODY",
+   "CANON",
+   "OEUVRE",
+   "WORKS"
+  ],
+  "missing": "BODY",
+  "decoy_word": "INSERT",
+  "decoy_belongs_to": "COMPONENTS OF AN LP",
+  "board": {
+   "CORPUS": [
+    "BODY",
+    "CANON",
+    "OEUVRE",
+    "WORKS"
+   ],
+   "MOUNT ___": [
+    "FUJI",
+    "HOOD",
+    "OLYMPUS",
+    "WHITNEY"
+   ],
+   "COMPONENTS OF AN LP": [
+    "INSERT",
+    "JACKET",
+    "RECORD",
+    "SLEEVE"
+   ],
+   "THINGS PEOPLE SHAKE": [
+    "HANDS",
+    "MARACA",
+    "POLAROID",
+    "SNOWGLOBE"
+   ]
+  }
+ },
+ {
+  "pid": "2024-06-04",
+  "won": false,
+  "guess": [
+   "BRIDGE",
+   "DECK",
+   "KEEL",
+   "SPAN"
+  ],
+  "real_group": "FOUND ON A SHIP",
+  "real_words": [
+   "BRIDGE",
+   "DECK",
+   "HATCH",
+   "KEEL"
+  ],
+  "missing": "HATCH",
+  "decoy_word": "SPAN",
+  "decoy_belongs_to": "C-___",
+  "board": {
+   "TAKE HOME, AS INCOME": [
+    "CLEAR",
+    "EARN",
+    "MAKE",
+    "NET"
+   ],
+   "PARTS OF A WIZARD COSTUME": [
+    "BEARD",
+    "HAT",
+    "ROBE",
+    "STAFF"
+   ],
+   "FOUND ON A SHIP": [
+    "BRIDGE",
+    "DECK",
+    "HATCH",
+    "KEEL"
+   ],
+   "C-___": [
+    "CLEF",
+    "SECTION",
+    "SPAN",
+    "SUITE"
+   ]
+  }
+ },
+ {
+  "pid": "2024-06-04",
+  "won": false,
+  "guess": [
+   "CLEF",
+   "SECTION",
+   "STAFF",
+   "SUITE"
+  ],
+  "real_group": "C-___",
+  "real_words": [
+   "CLEF",
+   "SECTION",
+   "SPAN",
+   "SUITE"
+  ],
+  "missing": "SPAN",
+  "decoy_word": "STAFF",
+  "decoy_belongs_to": "PARTS OF A WIZARD COSTUME",
+  "board": {
+   "TAKE HOME, AS INCOME": [
+    "CLEAR",
+    "EARN",
+    "MAKE",
+    "NET"
+   ],
+   "PARTS OF A WIZARD COSTUME": [
+    "BEARD",
+    "HAT",
+    "ROBE",
+    "STAFF"
+   ],
+   "FOUND ON A SHIP": [
+    "BRIDGE",
+    "DECK",
+    "HATCH",
+    "KEEL"
+   ],
+   "C-___": [
+    "CLEF",
+    "SECTION",
+    "SPAN",
+    "SUITE"
+   ]
+  }
+ },
+ {
+  "pid": "2024-06-04",
+  "won": false,
+  "guess": [
+   "SECTION",
+   "SPAN",
+   "STAFF",
+   "SUITE"
+  ],
+  "real_group": "C-___",
+  "real_words": [
+   "CLEF",
+   "SECTION",
+   "SPAN",
+   "SUITE"
+  ],
+  "missing": "CLEF",
+  "decoy_word": "STAFF",
+  "decoy_belongs_to": "PARTS OF A WIZARD COSTUME",
+  "board": {
+   "TAKE HOME, AS INCOME": [
+    "CLEAR",
+    "EARN",
+    "MAKE",
+    "NET"
+   ],
+   "PARTS OF A WIZARD COSTUME": [
+    "BEARD",
+    "HAT",
+    "ROBE",
+    "STAFF"
+   ],
+   "FOUND ON A SHIP": [
+    "BRIDGE",
+    "DECK",
+    "HATCH",
+    "KEEL"
+   ],
+   "C-___": [
+    "CLEF",
+    "SECTION",
+    "SPAN",
+    "SUITE"
+   ]
+  }
+ },
+ {
+  "pid": "2024-06-04",
+  "won": false,
+  "guess": [
+   "BEARD",
+   "HAT",
+   "NET",
+   "ROBE"
+  ],
+  "real_group": "PARTS OF A WIZARD COSTUME",
+  "real_words": [
+   "BEARD",
+   "HAT",
+   "ROBE",
+   "STAFF"
+  ],
+  "missing": "STAFF",
+  "decoy_word": "NET",
+  "decoy_belongs_to": "TAKE HOME, AS INCOME",
+  "board": {
+   "TAKE HOME, AS INCOME": [
+    "CLEAR",
+    "EARN",
+    "MAKE",
+    "NET"
+   ],
+   "PARTS OF A WIZARD COSTUME": [
+    "BEARD",
+    "HAT",
+    "ROBE",
+    "STAFF"
+   ],
+   "FOUND ON A SHIP": [
+    "BRIDGE",
+    "DECK",
+    "HATCH",
+    "KEEL"
+   ],
+   "C-___": [
+    "CLEF",
+    "SECTION",
+    "SPAN",
+    "SUITE"
+   ]
+  }
+ },
+ {
+  "pid": "2024-06-05",
+  "won": false,
+  "guess": [
+   "COOL",
+   "KIND",
+   "NICE",
+   "SWEET"
+  ],
+  "real_group": "\u201cAWESOME!\u201d",
+  "real_words": [
+   "COOL",
+   "NICE",
+   "SICK",
+   "SWEET"
+  ],
+  "missing": "SICK",
+  "decoy_word": "KIND",
+  "decoy_belongs_to": "VARIETY",
+  "board": {
+   "\u201cAWESOME!\u201d": [
+    "COOL",
+    "NICE",
+    "SICK",
+    "SWEET"
+   ],
+   "VARIETY": [
+    "KIND",
+    "SORT",
+    "STYLE",
+    "TYPE"
+   ],
+   "GIST": [
+    "DRIFT",
+    "IDEA",
+    "MESSAGE",
+    "POINT"
+   ],
+   "FRIED APPETIZER, INFORMALLY": [
+    "RING",
+    "STICK",
+    "TENDER",
+    "WING"
+   ]
+  }
+ },
+ {
+  "pid": "2024-06-05",
+  "won": false,
+  "guess": [
+   "COOL",
+   "KIND",
+   "SICK",
+   "SWEET"
+  ],
+  "real_group": "\u201cAWESOME!\u201d",
+  "real_words": [
+   "COOL",
+   "NICE",
+   "SICK",
+   "SWEET"
+  ],
+  "missing": "NICE",
+  "decoy_word": "KIND",
+  "decoy_belongs_to": "VARIETY",
+  "board": {
+   "\u201cAWESOME!\u201d": [
+    "COOL",
+    "NICE",
+    "SICK",
+    "SWEET"
+   ],
+   "VARIETY": [
+    "KIND",
+    "SORT",
+    "STYLE",
+    "TYPE"
+   ],
+   "GIST": [
+    "DRIFT",
+    "IDEA",
+    "MESSAGE",
+    "POINT"
+   ],
+   "FRIED APPETIZER, INFORMALLY": [
+    "RING",
+    "STICK",
+    "TENDER",
+    "WING"
+   ]
+  }
+ },
+ {
+  "pid": "2024-06-05",
+  "won": false,
+  "guess": [
+   "POINT",
+   "RING",
+   "STICK",
+   "WING"
+  ],
+  "real_group": "FRIED APPETIZER, INFORMALLY",
+  "real_words": [
+   "RING",
+   "STICK",
+   "TENDER",
+   "WING"
+  ],
+  "missing": "TENDER",
+  "decoy_word": "POINT",
+  "decoy_belongs_to": "GIST",
+  "board": {
+   "\u201cAWESOME!\u201d": [
+    "COOL",
+    "NICE",
+    "SICK",
+    "SWEET"
+   ],
+   "VARIETY": [
+    "KIND",
+    "SORT",
+    "STYLE",
+    "TYPE"
+   ],
+   "GIST": [
+    "DRIFT",
+    "IDEA",
+    "MESSAGE",
+    "POINT"
+   ],
+   "FRIED APPETIZER, INFORMALLY": [
+    "RING",
+    "STICK",
+    "TENDER",
+    "WING"
+   ]
+  }
+ },
+ {
+  "pid": "2024-06-05",
+  "won": false,
+  "guess": [
+   "DRIFT",
+   "RING",
+   "STICK",
+   "WING"
+  ],
+  "real_group": "FRIED APPETIZER, INFORMALLY",
+  "real_words": [
+   "RING",
+   "STICK",
+   "TENDER",
+   "WING"
+  ],
+  "missing": "TENDER",
+  "decoy_word": "DRIFT",
+  "decoy_belongs_to": "GIST",
+  "board": {
+   "\u201cAWESOME!\u201d": [
+    "COOL",
+    "NICE",
+    "SICK",
+    "SWEET"
+   ],
+   "VARIETY": [
+    "KIND",
+    "SORT",
+    "STYLE",
+    "TYPE"
+   ],
+   "GIST": [
+    "DRIFT",
+    "IDEA",
+    "MESSAGE",
+    "POINT"
+   ],
+   "FRIED APPETIZER, INFORMALLY": [
+    "RING",
+    "STICK",
+    "TENDER",
+    "WING"
+   ]
+  }
+ },
+ {
+  "pid": "2024-06-20",
+  "won": false,
+  "guess": [
+   "BOLT",
+   "NUT",
+   "SCREW",
+   "WASHER"
+  ],
+  "real_group": "BITS OF HARDWARE",
+  "real_words": [
+   "NAIL",
+   "NUT",
+   "SCREW",
+   "WASHER"
+  ],
+  "missing": "NAIL",
+  "decoy_word": "BOLT",
+  "decoy_belongs_to": "LIGHTNING ___",
+  "board": {
+   "BITS OF HARDWARE": [
+    "NAIL",
+    "NUT",
+    "SCREW",
+    "WASHER"
+   ],
+   "FISHING GEAR": [
+    "FLY",
+    "HOOK",
+    "LINE",
+    "SINKER"
+   ],
+   "HAIR SALON FIXTURES": [
+    "CHAIR",
+    "DRYER",
+    "MIRROR",
+    "SINK"
+   ],
+   "LIGHTNING ___": [
+    "BOLT",
+    "BUG",
+    "ROD",
+    "STRIKE"
+   ]
+  }
+ },
+ {
+  "pid": "2024-06-20",
+  "won": false,
+  "guess": [
+   "HOOK",
+   "LINE",
+   "NAIL",
+   "SINKER"
+  ],
+  "real_group": "FISHING GEAR",
+  "real_words": [
+   "FLY",
+   "HOOK",
+   "LINE",
+   "SINKER"
+  ],
+  "missing": "FLY",
+  "decoy_word": "NAIL",
+  "decoy_belongs_to": "BITS OF HARDWARE",
+  "board": {
+   "BITS OF HARDWARE": [
+    "NAIL",
+    "NUT",
+    "SCREW",
+    "WASHER"
+   ],
+   "FISHING GEAR": [
+    "FLY",
+    "HOOK",
+    "LINE",
+    "SINKER"
+   ],
+   "HAIR SALON FIXTURES": [
+    "CHAIR",
+    "DRYER",
+    "MIRROR",
+    "SINK"
+   ],
+   "LIGHTNING ___": [
+    "BOLT",
+    "BUG",
+    "ROD",
+    "STRIKE"
+   ]
+  }
+ },
+ {
+  "pid": "2024-06-21",
+  "won": true,
+  "guess": [
+   "GO-AHEAD",
+   "GREEN LIGHT",
+   "TAILGATE",
+   "THUMBS-UP"
+  ],
+  "real_group": "APPROVAL",
+  "real_words": [
+   "CLEARANCE",
+   "GO-AHEAD",
+   "GREEN LIGHT",
+   "THUMBS-UP"
+  ],
+  "missing": "CLEARANCE",
+  "decoy_word": "TAILGATE",
+  "decoy_belongs_to": "BEGINNING WITH SYNONYMS FOR REAR END",
+  "board": {
+   "AMUSEMENT PARK RIDES": [
+    "FERRIS WHEEL",
+    "MERRY-GO-ROUND",
+    "ROLLER COASTER",
+    "TILT-A-WHIRL"
+   ],
+   "APPROVAL": [
+    "CLEARANCE",
+    "GO-AHEAD",
+    "GREEN LIGHT",
+    "THUMBS-UP"
+   ],
+   "TYPES OF COME-FROM-BEHIND STORIES": [
+    "CINDERELLA",
+    "DAVID-AND-GOLIATH",
+    "RAGS-TO-RICHES",
+    "UNDERDOG"
+   ],
+   "BEGINNING WITH SYNONYMS FOR REAR END": [
+    "BUMPER-TO-BUMPER",
+    "BUTTERMILK",
+    "RUMPELSTILTSKIN",
+    "TAILGATE"
+   ]
+  }
+ },
+ {
+  "pid": "2024-06-26",
+  "won": false,
+  "guess": [
+   "OUTLET",
+   "POP-UP",
+   "PORT",
+   "SOCKET"
+  ],
+  "real_group": "PLACE TO PLUG SOMETHING IN",
+  "real_words": [
+   "JACK",
+   "OUTLET",
+   "PORT",
+   "SOCKET"
+  ],
+  "missing": "JACK",
+  "decoy_word": "POP-UP",
+  "decoy_belongs_to": "___ AD",
+  "board": {
+   "ARMY RANKS": [
+    "CAPTAIN",
+    "GENERAL",
+    "MAJOR",
+    "PRIVATE"
+   ],
+   "PLACE TO PLUG SOMETHING IN": [
+    "JACK",
+    "OUTLET",
+    "PORT",
+    "SOCKET"
+   ],
+   "CONSUMER DESIRE, COLLECTIVELY": [
+    "APPETITE",
+    "AUDIENCE",
+    "DEMAND",
+    "MARKET"
+   ],
+   "___ AD": [
+    "ATTACK",
+    "PERSONAL",
+    "POP-UP",
+    "WANT"
+   ]
+  }
+ },
+ {
+  "pid": "2024-07-16",
+  "won": false,
+  "guess": [
+   "PAN",
+   "PARKER",
+   "PILOT",
+   "PIPER"
+  ],
+  "real_group": "PETER ___",
+  "real_words": [
+   "PAN",
+   "PARKER",
+   "PIPER",
+   "RABBIT"
+  ],
+  "missing": "RABBIT",
+  "decoy_word": "PILOT",
+  "decoy_belongs_to": "EXPERIMENTAL",
+  "board": {
+   "IN A BAD MOOD": [
+    "CROSS",
+    "SHORT",
+    "SURLY",
+    "TESTY"
+   ],
+   "EXPERIMENTAL": [
+    "EXPLORATORY",
+    "PILOT",
+    "PRELIMINARY",
+    "TRIAL"
+   ],
+   "STARTS OF BROADWAY MUSICALS": [
+    "FIDDLER",
+    "JERSEY",
+    "KINKY",
+    "MERRILY"
+   ],
+   "PETER ___": [
+    "PAN",
+    "PARKER",
+    "PIPER",
+    "RABBIT"
+   ]
+  }
+ },
+ {
+  "pid": "2024-07-19",
+  "won": false,
+  "guess": [
+   "LOVER",
+   "SLIGHT",
+   "STEADY",
+   "SWEETHEART"
+  ],
+  "real_group": "ROMANTIC PARTNER",
+  "real_words": [
+   "FLAME",
+   "LOVER",
+   "STEADY",
+   "SWEETHEART"
+  ],
+  "missing": "FLAME",
+  "decoy_word": "SLIGHT",
+  "decoy_belongs_to": "INSULT",
+  "board": {
+   "ROMANTIC PARTNER": [
+    "FLAME",
+    "LOVER",
+    "STEADY",
+    "SWEETHEART"
+   ],
+   "INSULT": [
+    "BURN",
+    "DIG",
+    "JAB",
+    "SLIGHT"
+   ],
+   "GAS PUMP OPTIONS": [
+    "DIESEL",
+    "PLUS",
+    "PREMIUM",
+    "REGULAR"
+   ],
+   "___ TABLE": [
+    "COFFEE",
+    "PERIODIC",
+    "POOL",
+    "WATER"
+   ]
+  }
+ },
+ {
+  "pid": "2024-07-19",
+  "won": false,
+  "guess": [
+   "LOVER",
+   "REGULAR",
+   "STEADY",
+   "SWEETHEART"
+  ],
+  "real_group": "ROMANTIC PARTNER",
+  "real_words": [
+   "FLAME",
+   "LOVER",
+   "STEADY",
+   "SWEETHEART"
+  ],
+  "missing": "FLAME",
+  "decoy_word": "REGULAR",
+  "decoy_belongs_to": "GAS PUMP OPTIONS",
+  "board": {
+   "ROMANTIC PARTNER": [
+    "FLAME",
+    "LOVER",
+    "STEADY",
+    "SWEETHEART"
+   ],
+   "INSULT": [
+    "BURN",
+    "DIG",
+    "JAB",
+    "SLIGHT"
+   ],
+   "GAS PUMP OPTIONS": [
+    "DIESEL",
+    "PLUS",
+    "PREMIUM",
+    "REGULAR"
+   ],
+   "___ TABLE": [
+    "COFFEE",
+    "PERIODIC",
+    "POOL",
+    "WATER"
+   ]
+  }
+ },
+ {
+  "pid": "2024-08-21",
+  "won": false,
+  "guess": [
+   "FIZZ",
+   "PUNCH",
+   "SMEAR",
+   "SOUR"
+  ],
+  "real_group": "CLASSIC COCKTAIL TYPES",
+  "real_words": [
+   "FIZZ",
+   "PUNCH",
+   "SLING",
+   "SOUR"
+  ],
+  "missing": "SLING",
+  "decoy_word": "SMEAR",
+  "decoy_belongs_to": "COVER WITH A THICK LAYER",
+  "board": {
+   "COVER WITH A THICK LAYER": [
+    "CAKE",
+    "COAT",
+    "PLASTER",
+    "SMEAR"
+   ],
+   "THINGS THAT ARE INFLATED": [
+    "BALLOON",
+    "BASKETBALL",
+    "FLOATIE",
+    "TIRE"
+   ],
+   "KINDS OF CHARTS": [
+    "BAR",
+    "BUBBLE",
+    "LINE",
+    "PIE"
+   ],
+   "CLASSIC COCKTAIL TYPES": [
+    "FIZZ",
+    "PUNCH",
+    "SLING",
+    "SOUR"
+   ]
+  }
+ },
+ {
+  "pid": "2024-08-21",
+  "won": false,
+  "guess": [
+   "PUNCH",
+   "SLING",
+   "SMEAR",
+   "SOUR"
+  ],
+  "real_group": "CLASSIC COCKTAIL TYPES",
+  "real_words": [
+   "FIZZ",
+   "PUNCH",
+   "SLING",
+   "SOUR"
+  ],
+  "missing": "FIZZ",
+  "decoy_word": "SMEAR",
+  "decoy_belongs_to": "COVER WITH A THICK LAYER",
+  "board": {
+   "COVER WITH A THICK LAYER": [
+    "CAKE",
+    "COAT",
+    "PLASTER",
+    "SMEAR"
+   ],
+   "THINGS THAT ARE INFLATED": [
+    "BALLOON",
+    "BASKETBALL",
+    "FLOATIE",
+    "TIRE"
+   ],
+   "KINDS OF CHARTS": [
+    "BAR",
+    "BUBBLE",
+    "LINE",
+    "PIE"
+   ],
+   "CLASSIC COCKTAIL TYPES": [
+    "FIZZ",
+    "PUNCH",
+    "SLING",
+    "SOUR"
+   ]
+  }
+ },
+ {
+  "pid": "2024-08-21",
+  "won": false,
+  "guess": [
+   "FIZZ",
+   "PUNCH",
+   "SLING",
+   "SMEAR"
+  ],
+  "real_group": "CLASSIC COCKTAIL TYPES",
+  "real_words": [
+   "FIZZ",
+   "PUNCH",
+   "SLING",
+   "SOUR"
+  ],
+  "missing": "SOUR",
+  "decoy_word": "SMEAR",
+  "decoy_belongs_to": "COVER WITH A THICK LAYER",
+  "board": {
+   "COVER WITH A THICK LAYER": [
+    "CAKE",
+    "COAT",
+    "PLASTER",
+    "SMEAR"
+   ],
+   "THINGS THAT ARE INFLATED": [
+    "BALLOON",
+    "BASKETBALL",
+    "FLOATIE",
+    "TIRE"
+   ],
+   "KINDS OF CHARTS": [
+    "BAR",
+    "BUBBLE",
+    "LINE",
+    "PIE"
+   ],
+   "CLASSIC COCKTAIL TYPES": [
+    "FIZZ",
+    "PUNCH",
+    "SLING",
+    "SOUR"
+   ]
+  }
+ },
+ {
+  "pid": "2024-08-21",
+  "won": false,
+  "guess": [
+   "FIZZ",
+   "SLING",
+   "SMEAR",
+   "SOUR"
+  ],
+  "real_group": "CLASSIC COCKTAIL TYPES",
+  "real_words": [
+   "FIZZ",
+   "PUNCH",
+   "SLING",
+   "SOUR"
+  ],
+  "missing": "PUNCH",
+  "decoy_word": "SMEAR",
+  "decoy_belongs_to": "COVER WITH A THICK LAYER",
+  "board": {
+   "COVER WITH A THICK LAYER": [
+    "CAKE",
+    "COAT",
+    "PLASTER",
+    "SMEAR"
+   ],
+   "THINGS THAT ARE INFLATED": [
+    "BALLOON",
+    "BASKETBALL",
+    "FLOATIE",
+    "TIRE"
+   ],
+   "KINDS OF CHARTS": [
+    "BAR",
+    "BUBBLE",
+    "LINE",
+    "PIE"
+   ],
+   "CLASSIC COCKTAIL TYPES": [
+    "FIZZ",
+    "PUNCH",
+    "SLING",
+    "SOUR"
+   ]
+  }
+ },
+ {
+  "pid": "2024-08-27",
+  "won": false,
+  "guess": [
+   "FIRE",
+   "HEAT",
+   "MAGIC",
+   "SPICE"
+  ],
+  "real_group": "CHILI PEPPER QUALITY",
+  "real_words": [
+   "FIRE",
+   "HEAT",
+   "KICK",
+   "SPICE"
+  ],
+  "missing": "KICK",
+  "decoy_word": "MAGIC",
+  "decoy_belongs_to": "KINDS OF CARDS",
+  "board": {
+   "EXPLOSIVE SOUND": [
+    "BOOM",
+    "CRASH",
+    "ROAR",
+    "THUNDER"
+   ],
+   "CHILI PEPPER QUALITY": [
+    "FIRE",
+    "HEAT",
+    "KICK",
+    "SPICE"
+   ],
+   "CLASSIC BARBERSHOP SUPPLIES": [
+    "BRUSH",
+    "CAPE",
+    "CLIPPERS",
+    "GEL"
+   ],
+   "KINDS OF CARDS": [
+    "BASEBALL",
+    "MAGIC",
+    "SET",
+    "TAROT"
+   ]
+  }
+ },
+ {
+  "pid": "2024-08-27",
+  "won": false,
+  "guess": [
+   "BASEBALL",
+   "CAPE",
+   "MAGIC",
+   "TAROT"
+  ],
+  "real_group": "KINDS OF CARDS",
+  "real_words": [
+   "BASEBALL",
+   "MAGIC",
+   "SET",
+   "TAROT"
+  ],
+  "missing": "SET",
+  "decoy_word": "CAPE",
+  "decoy_belongs_to": "CLASSIC BARBERSHOP SUPPLIES",
+  "board": {
+   "EXPLOSIVE SOUND": [
+    "BOOM",
+    "CRASH",
+    "ROAR",
+    "THUNDER"
+   ],
+   "CHILI PEPPER QUALITY": [
+    "FIRE",
+    "HEAT",
+    "KICK",
+    "SPICE"
+   ],
+   "CLASSIC BARBERSHOP SUPPLIES": [
+    "BRUSH",
+    "CAPE",
+    "CLIPPERS",
+    "GEL"
+   ],
+   "KINDS OF CARDS": [
+    "BASEBALL",
+    "MAGIC",
+    "SET",
+    "TAROT"
+   ]
+  }
+ },
+ {
+  "pid": "2024-08-27",
+  "won": false,
+  "guess": [
+   "CAPE",
+   "MAGIC",
+   "SET",
+   "TAROT"
+  ],
+  "real_group": "KINDS OF CARDS",
+  "real_words": [
+   "BASEBALL",
+   "MAGIC",
+   "SET",
+   "TAROT"
+  ],
+  "missing": "BASEBALL",
+  "decoy_word": "CAPE",
+  "decoy_belongs_to": "CLASSIC BARBERSHOP SUPPLIES",
+  "board": {
+   "EXPLOSIVE SOUND": [
+    "BOOM",
+    "CRASH",
+    "ROAR",
+    "THUNDER"
+   ],
+   "CHILI PEPPER QUALITY": [
+    "FIRE",
+    "HEAT",
+    "KICK",
+    "SPICE"
+   ],
+   "CLASSIC BARBERSHOP SUPPLIES": [
+    "BRUSH",
+    "CAPE",
+    "CLIPPERS",
+    "GEL"
+   ],
+   "KINDS OF CARDS": [
+    "BASEBALL",
+    "MAGIC",
+    "SET",
+    "TAROT"
+   ]
+  }
+ },
+ {
+  "pid": "2024-09-08",
+  "won": false,
+  "guess": [
+   "BEAT",
+   "POUND",
+   "RACE",
+   "THROB"
+  ],
+  "real_group": "WHAT A HEART DOES WHEN EXCITED",
+  "real_words": [
+   "POUND",
+   "PUMP",
+   "RACE",
+   "THROB"
+  ],
+  "missing": "PUMP",
+  "decoy_word": "BEAT",
+  "decoy_belongs_to": "VERBS IN A CAKE RECIPE",
+  "board": {
+   "VERBS IN A CAKE RECIPE": [
+    "BAKE",
+    "BEAT",
+    "FROST",
+    "PREHEAT"
+   ],
+   "WHAT A HEART DOES WHEN EXCITED": [
+    "POUND",
+    "PUMP",
+    "RACE",
+    "THROB"
+   ],
+   "ECCLESIASTICAL TITLES": [
+    "BISHOP",
+    "PASTOR",
+    "PRIOR",
+    "POPE"
+   ],
+   "___ BOYS": [
+    "BAD",
+    "BEACH",
+    "HARDY",
+    "PET SHOP"
+   ]
+  }
+ },
+ {
+  "pid": "2024-09-08",
+  "won": false,
+  "guess": [
+   "BEAT",
+   "PUMP",
+   "RACE",
+   "THROB"
+  ],
+  "real_group": "WHAT A HEART DOES WHEN EXCITED",
+  "real_words": [
+   "POUND",
+   "PUMP",
+   "RACE",
+   "THROB"
+  ],
+  "missing": "POUND",
+  "decoy_word": "BEAT",
+  "decoy_belongs_to": "VERBS IN A CAKE RECIPE",
+  "board": {
+   "VERBS IN A CAKE RECIPE": [
+    "BAKE",
+    "BEAT",
+    "FROST",
+    "PREHEAT"
+   ],
+   "WHAT A HEART DOES WHEN EXCITED": [
+    "POUND",
+    "PUMP",
+    "RACE",
+    "THROB"
+   ],
+   "ECCLESIASTICAL TITLES": [
+    "BISHOP",
+    "PASTOR",
+    "PRIOR",
+    "POPE"
+   ],
+   "___ BOYS": [
+    "BAD",
+    "BEACH",
+    "HARDY",
+    "PET SHOP"
+   ]
+  }
+ },
+ {
+  "pid": "2024-09-08",
+  "won": false,
+  "guess": [
+   "BEAT",
+   "POUND",
+   "PUMP",
+   "THROB"
+  ],
+  "real_group": "WHAT A HEART DOES WHEN EXCITED",
+  "real_words": [
+   "POUND",
+   "PUMP",
+   "RACE",
+   "THROB"
+  ],
+  "missing": "RACE",
+  "decoy_word": "BEAT",
+  "decoy_belongs_to": "VERBS IN A CAKE RECIPE",
+  "board": {
+   "VERBS IN A CAKE RECIPE": [
+    "BAKE",
+    "BEAT",
+    "FROST",
+    "PREHEAT"
+   ],
+   "WHAT A HEART DOES WHEN EXCITED": [
+    "POUND",
+    "PUMP",
+    "RACE",
+    "THROB"
+   ],
+   "ECCLESIASTICAL TITLES": [
+    "BISHOP",
+    "PASTOR",
+    "PRIOR",
+    "POPE"
+   ],
+   "___ BOYS": [
+    "BAD",
+    "BEACH",
+    "HARDY",
+    "PET SHOP"
+   ]
+  }
+ },
+ {
+  "pid": "2024-09-09",
+  "won": false,
+  "guess": [
+   "BLOSSOM",
+   "BLUSH",
+   "BURN",
+   "GLOW"
+  ],
+  "real_group": "GET RED IN THE FACE",
+  "real_words": [
+   "BLUSH",
+   "BURN",
+   "FLUSH",
+   "GLOW"
+  ],
+  "missing": "FLUSH",
+  "decoy_word": "BLOSSOM",
+  "decoy_belongs_to": "SITCOMS",
+  "board": {
+   "GET RED IN THE FACE": [
+    "BLUSH",
+    "BURN",
+    "FLUSH",
+    "GLOW"
+   ],
+   "CONTINUOUS": [
+    "CONSECUTIVE",
+    "NONSTOP",
+    "SOLID",
+    "STRAIGHT"
+   ],
+   "FLAVOR ASSORTMENT": [
+    "FLIGHT",
+    "PLATTER",
+    "SAMPLER",
+    "TASTING"
+   ],
+   "SITCOMS": [
+    "BLOSSOM",
+    "COACH",
+    "COMMUNITY",
+    "FULL HOUSE"
+   ]
+  }
+ },
+ {
+  "pid": "2024-09-09",
+  "won": false,
+  "guess": [
+   "COMMUNITY",
+   "PLATTER",
+   "SAMPLER",
+   "TASTING"
+  ],
+  "real_group": "FLAVOR ASSORTMENT",
+  "real_words": [
+   "FLIGHT",
+   "PLATTER",
+   "SAMPLER",
+   "TASTING"
+  ],
+  "missing": "FLIGHT",
+  "decoy_word": "COMMUNITY",
+  "decoy_belongs_to": "SITCOMS",
+  "board": {
+   "GET RED IN THE FACE": [
+    "BLUSH",
+    "BURN",
+    "FLUSH",
+    "GLOW"
+   ],
+   "CONTINUOUS": [
+    "CONSECUTIVE",
+    "NONSTOP",
+    "SOLID",
+    "STRAIGHT"
+   ],
+   "FLAVOR ASSORTMENT": [
+    "FLIGHT",
+    "PLATTER",
+    "SAMPLER",
+    "TASTING"
+   ],
+   "SITCOMS": [
+    "BLOSSOM",
+    "COACH",
+    "COMMUNITY",
+    "FULL HOUSE"
+   ]
+  }
+ },
+ {
+  "pid": "2024-09-09",
+  "won": false,
+  "guess": [
+   "PLATTER",
+   "SAMPLER",
+   "SOLID",
+   "TASTING"
+  ],
+  "real_group": "FLAVOR ASSORTMENT",
+  "real_words": [
+   "FLIGHT",
+   "PLATTER",
+   "SAMPLER",
+   "TASTING"
+  ],
+  "missing": "FLIGHT",
+  "decoy_word": "SOLID",
+  "decoy_belongs_to": "CONTINUOUS",
+  "board": {
+   "GET RED IN THE FACE": [
+    "BLUSH",
+    "BURN",
+    "FLUSH",
+    "GLOW"
+   ],
+   "CONTINUOUS": [
+    "CONSECUTIVE",
+    "NONSTOP",
+    "SOLID",
+    "STRAIGHT"
+   ],
+   "FLAVOR ASSORTMENT": [
+    "FLIGHT",
+    "PLATTER",
+    "SAMPLER",
+    "TASTING"
+   ],
+   "SITCOMS": [
+    "BLOSSOM",
+    "COACH",
+    "COMMUNITY",
+    "FULL HOUSE"
+   ]
+  }
+ },
+ {
+  "pid": "2024-09-09",
+  "won": false,
+  "guess": [
+   "FULL HOUSE",
+   "PLATTER",
+   "SAMPLER",
+   "TASTING"
+  ],
+  "real_group": "FLAVOR ASSORTMENT",
+  "real_words": [
+   "FLIGHT",
+   "PLATTER",
+   "SAMPLER",
+   "TASTING"
+  ],
+  "missing": "FLIGHT",
+  "decoy_word": "FULL HOUSE",
+  "decoy_belongs_to": "SITCOMS",
+  "board": {
+   "GET RED IN THE FACE": [
+    "BLUSH",
+    "BURN",
+    "FLUSH",
+    "GLOW"
+   ],
+   "CONTINUOUS": [
+    "CONSECUTIVE",
+    "NONSTOP",
+    "SOLID",
+    "STRAIGHT"
+   ],
+   "FLAVOR ASSORTMENT": [
+    "FLIGHT",
+    "PLATTER",
+    "SAMPLER",
+    "TASTING"
+   ],
+   "SITCOMS": [
+    "BLOSSOM",
+    "COACH",
+    "COMMUNITY",
+    "FULL HOUSE"
+   ]
+  }
+ },
+ {
+  "pid": "2024-10-19",
+  "won": false,
+  "guess": [
+   "HALO",
+   "JELLYFISH",
+   "NETTLE",
+   "WASP"
+  ],
+  "real_group": "THINGS THAT MIGHT STING",
+  "real_words": [
+   "INSULT",
+   "JELLYFISH",
+   "NETTLE",
+   "WASP"
+  ],
+  "missing": "INSULT",
+  "decoy_word": "HALO",
+  "decoy_belongs_to": "VIDEO GAME FRANCHISES",
+  "board": {
+   "BRING ABOUT": [
+    "GENERATE",
+    "INSPIRE",
+    "PROMPT",
+    "PROVOKE"
+   ],
+   "THINGS THAT ARE OFTEN SCENTED": [
+    "CANDLE",
+    "INCENSE",
+    "LOTION",
+    "SOAP"
+   ],
+   "THINGS THAT MIGHT STING": [
+    "INSULT",
+    "JELLYFISH",
+    "NETTLE",
+    "WASP"
+   ],
+   "VIDEO GAME FRANCHISES": [
+    "CIVILIZATION",
+    "HALO",
+    "MADDEN",
+    "METROID"
+   ]
+  }
+ },
+ {
+  "pid": "2024-10-19",
+  "won": false,
+  "guess": [
+   "CIVILIZATION",
+   "JELLYFISH",
+   "NETTLE",
+   "WASP"
+  ],
+  "real_group": "THINGS THAT MIGHT STING",
+  "real_words": [
+   "INSULT",
+   "JELLYFISH",
+   "NETTLE",
+   "WASP"
+  ],
+  "missing": "INSULT",
+  "decoy_word": "CIVILIZATION",
+  "decoy_belongs_to": "VIDEO GAME FRANCHISES",
+  "board": {
+   "BRING ABOUT": [
+    "GENERATE",
+    "INSPIRE",
+    "PROMPT",
+    "PROVOKE"
+   ],
+   "THINGS THAT ARE OFTEN SCENTED": [
+    "CANDLE",
+    "INCENSE",
+    "LOTION",
+    "SOAP"
+   ],
+   "THINGS THAT MIGHT STING": [
+    "INSULT",
+    "JELLYFISH",
+    "NETTLE",
+    "WASP"
+   ],
+   "VIDEO GAME FRANCHISES": [
+    "CIVILIZATION",
+    "HALO",
+    "MADDEN",
+    "METROID"
+   ]
+  }
+ },
+ {
+  "pid": "2024-11-09",
+  "won": false,
+  "guess": [
+   "BATH",
+   "OUNCE",
+   "POWDER",
+   "REST"
+  ],
+  "real_group": "WORDS BEFORE \u201cROOM\u201d TO MEAN LAVATORY",
+  "real_words": [
+   "BATH",
+   "POWDER",
+   "REST",
+   "THRONE"
+  ],
+  "missing": "THRONE",
+  "decoy_word": "OUNCE",
+  "decoy_belongs_to": "SMALLEST AMOUNT",
+  "board": {
+   "CONTORTED": [
+    "BENT",
+    "GNARLY",
+    "TWISTED",
+    "WARPED"
+   ],
+   "SMALLEST AMOUNT": [
+    "LICK",
+    "OUNCE",
+    "SHRED",
+    "TRACE"
+   ],
+   "ALGEBRA TERMS": [
+    "EXPONENT",
+    "POWER",
+    "RADICAL",
+    "ROOT"
+   ],
+   "WORDS BEFORE \u201cROOM\u201d TO MEAN LAVATORY": [
+    "BATH",
+    "POWDER",
+    "REST",
+    "THRONE"
+   ]
+  }
+ },
+ {
+  "pid": "2024-11-09",
+  "won": false,
+  "guess": [
+   "BATH",
+   "POWDER",
+   "REST",
+   "TRACE"
+  ],
+  "real_group": "WORDS BEFORE \u201cROOM\u201d TO MEAN LAVATORY",
+  "real_words": [
+   "BATH",
+   "POWDER",
+   "REST",
+   "THRONE"
+  ],
+  "missing": "THRONE",
+  "decoy_word": "TRACE",
+  "decoy_belongs_to": "SMALLEST AMOUNT",
+  "board": {
+   "CONTORTED": [
+    "BENT",
+    "GNARLY",
+    "TWISTED",
+    "WARPED"
+   ],
+   "SMALLEST AMOUNT": [
+    "LICK",
+    "OUNCE",
+    "SHRED",
+    "TRACE"
+   ],
+   "ALGEBRA TERMS": [
+    "EXPONENT",
+    "POWER",
+    "RADICAL",
+    "ROOT"
+   ],
+   "WORDS BEFORE \u201cROOM\u201d TO MEAN LAVATORY": [
+    "BATH",
+    "POWDER",
+    "REST",
+    "THRONE"
+   ]
+  }
+ },
+ {
+  "pid": "2024-11-09",
+  "won": false,
+  "guess": [
+   "BATH",
+   "LICK",
+   "POWDER",
+   "REST"
+  ],
+  "real_group": "WORDS BEFORE \u201cROOM\u201d TO MEAN LAVATORY",
+  "real_words": [
+   "BATH",
+   "POWDER",
+   "REST",
+   "THRONE"
+  ],
+  "missing": "THRONE",
+  "decoy_word": "LICK",
+  "decoy_belongs_to": "SMALLEST AMOUNT",
+  "board": {
+   "CONTORTED": [
+    "BENT",
+    "GNARLY",
+    "TWISTED",
+    "WARPED"
+   ],
+   "SMALLEST AMOUNT": [
+    "LICK",
+    "OUNCE",
+    "SHRED",
+    "TRACE"
+   ],
+   "ALGEBRA TERMS": [
+    "EXPONENT",
+    "POWER",
+    "RADICAL",
+    "ROOT"
+   ],
+   "WORDS BEFORE \u201cROOM\u201d TO MEAN LAVATORY": [
+    "BATH",
+    "POWDER",
+    "REST",
+    "THRONE"
+   ]
+  }
+ },
+ {
+  "pid": "2024-11-09",
+  "won": false,
+  "guess": [
+   "BATH",
+   "POWDER",
+   "REST",
+   "SHRED"
+  ],
+  "real_group": "WORDS BEFORE \u201cROOM\u201d TO MEAN LAVATORY",
+  "real_words": [
+   "BATH",
+   "POWDER",
+   "REST",
+   "THRONE"
+  ],
+  "missing": "THRONE",
+  "decoy_word": "SHRED",
+  "decoy_belongs_to": "SMALLEST AMOUNT",
+  "board": {
+   "CONTORTED": [
+    "BENT",
+    "GNARLY",
+    "TWISTED",
+    "WARPED"
+   ],
+   "SMALLEST AMOUNT": [
+    "LICK",
+    "OUNCE",
+    "SHRED",
+    "TRACE"
+   ],
+   "ALGEBRA TERMS": [
+    "EXPONENT",
+    "POWER",
+    "RADICAL",
+    "ROOT"
+   ],
+   "WORDS BEFORE \u201cROOM\u201d TO MEAN LAVATORY": [
+    "BATH",
+    "POWDER",
+    "REST",
+    "THRONE"
+   ]
+  }
+ },
+ {
+  "pid": "2024-11-24",
+  "won": false,
+  "guess": [
+   "HOUSE",
+   "TRAY",
+   "TREE",
+   "WEDNESDAY"
+  ],
+  "real_group": "WORDS AFTER \u201cASH\u201d",
+  "real_words": [
+   "BLOND",
+   "TRAY",
+   "TREE",
+   "WEDNESDAY"
+  ],
+  "missing": "BLOND",
+  "decoy_word": "HOUSE",
+  "decoy_belongs_to": "ELECTRONIC DANCE MUSIC GENRES",
+  "board": {
+   "CAREEN": [
+    "HEAVE",
+    "LURCH",
+    "PITCH",
+    "REEL"
+   ],
+   "WHAT A NOUN MIGHT BE": [
+    "IDEA",
+    "PERSON",
+    "PLACE",
+    "THING"
+   ],
+   "ELECTRONIC DANCE MUSIC GENRES": [
+    "AMBIENT",
+    "HOUSE",
+    "JUNGLE",
+    "TRANCE"
+   ],
+   "WORDS AFTER \u201cASH\u201d": [
+    "BLOND",
+    "TRAY",
+    "TREE",
+    "WEDNESDAY"
+   ]
+  }
+ },
+ {
+  "pid": "2024-12-10",
+  "won": false,
+  "guess": [
+   "CALL",
+   "CRUISE",
+   "TAKEOFF",
+   "TAXI"
+  ],
+  "real_group": "PARTS OF A FLIGHT",
+  "real_words": [
+   "CRUISE",
+   "TAKEOFF",
+   "TAXI",
+   "TOUCHDOWN"
+  ],
+  "missing": "TOUCHDOWN",
+  "decoy_word": "CALL",
+  "decoy_belongs_to": "GIVE A TITLE TO",
+  "board": {
+   "GIVE A TITLE TO": [
+    "CALL",
+    "DUB",
+    "LABEL",
+    "NAME"
+   ],
+   "PARTS OF A FLIGHT": [
+    "CRUISE",
+    "TAKEOFF",
+    "TAXI",
+    "TOUCHDOWN"
+   ],
+   "FEEL AROUND (FOR)": [
+    "FISH",
+    "FUMBLE",
+    "ROOT",
+    "RUMMAGE"
+   ],
+   "COUNTRIES MINUS FIRST LETTER": [
+    "INLAND",
+    "OLIVIA",
+    "RAN",
+    "WANDA"
+   ]
+  }
+ },
+ {
+  "pid": "2024-12-10",
+  "won": false,
+  "guess": [
+   "CALL",
+   "LABEL",
+   "NAME",
+   "ROOT"
+  ],
+  "real_group": "GIVE A TITLE TO",
+  "real_words": [
+   "CALL",
+   "DUB",
+   "LABEL",
+   "NAME"
+  ],
+  "missing": "DUB",
+  "decoy_word": "ROOT",
+  "decoy_belongs_to": "FEEL AROUND (FOR)",
+  "board": {
+   "GIVE A TITLE TO": [
+    "CALL",
+    "DUB",
+    "LABEL",
+    "NAME"
+   ],
+   "PARTS OF A FLIGHT": [
+    "CRUISE",
+    "TAKEOFF",
+    "TAXI",
+    "TOUCHDOWN"
+   ],
+   "FEEL AROUND (FOR)": [
+    "FISH",
+    "FUMBLE",
+    "ROOT",
+    "RUMMAGE"
+   ],
+   "COUNTRIES MINUS FIRST LETTER": [
+    "INLAND",
+    "OLIVIA",
+    "RAN",
+    "WANDA"
+   ]
+  }
+ },
+ {
+  "pid": "2024-12-24",
+  "won": false,
+  "guess": [
+   "BEARS",
+   "JAYS",
+   "LIONS",
+   "TIGERS"
+  ],
+  "real_group": "\u201cLIONS AND TIGERS AND BEARS, OH MY!\u201d",
+  "real_words": [
+   "BEARS",
+   "LIONS",
+   "OH MY",
+   "TIGERS"
+  ],
+  "missing": "OH MY",
+  "decoy_word": "JAYS",
+  "decoy_belongs_to": "WORDS THAT SOUND LIKE PLURAL LETTERS",
+  "board": {
+   "\u201cLIONS AND TIGERS AND BEARS, OH MY!\u201d": [
+    "BEARS",
+    "LIONS",
+    "OH MY",
+    "TIGERS"
+   ],
+   "BELOVED, AS A FRIEND": [
+    "CLOSE",
+    "DEAR",
+    "INTIMATE",
+    "TIGHT"
+   ],
+   "WORDS THAT SOUND LIKE PLURAL LETTERS": [
+    "BEES",
+    "EASE",
+    "JAYS",
+    "USE"
+   ],
+   "WHEN TRIPLED, HIT SONG TITLES": [
+    "BILLS",
+    "BYE",
+    "GIMME",
+    "PLEASE"
+   ]
+  }
+ },
+ {
+  "pid": "2024-12-24",
+  "won": false,
+  "guess": [
+   "BEARS",
+   "BEES",
+   "LIONS",
+   "TIGERS"
+  ],
+  "real_group": "\u201cLIONS AND TIGERS AND BEARS, OH MY!\u201d",
+  "real_words": [
+   "BEARS",
+   "LIONS",
+   "OH MY",
+   "TIGERS"
+  ],
+  "missing": "OH MY",
+  "decoy_word": "BEES",
+  "decoy_belongs_to": "WORDS THAT SOUND LIKE PLURAL LETTERS",
+  "board": {
+   "\u201cLIONS AND TIGERS AND BEARS, OH MY!\u201d": [
+    "BEARS",
+    "LIONS",
+    "OH MY",
+    "TIGERS"
+   ],
+   "BELOVED, AS A FRIEND": [
+    "CLOSE",
+    "DEAR",
+    "INTIMATE",
+    "TIGHT"
+   ],
+   "WORDS THAT SOUND LIKE PLURAL LETTERS": [
+    "BEES",
+    "EASE",
+    "JAYS",
+    "USE"
+   ],
+   "WHEN TRIPLED, HIT SONG TITLES": [
+    "BILLS",
+    "BYE",
+    "GIMME",
+    "PLEASE"
+   ]
+  }
+ },
+ {
+  "pid": "2024-12-24",
+  "won": false,
+  "guess": [
+   "BEARS",
+   "EASE",
+   "LIONS",
+   "TIGERS"
+  ],
+  "real_group": "\u201cLIONS AND TIGERS AND BEARS, OH MY!\u201d",
+  "real_words": [
+   "BEARS",
+   "LIONS",
+   "OH MY",
+   "TIGERS"
+  ],
+  "missing": "OH MY",
+  "decoy_word": "EASE",
+  "decoy_belongs_to": "WORDS THAT SOUND LIKE PLURAL LETTERS",
+  "board": {
+   "\u201cLIONS AND TIGERS AND BEARS, OH MY!\u201d": [
+    "BEARS",
+    "LIONS",
+    "OH MY",
+    "TIGERS"
+   ],
+   "BELOVED, AS A FRIEND": [
+    "CLOSE",
+    "DEAR",
+    "INTIMATE",
+    "TIGHT"
+   ],
+   "WORDS THAT SOUND LIKE PLURAL LETTERS": [
+    "BEES",
+    "EASE",
+    "JAYS",
+    "USE"
+   ],
+   "WHEN TRIPLED, HIT SONG TITLES": [
+    "BILLS",
+    "BYE",
+    "GIMME",
+    "PLEASE"
+   ]
+  }
+ },
+ {
+  "pid": "2025-01-07",
+  "won": false,
+  "guess": [
+   "CERTAIN",
+   "ENOUGH",
+   "SOME",
+   "VARIOUS"
+  ],
+  "real_group": "A HANDFUL OF",
+  "real_words": [
+   "A FEW",
+   "CERTAIN",
+   "SOME",
+   "VARIOUS"
+  ],
+  "missing": "A FEW",
+  "decoy_word": "ENOUGH",
+  "decoy_belongs_to": "___ IS ___ (IS ___)",
+  "board": {
+   "VOCAL MUSIC": [
+    "A CAPPELLA",
+    "BARBERSHOP",
+    "DOO-WOP",
+    "MADRIGAL"
+   ],
+   "A HANDFUL OF": [
+    "A FEW",
+    "CERTAIN",
+    "SOME",
+    "VARIOUS"
+   ],
+   "BOOK SUBTITLES": [
+    "A LIFE",
+    "A NOVEL",
+    "ESSAYS",
+    "PART ONE"
+   ],
+   "___ IS ___ (IS ___)": [
+    "A DEAL",
+    "A ROSE",
+    "ENOUGH",
+    "LOVE"
+   ]
+  }
+ },
+ {
+  "pid": "2025-01-07",
+  "won": false,
+  "guess": [
+   "A ROSE",
+   "CERTAIN",
+   "SOME",
+   "VARIOUS"
+  ],
+  "real_group": "A HANDFUL OF",
+  "real_words": [
+   "A FEW",
+   "CERTAIN",
+   "SOME",
+   "VARIOUS"
+  ],
+  "missing": "A FEW",
+  "decoy_word": "A ROSE",
+  "decoy_belongs_to": "___ IS ___ (IS ___)",
+  "board": {
+   "VOCAL MUSIC": [
+    "A CAPPELLA",
+    "BARBERSHOP",
+    "DOO-WOP",
+    "MADRIGAL"
+   ],
+   "A HANDFUL OF": [
+    "A FEW",
+    "CERTAIN",
+    "SOME",
+    "VARIOUS"
+   ],
+   "BOOK SUBTITLES": [
+    "A LIFE",
+    "A NOVEL",
+    "ESSAYS",
+    "PART ONE"
+   ],
+   "___ IS ___ (IS ___)": [
+    "A DEAL",
+    "A ROSE",
+    "ENOUGH",
+    "LOVE"
+   ]
+  }
+ },
+ {
+  "pid": "2025-01-07",
+  "won": false,
+  "guess": [
+   "A DEAL",
+   "A ROSE",
+   "ENOUGH",
+   "PART ONE"
+  ],
+  "real_group": "___ IS ___ (IS ___)",
+  "real_words": [
+   "A DEAL",
+   "A ROSE",
+   "ENOUGH",
+   "LOVE"
+  ],
+  "missing": "LOVE",
+  "decoy_word": "PART ONE",
+  "decoy_belongs_to": "BOOK SUBTITLES",
+  "board": {
+   "VOCAL MUSIC": [
+    "A CAPPELLA",
+    "BARBERSHOP",
+    "DOO-WOP",
+    "MADRIGAL"
+   ],
+   "A HANDFUL OF": [
+    "A FEW",
+    "CERTAIN",
+    "SOME",
+    "VARIOUS"
+   ],
+   "BOOK SUBTITLES": [
+    "A LIFE",
+    "A NOVEL",
+    "ESSAYS",
+    "PART ONE"
+   ],
+   "___ IS ___ (IS ___)": [
+    "A DEAL",
+    "A ROSE",
+    "ENOUGH",
+    "LOVE"
+   ]
+  }
+ },
+ {
+  "pid": "2025-01-09",
+  "won": false,
+  "guess": [
+   "BOOTH",
+   "STAND",
+   "STAY",
+   "TABLE"
+  ],
+  "real_group": "VENDOR\u2019S SPOT AT A MARKET",
+  "real_words": [
+   "BOOTH",
+   "STALL",
+   "STAND",
+   "TABLE"
+  ],
+  "missing": "STALL",
+  "decoy_word": "STAY",
+  "decoy_belongs_to": "DOG COMMANDS",
+  "board": {
+   "VENDOR\u2019S SPOT AT A MARKET": [
+    "BOOTH",
+    "STALL",
+    "STAND",
+    "TABLE"
+   ],
+   "DOG COMMANDS": [
+    "COME",
+    "HEEL",
+    "SIT",
+    "STAY"
+   ],
+   "CORPORATE DEPARTMENTS": [
+    "FINANCE",
+    "IT",
+    "LEGAL",
+    "SALES"
+   ],
+   "LAST WORDS IN \u201cAMERICA THE BEAUTIFUL\u201d": [
+    "FROM",
+    "SEA",
+    "SHINING",
+    "TO"
+   ]
+  }
+ },
+ {
+  "pid": "2025-01-09",
+  "won": false,
+  "guess": [
+   "BOOTH",
+   "STALL",
+   "STAY",
+   "TABLE"
+  ],
+  "real_group": "VENDOR\u2019S SPOT AT A MARKET",
+  "real_words": [
+   "BOOTH",
+   "STALL",
+   "STAND",
+   "TABLE"
+  ],
+  "missing": "STAND",
+  "decoy_word": "STAY",
+  "decoy_belongs_to": "DOG COMMANDS",
+  "board": {
+   "VENDOR\u2019S SPOT AT A MARKET": [
+    "BOOTH",
+    "STALL",
+    "STAND",
+    "TABLE"
+   ],
+   "DOG COMMANDS": [
+    "COME",
+    "HEEL",
+    "SIT",
+    "STAY"
+   ],
+   "CORPORATE DEPARTMENTS": [
+    "FINANCE",
+    "IT",
+    "LEGAL",
+    "SALES"
+   ],
+   "LAST WORDS IN \u201cAMERICA THE BEAUTIFUL\u201d": [
+    "FROM",
+    "SEA",
+    "SHINING",
+    "TO"
+   ]
+  }
+ },
+ {
+  "pid": "2025-02-15",
+  "won": false,
+  "guess": [
+   "CHEESE",
+   "CUP",
+   "DISH",
+   "PAN"
+  ],
+  "real_group": "___CAKE",
+  "real_words": [
+   "CHEESE",
+   "CUP",
+   "PAN",
+   "SHORT"
+  ],
+  "missing": "SHORT",
+  "decoy_word": "DISH",
+  "decoy_belongs_to": "DIVULGE",
+  "board": {
+   "DIVULGE": [
+    "BLAB",
+    "DISH",
+    "SPILL",
+    "TELL"
+   ],
+   "WORDS ON A MAC KEYBOARD": [
+    "COMMAND",
+    "CONTROL",
+    "OPTION",
+    "RETURN"
+   ],
+   "WORDS SHORTENED IN ROCK GENRES": [
+    "ALTERNATIVE",
+    "EMOTIONAL",
+    "POPULAR",
+    "PROGRESSIVE"
+   ],
+   "___CAKE": [
+    "CHEESE",
+    "CUP",
+    "PAN",
+    "SHORT"
+   ]
+  }
+ },
+ {
+  "pid": "2025-02-15",
+  "won": false,
+  "guess": [
+   "CHEESE",
+   "CUP",
+   "PAN",
+   "POPULAR"
+  ],
+  "real_group": "___CAKE",
+  "real_words": [
+   "CHEESE",
+   "CUP",
+   "PAN",
+   "SHORT"
+  ],
+  "missing": "SHORT",
+  "decoy_word": "POPULAR",
+  "decoy_belongs_to": "WORDS SHORTENED IN ROCK GENRES",
+  "board": {
+   "DIVULGE": [
+    "BLAB",
+    "DISH",
+    "SPILL",
+    "TELL"
+   ],
+   "WORDS ON A MAC KEYBOARD": [
+    "COMMAND",
+    "CONTROL",
+    "OPTION",
+    "RETURN"
+   ],
+   "WORDS SHORTENED IN ROCK GENRES": [
+    "ALTERNATIVE",
+    "EMOTIONAL",
+    "POPULAR",
+    "PROGRESSIVE"
+   ],
+   "___CAKE": [
+    "CHEESE",
+    "CUP",
+    "PAN",
+    "SHORT"
+   ]
+  }
+ },
+ {
+  "pid": "2025-02-15",
+  "won": false,
+  "guess": [
+   "ALTERNATIVE",
+   "COMMAND",
+   "OPTION",
+   "RETURN"
+  ],
+  "real_group": "WORDS ON A MAC KEYBOARD",
+  "real_words": [
+   "COMMAND",
+   "CONTROL",
+   "OPTION",
+   "RETURN"
+  ],
+  "missing": "CONTROL",
+  "decoy_word": "ALTERNATIVE",
+  "decoy_belongs_to": "WORDS SHORTENED IN ROCK GENRES",
+  "board": {
+   "DIVULGE": [
+    "BLAB",
+    "DISH",
+    "SPILL",
+    "TELL"
+   ],
+   "WORDS ON A MAC KEYBOARD": [
+    "COMMAND",
+    "CONTROL",
+    "OPTION",
+    "RETURN"
+   ],
+   "WORDS SHORTENED IN ROCK GENRES": [
+    "ALTERNATIVE",
+    "EMOTIONAL",
+    "POPULAR",
+    "PROGRESSIVE"
+   ],
+   "___CAKE": [
+    "CHEESE",
+    "CUP",
+    "PAN",
+    "SHORT"
+   ]
+  }
+ },
+ {
+  "pid": "2025-02-25",
+  "won": false,
+  "guess": [
+   "BEAUCOUP",
+   "GUSTO",
+   "MOLTO",
+   "MUCHO"
+  ],
+  "real_group": "\u201cMANY\u201d IN DIFFERENT LANGUAGES",
+  "real_words": [
+   "BEAUCOUP",
+   "MOLTO",
+   "MUCHO",
+   "MULTI"
+  ],
+  "missing": "MULTI",
+  "decoy_word": "GUSTO",
+  "decoy_belongs_to": "ENTHUSIASM",
+  "board": {
+   "ENTHUSIASM": [
+    "GUSTO",
+    "PASSION",
+    "RELISH",
+    "ZEST"
+   ],
+   "\u201cMANY\u201d IN DIFFERENT LANGUAGES": [
+    "BEAUCOUP",
+    "MOLTO",
+    "MUCHO",
+    "MULTI"
+   ],
+   "RECTANGULAR PRISMS": [
+    "BRICK",
+    "FISH TANK",
+    "MICROWAVE",
+    "SHOEBOX"
+   ],
+   "RHYME WITH U.S. COINS": [
+    "JENNY",
+    "LIME",
+    "MORTAR",
+    "PICKLE"
+   ]
+  }
+ },
+ {
+  "pid": "2025-02-25",
+  "won": false,
+  "guess": [
+   "JENNY",
+   "MORTAR",
+   "PICKLE",
+   "RELISH"
+  ],
+  "real_group": "RHYME WITH U.S. COINS",
+  "real_words": [
+   "JENNY",
+   "LIME",
+   "MORTAR",
+   "PICKLE"
+  ],
+  "missing": "LIME",
+  "decoy_word": "RELISH",
+  "decoy_belongs_to": "ENTHUSIASM",
+  "board": {
+   "ENTHUSIASM": [
+    "GUSTO",
+    "PASSION",
+    "RELISH",
+    "ZEST"
+   ],
+   "\u201cMANY\u201d IN DIFFERENT LANGUAGES": [
+    "BEAUCOUP",
+    "MOLTO",
+    "MUCHO",
+    "MULTI"
+   ],
+   "RECTANGULAR PRISMS": [
+    "BRICK",
+    "FISH TANK",
+    "MICROWAVE",
+    "SHOEBOX"
+   ],
+   "RHYME WITH U.S. COINS": [
+    "JENNY",
+    "LIME",
+    "MORTAR",
+    "PICKLE"
+   ]
+  }
+ },
+ {
+  "pid": "2025-02-25",
+  "won": false,
+  "guess": [
+   "GUSTO",
+   "LIME",
+   "PASSION",
+   "RELISH"
+  ],
+  "real_group": "ENTHUSIASM",
+  "real_words": [
+   "GUSTO",
+   "PASSION",
+   "RELISH",
+   "ZEST"
+  ],
+  "missing": "ZEST",
+  "decoy_word": "LIME",
+  "decoy_belongs_to": "RHYME WITH U.S. COINS",
+  "board": {
+   "ENTHUSIASM": [
+    "GUSTO",
+    "PASSION",
+    "RELISH",
+    "ZEST"
+   ],
+   "\u201cMANY\u201d IN DIFFERENT LANGUAGES": [
+    "BEAUCOUP",
+    "MOLTO",
+    "MUCHO",
+    "MULTI"
+   ],
+   "RECTANGULAR PRISMS": [
+    "BRICK",
+    "FISH TANK",
+    "MICROWAVE",
+    "SHOEBOX"
+   ],
+   "RHYME WITH U.S. COINS": [
+    "JENNY",
+    "LIME",
+    "MORTAR",
+    "PICKLE"
+   ]
+  }
+ },
+ {
+  "pid": "2025-02-26",
+  "won": true,
+  "guess": [
+   "BARGE",
+   "DASH",
+   "HYPHEN",
+   "UNDERSCORE"
+  ],
+  "real_group": "MADE WITH HORIZONTAL LINES",
+  "real_words": [
+   "DASH",
+   "HYPHEN",
+   "MINUS",
+   "UNDERSCORE"
+  ],
+  "missing": "MINUS",
+  "decoy_word": "BARGE",
+  "decoy_belongs_to": "SIMPSON FAMILY MEMBERS WITH FIRST LETTER CHANGED",
+  "board": {
+   "EXPENDITURE": [
+    "CHARGE",
+    "COST",
+    "PRICE",
+    "RATE"
+   ],
+   "ONETIME": [
+    "FORMER",
+    "LATE",
+    "PAST",
+    "PRIOR"
+   ],
+   "MADE WITH HORIZONTAL LINES": [
+    "DASH",
+    "HYPHEN",
+    "MINUS",
+    "UNDERSCORE"
+   ],
+   "SIMPSON FAMILY MEMBERS WITH FIRST LETTER CHANGED": [
+    "BAGGIE",
+    "BARGE",
+    "COMER",
+    "PISA"
+   ]
+  }
+ },
+ {
+  "pid": "2025-03-17",
+  "won": true,
+  "guess": [
+   "ABANDON",
+   "DUMP",
+   "GARBAGE",
+   "PICKUP"
+  ],
+  "real_group": "KINDS OF TRUCKS",
+  "real_words": [
+   "DUMP",
+   "GARBAGE",
+   "MONSTER",
+   "PICKUP"
+  ],
+  "missing": "MONSTER",
+  "decoy_word": "ABANDON",
+  "decoy_belongs_to": "UNINHIBITEDNESS",
+  "board": {
+   "FILAMENT": [
+    "FIBER",
+    "STRAND",
+    "STRING",
+    "THREAD"
+   ],
+   "UNINHIBITEDNESS": [
+    "ABANDON",
+    "FREEDOM",
+    "SPONTANEITY",
+    "UNRESTRAINT"
+   ],
+   "KINDS OF TRUCKS": [
+    "DUMP",
+    "GARBAGE",
+    "MONSTER",
+    "PICKUP"
+   ],
+   "BANDS MINUS THE NUMBER FIVE": [
+    "BEN FOLDS",
+    "JACKSON",
+    "MAROON",
+    "MC"
+   ]
+  }
+ },
+ {
+  "pid": "2025-04-11",
+  "won": true,
+  "guess": [
+   "ALL OUT",
+   "BETWEEN",
+   "GALAXY",
+   "STEADY"
+  ],
+  "real_group": "WORDS AFTER \u201cGO\u201d",
+  "real_words": [
+   "ALL OUT",
+   "BETWEEN",
+   "KART",
+   "STEADY"
+  ],
+  "missing": "KART",
+  "decoy_word": "GALAXY",
+  "decoy_belongs_to": "PLACES TO FIND STARS",
+  "board": {
+   "SOURCES OF VITAMINS": [
+    "CITRUS",
+    "LEAFY GREENS",
+    "SUNSHINE",
+    "SUPPLEMENTS"
+   ],
+   "PLACES USED IN RETAIL SUFFIXES": [
+    "CITY",
+    "LAND",
+    "TOWN",
+    "WORLD"
+   ],
+   "PLACES TO FIND STARS": [
+    "AMERICAN FLAG",
+    "GALAXY",
+    "RED CARPET",
+    "UBER RATING"
+   ],
+   "WORDS AFTER \u201cGO\u201d": [
+    "ALL OUT",
+    "BETWEEN",
+    "KART",
+    "STEADY"
+   ]
+  }
+ },
+ {
+  "pid": "2025-04-13",
+  "won": false,
+  "guess": [
+   "CAPER",
+   "PINCH",
+   "POCKET",
+   "SWIPE"
+  ],
+  "real_group": "STEAL",
+  "real_words": [
+   "NICK",
+   "PINCH",
+   "POCKET",
+   "SWIPE"
+  ],
+  "missing": "NICK",
+  "decoy_word": "CAPER",
+  "decoy_belongs_to": "___BERRY",
+  "board": {
+   "STEAL": [
+    "NICK",
+    "PINCH",
+    "POCKET",
+    "SWIPE"
+   ],
+   "ATTENDANCE STATUS": [
+    "ABSENT",
+    "EXCUSED",
+    "LATE",
+    "PRESENT"
+   ],
+   "FONT-MODIFYING WORDS": [
+    "GOTHIC",
+    "ROMAN",
+    "SANS",
+    "TYPEWRITER"
+   ],
+   "___BERRY": [
+    "CAPER",
+    "ELDER",
+    "GOOSE",
+    "LOGAN"
+   ]
+  }
+ },
+ {
+  "pid": "2025-04-13",
+  "won": false,
+  "guess": [
+   "ELDER",
+   "GOTHIC",
+   "ROMAN",
+   "SANS"
+  ],
+  "real_group": "FONT-MODIFYING WORDS",
+  "real_words": [
+   "GOTHIC",
+   "ROMAN",
+   "SANS",
+   "TYPEWRITER"
+  ],
+  "missing": "TYPEWRITER",
+  "decoy_word": "ELDER",
+  "decoy_belongs_to": "___BERRY",
+  "board": {
+   "STEAL": [
+    "NICK",
+    "PINCH",
+    "POCKET",
+    "SWIPE"
+   ],
+   "ATTENDANCE STATUS": [
+    "ABSENT",
+    "EXCUSED",
+    "LATE",
+    "PRESENT"
+   ],
+   "FONT-MODIFYING WORDS": [
+    "GOTHIC",
+    "ROMAN",
+    "SANS",
+    "TYPEWRITER"
+   ],
+   "___BERRY": [
+    "CAPER",
+    "ELDER",
+    "GOOSE",
+    "LOGAN"
+   ]
+  }
+ },
+ {
+  "pid": "2025-04-13",
+  "won": false,
+  "guess": [
+   "CAPER",
+   "GOTHIC",
+   "ROMAN",
+   "SANS"
+  ],
+  "real_group": "FONT-MODIFYING WORDS",
+  "real_words": [
+   "GOTHIC",
+   "ROMAN",
+   "SANS",
+   "TYPEWRITER"
+  ],
+  "missing": "TYPEWRITER",
+  "decoy_word": "CAPER",
+  "decoy_belongs_to": "___BERRY",
+  "board": {
+   "STEAL": [
+    "NICK",
+    "PINCH",
+    "POCKET",
+    "SWIPE"
+   ],
+   "ATTENDANCE STATUS": [
+    "ABSENT",
+    "EXCUSED",
+    "LATE",
+    "PRESENT"
+   ],
+   "FONT-MODIFYING WORDS": [
+    "GOTHIC",
+    "ROMAN",
+    "SANS",
+    "TYPEWRITER"
+   ],
+   "___BERRY": [
+    "CAPER",
+    "ELDER",
+    "GOOSE",
+    "LOGAN"
+   ]
+  }
+ },
+ {
+  "pid": "2025-04-27",
+  "won": false,
+  "guess": [
+   "CHEF",
+   "FISH",
+   "GOLDFISH",
+   "MEATBALL"
+  ],
+  "real_group": "SWEDISH ___",
+  "real_words": [
+   "CHEF",
+   "FISH",
+   "MASSAGE",
+   "MEATBALL"
+  ],
+  "missing": "MASSAGE",
+  "decoy_word": "GOLDFISH",
+  "decoy_belongs_to": "SALTY SNACK UNIT",
+  "board": {
+   "CALCULATOR BUTTONS": [
+    "EQUALS",
+    "MINUS",
+    "PERCENT",
+    "TIMES"
+   ],
+   "AMOUNTS OF HAIR": [
+    "LOCK",
+    "SHOCK",
+    "THATCH",
+    "TUFT"
+   ],
+   "SALTY SNACK UNIT": [
+    "COMBO",
+    "GOLDFISH",
+    "RUFFLE",
+    "TAKI"
+   ],
+   "SWEDISH ___": [
+    "CHEF",
+    "FISH",
+    "MASSAGE",
+    "MEATBALL"
+   ]
+  }
+ },
+ {
+  "pid": "2025-05-08",
+  "won": false,
+  "guess": [
+   "COMPOSE",
+   "PEN",
+   "PENCIL",
+   "WRITE"
+  ],
+  "real_group": "COMMIT TO PAPER",
+  "real_words": [
+   "AUTHOR",
+   "COMPOSE",
+   "PEN",
+   "WRITE"
+  ],
+  "missing": "AUTHOR",
+  "decoy_word": "PENCIL",
+  "decoy_belongs_to": "NEEDS FOR PLAYING YAHTZEE",
+  "board": {
+   "COMMIT TO PAPER": [
+    "AUTHOR",
+    "COMPOSE",
+    "PEN",
+    "WRITE"
+   ],
+   "NEEDS FOR PLAYING YAHTZEE": [
+    "CUP",
+    "DICE",
+    "PENCIL",
+    "SCORECARD"
+   ],
+   "HEROES OF ACTION MOVIE FRANCHISES": [
+    "BOND",
+    "JONES",
+    "OCEAN",
+    "WICK"
+   ],
+   "___STICK": [
+    "CANDLE",
+    "CHOP",
+    "JOY",
+    "YARD"
+   ]
+  }
+ },
+ {
+  "pid": "2025-05-12",
+  "won": false,
+  "guess": [
+   "BOUNCE",
+   "CAROM",
+   "PUCKER",
+   "RICOCHET"
+  ],
+  "real_group": "REBOUND",
+  "real_words": [
+   "BANK",
+   "BOUNCE",
+   "CAROM",
+   "RICOCHET"
+  ],
+  "missing": "BANK",
+  "decoy_word": "PUCKER",
+  "decoy_belongs_to": "THINGS YOU CAN DO WITH YOUR LIPS",
+  "board": {
+   "PLACES TO FIND PAPER MONEY": [
+    "ATM",
+    "CASH REGISTER",
+    "TIP JAR",
+    "WALLET"
+   ],
+   "REBOUND": [
+    "BANK",
+    "BOUNCE",
+    "CAROM",
+    "RICOCHET"
+   ],
+   "THINGS TRACKED BY WEB ANALYTICS": [
+    "CLICK",
+    "HIT",
+    "PAGE VIEW",
+    "VISIT"
+   ],
+   "THINGS YOU CAN DO WITH YOUR LIPS": [
+    "CURL",
+    "PUCKER",
+    "PURSE",
+    "SMACK"
+   ]
+  }
+ },
+ {
+  "pid": "2025-05-12",
+  "won": false,
+  "guess": [
+   "BOUNCE",
+   "CAROM",
+   "CLICK",
+   "RICOCHET"
+  ],
+  "real_group": "REBOUND",
+  "real_words": [
+   "BANK",
+   "BOUNCE",
+   "CAROM",
+   "RICOCHET"
+  ],
+  "missing": "BANK",
+  "decoy_word": "CLICK",
+  "decoy_belongs_to": "THINGS TRACKED BY WEB ANALYTICS",
+  "board": {
+   "PLACES TO FIND PAPER MONEY": [
+    "ATM",
+    "CASH REGISTER",
+    "TIP JAR",
+    "WALLET"
+   ],
+   "REBOUND": [
+    "BANK",
+    "BOUNCE",
+    "CAROM",
+    "RICOCHET"
+   ],
+   "THINGS TRACKED BY WEB ANALYTICS": [
+    "CLICK",
+    "HIT",
+    "PAGE VIEW",
+    "VISIT"
+   ],
+   "THINGS YOU CAN DO WITH YOUR LIPS": [
+    "CURL",
+    "PUCKER",
+    "PURSE",
+    "SMACK"
+   ]
+  }
+ },
+ {
+  "pid": "2025-05-12",
+  "won": false,
+  "guess": [
+   "ATM",
+   "BANK",
+   "CASH REGISTER",
+   "WALLET"
+  ],
+  "real_group": "PLACES TO FIND PAPER MONEY",
+  "real_words": [
+   "ATM",
+   "CASH REGISTER",
+   "TIP JAR",
+   "WALLET"
+  ],
+  "missing": "TIP JAR",
+  "decoy_word": "BANK",
+  "decoy_belongs_to": "REBOUND",
+  "board": {
+   "PLACES TO FIND PAPER MONEY": [
+    "ATM",
+    "CASH REGISTER",
+    "TIP JAR",
+    "WALLET"
+   ],
+   "REBOUND": [
+    "BANK",
+    "BOUNCE",
+    "CAROM",
+    "RICOCHET"
+   ],
+   "THINGS TRACKED BY WEB ANALYTICS": [
+    "CLICK",
+    "HIT",
+    "PAGE VIEW",
+    "VISIT"
+   ],
+   "THINGS YOU CAN DO WITH YOUR LIPS": [
+    "CURL",
+    "PUCKER",
+    "PURSE",
+    "SMACK"
+   ]
+  }
+ },
+ {
+  "pid": "2025-05-27",
+  "won": false,
+  "guess": [
+   "BEND",
+   "PICK",
+   "RECORD",
+   "STRUM"
+  ],
+  "real_group": "GUITAR PLAYING TECHNIQUES",
+  "real_words": [
+   "BEND",
+   "PICK",
+   "SLIDE",
+   "STRUM"
+  ],
+  "missing": "SLIDE",
+  "decoy_word": "RECORD",
+  "decoy_belongs_to": "ROUND FLAT THINGS",
+  "board": {
+   "ROUND FLAT THINGS": [
+    "COASTER",
+    "FRISBEE",
+    "PANCAKE",
+    "RECORD"
+   ],
+   "AIRPORT FEATURES": [
+    "CAROUSEL",
+    "FOOD COURT",
+    "GATE",
+    "LOUNGE"
+   ],
+   "GUITAR PLAYING TECHNIQUES": [
+    "BEND",
+    "PICK",
+    "SLIDE",
+    "STRUM"
+   ],
+   "WHAT CHARACTERS WERE TRANSFORMED INTO IN \u201cBEAUTY AND THE BEAST\u201d": [
+    "BEAST",
+    "CANDELABRA",
+    "CLOCK",
+    "TEACUP"
+   ]
+  }
+ },
+ {
+  "pid": "2025-05-27",
+  "won": false,
+  "guess": [
+   "CANDELABRA",
+   "CLOCK",
+   "COASTER",
+   "TEACUP"
+  ],
+  "real_group": "WHAT CHARACTERS WERE TRANSFORMED INTO IN \u201cBEAUTY AND THE BEAST\u201d",
+  "real_words": [
+   "BEAST",
+   "CANDELABRA",
+   "CLOCK",
+   "TEACUP"
+  ],
+  "missing": "BEAST",
+  "decoy_word": "COASTER",
+  "decoy_belongs_to": "ROUND FLAT THINGS",
+  "board": {
+   "ROUND FLAT THINGS": [
+    "COASTER",
+    "FRISBEE",
+    "PANCAKE",
+    "RECORD"
+   ],
+   "AIRPORT FEATURES": [
+    "CAROUSEL",
+    "FOOD COURT",
+    "GATE",
+    "LOUNGE"
+   ],
+   "GUITAR PLAYING TECHNIQUES": [
+    "BEND",
+    "PICK",
+    "SLIDE",
+    "STRUM"
+   ],
+   "WHAT CHARACTERS WERE TRANSFORMED INTO IN \u201cBEAUTY AND THE BEAST\u201d": [
+    "BEAST",
+    "CANDELABRA",
+    "CLOCK",
+    "TEACUP"
+   ]
+  }
+ },
+ {
+  "pid": "2025-06-04",
+  "won": false,
+  "guess": [
+   "CHEER",
+   "CLAP",
+   "REFRAIN",
+   "WHISTLE"
+  ],
+  "real_group": "SUPPORT AUDIBLY",
+  "real_words": [
+   "CHEER",
+   "CLAP",
+   "ROOT",
+   "WHISTLE"
+  ],
+  "missing": "ROOT",
+  "decoy_word": "REFRAIN",
+  "decoy_belongs_to": "PARTS OF A SONG",
+  "board": {
+   "PARTS OF A SONG": [
+    "BRIDGE",
+    "CHORUS",
+    "HOOK",
+    "REFRAIN"
+   ],
+   "SUPPORT AUDIBLY": [
+    "CHEER",
+    "CLAP",
+    "ROOT",
+    "WHISTLE"
+   ],
+   "THINGS IN AN ENTRYWAY": [
+    "BENCH",
+    "COAT RACK",
+    "CONSOLE",
+    "RUNNER"
+   ],
+   "IMAGERY IN MAGRITTE PAINTINGS": [
+    "APPLE",
+    "BOWLER",
+    "CLOUD",
+    "PIPE"
+   ]
+  }
+ },
+ {
+  "pid": "2025-06-04",
+  "won": false,
+  "guess": [
+   "BRIDGE",
+   "CHEER",
+   "CLAP",
+   "WHISTLE"
+  ],
+  "real_group": "SUPPORT AUDIBLY",
+  "real_words": [
+   "CHEER",
+   "CLAP",
+   "ROOT",
+   "WHISTLE"
+  ],
+  "missing": "ROOT",
+  "decoy_word": "BRIDGE",
+  "decoy_belongs_to": "PARTS OF A SONG",
+  "board": {
+   "PARTS OF A SONG": [
+    "BRIDGE",
+    "CHORUS",
+    "HOOK",
+    "REFRAIN"
+   ],
+   "SUPPORT AUDIBLY": [
+    "CHEER",
+    "CLAP",
+    "ROOT",
+    "WHISTLE"
+   ],
+   "THINGS IN AN ENTRYWAY": [
+    "BENCH",
+    "COAT RACK",
+    "CONSOLE",
+    "RUNNER"
+   ],
+   "IMAGERY IN MAGRITTE PAINTINGS": [
+    "APPLE",
+    "BOWLER",
+    "CLOUD",
+    "PIPE"
+   ]
+  }
+ },
+ {
+  "pid": "2025-06-04",
+  "won": false,
+  "guess": [
+   "BENCH",
+   "COAT RACK",
+   "CONSOLE",
+   "HOOK"
+  ],
+  "real_group": "THINGS IN AN ENTRYWAY",
+  "real_words": [
+   "BENCH",
+   "COAT RACK",
+   "CONSOLE",
+   "RUNNER"
+  ],
+  "missing": "RUNNER",
+  "decoy_word": "HOOK",
+  "decoy_belongs_to": "PARTS OF A SONG",
+  "board": {
+   "PARTS OF A SONG": [
+    "BRIDGE",
+    "CHORUS",
+    "HOOK",
+    "REFRAIN"
+   ],
+   "SUPPORT AUDIBLY": [
+    "CHEER",
+    "CLAP",
+    "ROOT",
+    "WHISTLE"
+   ],
+   "THINGS IN AN ENTRYWAY": [
+    "BENCH",
+    "COAT RACK",
+    "CONSOLE",
+    "RUNNER"
+   ],
+   "IMAGERY IN MAGRITTE PAINTINGS": [
+    "APPLE",
+    "BOWLER",
+    "CLOUD",
+    "PIPE"
+   ]
+  }
+ },
+ {
+  "pid": "2025-06-10",
+  "won": false,
+  "guess": [
+   "CHAIR",
+   "IMAGE",
+   "TABLE",
+   "TEXT BOX"
+  ],
+  "real_group": "THINGS YOU CAN INSERT IN A DOCUMENT",
+  "real_words": [
+   "CHART",
+   "IMAGE",
+   "TABLE",
+   "TEXT BOX"
+  ],
+  "missing": "CHART",
+  "decoy_word": "CHAIR",
+  "decoy_belongs_to": "ARBITRATE",
+  "board": {
+   "ARBITRATE": [
+    "CHAIR",
+    "JUDGE",
+    "MEDIATE",
+    "MODERATE"
+   ],
+   "THINGS YOU CAN INSERT IN A DOCUMENT": [
+    "CHART",
+    "IMAGE",
+    "TABLE",
+    "TEXT BOX"
+   ],
+   "'80S SLANG": [
+    "CHILL",
+    "PSYCH",
+    "RADICAL",
+    "WORD"
+   ],
+   "___ DUTY": [
+    "CIVIC",
+    "CUSTOMS",
+    "HEAVY",
+    "JURY"
+   ]
+  }
+ },
+ {
+  "pid": "2025-06-10",
+  "won": false,
+  "guess": [
+   "JUDGE",
+   "JURY",
+   "MEDIATE",
+   "MODERATE"
+  ],
+  "real_group": "ARBITRATE",
+  "real_words": [
+   "CHAIR",
+   "JUDGE",
+   "MEDIATE",
+   "MODERATE"
+  ],
+  "missing": "CHAIR",
+  "decoy_word": "JURY",
+  "decoy_belongs_to": "___ DUTY",
+  "board": {
+   "ARBITRATE": [
+    "CHAIR",
+    "JUDGE",
+    "MEDIATE",
+    "MODERATE"
+   ],
+   "THINGS YOU CAN INSERT IN A DOCUMENT": [
+    "CHART",
+    "IMAGE",
+    "TABLE",
+    "TEXT BOX"
+   ],
+   "'80S SLANG": [
+    "CHILL",
+    "PSYCH",
+    "RADICAL",
+    "WORD"
+   ],
+   "___ DUTY": [
+    "CIVIC",
+    "CUSTOMS",
+    "HEAVY",
+    "JURY"
+   ]
+  }
+ },
+ {
+  "pid": "2025-06-10",
+  "won": false,
+  "guess": [
+   "CIVIC",
+   "CUSTOMS",
+   "HEAVY",
+   "RADICAL"
+  ],
+  "real_group": "___ DUTY",
+  "real_words": [
+   "CIVIC",
+   "CUSTOMS",
+   "HEAVY",
+   "JURY"
+  ],
+  "missing": "JURY",
+  "decoy_word": "RADICAL",
+  "decoy_belongs_to": "'80S SLANG",
+  "board": {
+   "ARBITRATE": [
+    "CHAIR",
+    "JUDGE",
+    "MEDIATE",
+    "MODERATE"
+   ],
+   "THINGS YOU CAN INSERT IN A DOCUMENT": [
+    "CHART",
+    "IMAGE",
+    "TABLE",
+    "TEXT BOX"
+   ],
+   "'80S SLANG": [
+    "CHILL",
+    "PSYCH",
+    "RADICAL",
+    "WORD"
+   ],
+   "___ DUTY": [
+    "CIVIC",
+    "CUSTOMS",
+    "HEAVY",
+    "JURY"
+   ]
+  }
+ },
+ {
+  "pid": "2025-06-11",
+  "won": false,
+  "guess": [
+   "ASTERISK",
+   "COUNT",
+   "NUMBER",
+   "PARENS"
+  ],
+  "real_group": "WAYS TO DENOTE A CITATION",
+  "real_words": [
+   "ASTERISK",
+   "DAGGER",
+   "NUMBER",
+   "PARENS"
+  ],
+  "missing": "DAGGER",
+  "decoy_word": "COUNT",
+  "decoy_belongs_to": "CEREAL MASCOTS",
+  "board": {
+   "BOAST": [
+    "BLUSTER",
+    "CROW",
+    "SHOW OFF",
+    "STRUT"
+   ],
+   "ARC-SHAPED THINGS": [
+    "BANANA",
+    "EYEBROW",
+    "FLIGHT PATH",
+    "RAINBOW"
+   ],
+   "CEREAL MASCOTS": [
+    "COUNT",
+    "ELVES",
+    "LEPRECHAUN",
+    "ROOSTER"
+   ],
+   "WAYS TO DENOTE A CITATION": [
+    "ASTERISK",
+    "DAGGER",
+    "NUMBER",
+    "PARENS"
+   ]
+  }
+ },
+ {
+  "pid": "2025-06-13",
+  "won": false,
+  "guess": [
+   "CUP",
+   "LITTLE SPOON",
+   "SCOOP",
+   "WATER BOTTLE"
+  ],
+  "real_group": "SEEN AT AN ICE CREAM SHOP",
+  "real_words": [
+   "CONE",
+   "CUP",
+   "LITTLE SPOON",
+   "SCOOP"
+  ],
+  "missing": "CONE",
+  "decoy_word": "WATER BOTTLE",
+  "decoy_belongs_to": "HOT ___",
+  "board": {
+   "PERSPECTIVE": [
+    "ANGLE",
+    "BENT",
+    "LENS",
+    "POINT OF VIEW"
+   ],
+   "SEEN AT AN ICE CREAM SHOP": [
+    "CONE",
+    "CUP",
+    "LITTLE SPOON",
+    "SCOOP"
+   ],
+   "HIT SONGS OF 1998": [
+    "CLOSING TIME",
+    "IRIS",
+    "ONE WEEK",
+    "TOO CLOSE"
+   ],
+   "HOT ___": [
+    "DOG",
+    "POTATO",
+    "ROD",
+    "WATER BOTTLE"
+   ]
+  }
+ },
+ {
+  "pid": "2025-06-13",
+  "won": false,
+  "guess": [
+   "CLOSING TIME",
+   "ONE WEEK",
+   "POINT OF VIEW",
+   "TOO CLOSE"
+  ],
+  "real_group": "HIT SONGS OF 1998",
+  "real_words": [
+   "CLOSING TIME",
+   "IRIS",
+   "ONE WEEK",
+   "TOO CLOSE"
+  ],
+  "missing": "IRIS",
+  "decoy_word": "POINT OF VIEW",
+  "decoy_belongs_to": "PERSPECTIVE",
+  "board": {
+   "PERSPECTIVE": [
+    "ANGLE",
+    "BENT",
+    "LENS",
+    "POINT OF VIEW"
+   ],
+   "SEEN AT AN ICE CREAM SHOP": [
+    "CONE",
+    "CUP",
+    "LITTLE SPOON",
+    "SCOOP"
+   ],
+   "HIT SONGS OF 1998": [
+    "CLOSING TIME",
+    "IRIS",
+    "ONE WEEK",
+    "TOO CLOSE"
+   ],
+   "HOT ___": [
+    "DOG",
+    "POTATO",
+    "ROD",
+    "WATER BOTTLE"
+   ]
+  }
+ },
+ {
+  "pid": "2025-06-18",
+  "won": false,
+  "guess": [
+   "ASTRONAUT",
+   "PEA",
+   "SHIP",
+   "WHALE"
+  ],
+  "real_group": "CONTENTS OF A POD",
+  "real_words": [
+   "ASTRONAUT",
+   "COFFEE",
+   "PEA",
+   "WHALE"
+  ],
+  "missing": "COFFEE",
+  "decoy_word": "SHIP",
+  "decoy_belongs_to": "BODY PART PLUS A STARTING LETTER",
+  "board": {
+   "QUALITIES OF A RAINY DAY": [
+    "COLD",
+    "GRAY",
+    "WET",
+    "WINDY"
+   ],
+   "SQUARELY": [
+    "DEAD",
+    "EXACTLY",
+    "RIGHT",
+    "SMACK"
+   ],
+   "CONTENTS OF A POD": [
+    "ASTRONAUT",
+    "COFFEE",
+    "PEA",
+    "WHALE"
+   ],
+   "BODY PART PLUS A STARTING LETTER": [
+    "BARM",
+    "LEAR",
+    "RANKLE",
+    "SHIP"
+   ]
+  }
+ },
+ {
+  "pid": "2025-06-18",
+  "won": false,
+  "guess": [
+   "ASTRONAUT",
+   "COFFEE",
+   "PEA",
+   "SHIP"
+  ],
+  "real_group": "CONTENTS OF A POD",
+  "real_words": [
+   "ASTRONAUT",
+   "COFFEE",
+   "PEA",
+   "WHALE"
+  ],
+  "missing": "WHALE",
+  "decoy_word": "SHIP",
+  "decoy_belongs_to": "BODY PART PLUS A STARTING LETTER",
+  "board": {
+   "QUALITIES OF A RAINY DAY": [
+    "COLD",
+    "GRAY",
+    "WET",
+    "WINDY"
+   ],
+   "SQUARELY": [
+    "DEAD",
+    "EXACTLY",
+    "RIGHT",
+    "SMACK"
+   ],
+   "CONTENTS OF A POD": [
+    "ASTRONAUT",
+    "COFFEE",
+    "PEA",
+    "WHALE"
+   ],
+   "BODY PART PLUS A STARTING LETTER": [
+    "BARM",
+    "LEAR",
+    "RANKLE",
+    "SHIP"
+   ]
+  }
+ },
+ {
+  "pid": "2025-06-18",
+  "won": false,
+  "guess": [
+   "COFFEE",
+   "PEA",
+   "SHIP",
+   "WHALE"
+  ],
+  "real_group": "CONTENTS OF A POD",
+  "real_words": [
+   "ASTRONAUT",
+   "COFFEE",
+   "PEA",
+   "WHALE"
+  ],
+  "missing": "ASTRONAUT",
+  "decoy_word": "SHIP",
+  "decoy_belongs_to": "BODY PART PLUS A STARTING LETTER",
+  "board": {
+   "QUALITIES OF A RAINY DAY": [
+    "COLD",
+    "GRAY",
+    "WET",
+    "WINDY"
+   ],
+   "SQUARELY": [
+    "DEAD",
+    "EXACTLY",
+    "RIGHT",
+    "SMACK"
+   ],
+   "CONTENTS OF A POD": [
+    "ASTRONAUT",
+    "COFFEE",
+    "PEA",
+    "WHALE"
+   ],
+   "BODY PART PLUS A STARTING LETTER": [
+    "BARM",
+    "LEAR",
+    "RANKLE",
+    "SHIP"
+   ]
+  }
+ },
+ {
+  "pid": "2025-06-30",
+  "won": false,
+  "guess": [
+   "CIRCUS",
+   "NFL PLAYER",
+   "ROLLER COASTER",
+   "SOAP OPERA"
+  ],
+  "real_group": "METAPHORS FOR A DRAMATIC AND CHAOTIC EVENT",
+  "real_words": [
+   "CIRCUS",
+   "ROLLER COASTER",
+   "SOAP OPERA",
+   "WHIRLWIND"
+  ],
+  "missing": "WHIRLWIND",
+  "decoy_word": "NFL PLAYER",
+  "decoy_belongs_to": "WHAT \u201cJET\u201d MIGHT REFER TO",
+  "board": {
+   "DENTAL ADDITIONS": [
+    "BRIDGE",
+    "CROWN",
+    "FILLING",
+    "VENEER"
+   ],
+   "METAPHORS FOR A DRAMATIC AND CHAOTIC EVENT": [
+    "CIRCUS",
+    "ROLLER COASTER",
+    "SOAP OPERA",
+    "WHIRLWIND"
+   ],
+   "SECOND WORDS IN DAVID LYNCH TITLES": [
+    "DRIVE",
+    "HIGHWAY",
+    "PEAKS",
+    "VELVET"
+   ],
+   "WHAT \u201cJET\u201d MIGHT REFER TO": [
+    "AIRPLANE",
+    "BLACK",
+    "HOT TUB NOZZLE",
+    "NFL PLAYER"
+   ]
+  }
+ },
+ {
+  "pid": "2025-06-30",
+  "won": false,
+  "guess": [
+   "DRIVE",
+   "HIGHWAY",
+   "PEAKS",
+   "WHIRLWIND"
+  ],
+  "real_group": "SECOND WORDS IN DAVID LYNCH TITLES",
+  "real_words": [
+   "DRIVE",
+   "HIGHWAY",
+   "PEAKS",
+   "VELVET"
+  ],
+  "missing": "VELVET",
+  "decoy_word": "WHIRLWIND",
+  "decoy_belongs_to": "METAPHORS FOR A DRAMATIC AND CHAOTIC EVENT",
+  "board": {
+   "DENTAL ADDITIONS": [
+    "BRIDGE",
+    "CROWN",
+    "FILLING",
+    "VENEER"
+   ],
+   "METAPHORS FOR A DRAMATIC AND CHAOTIC EVENT": [
+    "CIRCUS",
+    "ROLLER COASTER",
+    "SOAP OPERA",
+    "WHIRLWIND"
+   ],
+   "SECOND WORDS IN DAVID LYNCH TITLES": [
+    "DRIVE",
+    "HIGHWAY",
+    "PEAKS",
+    "VELVET"
+   ],
+   "WHAT \u201cJET\u201d MIGHT REFER TO": [
+    "AIRPLANE",
+    "BLACK",
+    "HOT TUB NOZZLE",
+    "NFL PLAYER"
+   ]
+  }
+ },
+ {
+  "pid": "2025-07-11",
+  "won": false,
+  "guess": [
+   "GOOGLE",
+   "PHOTOSHOP",
+   "UBER",
+   "YAHOO"
+  ],
+  "real_group": "TRADEMARKS THAT HAVE BECOME VERBS",
+  "real_words": [
+   "GOOGLE",
+   "PHOTOSHOP",
+   "UBER",
+   "ZOOM"
+  ],
+  "missing": "ZOOM",
+  "decoy_word": "YAHOO",
+  "decoy_belongs_to": "SILLY PERSON",
+  "board": {
+   "TRADEMARKS THAT HAVE BECOME VERBS": [
+    "GOOGLE",
+    "PHOTOSHOP",
+    "UBER",
+    "ZOOM"
+   ],
+   "SILLY PERSON": [
+    "DODO",
+    "GOOF",
+    "GOOSE",
+    "YAHOO"
+   ],
+   "KINDS OF SONGS": [
+    "FOLK",
+    "LOVE",
+    "SIREN",
+    "SWAN"
+   ],
+   "HOMOPHONES OF SYNONYMS FOR \u201cDESPICABLE\u201d": [
+    "FOWL",
+    "MIEN",
+    "OFFAL",
+    "VIAL"
+   ]
+  }
+ },
+ {
+  "pid": "2025-07-11",
+  "won": false,
+  "guess": [
+   "GOOGLE",
+   "UBER",
+   "YAHOO",
+   "ZOOM"
+  ],
+  "real_group": "TRADEMARKS THAT HAVE BECOME VERBS",
+  "real_words": [
+   "GOOGLE",
+   "PHOTOSHOP",
+   "UBER",
+   "ZOOM"
+  ],
+  "missing": "PHOTOSHOP",
+  "decoy_word": "YAHOO",
+  "decoy_belongs_to": "SILLY PERSON",
+  "board": {
+   "TRADEMARKS THAT HAVE BECOME VERBS": [
+    "GOOGLE",
+    "PHOTOSHOP",
+    "UBER",
+    "ZOOM"
+   ],
+   "SILLY PERSON": [
+    "DODO",
+    "GOOF",
+    "GOOSE",
+    "YAHOO"
+   ],
+   "KINDS OF SONGS": [
+    "FOLK",
+    "LOVE",
+    "SIREN",
+    "SWAN"
+   ],
+   "HOMOPHONES OF SYNONYMS FOR \u201cDESPICABLE\u201d": [
+    "FOWL",
+    "MIEN",
+    "OFFAL",
+    "VIAL"
+   ]
+  }
+ },
+ {
+  "pid": "2025-07-28",
+  "won": false,
+  "guess": [
+   "HINT",
+   "SIGN",
+   "STAMP",
+   "TRACE"
+  ],
+  "real_group": "INDICATION",
+  "real_words": [
+   "EVIDENCE",
+   "HINT",
+   "SIGN",
+   "TRACE"
+  ],
+  "missing": "EVIDENCE",
+  "decoy_word": "STAMP",
+  "decoy_belongs_to": "ITEM IN A COLLECTION",
+  "board": {
+   "FOREMOST": [
+    "FIRST",
+    "INITIAL",
+    "ORIGINAL",
+    "PRIMARY"
+   ],
+   "INDICATION": [
+    "EVIDENCE",
+    "HINT",
+    "SIGN",
+    "TRACE"
+   ],
+   "ITEM IN A COLLECTION": [
+    "COIN",
+    "COMIC",
+    "RECORD",
+    "STAMP"
+   ],
+   "___ MOVIE": [
+    "BUDDY",
+    "CULT",
+    "DATE",
+    "SILENT"
+   ]
+  }
+ },
+ {
+  "pid": "2025-07-28",
+  "won": false,
+  "guess": [
+   "BUDDY",
+   "COMIC",
+   "RECORD",
+   "STAMP"
+  ],
+  "real_group": "ITEM IN A COLLECTION",
+  "real_words": [
+   "COIN",
+   "COMIC",
+   "RECORD",
+   "STAMP"
+  ],
+  "missing": "COIN",
+  "decoy_word": "BUDDY",
+  "decoy_belongs_to": "___ MOVIE",
+  "board": {
+   "FOREMOST": [
+    "FIRST",
+    "INITIAL",
+    "ORIGINAL",
+    "PRIMARY"
+   ],
+   "INDICATION": [
+    "EVIDENCE",
+    "HINT",
+    "SIGN",
+    "TRACE"
+   ],
+   "ITEM IN A COLLECTION": [
+    "COIN",
+    "COMIC",
+    "RECORD",
+    "STAMP"
+   ],
+   "___ MOVIE": [
+    "BUDDY",
+    "CULT",
+    "DATE",
+    "SILENT"
+   ]
+  }
+ },
+ {
+  "pid": "2025-08-03",
+  "won": false,
+  "guess": [
+   "BIRD",
+   "GORILLA",
+   "MONKEY",
+   "PARROT"
+  ],
+  "real_group": "SINGLE ANIMAL IN A CREATIVELY SPELLED BAND NAME",
+  "real_words": [
+   "BEETLE",
+   "BIRD",
+   "GORILLA",
+   "MONKEY"
+  ],
+  "missing": "BEETLE",
+  "decoy_word": "PARROT",
+  "decoy_belongs_to": "EMULATE",
+  "board": {
+   "EMULATE": [
+    "COPY",
+    "ECHO",
+    "MIRROR",
+    "PARROT"
+   ],
+   "SPORTS": [
+    "CRICKET",
+    "GOLF",
+    "POLO",
+    "SQUASH"
+   ],
+   "MANIA": [
+    "BUG",
+    "CRAZE",
+    "FAD",
+    "FEVER"
+   ],
+   "SINGLE ANIMAL IN A CREATIVELY SPELLED BAND NAME": [
+    "BEETLE",
+    "BIRD",
+    "GORILLA",
+    "MONKEY"
+   ]
+  }
+ },
+ {
+  "pid": "2025-08-03",
+  "won": false,
+  "guess": [
+   "COPY",
+   "CRAZE",
+   "FAD",
+   "FEVER"
+  ],
+  "real_group": "MANIA",
+  "real_words": [
+   "BUG",
+   "CRAZE",
+   "FAD",
+   "FEVER"
+  ],
+  "missing": "BUG",
+  "decoy_word": "COPY",
+  "decoy_belongs_to": "EMULATE",
+  "board": {
+   "EMULATE": [
+    "COPY",
+    "ECHO",
+    "MIRROR",
+    "PARROT"
+   ],
+   "SPORTS": [
+    "CRICKET",
+    "GOLF",
+    "POLO",
+    "SQUASH"
+   ],
+   "MANIA": [
+    "BUG",
+    "CRAZE",
+    "FAD",
+    "FEVER"
+   ],
+   "SINGLE ANIMAL IN A CREATIVELY SPELLED BAND NAME": [
+    "BEETLE",
+    "BIRD",
+    "GORILLA",
+    "MONKEY"
+   ]
+  }
+ },
+ {
+  "pid": "2025-08-03",
+  "won": false,
+  "guess": [
+   "BEETLE",
+   "CRAZE",
+   "FAD",
+   "FEVER"
+  ],
+  "real_group": "MANIA",
+  "real_words": [
+   "BUG",
+   "CRAZE",
+   "FAD",
+   "FEVER"
+  ],
+  "missing": "BUG",
+  "decoy_word": "BEETLE",
+  "decoy_belongs_to": "SINGLE ANIMAL IN A CREATIVELY SPELLED BAND NAME",
+  "board": {
+   "EMULATE": [
+    "COPY",
+    "ECHO",
+    "MIRROR",
+    "PARROT"
+   ],
+   "SPORTS": [
+    "CRICKET",
+    "GOLF",
+    "POLO",
+    "SQUASH"
+   ],
+   "MANIA": [
+    "BUG",
+    "CRAZE",
+    "FAD",
+    "FEVER"
+   ],
+   "SINGLE ANIMAL IN A CREATIVELY SPELLED BAND NAME": [
+    "BEETLE",
+    "BIRD",
+    "GORILLA",
+    "MONKEY"
+   ]
+  }
+ },
+ {
+  "pid": "2025-09-09",
+  "won": true,
+  "guess": [
+   "BELT",
+   "BULL",
+   "GULP",
+   "SHOT"
+  ],
+  "real_group": "SWIG",
+  "real_words": [
+   "BELT",
+   "GULP",
+   "SHOT",
+   "SLUG"
+  ],
+  "missing": "SLUG",
+  "decoy_word": "BULL",
+  "decoy_belongs_to": "___DOG",
+  "board": {
+   "FINISHED": [
+    "COMPLETE",
+    "DONE",
+    "OVER",
+    "THROUGH"
+   ],
+   "THINGS WITH SHELLS": [
+    "EGG",
+    "HARD TACO",
+    "M&M",
+    "SNAIL"
+   ],
+   "SWIG": [
+    "BELT",
+    "GULP",
+    "SHOT",
+    "SLUG"
+   ],
+   "___DOG": [
+    "BULL",
+    "LAP",
+    "UNDER",
+    "WATCH"
+   ]
+  }
+ },
+ {
+  "pid": "2025-09-22",
+  "won": false,
+  "guess": [
+   "ARIA",
+   "EXCALIBUR",
+   "LUXOR",
+   "OREO"
+  ],
+  "real_group": "LAS VEGAS CASINO HOTELS",
+  "real_words": [
+   "ARIA",
+   "ENCORE",
+   "EXCALIBUR",
+   "LUXOR"
+  ],
+  "missing": "ENCORE",
+  "decoy_word": "OREO",
+  "decoy_belongs_to": "BLACK-AND-WHITE THINGS",
+  "board": {
+   "BASIC GEOMETRIC CALCULATIONS": [
+    "AREA",
+    "LENGTH",
+    "PERIMETER",
+    "VOLUME"
+   ],
+   "BLACK-AND-WHITE THINGS": [
+    "CROSSWORD",
+    "DOMINO",
+    "ORCA",
+    "OREO"
+   ],
+   "LAS VEGAS CASINO HOTELS": [
+    "ARIA",
+    "ENCORE",
+    "EXCALIBUR",
+    "LUXOR"
+   ],
+   "WORDS THAT SOUND LIKE PLURAL LETTERS": [
+    "ARS",
+    "AYES",
+    "EASE",
+    "OWES"
+   ]
+  }
+ },
+ {
+  "pid": "2025-09-23",
+  "won": false,
+  "guess": [
+   "BRIGHT",
+   "HEATHER",
+   "MERRY",
+   "SUNNY"
+  ],
+  "real_group": "CHEERFUL",
+  "real_words": [
+   "BOUNCY",
+   "BRIGHT",
+   "MERRY",
+   "SUNNY"
+  ],
+  "missing": "BOUNCY",
+  "decoy_word": "HEATHER",
+  "decoy_belongs_to": "TITLE CHARACTERS IN '80S MOVIES",
+  "board": {
+   "CHEERFUL": [
+    "BOUNCY",
+    "BRIGHT",
+    "MERRY",
+    "SUNNY"
+   ],
+   "\"RUBBER BABY BUGGY BUMPER\"": [
+    "BABY",
+    "BUGGY",
+    "BUMPER",
+    "RUBBER"
+   ],
+   "KINDS OF LUGGAGE": [
+    "CARRY-ON",
+    "DUFFEL",
+    "HARD-SHELL",
+    "ROLLER"
+   ],
+   "TITLE CHARACTERS IN '80S MOVIES": [
+    "FERRIS",
+    "HEATHER",
+    "INDIANA",
+    "PEE-WEE"
+   ]
+  }
+ },
+ {
+  "pid": "2025-09-23",
+  "won": false,
+  "guess": [
+   "BABY",
+   "BRIGHT",
+   "MERRY",
+   "SUNNY"
+  ],
+  "real_group": "CHEERFUL",
+  "real_words": [
+   "BOUNCY",
+   "BRIGHT",
+   "MERRY",
+   "SUNNY"
+  ],
+  "missing": "BOUNCY",
+  "decoy_word": "BABY",
+  "decoy_belongs_to": "\"RUBBER BABY BUGGY BUMPER\"",
+  "board": {
+   "CHEERFUL": [
+    "BOUNCY",
+    "BRIGHT",
+    "MERRY",
+    "SUNNY"
+   ],
+   "\"RUBBER BABY BUGGY BUMPER\"": [
+    "BABY",
+    "BUGGY",
+    "BUMPER",
+    "RUBBER"
+   ],
+   "KINDS OF LUGGAGE": [
+    "CARRY-ON",
+    "DUFFEL",
+    "HARD-SHELL",
+    "ROLLER"
+   ],
+   "TITLE CHARACTERS IN '80S MOVIES": [
+    "FERRIS",
+    "HEATHER",
+    "INDIANA",
+    "PEE-WEE"
+   ]
+  }
+ },
+ {
+  "pid": "2025-09-23",
+  "won": false,
+  "guess": [
+   "BUMPER",
+   "CARRY-ON",
+   "DUFFEL",
+   "HARD-SHELL"
+  ],
+  "real_group": "KINDS OF LUGGAGE",
+  "real_words": [
+   "CARRY-ON",
+   "DUFFEL",
+   "HARD-SHELL",
+   "ROLLER"
+  ],
+  "missing": "ROLLER",
+  "decoy_word": "BUMPER",
+  "decoy_belongs_to": "\"RUBBER BABY BUGGY BUMPER\"",
+  "board": {
+   "CHEERFUL": [
+    "BOUNCY",
+    "BRIGHT",
+    "MERRY",
+    "SUNNY"
+   ],
+   "\"RUBBER BABY BUGGY BUMPER\"": [
+    "BABY",
+    "BUGGY",
+    "BUMPER",
+    "RUBBER"
+   ],
+   "KINDS OF LUGGAGE": [
+    "CARRY-ON",
+    "DUFFEL",
+    "HARD-SHELL",
+    "ROLLER"
+   ],
+   "TITLE CHARACTERS IN '80S MOVIES": [
+    "FERRIS",
+    "HEATHER",
+    "INDIANA",
+    "PEE-WEE"
+   ]
+  }
+ },
+ {
+  "pid": "2025-09-24",
+  "won": false,
+  "guess": [
+   "BRAIN",
+   "POTATO",
+   "TALK",
+   "TOOTH"
+  ],
+  "real_group": "SWEET ___",
+  "real_words": [
+   "POTATO",
+   "SIXTEEN",
+   "TALK",
+   "TOOTH"
+  ],
+  "missing": "SIXTEEN",
+  "decoy_word": "BRAIN",
+  "decoy_belongs_to": "WRINKLY THINGS",
+  "board": {
+   "MOVIE": [
+    "FEATURE",
+    "FILM",
+    "FLICK",
+    "PICTURE"
+   ],
+   "STREW": [
+    "LITTER",
+    "PEPPER",
+    "SCATTER",
+    "SPRINKLE"
+   ],
+   "WRINKLY THINGS": [
+    "BRAIN",
+    "CREPE PAPER",
+    "PRUNE",
+    "SHAR PEI"
+   ],
+   "SWEET ___": [
+    "POTATO",
+    "SIXTEEN",
+    "TALK",
+    "TOOTH"
+   ]
+  }
+ },
+ {
+  "pid": "2025-09-24",
+  "won": false,
+  "guess": [
+   "POTATO",
+   "PRUNE",
+   "TALK",
+   "TOOTH"
+  ],
+  "real_group": "SWEET ___",
+  "real_words": [
+   "POTATO",
+   "SIXTEEN",
+   "TALK",
+   "TOOTH"
+  ],
+  "missing": "SIXTEEN",
+  "decoy_word": "PRUNE",
+  "decoy_belongs_to": "WRINKLY THINGS",
+  "board": {
+   "MOVIE": [
+    "FEATURE",
+    "FILM",
+    "FLICK",
+    "PICTURE"
+   ],
+   "STREW": [
+    "LITTER",
+    "PEPPER",
+    "SCATTER",
+    "SPRINKLE"
+   ],
+   "WRINKLY THINGS": [
+    "BRAIN",
+    "CREPE PAPER",
+    "PRUNE",
+    "SHAR PEI"
+   ],
+   "SWEET ___": [
+    "POTATO",
+    "SIXTEEN",
+    "TALK",
+    "TOOTH"
+   ]
+  }
+ },
+ {
+  "pid": "2025-10-22",
+  "won": false,
+  "guess": [
+   "ELECTRIC",
+   "FIRE",
+   "GAS",
+   "WATER"
+  ],
+  "real_group": "UTILITIES",
+  "real_words": [
+   "ELECTRIC",
+   "GAS",
+   "TELEPHONE",
+   "WATER"
+  ],
+  "missing": "TELEPHONE",
+  "decoy_word": "FIRE",
+  "decoy_belongs_to": "KINDS OF ANTS",
+  "board": {
+   "UTILITIES": [
+    "ELECTRIC",
+    "GAS",
+    "TELEPHONE",
+    "WATER"
+   ],
+   "ADAPT TO FIT ONE'S NEEDS": [
+    "FASHION",
+    "MOLD",
+    "SHAPE",
+    "TAILOR"
+   ],
+   "KINDS OF ANTS": [
+    "ARMY",
+    "CARPENTER",
+    "FIRE",
+    "PHARAOH"
+   ],
+   "COPY___": [
+    "CAT",
+    "PASTA",
+    "RIGHT",
+    "WRITER"
+   ]
+  }
+ },
+ {
+  "pid": "2025-10-22",
+  "won": false,
+  "guess": [
+   "ARMY",
+   "ELECTRIC",
+   "GAS",
+   "WATER"
+  ],
+  "real_group": "UTILITIES",
+  "real_words": [
+   "ELECTRIC",
+   "GAS",
+   "TELEPHONE",
+   "WATER"
+  ],
+  "missing": "TELEPHONE",
+  "decoy_word": "ARMY",
+  "decoy_belongs_to": "KINDS OF ANTS",
+  "board": {
+   "UTILITIES": [
+    "ELECTRIC",
+    "GAS",
+    "TELEPHONE",
+    "WATER"
+   ],
+   "ADAPT TO FIT ONE'S NEEDS": [
+    "FASHION",
+    "MOLD",
+    "SHAPE",
+    "TAILOR"
+   ],
+   "KINDS OF ANTS": [
+    "ARMY",
+    "CARPENTER",
+    "FIRE",
+    "PHARAOH"
+   ],
+   "COPY___": [
+    "CAT",
+    "PASTA",
+    "RIGHT",
+    "WRITER"
+   ]
+  }
+ },
+ {
+  "pid": "2025-10-25",
+  "won": false,
+  "guess": [
+   "CAPOTE",
+   "GRANT",
+   "LINCOLN",
+   "RAY"
+  ],
+  "real_group": "BEST ACTOR-WINNING BIOPICS",
+  "real_words": [
+   "CAPOTE",
+   "LINCOLN",
+   "MILK",
+   "RAY"
+  ],
+  "missing": "MILK",
+  "decoy_word": "GRANT",
+  "decoy_belongs_to": "CONFER",
+  "board": {
+   "SWINDLE": [
+    "FLEECE",
+    "HOSE",
+    "HUSTLE",
+    "SHAFT"
+   ],
+   "DIGITAL WATCH FEATURES": [
+    "ALARM",
+    "DATE",
+    "LIGHT",
+    "STOPWATCH"
+   ],
+   "CONFER": [
+    "ACCORD",
+    "AWARD",
+    "GRANT",
+    "VEST"
+   ],
+   "BEST ACTOR-WINNING BIOPICS": [
+    "CAPOTE",
+    "LINCOLN",
+    "MILK",
+    "RAY"
+   ]
+  }
+ },
+ {
+  "pid": "2025-10-29",
+  "won": false,
+  "guess": [
+   "ABECEDARIUM",
+   "SEITAN",
+   "SEYCHELLES",
+   "S\u00c9ANCE"
+  ],
+  "real_group": "WORDS STARTING WITH THE \u201cSAY\u201d SOUND",
+  "real_words": [
+   "SACRUM",
+   "SEITAN",
+   "SEYCHELLES",
+   "S\u00c9ANCE"
+  ],
+  "missing": "SACRUM",
+  "decoy_word": "ABECEDARIUM",
+  "decoy_belongs_to": "THINGS FEATURING LETTERS A THROUGH Z",
+  "board": {
+   "FORTITUDE": [
+    "BACKBONE",
+    "COURAGE",
+    "HEART",
+    "SPIRIT"
+   ],
+   "CHANNEL": [
+    "MEDIUM",
+    "OUTLET",
+    "PLATFORM",
+    "VENUE"
+   ],
+   "WORDS STARTING WITH THE \u201cSAY\u201d SOUND": [
+    "SACRUM",
+    "SEITAN",
+    "SEYCHELLES",
+    "S\u00c9ANCE"
+   ],
+   "THINGS FEATURING LETTERS A THROUGH Z": [
+    "ABECEDARIUM",
+    "COMPUTER KEYBOARD",
+    "OUIJA BOARD",
+    "SCRABBLE"
+   ]
+  }
+ },
+ {
+  "pid": "2025-10-29",
+  "won": false,
+  "guess": [
+   "ABECEDARIUM",
+   "SACRUM",
+   "SEITAN",
+   "S\u00c9ANCE"
+  ],
+  "real_group": "WORDS STARTING WITH THE \u201cSAY\u201d SOUND",
+  "real_words": [
+   "SACRUM",
+   "SEITAN",
+   "SEYCHELLES",
+   "S\u00c9ANCE"
+  ],
+  "missing": "SEYCHELLES",
+  "decoy_word": "ABECEDARIUM",
+  "decoy_belongs_to": "THINGS FEATURING LETTERS A THROUGH Z",
+  "board": {
+   "FORTITUDE": [
+    "BACKBONE",
+    "COURAGE",
+    "HEART",
+    "SPIRIT"
+   ],
+   "CHANNEL": [
+    "MEDIUM",
+    "OUTLET",
+    "PLATFORM",
+    "VENUE"
+   ],
+   "WORDS STARTING WITH THE \u201cSAY\u201d SOUND": [
+    "SACRUM",
+    "SEITAN",
+    "SEYCHELLES",
+    "S\u00c9ANCE"
+   ],
+   "THINGS FEATURING LETTERS A THROUGH Z": [
+    "ABECEDARIUM",
+    "COMPUTER KEYBOARD",
+    "OUIJA BOARD",
+    "SCRABBLE"
+   ]
+  }
+ },
+ {
+  "pid": "2025-11-02",
+  "won": false,
+  "guess": [
+   "CRAMP",
+   "REDDEN",
+   "SAG",
+   "SWEAT"
+  ],
+  "real_group": "SHOW SIGNS OF PHYSICAL EXERTION",
+  "real_words": [
+   "CRAMP",
+   "PANT",
+   "REDDEN",
+   "SWEAT"
+  ],
+  "missing": "PANT",
+  "decoy_word": "SAG",
+  "decoy_belongs_to": "STARTS OF ZODIAC SIGNS",
+  "board": {
+   "GOODS TO BE TRANSPORTED": [
+    "CARGO",
+    "FREIGHT",
+    "HAUL",
+    "LOAD"
+   ],
+   "LIGHT BROWN SHADES": [
+    "CAMEL",
+    "FAWN",
+    "KHAKI",
+    "TAN"
+   ],
+   "SHOW SIGNS OF PHYSICAL EXERTION": [
+    "CRAMP",
+    "PANT",
+    "REDDEN",
+    "SWEAT"
+   ],
+   "STARTS OF ZODIAC SIGNS": [
+    "AQUA",
+    "CAPRI",
+    "GEM",
+    "SAG"
+   ]
+  }
+ },
+ {
+  "pid": "2025-11-02",
+  "won": false,
+  "guess": [
+   "CRAMP",
+   "FAWN",
+   "REDDEN",
+   "SWEAT"
+  ],
+  "real_group": "SHOW SIGNS OF PHYSICAL EXERTION",
+  "real_words": [
+   "CRAMP",
+   "PANT",
+   "REDDEN",
+   "SWEAT"
+  ],
+  "missing": "PANT",
+  "decoy_word": "FAWN",
+  "decoy_belongs_to": "LIGHT BROWN SHADES",
+  "board": {
+   "GOODS TO BE TRANSPORTED": [
+    "CARGO",
+    "FREIGHT",
+    "HAUL",
+    "LOAD"
+   ],
+   "LIGHT BROWN SHADES": [
+    "CAMEL",
+    "FAWN",
+    "KHAKI",
+    "TAN"
+   ],
+   "SHOW SIGNS OF PHYSICAL EXERTION": [
+    "CRAMP",
+    "PANT",
+    "REDDEN",
+    "SWEAT"
+   ],
+   "STARTS OF ZODIAC SIGNS": [
+    "AQUA",
+    "CAPRI",
+    "GEM",
+    "SAG"
+   ]
+  }
+ },
+ {
+  "pid": "2025-11-03",
+  "won": false,
+  "guess": [
+   "FUNKY CHICKEN",
+   "JUMBO SHRIMP",
+   "MARASCHINO CHERRY",
+   "SEA MONKEY"
+  ],
+  "real_group": "ENDING WITH ANIMALS",
+  "real_words": [
+   "DARK HORSE",
+   "FUNKY CHICKEN",
+   "JUMBO SHRIMP",
+   "SEA MONKEY"
+  ],
+  "missing": "DARK HORSE",
+  "decoy_word": "MARASCHINO CHERRY",
+  "decoy_belongs_to": "THINGS THAT ARE RED",
+  "board": {
+   "THINGS THAT ARE RED": [
+    "CLOWN NOSE",
+    "FIRE ENGINE",
+    "MARASCHINO CHERRY",
+    "STOP SIGN"
+   ],
+   "THINGS FILLED WITH AIR": [
+    "BALLOON ANIMAL",
+    "BOUNCY CASTLE",
+    "WATER WINGS",
+    "WHOOPEE CUSHION"
+   ],
+   "THINGS WITH A LOT OF PIECES": [
+    "JIGSAW PUZZLE",
+    "LEGO SET",
+    "LITE-BRITE",
+    "PICK-UP STICKS"
+   ],
+   "ENDING WITH ANIMALS": [
+    "DARK HORSE",
+    "FUNKY CHICKEN",
+    "JUMBO SHRIMP",
+    "SEA MONKEY"
+   ]
+  }
+ },
+ {
+  "pid": "2025-11-09",
+  "won": false,
+  "guess": [
+   "CRONUT",
+   "LUNAR",
+   "NOODLE",
+   "PUFNSTUF"
+  ],
+  "real_group": "STARTING WITH BIRD HOMOPHONES",
+  "real_words": [
+   "CRANIUM",
+   "CRONUT",
+   "LUNAR",
+   "PUFNSTUF"
+  ],
+  "missing": "CRANIUM",
+  "decoy_word": "NOODLE",
+  "decoy_belongs_to": "PONDER",
+  "board": {
+   "PERSONAL GROOMING ITEMS": [
+    "BRUSH",
+    "MIRROR",
+    "NAIL FILE",
+    "TWEEZERS"
+   ],
+   "PACKED": [
+    "COMPACT",
+    "DENSE",
+    "THICK",
+    "TIGHT"
+   ],
+   "PONDER": [
+    "DELIBERATE",
+    "MUSE",
+    "NOODLE",
+    "REFLECT"
+   ],
+   "STARTING WITH BIRD HOMOPHONES": [
+    "CRANIUM",
+    "CRONUT",
+    "LUNAR",
+    "PUFNSTUF"
+   ]
+  }
+ },
+ {
+  "pid": "2025-11-09",
+  "won": false,
+  "guess": [
+   "CRANIUM",
+   "CRONUT",
+   "NOODLE",
+   "PUFNSTUF"
+  ],
+  "real_group": "STARTING WITH BIRD HOMOPHONES",
+  "real_words": [
+   "CRANIUM",
+   "CRONUT",
+   "LUNAR",
+   "PUFNSTUF"
+  ],
+  "missing": "LUNAR",
+  "decoy_word": "NOODLE",
+  "decoy_belongs_to": "PONDER",
+  "board": {
+   "PERSONAL GROOMING ITEMS": [
+    "BRUSH",
+    "MIRROR",
+    "NAIL FILE",
+    "TWEEZERS"
+   ],
+   "PACKED": [
+    "COMPACT",
+    "DENSE",
+    "THICK",
+    "TIGHT"
+   ],
+   "PONDER": [
+    "DELIBERATE",
+    "MUSE",
+    "NOODLE",
+    "REFLECT"
+   ],
+   "STARTING WITH BIRD HOMOPHONES": [
+    "CRANIUM",
+    "CRONUT",
+    "LUNAR",
+    "PUFNSTUF"
+   ]
+  }
+ },
+ {
+  "pid": "2025-11-09",
+  "won": false,
+  "guess": [
+   "DELIBERATE",
+   "MUSE",
+   "PUFNSTUF",
+   "REFLECT"
+  ],
+  "real_group": "PONDER",
+  "real_words": [
+   "DELIBERATE",
+   "MUSE",
+   "NOODLE",
+   "REFLECT"
+  ],
+  "missing": "NOODLE",
+  "decoy_word": "PUFNSTUF",
+  "decoy_belongs_to": "STARTING WITH BIRD HOMOPHONES",
+  "board": {
+   "PERSONAL GROOMING ITEMS": [
+    "BRUSH",
+    "MIRROR",
+    "NAIL FILE",
+    "TWEEZERS"
+   ],
+   "PACKED": [
+    "COMPACT",
+    "DENSE",
+    "THICK",
+    "TIGHT"
+   ],
+   "PONDER": [
+    "DELIBERATE",
+    "MUSE",
+    "NOODLE",
+    "REFLECT"
+   ],
+   "STARTING WITH BIRD HOMOPHONES": [
+    "CRANIUM",
+    "CRONUT",
+    "LUNAR",
+    "PUFNSTUF"
+   ]
+  }
+ },
+ {
+  "pid": "2025-11-16",
+  "won": false,
+  "guess": [
+   "AVENUE",
+   "PARKING",
+   "PEDESTRIAN",
+   "RAILROAD"
+  ],
+  "real_group": "WORDS ON MONOPOLY SQUARES",
+  "real_words": [
+   "AVENUE",
+   "PARKING",
+   "RAILROAD",
+   "TAX"
+  ],
+  "missing": "TAX",
+  "decoy_word": "PEDESTRIAN",
+  "decoy_belongs_to": "RUN-OF-THE-MILL",
+  "board": {
+   "TECHNIQUE": [
+    "APPROACH",
+    "METHOD",
+    "PHILOSOPHY",
+    "SCHOOL"
+   ],
+   "RUN-OF-THE-MILL": [
+    "BANAL",
+    "EVERYDAY",
+    "HUMDRUM",
+    "PEDESTRIAN"
+   ],
+   "STRIPY THINGS": [
+    "BARCODE",
+    "IBM LOGO",
+    "RUGBY SHIRT",
+    "ZEBRA"
+   ],
+   "WORDS ON MONOPOLY SQUARES": [
+    "AVENUE",
+    "PARKING",
+    "RAILROAD",
+    "TAX"
+   ]
+  }
+ },
+ {
+  "pid": "2025-11-16",
+  "won": false,
+  "guess": [
+   "APPROACH",
+   "EVERYDAY",
+   "METHOD",
+   "PHILOSOPHY"
+  ],
+  "real_group": "TECHNIQUE",
+  "real_words": [
+   "APPROACH",
+   "METHOD",
+   "PHILOSOPHY",
+   "SCHOOL"
+  ],
+  "missing": "SCHOOL",
+  "decoy_word": "EVERYDAY",
+  "decoy_belongs_to": "RUN-OF-THE-MILL",
+  "board": {
+   "TECHNIQUE": [
+    "APPROACH",
+    "METHOD",
+    "PHILOSOPHY",
+    "SCHOOL"
+   ],
+   "RUN-OF-THE-MILL": [
+    "BANAL",
+    "EVERYDAY",
+    "HUMDRUM",
+    "PEDESTRIAN"
+   ],
+   "STRIPY THINGS": [
+    "BARCODE",
+    "IBM LOGO",
+    "RUGBY SHIRT",
+    "ZEBRA"
+   ],
+   "WORDS ON MONOPOLY SQUARES": [
+    "AVENUE",
+    "PARKING",
+    "RAILROAD",
+    "TAX"
+   ]
+  }
+ },
+ {
+  "pid": "2025-11-16",
+  "won": false,
+  "guess": [
+   "BANAL",
+   "EVERYDAY",
+   "HUMDRUM",
+   "TAX"
+  ],
+  "real_group": "RUN-OF-THE-MILL",
+  "real_words": [
+   "BANAL",
+   "EVERYDAY",
+   "HUMDRUM",
+   "PEDESTRIAN"
+  ],
+  "missing": "PEDESTRIAN",
+  "decoy_word": "TAX",
+  "decoy_belongs_to": "WORDS ON MONOPOLY SQUARES",
+  "board": {
+   "TECHNIQUE": [
+    "APPROACH",
+    "METHOD",
+    "PHILOSOPHY",
+    "SCHOOL"
+   ],
+   "RUN-OF-THE-MILL": [
+    "BANAL",
+    "EVERYDAY",
+    "HUMDRUM",
+    "PEDESTRIAN"
+   ],
+   "STRIPY THINGS": [
+    "BARCODE",
+    "IBM LOGO",
+    "RUGBY SHIRT",
+    "ZEBRA"
+   ],
+   "WORDS ON MONOPOLY SQUARES": [
+    "AVENUE",
+    "PARKING",
+    "RAILROAD",
+    "TAX"
+   ]
+  }
+ },
+ {
+  "pid": "2025-11-16",
+  "won": false,
+  "guess": [
+   "AVENUE",
+   "PARKING",
+   "RAILROAD",
+   "SCHOOL"
+  ],
+  "real_group": "WORDS ON MONOPOLY SQUARES",
+  "real_words": [
+   "AVENUE",
+   "PARKING",
+   "RAILROAD",
+   "TAX"
+  ],
+  "missing": "TAX",
+  "decoy_word": "SCHOOL",
+  "decoy_belongs_to": "TECHNIQUE",
+  "board": {
+   "TECHNIQUE": [
+    "APPROACH",
+    "METHOD",
+    "PHILOSOPHY",
+    "SCHOOL"
+   ],
+   "RUN-OF-THE-MILL": [
+    "BANAL",
+    "EVERYDAY",
+    "HUMDRUM",
+    "PEDESTRIAN"
+   ],
+   "STRIPY THINGS": [
+    "BARCODE",
+    "IBM LOGO",
+    "RUGBY SHIRT",
+    "ZEBRA"
+   ],
+   "WORDS ON MONOPOLY SQUARES": [
+    "AVENUE",
+    "PARKING",
+    "RAILROAD",
+    "TAX"
+   ]
+  }
+ },
+ {
+  "pid": "2026-01-03",
+  "won": false,
+  "guess": [
+   "JEAN",
+   "OVERALL",
+   "SLACK",
+   "WORK"
+  ],
+  "real_group": "LEGWEAR IN THE SINGULAR",
+  "real_words": [
+   "JEAN",
+   "JOGGER",
+   "OVERALL",
+   "SLACK"
+  ],
+  "missing": "JOGGER",
+  "decoy_word": "WORK",
+  "decoy_belongs_to": "RIHANNA #1 HITS",
+  "board": {
+   "ARMY RANKS": [
+    "CAPTAIN",
+    "GENERAL",
+    "MAJOR",
+    "PRIVATE"
+   ],
+   "LEGWEAR IN THE SINGULAR": [
+    "JEAN",
+    "JOGGER",
+    "OVERALL",
+    "SLACK"
+   ],
+   "RIHANNA #1 HITS": [
+    "DIAMONDS",
+    "SOS",
+    "UMBRELLA",
+    "WORK"
+   ],
+   "WET ___": [
+    "BAR",
+    "BLANKET",
+    "NURSE",
+    "WILLY"
+   ]
+  }
+ },
+ {
+  "pid": "2026-01-03",
+  "won": false,
+  "guess": [
+   "BAR",
+   "DIAMONDS",
+   "SOS",
+   "UMBRELLA"
+  ],
+  "real_group": "RIHANNA #1 HITS",
+  "real_words": [
+   "DIAMONDS",
+   "SOS",
+   "UMBRELLA",
+   "WORK"
+  ],
+  "missing": "WORK",
+  "decoy_word": "BAR",
+  "decoy_belongs_to": "WET ___",
+  "board": {
+   "ARMY RANKS": [
+    "CAPTAIN",
+    "GENERAL",
+    "MAJOR",
+    "PRIVATE"
+   ],
+   "LEGWEAR IN THE SINGULAR": [
+    "JEAN",
+    "JOGGER",
+    "OVERALL",
+    "SLACK"
+   ],
+   "RIHANNA #1 HITS": [
+    "DIAMONDS",
+    "SOS",
+    "UMBRELLA",
+    "WORK"
+   ],
+   "WET ___": [
+    "BAR",
+    "BLANKET",
+    "NURSE",
+    "WILLY"
+   ]
+  }
+ },
+ {
+  "pid": "2026-01-03",
+  "won": false,
+  "guess": [
+   "DIAMONDS",
+   "SOS",
+   "UMBRELLA",
+   "WILLY"
+  ],
+  "real_group": "RIHANNA #1 HITS",
+  "real_words": [
+   "DIAMONDS",
+   "SOS",
+   "UMBRELLA",
+   "WORK"
+  ],
+  "missing": "WORK",
+  "decoy_word": "WILLY",
+  "decoy_belongs_to": "WET ___",
+  "board": {
+   "ARMY RANKS": [
+    "CAPTAIN",
+    "GENERAL",
+    "MAJOR",
+    "PRIVATE"
+   ],
+   "LEGWEAR IN THE SINGULAR": [
+    "JEAN",
+    "JOGGER",
+    "OVERALL",
+    "SLACK"
+   ],
+   "RIHANNA #1 HITS": [
+    "DIAMONDS",
+    "SOS",
+    "UMBRELLA",
+    "WORK"
+   ],
+   "WET ___": [
+    "BAR",
+    "BLANKET",
+    "NURSE",
+    "WILLY"
+   ]
+  }
+ },
+ {
+  "pid": "2026-01-18",
+  "won": true,
+  "guess": [
+   "FEATHERS",
+   "PECK",
+   "WEBBING",
+   "WINGS"
+  ],
+  "real_group": "FEATURES OF A DUCK",
+  "real_words": [
+   "BILL",
+   "FEATHERS",
+   "WEBBING",
+   "WINGS"
+  ],
+  "missing": "BILL",
+  "decoy_word": "PECK",
+  "decoy_belongs_to": "CLASSIC HOLLYWOOD ACTORS",
+  "board": {
+   "FEATURES OF A DUCK": [
+    "BILL",
+    "FEATHERS",
+    "WEBBING",
+    "WINGS"
+   ],
+   "DESTROY": [
+    "BREAK",
+    "DAMAGE",
+    "TOTAL",
+    "WRECK"
+   ],
+   "FOUND ON A BOOK JACKET": [
+    "AUTHOR",
+    "QUOTE",
+    "SYNOPSIS",
+    "TITLE"
+   ],
+   "CLASSIC HOLLYWOOD ACTORS": [
+    "COOPER",
+    "GRANT",
+    "PECK",
+    "PRICE"
+   ]
+  }
+ },
+ {
+  "pid": "2026-01-18",
+  "won": true,
+  "guess": [
+   "COOPER",
+   "FEATHERS",
+   "WEBBING",
+   "WINGS"
+  ],
+  "real_group": "FEATURES OF A DUCK",
+  "real_words": [
+   "BILL",
+   "FEATHERS",
+   "WEBBING",
+   "WINGS"
+  ],
+  "missing": "BILL",
+  "decoy_word": "COOPER",
+  "decoy_belongs_to": "CLASSIC HOLLYWOOD ACTORS",
+  "board": {
+   "FEATURES OF A DUCK": [
+    "BILL",
+    "FEATHERS",
+    "WEBBING",
+    "WINGS"
+   ],
+   "DESTROY": [
+    "BREAK",
+    "DAMAGE",
+    "TOTAL",
+    "WRECK"
+   ],
+   "FOUND ON A BOOK JACKET": [
+    "AUTHOR",
+    "QUOTE",
+    "SYNOPSIS",
+    "TITLE"
+   ],
+   "CLASSIC HOLLYWOOD ACTORS": [
+    "COOPER",
+    "GRANT",
+    "PECK",
+    "PRICE"
+   ]
+  }
+ },
+ {
+  "pid": "2026-02-17",
+  "won": false,
+  "guess": [
+   "BOMBAY",
+   "HOISIN",
+   "PLUM",
+   "SOY"
+  ],
+  "real_group": "SAUCES IN CHINESE CUISINE",
+  "real_words": [
+   "HOISIN",
+   "OYSTER",
+   "PLUM",
+   "SOY"
+  ],
+  "missing": "OYSTER",
+  "decoy_word": "BOMBAY",
+  "decoy_belongs_to": "STARTING WITH SYNONYMS FOR \"DUD\"",
+  "board": {
+   "ZOOM": [
+    "DART",
+    "FLASH",
+    "SPEED",
+    "ZIP"
+   ],
+   "SAUCES IN CHINESE CUISINE": [
+    "HOISIN",
+    "OYSTER",
+    "PLUM",
+    "SOY"
+   ],
+   "RIFFLE (THROUGH)": [
+    "FLIP",
+    "LEAF",
+    "SKIM",
+    "THUMB"
+   ],
+   "STARTING WITH SYNONYMS FOR \"DUD\"": [
+    "BOMBAY",
+    "BUSTLE",
+    "FLOPPY",
+    "MISSUS"
+   ]
+  }
+ },
+ {
+  "pid": "2026-02-17",
+  "won": false,
+  "guess": [
+   "BOMBAY",
+   "HOISIN",
+   "OYSTER",
+   "SOY"
+  ],
+  "real_group": "SAUCES IN CHINESE CUISINE",
+  "real_words": [
+   "HOISIN",
+   "OYSTER",
+   "PLUM",
+   "SOY"
+  ],
+  "missing": "PLUM",
+  "decoy_word": "BOMBAY",
+  "decoy_belongs_to": "STARTING WITH SYNONYMS FOR \"DUD\"",
+  "board": {
+   "ZOOM": [
+    "DART",
+    "FLASH",
+    "SPEED",
+    "ZIP"
+   ],
+   "SAUCES IN CHINESE CUISINE": [
+    "HOISIN",
+    "OYSTER",
+    "PLUM",
+    "SOY"
+   ],
+   "RIFFLE (THROUGH)": [
+    "FLIP",
+    "LEAF",
+    "SKIM",
+    "THUMB"
+   ],
+   "STARTING WITH SYNONYMS FOR \"DUD\"": [
+    "BOMBAY",
+    "BUSTLE",
+    "FLOPPY",
+    "MISSUS"
+   ]
+  }
+ },
+ {
+  "pid": "2026-02-17",
+  "won": false,
+  "guess": [
+   "BOMBAY",
+   "HOISIN",
+   "OYSTER",
+   "PLUM"
+  ],
+  "real_group": "SAUCES IN CHINESE CUISINE",
+  "real_words": [
+   "HOISIN",
+   "OYSTER",
+   "PLUM",
+   "SOY"
+  ],
+  "missing": "SOY",
+  "decoy_word": "BOMBAY",
+  "decoy_belongs_to": "STARTING WITH SYNONYMS FOR \"DUD\"",
+  "board": {
+   "ZOOM": [
+    "DART",
+    "FLASH",
+    "SPEED",
+    "ZIP"
+   ],
+   "SAUCES IN CHINESE CUISINE": [
+    "HOISIN",
+    "OYSTER",
+    "PLUM",
+    "SOY"
+   ],
+   "RIFFLE (THROUGH)": [
+    "FLIP",
+    "LEAF",
+    "SKIM",
+    "THUMB"
+   ],
+   "STARTING WITH SYNONYMS FOR \"DUD\"": [
+    "BOMBAY",
+    "BUSTLE",
+    "FLOPPY",
+    "MISSUS"
+   ]
+  }
+ },
+ {
+  "pid": "2026-02-20",
+  "won": false,
+  "guess": [
+   "BOOT",
+   "IRON",
+   "SOCKET",
+   "THIMBLE"
+  ],
+  "real_group": "ORIGINAL MONOPOLY TOKENS",
+  "real_words": [
+   "BOOT",
+   "IRON",
+   "THIMBLE",
+   "TOP HAT"
+  ],
+  "missing": "TOP HAT",
+  "decoy_word": "SOCKET",
+  "decoy_belongs_to": "WHAT \"JACK\" MIGHT REFER TO",
+  "board": {
+   "QUICK FIX": [
+    "EASY ANSWER",
+    "MAGIC WAND",
+    "PANACEA",
+    "SILVER BULLET"
+   ],
+   "ASSOCIATED WITH THE MOON": [
+    "ECLIPSE",
+    "GREEN CHEESE",
+    "TIDE",
+    "WEREWOLF"
+   ],
+   "ORIGINAL MONOPOLY TOKENS": [
+    "BOOT",
+    "IRON",
+    "THIMBLE",
+    "TOP HAT"
+   ],
+   "WHAT \"JACK\" MIGHT REFER TO": [
+    "CHEESE",
+    "DONKEY",
+    "PLAYING CARD",
+    "SOCKET"
+   ]
+  }
+ },
+ {
+  "pid": "2026-02-20",
+  "won": false,
+  "guess": [
+   "BOOT",
+   "SOCKET",
+   "THIMBLE",
+   "TOP HAT"
+  ],
+  "real_group": "ORIGINAL MONOPOLY TOKENS",
+  "real_words": [
+   "BOOT",
+   "IRON",
+   "THIMBLE",
+   "TOP HAT"
+  ],
+  "missing": "IRON",
+  "decoy_word": "SOCKET",
+  "decoy_belongs_to": "WHAT \"JACK\" MIGHT REFER TO",
+  "board": {
+   "QUICK FIX": [
+    "EASY ANSWER",
+    "MAGIC WAND",
+    "PANACEA",
+    "SILVER BULLET"
+   ],
+   "ASSOCIATED WITH THE MOON": [
+    "ECLIPSE",
+    "GREEN CHEESE",
+    "TIDE",
+    "WEREWOLF"
+   ],
+   "ORIGINAL MONOPOLY TOKENS": [
+    "BOOT",
+    "IRON",
+    "THIMBLE",
+    "TOP HAT"
+   ],
+   "WHAT \"JACK\" MIGHT REFER TO": [
+    "CHEESE",
+    "DONKEY",
+    "PLAYING CARD",
+    "SOCKET"
+   ]
+  }
+ },
+ {
+  "pid": "2026-02-20",
+  "won": false,
+  "guess": [
+   "IRON",
+   "SOCKET",
+   "THIMBLE",
+   "TOP HAT"
+  ],
+  "real_group": "ORIGINAL MONOPOLY TOKENS",
+  "real_words": [
+   "BOOT",
+   "IRON",
+   "THIMBLE",
+   "TOP HAT"
+  ],
+  "missing": "BOOT",
+  "decoy_word": "SOCKET",
+  "decoy_belongs_to": "WHAT \"JACK\" MIGHT REFER TO",
+  "board": {
+   "QUICK FIX": [
+    "EASY ANSWER",
+    "MAGIC WAND",
+    "PANACEA",
+    "SILVER BULLET"
+   ],
+   "ASSOCIATED WITH THE MOON": [
+    "ECLIPSE",
+    "GREEN CHEESE",
+    "TIDE",
+    "WEREWOLF"
+   ],
+   "ORIGINAL MONOPOLY TOKENS": [
+    "BOOT",
+    "IRON",
+    "THIMBLE",
+    "TOP HAT"
+   ],
+   "WHAT \"JACK\" MIGHT REFER TO": [
+    "CHEESE",
+    "DONKEY",
+    "PLAYING CARD",
+    "SOCKET"
+   ]
+  }
+ },
+ {
+  "pid": "2026-02-20",
+  "won": false,
+  "guess": [
+   "BOOT",
+   "IRON",
+   "SOCKET",
+   "TOP HAT"
+  ],
+  "real_group": "ORIGINAL MONOPOLY TOKENS",
+  "real_words": [
+   "BOOT",
+   "IRON",
+   "THIMBLE",
+   "TOP HAT"
+  ],
+  "missing": "THIMBLE",
+  "decoy_word": "SOCKET",
+  "decoy_belongs_to": "WHAT \"JACK\" MIGHT REFER TO",
+  "board": {
+   "QUICK FIX": [
+    "EASY ANSWER",
+    "MAGIC WAND",
+    "PANACEA",
+    "SILVER BULLET"
+   ],
+   "ASSOCIATED WITH THE MOON": [
+    "ECLIPSE",
+    "GREEN CHEESE",
+    "TIDE",
+    "WEREWOLF"
+   ],
+   "ORIGINAL MONOPOLY TOKENS": [
+    "BOOT",
+    "IRON",
+    "THIMBLE",
+    "TOP HAT"
+   ],
+   "WHAT \"JACK\" MIGHT REFER TO": [
+    "CHEESE",
+    "DONKEY",
+    "PLAYING CARD",
+    "SOCKET"
+   ]
+  }
+ },
+ {
+  "pid": "2026-03-03",
+  "won": false,
+  "guess": [
+   "DIPPER",
+   "HANGER",
+   "HOOK",
+   "SHELF"
+  ],
+  "real_group": "SEEN IN A CLOSET",
+  "real_words": [
+   "HANGER",
+   "HOOK",
+   "ROD",
+   "SHELF"
+  ],
+  "missing": "ROD",
+  "decoy_word": "DIPPER",
+  "decoy_belongs_to": "\"BIG\" THINGS",
+  "board": {
+   "\"BIG\" THINGS": [
+    "APPLE",
+    "BROTHER",
+    "DIPPER",
+    "MAC"
+   ],
+   "BE ADJACENT TO": [
+    "ABUT",
+    "FLANK",
+    "NEIGHBOR",
+    "TOUCH"
+   ],
+   "SEEN IN A CLOSET": [
+    "HANGER",
+    "HOOK",
+    "ROD",
+    "SHELF"
+   ],
+   "STARTING WITH SYNONYMS FOR \"SPEEDY\"": [
+    "BRISKET",
+    "FASTIDIOUS",
+    "FLEETWOOD",
+    "QUICKSAND"
+   ]
+  }
+ },
+ {
+  "pid": "2026-03-03",
+  "won": false,
+  "guess": [
+   "HANGER",
+   "HOOK",
+   "NEIGHBOR",
+   "SHELF"
+  ],
+  "real_group": "SEEN IN A CLOSET",
+  "real_words": [
+   "HANGER",
+   "HOOK",
+   "ROD",
+   "SHELF"
+  ],
+  "missing": "ROD",
+  "decoy_word": "NEIGHBOR",
+  "decoy_belongs_to": "BE ADJACENT TO",
+  "board": {
+   "\"BIG\" THINGS": [
+    "APPLE",
+    "BROTHER",
+    "DIPPER",
+    "MAC"
+   ],
+   "BE ADJACENT TO": [
+    "ABUT",
+    "FLANK",
+    "NEIGHBOR",
+    "TOUCH"
+   ],
+   "SEEN IN A CLOSET": [
+    "HANGER",
+    "HOOK",
+    "ROD",
+    "SHELF"
+   ],
+   "STARTING WITH SYNONYMS FOR \"SPEEDY\"": [
+    "BRISKET",
+    "FASTIDIOUS",
+    "FLEETWOOD",
+    "QUICKSAND"
+   ]
+  }
+ },
+ {
+  "pid": "2026-03-03",
+  "won": false,
+  "guess": [
+   "ABUT",
+   "NEIGHBOR",
+   "QUICKSAND",
+   "TOUCH"
+  ],
+  "real_group": "BE ADJACENT TO",
+  "real_words": [
+   "ABUT",
+   "FLANK",
+   "NEIGHBOR",
+   "TOUCH"
+  ],
+  "missing": "FLANK",
+  "decoy_word": "QUICKSAND",
+  "decoy_belongs_to": "STARTING WITH SYNONYMS FOR \"SPEEDY\"",
+  "board": {
+   "\"BIG\" THINGS": [
+    "APPLE",
+    "BROTHER",
+    "DIPPER",
+    "MAC"
+   ],
+   "BE ADJACENT TO": [
+    "ABUT",
+    "FLANK",
+    "NEIGHBOR",
+    "TOUCH"
+   ],
+   "SEEN IN A CLOSET": [
+    "HANGER",
+    "HOOK",
+    "ROD",
+    "SHELF"
+   ],
+   "STARTING WITH SYNONYMS FOR \"SPEEDY\"": [
+    "BRISKET",
+    "FASTIDIOUS",
+    "FLEETWOOD",
+    "QUICKSAND"
+   ]
+  }
+ },
+ {
+  "pid": "2026-03-03",
+  "won": false,
+  "guess": [
+   "ABUT",
+   "BROTHER",
+   "NEIGHBOR",
+   "TOUCH"
+  ],
+  "real_group": "BE ADJACENT TO",
+  "real_words": [
+   "ABUT",
+   "FLANK",
+   "NEIGHBOR",
+   "TOUCH"
+  ],
+  "missing": "FLANK",
+  "decoy_word": "BROTHER",
+  "decoy_belongs_to": "\"BIG\" THINGS",
+  "board": {
+   "\"BIG\" THINGS": [
+    "APPLE",
+    "BROTHER",
+    "DIPPER",
+    "MAC"
+   ],
+   "BE ADJACENT TO": [
+    "ABUT",
+    "FLANK",
+    "NEIGHBOR",
+    "TOUCH"
+   ],
+   "SEEN IN A CLOSET": [
+    "HANGER",
+    "HOOK",
+    "ROD",
+    "SHELF"
+   ],
+   "STARTING WITH SYNONYMS FOR \"SPEEDY\"": [
+    "BRISKET",
+    "FASTIDIOUS",
+    "FLEETWOOD",
+    "QUICKSAND"
+   ]
+  }
+ },
+ {
+  "pid": "2026-03-05",
+  "won": false,
+  "guess": [
+   "ALTERNATE",
+   "REPLACEMENT",
+   "SWITCH",
+   "TOGGLE"
+  ],
+  "real_group": "GO BACK AND FORTH",
+  "real_words": [
+   "ALTERNATE",
+   "SEESAW",
+   "SWITCH",
+   "TOGGLE"
+  ],
+  "missing": "SEESAW",
+  "decoy_word": "REPLACEMENT",
+  "decoy_belongs_to": "WHAT \"SUB\" MIGHT REFER TO",
+  "board": {
+   "BITS OF HARDWARE": [
+    "BOLT",
+    "NUT",
+    "SCREW",
+    "WASHER"
+   ],
+   "PLACES WHERE IDEAS ARE DEVELOPED": [
+    "INCUBATOR",
+    "LAB",
+    "SANDBOX",
+    "TEST BED"
+   ],
+   "GO BACK AND FORTH": [
+    "ALTERNATE",
+    "SEESAW",
+    "SWITCH",
+    "TOGGLE"
+   ],
+   "WHAT \"SUB\" MIGHT REFER TO": [
+    "BELOW",
+    "HERO",
+    "REPLACEMENT",
+    "SUBMARINE"
+   ]
+  }
+ },
+ {
+  "pid": "2026-03-10",
+  "won": false,
+  "guess": [
+   "GRAM",
+   "ROAST",
+   "SEAR",
+   "TOAST"
+  ],
+  "real_group": "COOK WITH DRY HEAT",
+  "real_words": [
+   "BROWN",
+   "ROAST",
+   "SEAR",
+   "TOAST"
+  ],
+  "missing": "BROWN",
+  "decoy_word": "GRAM",
+  "decoy_belongs_to": "FAMILIAL NICKNAMES",
+  "board": {
+   "COOK WITH DRY HEAT": [
+    "BROWN",
+    "ROAST",
+    "SEAR",
+    "TOAST"
+   ],
+   "FAMILIAL NICKNAMES": [
+    "CUZ",
+    "GRAM",
+    "POP",
+    "UNC"
+   ],
+   "U.S. STATE ABBREVIATIONS": [
+    "MASS",
+    "MISS",
+    "PENN",
+    "WASH"
+   ],
+   "PUNCH": [
+    "BOX",
+    "DUKE",
+    "SLUG",
+    "SOCK"
+   ]
+  }
+ },
+ {
+  "pid": "2026-03-10",
+  "won": false,
+  "guess": [
+   "POP",
+   "ROAST",
+   "SEAR",
+   "TOAST"
+  ],
+  "real_group": "COOK WITH DRY HEAT",
+  "real_words": [
+   "BROWN",
+   "ROAST",
+   "SEAR",
+   "TOAST"
+  ],
+  "missing": "BROWN",
+  "decoy_word": "POP",
+  "decoy_belongs_to": "FAMILIAL NICKNAMES",
+  "board": {
+   "COOK WITH DRY HEAT": [
+    "BROWN",
+    "ROAST",
+    "SEAR",
+    "TOAST"
+   ],
+   "FAMILIAL NICKNAMES": [
+    "CUZ",
+    "GRAM",
+    "POP",
+    "UNC"
+   ],
+   "U.S. STATE ABBREVIATIONS": [
+    "MASS",
+    "MISS",
+    "PENN",
+    "WASH"
+   ],
+   "PUNCH": [
+    "BOX",
+    "DUKE",
+    "SLUG",
+    "SOCK"
+   ]
+  }
+ },
+ {
+  "pid": "2026-03-10",
+  "won": false,
+  "guess": [
+   "ROAST",
+   "SEAR",
+   "TOAST",
+   "WASH"
+  ],
+  "real_group": "COOK WITH DRY HEAT",
+  "real_words": [
+   "BROWN",
+   "ROAST",
+   "SEAR",
+   "TOAST"
+  ],
+  "missing": "BROWN",
+  "decoy_word": "WASH",
+  "decoy_belongs_to": "U.S. STATE ABBREVIATIONS",
+  "board": {
+   "COOK WITH DRY HEAT": [
+    "BROWN",
+    "ROAST",
+    "SEAR",
+    "TOAST"
+   ],
+   "FAMILIAL NICKNAMES": [
+    "CUZ",
+    "GRAM",
+    "POP",
+    "UNC"
+   ],
+   "U.S. STATE ABBREVIATIONS": [
+    "MASS",
+    "MISS",
+    "PENN",
+    "WASH"
+   ],
+   "PUNCH": [
+    "BOX",
+    "DUKE",
+    "SLUG",
+    "SOCK"
+   ]
+  }
+ },
+ {
+  "pid": "2026-03-15",
+  "won": false,
+  "guess": [
+   "DOG",
+   "FROG",
+   "HORN",
+   "SPORK"
+  ],
+  "real_group": "BULL___",
+  "real_words": [
+   "DOG",
+   "DOZE",
+   "FROG",
+   "HORN"
+  ],
+  "missing": "DOZE",
+  "decoy_word": "SPORK",
+  "decoy_belongs_to": "PORTMANTEAUX",
+  "board": {
+   "GREEDILY CONTROL": [
+    "BOGART",
+    "CORNER",
+    "HOG",
+    "MONOPOLIZE"
+   ],
+   "TOOTHED WHEELS": [
+    "COG",
+    "GEAR",
+    "PINION",
+    "SPROCKET"
+   ],
+   "PORTMANTEAUX": [
+    "BLOG",
+    "MOTEL",
+    "SMOG",
+    "SPORK"
+   ],
+   "BULL___": [
+    "DOG",
+    "DOZE",
+    "FROG",
+    "HORN"
+   ]
+  }
+ },
+ {
+  "pid": "2026-03-15",
+  "won": false,
+  "guess": [
+   "CORNER",
+   "DOG",
+   "FROG",
+   "HORN"
+  ],
+  "real_group": "BULL___",
+  "real_words": [
+   "DOG",
+   "DOZE",
+   "FROG",
+   "HORN"
+  ],
+  "missing": "DOZE",
+  "decoy_word": "CORNER",
+  "decoy_belongs_to": "GREEDILY CONTROL",
+  "board": {
+   "GREEDILY CONTROL": [
+    "BOGART",
+    "CORNER",
+    "HOG",
+    "MONOPOLIZE"
+   ],
+   "TOOTHED WHEELS": [
+    "COG",
+    "GEAR",
+    "PINION",
+    "SPROCKET"
+   ],
+   "PORTMANTEAUX": [
+    "BLOG",
+    "MOTEL",
+    "SMOG",
+    "SPORK"
+   ],
+   "BULL___": [
+    "DOG",
+    "DOZE",
+    "FROG",
+    "HORN"
+   ]
+  }
+ },
+ {
+  "pid": "2026-03-25",
+  "won": false,
+  "guess": [
+   "CUR",
+   "GALLOP",
+   "PING",
+   "SPIN"
+  ],
+  "real_group": "UNITS OF VOLUME WITH LAST LETTER CHANGED",
+  "real_words": [
+   "CUR",
+   "GALLOP",
+   "PING",
+   "QUARK"
+  ],
+  "missing": "QUARK",
+  "decoy_word": "SPIN",
+  "decoy_belongs_to": "MAGAZINES",
+  "board": {
+   "OBFUSCATE": [
+    "BLUR",
+    "CLOUD",
+    "MUDDY",
+    "OBSCURE"
+   ],
+   "MAGAZINES": [
+    "FORTUNE",
+    "PEOPLE",
+    "SPIN",
+    "TIME"
+   ],
+   "PAYMENT METHODS": [
+    "CASH",
+    "CHARGE",
+    "CHECK",
+    "WIRE"
+   ],
+   "UNITS OF VOLUME WITH LAST LETTER CHANGED": [
+    "CUR",
+    "GALLOP",
+    "PING",
+    "QUARK"
+   ]
+  }
+ },
+ {
+  "pid": "2026-03-25",
+  "won": false,
+  "guess": [
+   "CHECK",
+   "CUR",
+   "GALLOP",
+   "PING"
+  ],
+  "real_group": "UNITS OF VOLUME WITH LAST LETTER CHANGED",
+  "real_words": [
+   "CUR",
+   "GALLOP",
+   "PING",
+   "QUARK"
+  ],
+  "missing": "QUARK",
+  "decoy_word": "CHECK",
+  "decoy_belongs_to": "PAYMENT METHODS",
+  "board": {
+   "OBFUSCATE": [
+    "BLUR",
+    "CLOUD",
+    "MUDDY",
+    "OBSCURE"
+   ],
+   "MAGAZINES": [
+    "FORTUNE",
+    "PEOPLE",
+    "SPIN",
+    "TIME"
+   ],
+   "PAYMENT METHODS": [
+    "CASH",
+    "CHARGE",
+    "CHECK",
+    "WIRE"
+   ],
+   "UNITS OF VOLUME WITH LAST LETTER CHANGED": [
+    "CUR",
+    "GALLOP",
+    "PING",
+    "QUARK"
+   ]
+  }
+ },
+ {
+  "pid": "2026-03-30",
+  "won": false,
+  "guess": [
+   "DUMMY",
+   "FAUX",
+   "FUTZ",
+   "MOCK"
+  ],
+  "real_group": "IMITATION",
+  "real_words": [
+   "DUMMY",
+   "ERSATZ",
+   "FAUX",
+   "MOCK"
+  ],
+  "missing": "ERSATZ",
+  "decoy_word": "FUTZ",
+  "decoy_belongs_to": "PLAY AROUND (WITH)",
+  "board": {
+   "IMITATION": [
+    "DUMMY",
+    "ERSATZ",
+    "FAUX",
+    "MOCK"
+   ],
+   "PLAY AROUND (WITH)": [
+    "FUTZ",
+    "MESS",
+    "TINKER",
+    "TOY"
+   ],
+   "CAR RENTAL COMPANIES": [
+    "AVIS",
+    "BUDGET",
+    "DOLLAR",
+    "HERTZ"
+   ],
+   "SNACK BRANDS PLUS STARTING LETTER": [
+    "FRITZ",
+    "PLAYS",
+    "TRUFFLES",
+    "YUTZ"
+   ]
+  }
+ },
+ {
+  "pid": "2026-03-30",
+  "won": false,
+  "guess": [
+   "DUMMY",
+   "FAUX",
+   "MOCK",
+   "TINKER"
+  ],
+  "real_group": "IMITATION",
+  "real_words": [
+   "DUMMY",
+   "ERSATZ",
+   "FAUX",
+   "MOCK"
+  ],
+  "missing": "ERSATZ",
+  "decoy_word": "TINKER",
+  "decoy_belongs_to": "PLAY AROUND (WITH)",
+  "board": {
+   "IMITATION": [
+    "DUMMY",
+    "ERSATZ",
+    "FAUX",
+    "MOCK"
+   ],
+   "PLAY AROUND (WITH)": [
+    "FUTZ",
+    "MESS",
+    "TINKER",
+    "TOY"
+   ],
+   "CAR RENTAL COMPANIES": [
+    "AVIS",
+    "BUDGET",
+    "DOLLAR",
+    "HERTZ"
+   ],
+   "SNACK BRANDS PLUS STARTING LETTER": [
+    "FRITZ",
+    "PLAYS",
+    "TRUFFLES",
+    "YUTZ"
+   ]
+  }
+ },
+ {
+  "pid": "2026-04-06",
+  "won": false,
+  "guess": [
+   "HOLES",
+   "MALLET",
+   "STAKE",
+   "TIMER"
+  ],
+  "real_group": "COMPONENTS OF WHAC-A-MOLE",
+  "real_words": [
+   "HOLES",
+   "MALLET",
+   "MOLE",
+   "TIMER"
+  ],
+  "missing": "MOLE",
+  "decoy_word": "STAKE",
+  "decoy_belongs_to": "INTEREST",
+  "board": {
+   "EVENTS WITH DANCING": [
+    "BALL",
+    "HOEDOWN",
+    "HOP",
+    "RAVE"
+   ],
+   "INTEREST": [
+    "CLAIM",
+    "CONCERN",
+    "SHARE",
+    "STAKE"
+   ],
+   "COMPONENTS OF WHAC-A-MOLE": [
+    "HOLES",
+    "MALLET",
+    "MOLE",
+    "TIMER"
+   ],
+   "MUSICALS WITH LAST LETTER CHANGED": [
+    "CAROUSER",
+    "EVITE",
+    "OLIVES",
+    "WICKET"
+   ]
+  }
+ },
+ {
+  "pid": "2026-04-06",
+  "won": false,
+  "guess": [
+   "BALL",
+   "HOLES",
+   "MALLET",
+   "TIMER"
+  ],
+  "real_group": "COMPONENTS OF WHAC-A-MOLE",
+  "real_words": [
+   "HOLES",
+   "MALLET",
+   "MOLE",
+   "TIMER"
+  ],
+  "missing": "MOLE",
+  "decoy_word": "BALL",
+  "decoy_belongs_to": "EVENTS WITH DANCING",
+  "board": {
+   "EVENTS WITH DANCING": [
+    "BALL",
+    "HOEDOWN",
+    "HOP",
+    "RAVE"
+   ],
+   "INTEREST": [
+    "CLAIM",
+    "CONCERN",
+    "SHARE",
+    "STAKE"
+   ],
+   "COMPONENTS OF WHAC-A-MOLE": [
+    "HOLES",
+    "MALLET",
+    "MOLE",
+    "TIMER"
+   ],
+   "MUSICALS WITH LAST LETTER CHANGED": [
+    "CAROUSER",
+    "EVITE",
+    "OLIVES",
+    "WICKET"
+   ]
+  }
+ },
+ {
+  "pid": "2026-04-07",
+  "won": false,
+  "guess": [
+   "BATTLE",
+   "CONTEST",
+   "GAME",
+   "MATCH"
+  ],
+  "real_group": "COMPETITION",
+  "real_words": [
+   "BATTLE",
+   "CLASH",
+   "CONTEST",
+   "MATCH"
+  ],
+  "missing": "CLASH",
+  "decoy_word": "GAME",
+  "decoy_belongs_to": "ON BOARD",
+  "board": {
+   "COMPETITION": [
+    "BATTLE",
+    "CLASH",
+    "CONTEST",
+    "MATCH"
+   ],
+   "ON BOARD": [
+    "DOWN",
+    "GAME",
+    "IN",
+    "WILLING"
+   ],
+   "WORDS FOR UNSPECIFIED CHOICES": [
+    "ANOTHER",
+    "EITHER",
+    "NEITHER",
+    "ONE"
+   ],
+   "___LIFE": [
+    "AFTER",
+    "LOW",
+    "NIGHT",
+    "WILD"
+   ]
+  }
+ },
+ {
+  "pid": "2026-04-07",
+  "won": false,
+  "guess": [
+   "BATTLE",
+   "CLASH",
+   "GAME",
+   "MATCH"
+  ],
+  "real_group": "COMPETITION",
+  "real_words": [
+   "BATTLE",
+   "CLASH",
+   "CONTEST",
+   "MATCH"
+  ],
+  "missing": "CONTEST",
+  "decoy_word": "GAME",
+  "decoy_belongs_to": "ON BOARD",
+  "board": {
+   "COMPETITION": [
+    "BATTLE",
+    "CLASH",
+    "CONTEST",
+    "MATCH"
+   ],
+   "ON BOARD": [
+    "DOWN",
+    "GAME",
+    "IN",
+    "WILLING"
+   ],
+   "WORDS FOR UNSPECIFIED CHOICES": [
+    "ANOTHER",
+    "EITHER",
+    "NEITHER",
+    "ONE"
+   ],
+   "___LIFE": [
+    "AFTER",
+    "LOW",
+    "NIGHT",
+    "WILD"
+   ]
+  }
+ },
+ {
+  "pid": "2026-04-07",
+  "won": false,
+  "guess": [
+   "BATTLE",
+   "CLASH",
+   "CONTEST",
+   "GAME"
+  ],
+  "real_group": "COMPETITION",
+  "real_words": [
+   "BATTLE",
+   "CLASH",
+   "CONTEST",
+   "MATCH"
+  ],
+  "missing": "MATCH",
+  "decoy_word": "GAME",
+  "decoy_belongs_to": "ON BOARD",
+  "board": {
+   "COMPETITION": [
+    "BATTLE",
+    "CLASH",
+    "CONTEST",
+    "MATCH"
+   ],
+   "ON BOARD": [
+    "DOWN",
+    "GAME",
+    "IN",
+    "WILLING"
+   ],
+   "WORDS FOR UNSPECIFIED CHOICES": [
+    "ANOTHER",
+    "EITHER",
+    "NEITHER",
+    "ONE"
+   ],
+   "___LIFE": [
+    "AFTER",
+    "LOW",
+    "NIGHT",
+    "WILD"
+   ]
+  }
+ },
+ {
+  "pid": "2026-04-22",
+  "won": false,
+  "guess": [
+   "CLAY",
+   "GLAZE",
+   "KILN",
+   "POLISH"
+  ],
+  "real_group": "POTTERY EQUIPMENT",
+  "real_words": [
+   "CLAY",
+   "GLAZE",
+   "KILN",
+   "WHEEL"
+  ],
+  "missing": "WHEEL",
+  "decoy_word": "POLISH",
+  "decoy_belongs_to": "WORDS PRONOUNCED DIFFERENT WAYS AS PROPER NOUNS",
+  "board": {
+   "POTTERY EQUIPMENT": [
+    "CLAY",
+    "GLAZE",
+    "KILN",
+    "WHEEL"
+   ],
+   "WALLOP": [
+    "DECK",
+    "PUNCH",
+    "SLUG",
+    "SOCK"
+   ],
+   "WORDS PRONOUNCED DIFFERENT WAYS AS PROPER NOUNS": [
+    "HERB",
+    "NICE",
+    "POLISH",
+    "READING"
+   ],
+   "PICK-UP ___": [
+    "ARTIST",
+    "GAME",
+    "STICKS",
+    "TRUCK"
+   ]
+  }
+ },
+ {
+  "pid": "2026-04-22",
+  "won": false,
+  "guess": [
+   "ARTIST",
+   "CLAY",
+   "GLAZE",
+   "KILN"
+  ],
+  "real_group": "POTTERY EQUIPMENT",
+  "real_words": [
+   "CLAY",
+   "GLAZE",
+   "KILN",
+   "WHEEL"
+  ],
+  "missing": "WHEEL",
+  "decoy_word": "ARTIST",
+  "decoy_belongs_to": "PICK-UP ___",
+  "board": {
+   "POTTERY EQUIPMENT": [
+    "CLAY",
+    "GLAZE",
+    "KILN",
+    "WHEEL"
+   ],
+   "WALLOP": [
+    "DECK",
+    "PUNCH",
+    "SLUG",
+    "SOCK"
+   ],
+   "WORDS PRONOUNCED DIFFERENT WAYS AS PROPER NOUNS": [
+    "HERB",
+    "NICE",
+    "POLISH",
+    "READING"
+   ],
+   "PICK-UP ___": [
+    "ARTIST",
+    "GAME",
+    "STICKS",
+    "TRUCK"
+   ]
+  }
+ },
+ {
+  "pid": "2026-05-26",
+  "won": false,
+  "guess": [
+   "AIRPLANE",
+   "BIG",
+   "CLUE",
+   "CONCERN"
+  ],
+  "real_group": "'80S COMEDIES",
+  "real_words": [
+   "AIRPLANE",
+   "BIG",
+   "CLUE",
+   "TWINS"
+  ],
+  "missing": "TWINS",
+  "decoy_word": "CONCERN",
+  "decoy_belongs_to": "MATTER AT HAND",
+  "board": {
+   "CHAMPIONSHIP AWARDS": [
+    "CUP",
+    "MEDAL",
+    "PENNANT",
+    "RING"
+   ],
+   "MATTER AT HAND": [
+    "CONCERN",
+    "FOCUS",
+    "POINT",
+    "SUBJECT"
+   ],
+   "'80S COMEDIES": [
+    "AIRPLANE",
+    "BIG",
+    "CLUE",
+    "TWINS"
+   ],
+   "ANAGRAMS": [
+    "ENLIST",
+    "LISTEN",
+    "SILENT",
+    "TINSEL"
+   ]
+  }
+ },
+ {
+  "pid": "2026-06-30",
+  "won": true,
+  "guess": [
+   "BREEZE",
+   "LUGE",
+   "SKATE",
+   "SKI"
+  ],
+  "real_group": "PARTICIPATE IN SOME WINTER OLYMPICS",
+  "real_words": [
+   "CURL",
+   "LUGE",
+   "SKATE",
+   "SKI"
+  ],
+  "missing": "CURL",
+  "decoy_word": "BREEZE",
+  "decoy_belongs_to": "WHAT \"DRAFT\" MIGHT REFER TO",
+  "board": {
+   "DIVIDING STRUCTURES": [
+    "FENCE",
+    "GATE",
+    "HEDGE",
+    "WALL"
+   ],
+   "PARTICIPATE IN SOME WINTER OLYMPICS": [
+    "CURL",
+    "LUGE",
+    "SKATE",
+    "SKI"
+   ],
+   "COMMON RECYCLABLES": [
+    "BOTTLE",
+    "BOX",
+    "CAN",
+    "NEWSPAPER"
+   ],
+   "WHAT \"DRAFT\" MIGHT REFER TO": [
+    "BREEZE",
+    "ON TAP",
+    "RECRUIT",
+    "SKETCH"
+   ]
+  }
+ },
+ {
+  "pid": "2026-06-30",
+  "won": true,
+  "guess": [
+   "LUGE",
+   "RECRUIT",
+   "SKATE",
+   "SKI"
+  ],
+  "real_group": "PARTICIPATE IN SOME WINTER OLYMPICS",
+  "real_words": [
+   "CURL",
+   "LUGE",
+   "SKATE",
+   "SKI"
+  ],
+  "missing": "CURL",
+  "decoy_word": "RECRUIT",
+  "decoy_belongs_to": "WHAT \"DRAFT\" MIGHT REFER TO",
+  "board": {
+   "DIVIDING STRUCTURES": [
+    "FENCE",
+    "GATE",
+    "HEDGE",
+    "WALL"
+   ],
+   "PARTICIPATE IN SOME WINTER OLYMPICS": [
+    "CURL",
+    "LUGE",
+    "SKATE",
+    "SKI"
+   ],
+   "COMMON RECYCLABLES": [
+    "BOTTLE",
+    "BOX",
+    "CAN",
+    "NEWSPAPER"
+   ],
+   "WHAT \"DRAFT\" MIGHT REFER TO": [
+    "BREEZE",
+    "ON TAP",
+    "RECRUIT",
+    "SKETCH"
+   ]
+  }
+ },
+ {
+  "pid": "2026-06-30",
+  "won": true,
+  "guess": [
+   "LUGE",
+   "SKATE",
+   "SKETCH",
+   "SKI"
+  ],
+  "real_group": "PARTICIPATE IN SOME WINTER OLYMPICS",
+  "real_words": [
+   "CURL",
+   "LUGE",
+   "SKATE",
+   "SKI"
+  ],
+  "missing": "CURL",
+  "decoy_word": "SKETCH",
+  "decoy_belongs_to": "WHAT \"DRAFT\" MIGHT REFER TO",
+  "board": {
+   "DIVIDING STRUCTURES": [
+    "FENCE",
+    "GATE",
+    "HEDGE",
+    "WALL"
+   ],
+   "PARTICIPATE IN SOME WINTER OLYMPICS": [
+    "CURL",
+    "LUGE",
+    "SKATE",
+    "SKI"
+   ],
+   "COMMON RECYCLABLES": [
+    "BOTTLE",
+    "BOX",
+    "CAN",
+    "NEWSPAPER"
+   ],
+   "WHAT \"DRAFT\" MIGHT REFER TO": [
+    "BREEZE",
+    "ON TAP",
+    "RECRUIT",
+    "SKETCH"
+   ]
+  }
+ },
+ {
+  "pid": "2026-07-05",
+  "won": false,
+  "guess": [
+   "CARD",
+   "CASH",
+   "CHECK",
+   "WITH"
+  ],
+  "real_group": "PAYMENT METHODS",
+  "real_words": [
+   "CARD",
+   "CASH",
+   "CHECK",
+   "WIRE"
+  ],
+  "missing": "WIRE",
+  "decoy_word": "WITH",
+  "decoy_belongs_to": "WHAT \"W\" MIGHT STAND FOR",
+  "board": {
+   "GRANOLA INGREDIENTS": [
+    "HONEY",
+    "NUTS",
+    "OATS",
+    "SEEDS"
+   ],
+   "PAYMENT METHODS": [
+    "CARD",
+    "CASH",
+    "CHECK",
+    "WIRE"
+   ],
+   "AMEX CARD TYPES": [
+    "CENTURION",
+    "GOLD",
+    "GREEN",
+    "PLATINUM"
+   ],
+   "WHAT \"W\" MIGHT STAND FOR": [
+    "TUNGSTEN",
+    "WEST",
+    "WIN",
+    "WITH"
+   ]
+  }
+ },
+ {
+  "pid": "2026-07-05",
+  "won": false,
+  "guess": [
+   "CENTURION",
+   "GOLD",
+   "PLATINUM",
+   "TUNGSTEN"
+  ],
+  "real_group": "AMEX CARD TYPES",
+  "real_words": [
+   "CENTURION",
+   "GOLD",
+   "GREEN",
+   "PLATINUM"
+  ],
+  "missing": "GREEN",
+  "decoy_word": "TUNGSTEN",
+  "decoy_belongs_to": "WHAT \"W\" MIGHT STAND FOR",
+  "board": {
+   "GRANOLA INGREDIENTS": [
+    "HONEY",
+    "NUTS",
+    "OATS",
+    "SEEDS"
+   ],
+   "PAYMENT METHODS": [
+    "CARD",
+    "CASH",
+    "CHECK",
+    "WIRE"
+   ],
+   "AMEX CARD TYPES": [
+    "CENTURION",
+    "GOLD",
+    "GREEN",
+    "PLATINUM"
+   ],
+   "WHAT \"W\" MIGHT STAND FOR": [
+    "TUNGSTEN",
+    "WEST",
+    "WIN",
+    "WITH"
+   ]
+  }
+ },
+ {
+  "pid": "2026-07-05",
+  "won": false,
+  "guess": [
+   "GOLD",
+   "GREEN",
+   "PLATINUM",
+   "TUNGSTEN"
+  ],
+  "real_group": "AMEX CARD TYPES",
+  "real_words": [
+   "CENTURION",
+   "GOLD",
+   "GREEN",
+   "PLATINUM"
+  ],
+  "missing": "CENTURION",
+  "decoy_word": "TUNGSTEN",
+  "decoy_belongs_to": "WHAT \"W\" MIGHT STAND FOR",
+  "board": {
+   "GRANOLA INGREDIENTS": [
+    "HONEY",
+    "NUTS",
+    "OATS",
+    "SEEDS"
+   ],
+   "PAYMENT METHODS": [
+    "CARD",
+    "CASH",
+    "CHECK",
+    "WIRE"
+   ],
+   "AMEX CARD TYPES": [
+    "CENTURION",
+    "GOLD",
+    "GREEN",
+    "PLATINUM"
+   ],
+   "WHAT \"W\" MIGHT STAND FOR": [
+    "TUNGSTEN",
+    "WEST",
+    "WIN",
+    "WITH"
+   ]
+  }
+ },
+ {
+  "pid": "2026-07-17",
+  "won": false,
+  "guess": [
+   "PLOT SPOILER",
+   "ROBIN HOOD",
+   "SATIRES",
+   "SUITS"
+  ],
+  "real_group": "ENDING IN PARTS OF A CAR",
+  "real_words": [
+   "PLOT SPOILER",
+   "ROBIN HOOD",
+   "SATIRES",
+   "TREE TRUNK"
+  ],
+  "missing": "TREE TRUNK",
+  "decoy_word": "SUITS",
+  "decoy_belongs_to": "FOUR GROUPS OF FOUR",
+  "board": {
+   "GRAND FINALE": [
+    "EPILOGUE",
+    "FAREWELL",
+    "LAST DANCE",
+    "SWAN SONG"
+   ],
+   "SEEN IN AN ARCADE": [
+    "CRANE GAME",
+    "PINBALL",
+    "TICKETS",
+    "TOKENS"
+   ],
+   "FOUR GROUPS OF FOUR": [
+    "CARDINAL DIRECTIONS",
+    "CLASSICAL ELEMENTS",
+    "SEASONS",
+    "SUITS"
+   ],
+   "ENDING IN PARTS OF A CAR": [
+    "PLOT SPOILER",
+    "ROBIN HOOD",
+    "SATIRES",
+    "TREE TRUNK"
+   ]
+  }
+ },
+ {
+  "pid": "2026-07-17",
+  "won": false,
+  "guess": [
+   "CARDINAL DIRECTIONS",
+   "CLASSICAL ELEMENTS",
+   "SUITS",
+   "TREE TRUNK"
+  ],
+  "real_group": "FOUR GROUPS OF FOUR",
+  "real_words": [
+   "CARDINAL DIRECTIONS",
+   "CLASSICAL ELEMENTS",
+   "SEASONS",
+   "SUITS"
+  ],
+  "missing": "SEASONS",
+  "decoy_word": "TREE TRUNK",
+  "decoy_belongs_to": "ENDING IN PARTS OF A CAR",
+  "board": {
+   "GRAND FINALE": [
+    "EPILOGUE",
+    "FAREWELL",
+    "LAST DANCE",
+    "SWAN SONG"
+   ],
+   "SEEN IN AN ARCADE": [
+    "CRANE GAME",
+    "PINBALL",
+    "TICKETS",
+    "TOKENS"
+   ],
+   "FOUR GROUPS OF FOUR": [
+    "CARDINAL DIRECTIONS",
+    "CLASSICAL ELEMENTS",
+    "SEASONS",
+    "SUITS"
+   ],
+   "ENDING IN PARTS OF A CAR": [
+    "PLOT SPOILER",
+    "ROBIN HOOD",
+    "SATIRES",
+    "TREE TRUNK"
+   ]
+  }
+ },
+ {
+  "pid": "2026-07-17",
+  "won": false,
+  "guess": [
+   "CARDINAL DIRECTIONS",
+   "SEASONS",
+   "SUITS",
+   "TREE TRUNK"
+  ],
+  "real_group": "FOUR GROUPS OF FOUR",
+  "real_words": [
+   "CARDINAL DIRECTIONS",
+   "CLASSICAL ELEMENTS",
+   "SEASONS",
+   "SUITS"
+  ],
+  "missing": "CLASSICAL ELEMENTS",
+  "decoy_word": "TREE TRUNK",
+  "decoy_belongs_to": "ENDING IN PARTS OF A CAR",
+  "board": {
+   "GRAND FINALE": [
+    "EPILOGUE",
+    "FAREWELL",
+    "LAST DANCE",
+    "SWAN SONG"
+   ],
+   "SEEN IN AN ARCADE": [
+    "CRANE GAME",
+    "PINBALL",
+    "TICKETS",
+    "TOKENS"
+   ],
+   "FOUR GROUPS OF FOUR": [
+    "CARDINAL DIRECTIONS",
+    "CLASSICAL ELEMENTS",
+    "SEASONS",
+    "SUITS"
+   ],
+   "ENDING IN PARTS OF A CAR": [
+    "PLOT SPOILER",
+    "ROBIN HOOD",
+    "SATIRES",
+    "TREE TRUNK"
+   ]
+  }
+ },
+ {
+  "pid": "2026-07-23",
+  "won": true,
+  "guess": [
+   "DEPLANE",
+   "HANGAR",
+   "RUNWAY",
+   "TERMINAL"
+  ],
+  "real_group": "PARTS OF AN AIRPORT",
+  "real_words": [
+   "APRON",
+   "HANGAR",
+   "RUNWAY",
+   "TERMINAL"
+  ],
+  "missing": "APRON",
+  "decoy_word": "DEPLANE",
+  "decoy_belongs_to": "ENDING IN GEOMETRY TERMS",
+  "board": {
+   "SPHERICAL THINGS": [
+    "BASEBALL",
+    "GLOBE",
+    "MARBLE",
+    "ORANGE"
+   ],
+   "IN AN ANXIOUS STATE": [
+    "EXCITED",
+    "FEBRILE",
+    "FRENETIC",
+    "INTENSE"
+   ],
+   "PARTS OF AN AIRPORT": [
+    "APRON",
+    "HANGAR",
+    "RUNWAY",
+    "TERMINAL"
+   ],
+   "ENDING IN GEOMETRY TERMS": [
+    "APPOINT",
+    "DEPLANE",
+    "FELINE",
+    "JANGLE"
+   ]
+  }
+ },
+ {
+  "pid": "2026-07-23",
+  "won": true,
+  "guess": [
+   "EXCITED",
+   "FRENETIC",
+   "INTENSE",
+   "JANGLE"
+  ],
+  "real_group": "IN AN ANXIOUS STATE",
+  "real_words": [
+   "EXCITED",
+   "FEBRILE",
+   "FRENETIC",
+   "INTENSE"
+  ],
+  "missing": "FEBRILE",
+  "decoy_word": "JANGLE",
+  "decoy_belongs_to": "ENDING IN GEOMETRY TERMS",
+  "board": {
+   "SPHERICAL THINGS": [
+    "BASEBALL",
+    "GLOBE",
+    "MARBLE",
+    "ORANGE"
+   ],
+   "IN AN ANXIOUS STATE": [
+    "EXCITED",
+    "FEBRILE",
+    "FRENETIC",
+    "INTENSE"
+   ],
+   "PARTS OF AN AIRPORT": [
+    "APRON",
+    "HANGAR",
+    "RUNWAY",
+    "TERMINAL"
+   ],
+   "ENDING IN GEOMETRY TERMS": [
+    "APPOINT",
+    "DEPLANE",
+    "FELINE",
+    "JANGLE"
+   ]
+  }
+ },
+ {
+  "pid": "2026-07-23",
+  "won": true,
+  "guess": [
+   "APPOINT",
+   "HANGAR",
+   "RUNWAY",
+   "TERMINAL"
+  ],
+  "real_group": "PARTS OF AN AIRPORT",
+  "real_words": [
+   "APRON",
+   "HANGAR",
+   "RUNWAY",
+   "TERMINAL"
+  ],
+  "missing": "APRON",
+  "decoy_word": "APPOINT",
+  "decoy_belongs_to": "ENDING IN GEOMETRY TERMS",
+  "board": {
+   "SPHERICAL THINGS": [
+    "BASEBALL",
+    "GLOBE",
+    "MARBLE",
+    "ORANGE"
+   ],
+   "IN AN ANXIOUS STATE": [
+    "EXCITED",
+    "FEBRILE",
+    "FRENETIC",
+    "INTENSE"
+   ],
+   "PARTS OF AN AIRPORT": [
+    "APRON",
+    "HANGAR",
+    "RUNWAY",
+    "TERMINAL"
+   ],
+   "ENDING IN GEOMETRY TERMS": [
+    "APPOINT",
+    "DEPLANE",
+    "FELINE",
+    "JANGLE"
+   ]
+  }
+ },
+ {
+  "pid": "2026-08-29",
+  "won": false,
+  "guess": [
+   "AT LAST",
+   "ESCAPE",
+   "SHIFT",
+   "SPACE"
+  ],
+  "real_group": "KEYBOARD KEYS",
+  "real_words": [
+   "CONTROL",
+   "ESCAPE",
+   "SHIFT",
+   "SPACE"
+  ],
+  "missing": "CONTROL",
+  "decoy_word": "AT LAST",
+  "decoy_belongs_to": "STARTING WITH FIGURES FROM GREEK MYTH",
+  "board": {
+   "UNDER THE HOOD OF A CAR": [
+    "ALTERNATOR",
+    "BATTERY",
+    "ENGINE",
+    "RADIATOR"
+   ],
+   "KINDS OF SALAD": [
+    "CHOPPED",
+    "GREEK",
+    "HOUSE",
+    "WEDGE"
+   ],
+   "KEYBOARD KEYS": [
+    "CONTROL",
+    "ESCAPE",
+    "SHIFT",
+    "SPACE"
+   ],
+   "STARTING WITH FIGURES FROM GREEK MYTH": [
+    "AT LAST",
+    "HERALD",
+    "HYDRANT",
+    "TRITONE"
+   ]
+  }
+ },
+ {
+  "pid": "2026-09-05",
+  "won": false,
+  "guess": [
+   "BOBBLE",
+   "COBBLE",
+   "HAMMER",
+   "JUG"
+  ],
+  "real_group": "___HEAD",
+  "real_words": [
+   "BOBBLE",
+   "HAMMER",
+   "JUG",
+   "SLEEPY"
+  ],
+  "missing": "SLEEPY",
+  "decoy_word": "COBBLE",
+  "decoy_belongs_to": "DESSERTS MINUS LAST LETTER",
+  "board": {
+   "MOVE UNSTEADILY": [
+    "SWAY",
+    "TODDLE",
+    "TOTTER",
+    "WOBBLE"
+   ],
+   "BIRD ONOMATOPOEIA": [
+    "COO",
+    "GOBBLE",
+    "HONK",
+    "WARBLE"
+   ],
+   "___HEAD": [
+    "BOBBLE",
+    "HAMMER",
+    "JUG",
+    "SLEEPY"
+   ],
+   "DESSERTS MINUS LAST LETTER": [
+    "COBBLE",
+    "PI",
+    "TAR",
+    "TORT"
+   ]
+  }
+ },
+ {
+  "pid": "2026-09-14",
+  "won": false,
+  "guess": [
+   "CANARY",
+   "COOT",
+   "GOOSE",
+   "LOON"
+  ],
+  "real_group": "WATERBIRDS",
+  "real_words": [
+   "COOT",
+   "GOOSE",
+   "LOON",
+   "TEAL"
+  ],
+  "missing": "TEAL",
+  "decoy_word": "CANARY",
+  "decoy_belongs_to": "INFORMANT",
+  "board": {
+   "WATERBIRDS": [
+    "COOT",
+    "GOOSE",
+    "LOON",
+    "TEAL"
+   ],
+   "INFORMANT": [
+    "CANARY",
+    "RAT",
+    "SNITCH",
+    "STOOLIE"
+   ],
+   "COMMON SINGLE-USE PLASTIC ITEMS": [
+    "BAG",
+    "CUTLERY",
+    "STIRRER",
+    "STRAW"
+   ],
+   "___GRASS": [
+    "BLUE",
+    "CRAB",
+    "LEMON",
+    "WHEAT"
+   ]
+  }
+ },
+ {
+  "pid": "2026-09-14",
+  "won": false,
+  "guess": [
+   "CRAB",
+   "RAT",
+   "SNITCH",
+   "STOOLIE"
+  ],
+  "real_group": "INFORMANT",
+  "real_words": [
+   "CANARY",
+   "RAT",
+   "SNITCH",
+   "STOOLIE"
+  ],
+  "missing": "CANARY",
+  "decoy_word": "CRAB",
+  "decoy_belongs_to": "___GRASS",
+  "board": {
+   "WATERBIRDS": [
+    "COOT",
+    "GOOSE",
+    "LOON",
+    "TEAL"
+   ],
+   "INFORMANT": [
+    "CANARY",
+    "RAT",
+    "SNITCH",
+    "STOOLIE"
+   ],
+   "COMMON SINGLE-USE PLASTIC ITEMS": [
+    "BAG",
+    "CUTLERY",
+    "STIRRER",
+    "STRAW"
+   ],
+   "___GRASS": [
+    "BLUE",
+    "CRAB",
+    "LEMON",
+    "WHEAT"
+   ]
+  }
+ },
+ {
+  "pid": "2026-09-14",
+  "won": false,
+  "guess": [
+   "CANARY",
+   "GOOSE",
+   "LOON",
+   "TEAL"
+  ],
+  "real_group": "WATERBIRDS",
+  "real_words": [
+   "COOT",
+   "GOOSE",
+   "LOON",
+   "TEAL"
+  ],
+  "missing": "COOT",
+  "decoy_word": "CANARY",
+  "decoy_belongs_to": "INFORMANT",
+  "board": {
+   "WATERBIRDS": [
+    "COOT",
+    "GOOSE",
+    "LOON",
+    "TEAL"
+   ],
+   "INFORMANT": [
+    "CANARY",
+    "RAT",
+    "SNITCH",
+    "STOOLIE"
+   ],
+   "COMMON SINGLE-USE PLASTIC ITEMS": [
+    "BAG",
+    "CUTLERY",
+    "STIRRER",
+    "STRAW"
+   ],
+   "___GRASS": [
+    "BLUE",
+    "CRAB",
+    "LEMON",
+    "WHEAT"
+   ]
+  }
+ },
+ {
+  "pid": "2026-09-14",
+  "won": false,
+  "guess": [
+   "CANARY",
+   "COOT",
+   "GOOSE",
+   "TEAL"
+  ],
+  "real_group": "WATERBIRDS",
+  "real_words": [
+   "COOT",
+   "GOOSE",
+   "LOON",
+   "TEAL"
+  ],
+  "missing": "LOON",
+  "decoy_word": "CANARY",
+  "decoy_belongs_to": "INFORMANT",
+  "board": {
+   "WATERBIRDS": [
+    "COOT",
+    "GOOSE",
+    "LOON",
+    "TEAL"
+   ],
+   "INFORMANT": [
+    "CANARY",
+    "RAT",
+    "SNITCH",
+    "STOOLIE"
+   ],
+   "COMMON SINGLE-USE PLASTIC ITEMS": [
+    "BAG",
+    "CUTLERY",
+    "STIRRER",
+    "STRAW"
+   ],
+   "___GRASS": [
+    "BLUE",
+    "CRAB",
+    "LEMON",
+    "WHEAT"
+   ]
+  }
+ },
+ {
+  "pid": "2026-09-23",
+  "won": true,
+  "guess": [
+   "BITCOIN",
+   "KEYS",
+   "PHONE",
+   "WALLET"
+  ],
+  "real_group": "THINGS YOU GRAB BEFORE LEAVING THE HOUSE",
+  "real_words": [
+   "KEYS",
+   "PHONE",
+   "SUNGLASSES",
+   "WALLET"
+  ],
+  "missing": "SUNGLASSES",
+  "decoy_word": "BITCOIN",
+  "decoy_belongs_to": "ENDING IN SYNONYMS FOR \"TERM\"",
+  "board": {
+   "THINGS YOU GRAB BEFORE LEAVING THE HOUSE": [
+    "KEYS",
+    "PHONE",
+    "SUNGLASSES",
+    "WALLET"
+   ],
+   "WEBSITE HURDLES": [
+    "AGE VERIFICATION",
+    "CAPTCHA",
+    "COOKIE CONSENT",
+    "PAYWALL"
+   ],
+   "THINGS THAT COME IN CANS": [
+    "CONDENSED MILK",
+    "PAINT",
+    "SHAVING CREAM",
+    "SPAM"
+   ],
+   "ENDING IN SYNONYMS FOR \"TERM\"": [
+    "BITCOIN",
+    "RECORD LABEL",
+    "RUB-A-DUB",
+    "SURINAME"
+   ]
+  }
+ },
+ {
+  "pid": "2026-09-23",
+  "won": true,
+  "guess": [
+   "CONDENSED MILK",
+   "SHAVING CREAM",
+   "SPAM",
+   "SUNGLASSES"
+  ],
+  "real_group": "THINGS THAT COME IN CANS",
+  "real_words": [
+   "CONDENSED MILK",
+   "PAINT",
+   "SHAVING CREAM",
+   "SPAM"
+  ],
+  "missing": "PAINT",
+  "decoy_word": "SUNGLASSES",
+  "decoy_belongs_to": "THINGS YOU GRAB BEFORE LEAVING THE HOUSE",
+  "board": {
+   "THINGS YOU GRAB BEFORE LEAVING THE HOUSE": [
+    "KEYS",
+    "PHONE",
+    "SUNGLASSES",
+    "WALLET"
+   ],
+   "WEBSITE HURDLES": [
+    "AGE VERIFICATION",
+    "CAPTCHA",
+    "COOKIE CONSENT",
+    "PAYWALL"
+   ],
+   "THINGS THAT COME IN CANS": [
+    "CONDENSED MILK",
+    "PAINT",
+    "SHAVING CREAM",
+    "SPAM"
+   ],
+   "ENDING IN SYNONYMS FOR \"TERM\"": [
+    "BITCOIN",
+    "RECORD LABEL",
+    "RUB-A-DUB",
+    "SURINAME"
+   ]
+  }
+ },
+ {
+  "pid": "2026-09-23",
+  "won": true,
+  "guess": [
+   "CONDENSED MILK",
+   "PAINT",
+   "SHAVING CREAM",
+   "SUNGLASSES"
+  ],
+  "real_group": "THINGS THAT COME IN CANS",
+  "real_words": [
+   "CONDENSED MILK",
+   "PAINT",
+   "SHAVING CREAM",
+   "SPAM"
+  ],
+  "missing": "SPAM",
+  "decoy_word": "SUNGLASSES",
+  "decoy_belongs_to": "THINGS YOU GRAB BEFORE LEAVING THE HOUSE",
+  "board": {
+   "THINGS YOU GRAB BEFORE LEAVING THE HOUSE": [
+    "KEYS",
+    "PHONE",
+    "SUNGLASSES",
+    "WALLET"
+   ],
+   "WEBSITE HURDLES": [
+    "AGE VERIFICATION",
+    "CAPTCHA",
+    "COOKIE CONSENT",
+    "PAYWALL"
+   ],
+   "THINGS THAT COME IN CANS": [
+    "CONDENSED MILK",
+    "PAINT",
+    "SHAVING CREAM",
+    "SPAM"
+   ],
+   "ENDING IN SYNONYMS FOR \"TERM\"": [
+    "BITCOIN",
+    "RECORD LABEL",
+    "RUB-A-DUB",
+    "SURINAME"
+   ]
+  }
+ }
+]

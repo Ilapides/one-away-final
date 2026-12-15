@@ -1,0 +1,53 @@
+{
+ "pid": "2025-10-29",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MEDIUM",
+    "OUIJA BOARD",
+    "SPIRIT",
+    "S\u00c9ANCE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "MEDIUM",
+    "OUIJA BOARD",
+    "SEITAN",
+    "S\u00c9ANCE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ABECEDARIUM",
+    "SACRUM",
+    "SCRABBLE",
+    "SEITAN"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BACKBONE",
+    "COMPUTER KEYBOARD",
+    "OUTLET",
+    "PLATFORM"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

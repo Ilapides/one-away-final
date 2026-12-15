@@ -1,0 +1,85 @@
+{
+ "pid": "2026-06-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BALANCE",
+    "CARDIO",
+    "STRETCHING",
+    "WEIGHTS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7175,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ELLE",
+    "PAPAL",
+    "TROUPER",
+    "UCONN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0947,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRONCHO",
+    "FORERUNNER",
+    "TROUPER",
+    "VIKING HELMET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0586,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BRONCHO",
+    "DEVIL",
+    "TROUPER",
+    "VIKING HELMET"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1762,
+   "n_alive": 945
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BRONCHO",
+    "FORERUNNER",
+    "TROUPER",
+    "UCONN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1504,
+   "n_alive": 612
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "DEVIL",
+    "ELLE",
+    "STRIP",
+    "VENO"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1548,
+   "n_alive": 35
+  }
+ ],
+ "seconds": 0.259
+}

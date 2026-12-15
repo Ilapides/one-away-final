@@ -1,0 +1,72 @@
+{
+ "pid": "2026-03-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DIPPER",
+    "HANGER",
+    "HOOK",
+    "SHELF"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0801,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HANGER",
+    "HOOK",
+    "NEIGHBOR",
+    "SHELF"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2683,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HANGER",
+    "HOOK",
+    "ROD",
+    "SHELF"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3234,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ABUT",
+    "NEIGHBOR",
+    "QUICKSAND",
+    "TOUCH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1141,
+   "n_alive": 5775
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ABUT",
+    "BROTHER",
+    "NEIGHBOR",
+    "TOUCH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.321,
+   "n_alive": 1120
+  }
+ ],
+ "seconds": 0.221
+}

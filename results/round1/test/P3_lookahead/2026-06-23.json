@@ -1,0 +1,115 @@
+{
+ "pid": "2026-06-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DEED",
+    "EARTH",
+    "FIREPLACE",
+    "TOKEN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.101,
+   "q": 0.4893,
+   "q_map": 0.4875,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8531,
+   "nodes": 19906
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FOXTROT",
+    "MODERN",
+    "SWING",
+    "TAP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3609,
+   "q": 0.2966,
+   "q_map": 0.2966,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.7732,
+   "nodes": 6812
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FEATURED",
+    "POPULAR",
+    "RECENT",
+    "TRENDING"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5513,
+   "q": 0.549,
+   "q_map": 0.549,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2866
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DEED",
+    "EMPEROR",
+    "FIREPLACE",
+    "HOTEL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.253,
+   "q": 0.9014,
+   "q_map": 0.8669,
+   "deviates_from_map": true,
+   "n_alive": 18,
+   "trunc_mass": 1.0,
+   "nodes": 584
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FIREPLACE",
+    "HOTEL",
+    "TOKEN",
+    "YANKEES"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5729,
+   "q": 0.7942,
+   "q_map": 0.7942,
+   "deviates_from_map": false,
+   "n_alive": 9,
+   "trunc_mass": 1.0,
+   "nodes": 22
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "EARTH",
+    "EMPEROR",
+    "HOTEL",
+    "TOKEN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4556,
+   "q": 0.4556,
+   "q_map": 0.4556,
+   "deviates_from_map": false,
+   "n_alive": 4,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.868
+}

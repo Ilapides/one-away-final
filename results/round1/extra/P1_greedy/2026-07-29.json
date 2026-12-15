@@ -1,0 +1,62 @@
+{
+ "pid": "2026-07-29",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BASIC",
+    "BLACK",
+    "PLAIN",
+    "WHITE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "NAIL",
+    "RIVET",
+    "SCREW",
+    "STAPLE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BLACK",
+    "PLAIN",
+    "VANILLA",
+    "WHITE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BASIC",
+    "PLAIN",
+    "WHITE",
+    "WORD"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BASIC",
+    "PLAIN",
+    "VANILLA",
+    "WHITE"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

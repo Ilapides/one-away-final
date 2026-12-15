@@ -1,0 +1,72 @@
+{
+ "pid": "2025-01-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BANGER",
+    "HIT",
+    "KNOCK",
+    "TAP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5401,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HIT",
+    "KNOCK",
+    "LINK",
+    "TAP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2132,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "EDGE",
+    "HIT",
+    "KNOCK",
+    "TAP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2908,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOP",
+    "HIT",
+    "KNOCK",
+    "TAP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2961,
+   "n_alive": 57750
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHROME",
+    "EDGE",
+    "ROSEBUD",
+    "SAFARI"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2751,
+   "n_alive": 5775
+  }
+ ],
+ "seconds": 0.256
+}

@@ -1,0 +1,62 @@
+{
+ "pid": "2026-06-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BALANCE",
+    "CARDIO",
+    "STRETCHING",
+    "WEIGHTS"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ELLE",
+    "PAPAL",
+    "TROUPER",
+    "UCONN"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRONCHO",
+    "DEVIL",
+    "TROUPER",
+    "VIKING HELMET"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ELLE",
+    "PAPAL",
+    "STRIP",
+    "UCONN"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BRONCHO",
+    "FORERUNNER",
+    "TROUPER",
+    "VIKING HELMET"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

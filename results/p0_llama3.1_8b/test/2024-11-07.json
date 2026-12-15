@@ -1,0 +1,49 @@
+{
+ "pid": "2024-11-07",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ARTIST",
+    "IMAGE",
+    "MEDIUM",
+    "TITLE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DIAL",
+    "HASH",
+    "SCRAMBLE",
+    "STEW"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHARACTER",
+    "NAME",
+    "REPUTATION",
+    "TITLE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words CHARACTER, NAME, REPUTATION, and TITLE are all related to aspects of a person's identity or social standing.\",\n  \"group\": [\"CHARACTER\", \"NAME\", \"REPUTATION\", \"TITLE\"]\n}"
+  }
+ ]
+}

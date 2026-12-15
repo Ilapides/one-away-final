@@ -1,0 +1,50 @@
+{
+ "pid": "2026-07-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MEADOW",
+    "OYSTER",
+    "PORTOBELLO",
+    "SAKES"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUTTON",
+    "MEADOW",
+    "PORTOBELLO",
+    "SAKES"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ALEXA",
+    "BUTTON",
+    "LINK",
+    "MENU"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "OYSTER",
+    "PORTOBELLO",
+    "SAKES",
+    "SWINE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

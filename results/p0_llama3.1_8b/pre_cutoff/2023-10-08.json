@@ -1,0 +1,49 @@
+{
+ "pid": "2023-10-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ANNIVERSARY",
+    "BIRTHDAY",
+    "RECEPTION",
+    "WEDDING"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DERBY",
+    "MET",
+    "RECEPTION",
+    "SERVICE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BATH",
+    "SANDWICH",
+    "SHOWER",
+    "SOAP"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words 'BATH', 'SHOWER', 'SOAP', and 'SANDWICH' seem to be related to common wedding shower activities or gifts.\",\n  \"group\": [\"BATH\", \"SHOWER\", \"SOAP\", \"SANDWICH\"]\n}"
+  }
+ ]
+}

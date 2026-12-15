@@ -1,0 +1,78 @@
+{
+ "pid": "2024-05-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BIT",
+    "FACE",
+    "PINCH",
+    "TOUCH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1121,
+   "q": 0.1866,
+   "q_map": 0.1832,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5729,
+   "nodes": 22531
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BALL",
+    "CUE",
+    "MATCH",
+    "RACK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1624,
+   "q": 0.1267,
+   "q_map": 0.115,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.8604,
+   "nodes": 7096
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BALL",
+    "CUE",
+    "POCKET",
+    "RACK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1509,
+   "q": 0.0575,
+   "q_map": 0.0507,
+   "deviates_from_map": true,
+   "n_alive": 40880,
+   "trunc_mass": 0.9887,
+   "nodes": 1565
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BALL",
+    "MATCH",
+    "POCKET",
+    "RACK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2795,
+   "q": 0.0199,
+   "q_map": 0.0199,
+   "deviates_from_map": false,
+   "n_alive": 12460,
+   "trunc_mass": 1.0,
+   "nodes": 142
+  }
+ ],
+ "seconds": 3.746
+}

@@ -1,0 +1,60 @@
+{
+ "8": {
+  "true_groups": [
+   300,
+   300,
+   300,
+   300
+  ],
+  "full_board_by_colour": [
+   0.6,
+   0.55,
+   0.35,
+   0.12
+  ],
+  "resuggest_by_colour": [
+   0.923,
+   0.903,
+   0.85,
+   0.75
+  ],
+  "resuggest_only_by_colour": [
+   0.327,
+   0.367,
+   0.503,
+   0.64
+  ],
+  "full_board_all": 0.405,
+  "resuggest_all": 0.857,
+  "union_all": 0.864
+ },
+ "12": {
+  "true_groups": [
+   300,
+   300,
+   300,
+   300
+  ],
+  "full_board_by_colour": [
+   0.6,
+   0.55,
+   0.35,
+   0.12
+  ],
+  "resuggest_by_colour": [
+   0.753,
+   0.617,
+   0.51,
+   0.293
+  ],
+  "resuggest_only_by_colour": [
+   0.197,
+   0.183,
+   0.21,
+   0.22
+  ],
+  "full_board_all": 0.405,
+  "resuggest_all": 0.543,
+  "union_all": 0.608
+ }
+}

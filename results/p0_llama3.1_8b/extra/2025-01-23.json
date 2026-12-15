@@ -1,0 +1,53 @@
+{
+ "pid": "2025-01-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BASKET",
+    "FEDORA",
+    "SATCHEL",
+    "TOP"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOMBER",
+    "SATCHEL",
+    "VIXEN",
+    "WHIP"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BASKET",
+    "COOLER",
+    "SATCHEL",
+    "WHIP"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BASKET",
+    "BLANKET",
+    "SATCHEL",
+    "WHIP"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "pid": "2025-05-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BASH",
+    "BLAST",
+    "BLOWOUT",
+    "RAVE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6972,
+   "q": 0.7791,
+   "q_map": 0.7791,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9369,
+   "nodes": 17407
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "EYELINER",
+    "FIBER",
+    "GLASSES",
+    "MAKEUP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6645,
+   "q": 0.9049,
+   "q_map": 0.8997,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 6860
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MARBLE",
+    "OUNCE",
+    "POUND",
+    "STONE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4311,
+   "q": 0.1914,
+   "q_map": 0.1914,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2886
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FIBER",
+    "OUNCE",
+    "POUND",
+    "STONE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5538,
+   "q": 0.0584,
+   "q_map": 0.0584,
+   "deviates_from_map": false,
+   "n_alive": 768,
+   "trunc_mass": 1.0,
+   "nodes": 612
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FIBER",
+    "MARBLE",
+    "POUND",
+    "STONE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2243,
+   "q": 0.0075,
+   "q_map": 0.0075,
+   "deviates_from_map": false,
+   "n_alive": 252,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.15
+}

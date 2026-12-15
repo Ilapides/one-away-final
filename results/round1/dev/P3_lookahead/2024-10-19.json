@@ -1,0 +1,97 @@
+{
+ "pid": "2024-10-19",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HALO",
+    "JELLYFISH",
+    "NETTLE",
+    "WASP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2659,
+   "q": 0.4815,
+   "q_map": 0.4774,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8905,
+   "nodes": 16973
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CIVILIZATION",
+    "JELLYFISH",
+    "NETTLE",
+    "WASP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1448,
+   "q": 0.3942,
+   "q_map": 0.3888,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.9595,
+   "nodes": 6189
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CANDLE",
+    "INCENSE",
+    "LOTION",
+    "SOAP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8881,
+   "q": 0.4406,
+   "q_map": 0.4406,
+   "deviates_from_map": false,
+   "n_alive": 80850,
+   "trunc_mass": 0.9861,
+   "nodes": 1455
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "JELLYFISH",
+    "METROID",
+    "NETTLE",
+    "WASP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5472,
+   "q": 0.4868,
+   "q_map": 0.4868,
+   "deviates_from_map": false,
+   "n_alive": 350,
+   "trunc_mass": 1.0,
+   "nodes": 514
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "JELLYFISH",
+    "MADDEN",
+    "NETTLE",
+    "WASP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6754,
+   "q": 0.122,
+   "q_map": 0.122,
+   "deviates_from_map": false,
+   "n_alive": 210,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.845
+}

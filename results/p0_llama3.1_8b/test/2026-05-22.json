@@ -1,0 +1,62 @@
+{
+ "pid": "2026-05-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BAGGAGE CLAIM",
+    "CARRY-ON",
+    "CHECK IN",
+    "CHECKOUT LANE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CARRY-ON",
+    "CHECK IN",
+    "CHECKOUT LANE",
+    "TAILOR-MADE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CARRY-ON",
+    "EL NI\u00d1O",
+    "LOOSEY-GOOSEY",
+    "TAILOR-MADE"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ASSEMBLY LINE",
+    "CHECK IN",
+    "CHECKOUT LANE",
+    "REVOLVING SUSHI BAR"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the previous correct guess and the remaining words, I'm looking for a connection that involves a specific context or situation where these words are relevant, and I'll try to build on the 'CARRY-ON' group.\",\n  \"group\": [\"CARRY-ON\", \"CHECK IN\", \"BAGGAGE CLAIM\", \"CHECKOUT"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "pid": "2024-11-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CORE",
+    "CRUNCH",
+    "PUSH-UP",
+    "THRUST"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1198,
+   "q": 0.12,
+   "q_map": 0.12,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.3215,
+   "nodes": 21938
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DEMI",
+    "DOVE",
+    "LADY",
+    "SUE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0837,
+   "q": 0.0393,
+   "q_map": 0.0393,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.2417,
+   "nodes": 7041
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DOVE",
+    "EARLY",
+    "LADY",
+    "MARS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.04,
+   "q": 0.0096,
+   "q_map": 0.0095,
+   "deviates_from_map": true,
+   "n_alive": 2104830,
+   "trunc_mass": 0.1883,
+   "nodes": 1618
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CORE",
+    "CRUNCH",
+    "MEAT",
+    "SUBSTANCE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0515,
+   "q": 0.0011,
+   "q_map": 0.0011,
+   "deviates_from_map": false,
+   "n_alive": 1888290,
+   "trunc_mass": 0.176,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.174
+}

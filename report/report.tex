@@ -1,0 +1,727 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{xltabular}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{float}
+\graphicspath{{figures/}}
+\usepackage[hidelinks]{hyperref}
+
+\setlist{itemsep=2pt,topsep=4pt}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\renewcommand{\arraystretch}{1.25}
+% fill-in-the-blank marker, e.g. \blank PIT
+\newcommand{\blank}{\underline{\hspace{1.4em}}}
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+\newcommand{\rng}[2]{[#1,\,#2]}
+
+\title{One Away: Where the Difficulty Lies in NYT Connections,\\and Which Kind of AI Handles Each Part}
+\author{Isaac Lapides \and Riya \todo{name as on the roster}\\[4pt]
+\small CSCI 49394, Foundations and Practice of Modern AI Systems\\
+\small Prof.\ Anita Raja, Hunter College, Fall 2026}
+\date{December 2026}
+
+\begin{document}
+
+% ---------------- Page 0: table of contents ----------------
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+
+% ---------------- Page 1: title and authors ----------------
+\pagenumbering{arabic}
+\addcontentsline{toc}{section}{Title and Authors}
+\maketitle
+\thispagestyle{plain}
+\begin{abstract}
+A small language model playing NYT Connections on its own wins 6\% of 350 held-out puzzles; inside our system
+the same model wins 21\%, and the best combination of tools wins 36\%. We split the job into parts (proposing groups,
+ranking them, and reasoning exactly about the game's feedback) so that each part can be measured, and we price
+each failure. Two hurdles account for most losses: real groups that are never suggested, and real groups
+outscored by a decoy. Control boards without deliberate decoys show that the editor's design alone costs about
+16 points of wins.
+\end{abstract}
+\clearpage
+
+% ---------------- Page 2: checklist ----------------
+\section*{Checklist}
+\addcontentsline{toc}{section}{Checklist}
+\noindent\begin{tabularx}{\textwidth}{L L l}
+\toprule
+Item & Location & Status \\
+\midrule
+Project report & This document & Draft \\
+GitHub repository (code, README, results, documentation) & \todo{link} & In preparation \\
+Two-minute video or poster & \todo{link} & Not started \\
+Individual reflections (one page each) & Submitted separately by each member & Not started \\
+\bottomrule
+\end{tabularx}
+\clearpage
+
+% ---------------- Problem ----------------
+\section{Problem Description and Goals}
+
+On the 350 held-out puzzles, a small language model playing NYT Connections on its own wins 6\%; inside our
+system the same model wins 21\%, and the best combination of tools wins 36\%. This project asks where the difficulty lies for a
+machine, what each part costs, and which kind of AI is suited to each part.
+
+\paragraph{The game.} A board shows 16 words that form four hidden groups of four. The player submits four words
+at a time. The game answers \emph{correct}, \emph{one away} (three of the four words belong together) or
+\emph{wrong}. Four mistakes end the game. Each group has a colour, from yellow (meant to be easiest) to purple
+(meant to be hardest, often wordplay).
+
+\paragraph{Why it is hard.} The puzzles are built to mislead. The editor places words that fit several groups on
+purpose, so every board works like a stress test (inputs designed to make a solver fail). Solving needs two
+different kinds of inference. Proposing the hidden groups is \emph{abduction}, or inference to the best
+explanation: reasoning from 16 words to the four categories that would explain them \cite{peirce,harman}. Using
+the game's answers is \emph{deduction}: each answer rules out every solution that disagrees with it.
+
+\paragraph{Goals.} We split the job into parts so that each part can be measured separately:
+\begin{enumerate}
+\item Does exact tracking of beliefs about the solution beat greedy guessing?
+\item Does the system beat the same model playing alone?
+\item How do gains change with model size, puzzle difficulty and the other dimensions of the problem?
+\item Where exactly do the remaining failures happen, and what would fixing each one be worth?
+\end{enumerate}
+
+Throughout, a \textbf{win} is a puzzle fully solved within four mistakes. Numbers in brackets are 95\% ranges
+from a paired bootstrap over puzzles (resampling puzzles to estimate how much a difference could vary by chance).
+
+% ---------------- Roles ----------------
+\section{Team Member Roles}
+
+Isaac Lapides: suggesters (the components that propose candidate groups), the scorer, and the model-only
+baselines. Riya: the belief model, the guessing players and the game simulator. \todo{both members confirm}
+
+% ---------------- Related work ----------------
+\section{Related Work and the Knowledge Gap}
+
+Prior work scores models on Connections end to end, so it cannot say whether a failure comes from proposing
+groups, ranking them or using feedback. We measure each part separately and price each failure.
+
+\noindent\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.6cm} L >{\raggedright\arraybackslash}p{3.2cm}}
+\toprule
+Topic & What is known & Sources \\
+\midrule
+Connections as a test for AI & The best model in one study (Claude 3.5 Sonnet) fully solved 18\% of 438
+puzzles; expert players fully solved 32 of 50 (64\%). Multiword-expression groups (often fill-in-the-blank) and
+groups mixing word form and meaning were hardest for models. & \cite{samadarshi} \\
+Decoys as the cause & On the British quiz show Only Connect's version of the puzzle, GPT-4 fully solved at most 7 of 494 test
+walls, and 471 of 494 on a version with the red herrings removed. In a small human study, AI-made puzzles with
+intentional overlap were solved 31\% of the time, against 69\% for NYT puzzles. & \cite{naeini,merino} \\
+Using feedback & After a first-guess ``one away'', GPT-4 Turbo went on to solve 14\% of puzzles, against 51\% after
+a correct first guess. Giving models one-away hints changed scores by between $-11$ and $+5$ points. &
+\cite{todd,loredo} \\
+Strong prompting and reasoning models & A menu of 24 group patterns plus rule-based checks raised GPT-4o from 27\%
+to 86\% of puzzles solved; o1-preview solved all 100 test puzzles (76\% without mistakes). & \cite{doyle} \\
+Letters and sounds & Language models read text in multi-letter chunks (tokens), so operating on letters and
+sounds is weak: Llama 3 8B scored 0.0 on a ``does this word contain character X?'' test, and models trail humans on
+rhyming and syllable counting. & \cite{blt,phonology} \\
+Architecture & Language models should propose and external solvers should verify. Exact reasoning over hidden
+states follows Mastermind solving and belief-state planning. & \cite{kambhampati,knuth,kaelbling} \\
+\bottomrule
+\end{tabularx}
+
+\paragraph{The gap.} To our knowledge, no prior work separately prices the two ways a real group is lost (never
+suggested, or outscored by a decoy), or tracks exact probabilities over all 2,627,625 ways to split 16 words into
+four groups. Our question is not how high a single model can score, but which kind of AI handles which part of
+the puzzle, using small open models on one desktop GPU.
+
+% ---------------- Approach ----------------
+\section{Approach}
+
+The system splits the work three ways: statistical components propose candidate groups, a learned scorer weighs
+them, and exact symbolic bookkeeping plays the game (Figure~\ref{fig:pipeline}). The three stages correspond to
+three kinds of inference: the suggesters generate hypotheses (abduction), the scorer learns from solved puzzles
+how often each kind of hypothesis turns out to be right (induction), and the tracker draws exact conclusions from
+the game's answers (deduction).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_pipeline}
+\caption{The system. Statistical components propose about 145 candidate groups per puzzle, a learned scorer
+gives each a probability, and an exact belief tracker chooses guesses and updates on every answer.}
+\label{fig:pipeline}
+\end{figure}
+
+\paragraph{Suggest (statistical).} Llama 3.1 8B, prompted several times in two styles (brainstorm groups; name
+categories first, then fill them), plus a word-similarity search using embeddings (nomic-embed-text; an embedding
+maps each word to a vector so that related words are close). Together they produce about 145 candidate groups per
+puzzle. Later additions: code that finds wordplay (compound words, sound-alikes, anagrams, hidden words) and a
+second model, Qwen 2.5 14B.
+
+\paragraph{Score (learned).} A calibrated logistic regression turns each candidate's features (how many attempts
+suggested it, word similarity, overlap with other candidates) into the probability that it is a real group. We
+chose it over gradient-boosted trees because it won more games, and because the next stage needs calibrated
+probabilities (a predicted 70\% should be right about 70\% of the time).
+
+\paragraph{Play (symbolic, exact).} A belief tracker keeps probabilities over all 2,627,625 ways to split the 16
+words into four groups. Each answer from the game rules out every split that disagrees with it, and the rest are
+renormalised. Formally, let $\Pi$ be the set of partitions of the board $B$ into four groups of four, and let $p_g$
+be the scorer's probability for a candidate group $g$ (a small floor $\varepsilon$ for groups never suggested).
+The prior over partitions multiplies the groups' odds, and the game's answer to a guess $a$ is a deterministic
+function of the true partition:
+\begin{equation}
+P_0(\pi) \propto \prod_{g \in \pi} \frac{p_g}{1 - p_g},
+\qquad
+f(\pi, a) =
+\begin{cases}
+\text{correct} & \text{if } \max_{g \in \pi} |a \cap g| = 4,\\
+\text{one away} & \text{if } \max_{g \in \pi} |a \cap g| = 3,\\
+\text{wrong} & \text{otherwise.}
+\end{cases}
+\label{eq:prior}
+\end{equation}
+After guesses $a_1, \dots, a_t$ with answers $o_1, \dots, o_t$, the beliefs are the prior restricted to the partitions
+consistent with every answer:
+\begin{equation}
+P(\pi \mid a_{1:t}, o_{1:t}) \propto P_0(\pi) \prod_{s=1}^{t} \mathbf{1}\!\left[f(\pi, a_s) = o_s\right].
+\label{eq:posterior}
+\end{equation}
+A ``wrong'' answer is informative too: it removes every partition containing $a$ and every partition in which some
+group shares exactly three words with $a$. Three players use these beliefs:
+\begin{itemize}
+\item \textbf{Greedy:} submits the top-scored group, with no bookkeeping.
+\item \textbf{Best-guess:} submits the group most likely to be real under the current beliefs,
+$a_{t+1} = \arg\max_{a} \sum_{\pi \ni a} P(\pi \mid a_{1:t}, o_{1:t})$.
+\item \textbf{Look-ahead:} plans two guesses ahead, weighing what each answer would reveal.
+\end{itemize}
+
+This design follows the advice to let language models propose and external solvers verify
+\cite{kambhampati}. The bookkeeping follows Mastermind solving \cite{knuth} and belief-state planning
+\cite{kaelbling}.
+
+% ---------------- Experiments ----------------
+\section{Experiments and Evaluation}
+
+\subsection{Setup}
+
+Every result names the puzzle set it comes from. All puzzles postdate the 8B model's training cutoff.
+
+\begin{center}
+\begin{tabular}{lrl}
+\toprule
+Puzzle set & Size & Use \\
+\midrule
+Training & 120 & Fitting the scorer \\
+Development & 100 & Building and tuning; results here can flatter us \\
+Held-out (test + extra) & 350 & Checking changes on puzzles not used for tuning \\
+Final test & 150 & Never seen; reserved for a pre-registered test \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Models run locally through Ollama on one desktop GPU: Llama 3.2 3B, Llama 3.1 8B, Qwen 2.5 14B and Qwen3 14B (a
+reasoning model). Model responses are cached, so every game can be replayed exactly.
+
+\paragraph{Measures.} System level: wins and groups solved per game. Component level: \textbf{recall} (the share
+of real groups that appear anywhere among the candidates) and \textbf{ranking quality} (AUC, the probability that
+a random real group scores above a random wrong one).
+
+\paragraph{Kinds of test.}
+\begin{center}
+\noindent\begin{tabularx}{\textwidth}{l L L}
+\toprule
+Test & What it does & What it can show \\
+\midrule
+Component & Measures one part on its own (recall, calibration, checker answers) & Where each tool succeeds and fails \\
+System & Plays full games & The end result \\
+Oracle & Replaces one part with a perfect one & How much fixing that part is worth \\
+Ablation & Removes one part & What that part contributes \\
+Replication & Reruns with fresh model outputs, and rechecks on the 350 held-out puzzles & Whether a result holds up \\
+Control boards & Rebuilds boards from groups of four different puzzles, so no word is placed to mislead & What the deliberate decoys cost \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\paragraph{Pre-registration.} Before the final test, the hypotheses, conditions and decision rules are written
+down and frozen, so that the result cannot be chosen after looking.
+
+\subsection{Model versus System}
+
+The same 8B model wins 6.0\% \rng{3.7}{8.6} of the 350 held-out puzzles alone and 21\% inside the system.
+Exact bookkeeping is the most reliable single gain: on the same candidates, the best-guess player beats the
+greedy player by $+9.4$ points \rng{+6.6}{+12.6}. A full rerun with fresh model outputs gave $+12.9$
+\rng{+9.4}{+16.3}, so the gain replicates.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{fig_ladder}
+\caption{Wins on the 350 held-out puzzles. ``Model alone'' reads the game's feedback as text; the best
+combination uses two models, code wordplay and a 14B checker. The checker's training coverage was widened after
+a first look at these puzzles, so the top two bars are slightly optimistic.}
+\label{fig:ladder}
+\end{figure}
+
+The model cannot use ``one away'' on its own: asked to repair a one-away guess, it names the exact fix 6\% of the
+time \todo{source file for the 6\% repair rate; not found in the evidence folders}.
+
+\paragraph{Example: using feedback exactly (10 May 2024).} The board's groups were chutzpah (BRASS, CHEEK, GALL,
+NERVE), dog-walking gear (COLLAR, HALTER, HARNESS, LEAD), things that spin (CAROUSEL, GLOBE, RECORD, TOP) and lead
+singers of '70s rock bands (FERRY, MERCURY, NICKS, PLANT). Both players opened with BRASS, GALL, LEAD, MERCURY and
+heard \emph{wrong}.
+\begin{itemize}
+\item \textbf{Greedy} next guessed BRASS, GLOBE, LEAD, MERCURY. The first answer had already ruled this out:
+\emph{wrong} means no three of the four words share a group, so BRASS, LEAD and MERCURY cannot all be in one
+group and the guess could not be correct. It ended
+the game one away on CAROUSEL, GLOBE, PLANT, RECORD, with no mistakes left.
+\item \textbf{Best-guess}, with belief tracking, never spent a guess that the feedback had ruled out. After the
+same one-away on CAROUSEL, GLOBE, PLANT, RECORD, it swapped PLANT for TOP, solved that group, then placed PLANT
+with the singers and won.
+\end{itemize}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_board_spin_greedy}\\[6pt]
+\includegraphics[width=\textwidth]{fig_board_spin}
+\caption{The same board, greedy player (top) and best-guess player (bottom). Tiles are coloured by the real
+group each word belongs to. The greedy player's second guess keeps three words that the first answer had shown
+cannot all be in one group;
+the best-guess player wastes no guess and fixes the one-away by swapping PLANT for TOP.}
+\label{fig:spin}
+\end{figure}
+
+\subsection{Where the Difficulty Lies: Two Hurdles}\label{sec:hurdles}
+
+A real group is lost in one of two ways. Oracle tests (replacing one part with a perfect one) price each on the
+100 development puzzles: adding every missing real group to the candidates lifts best-guess wins from 21\% to
+44\% ($+23$ points); giving every suggested real group the top score lifts them to 57\% ($+36$).
+\begin{enumerate}
+\item \textbf{Never suggested.} 35\% of real groups (62\% of purple groups) never appear among the candidates,
+even with 18 model attempts plus the similarity search. Of 36 fill-in-the-blank purple groups (such as \blank BALL), 30 were never suggested.
+\item \textbf{Outscored by a decoy.} When a real group is among the candidates, a wrong group sharing three of
+its words scores higher 60\% of the time.
+\end{enumerate}
+
+\paragraph{Examples from our games} (best-guess player, development puzzles). In 186 of its guesses the game
+answered ``one away''; these three boards show the pattern. Figure~\ref{fig:shoe} shows the first.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_board_shoe}
+\caption{Both hurdles on one board (6 Apr 2024). SHOE belongs to the purple fill-in-the-blank group HORSE\blank,
+which was never suggested; the player guessed SHOE with three summer-gear words three times and lost on the
+third one-away.}
+\label{fig:shoe}
+\end{figure}
+
+{\small
+\noindent\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{1.5cm} L L L}
+\toprule
+Puzzle & The board's real groups & What the system did & Why it failed \\
+\midrule
+6 Apr 2024 & Summer gear: HAT, SHORTS, SUNGLASSES, TEE. Horse\blank: FLY, POWER, RADISH, SHOE. Collection:
+ARRAY, BATTERY, SET, SERIES. Intrinsic motivators: DESIRE, DRIVE, RESOLVE, WILL. & Guessed SHOE with three
+summer-gear words three times, dropping a different real word each time, and lost. & Our reading: SHOE plausibly fits
+summer gear, and its real home (HORSE\blank) was never suggested, so no candidate offered SHOE a better place.
+The right fix (SHOE out, the fourth summer word in) was never tried. \\
+\addlinespace
+1 Feb 2024 & Make shorter: CLIP, CUT, PARE, TRIM. Wrinkly things: BRAIN, PRUNE, PUG, WALNUT. Enthusiast: BUFF,
+FAN, LOVER, NUT. Muscular: BUILT, JACKED, RIPPED, SWOLE. & Guessed PRUNE with make-shorter words three times and lost. &
+Our reading: PRUNE also means ``cut back'', but here it is a wrinkly thing. The board also hides NUT inside WALNUT
+and offers BUFF beside the muscle words (the greedy player fell for that one). \\
+\addlinespace
+4 Jun 2024 & Wizard costume: BEARD, HAT, ROBE, STAFF. C-\blank: CLEF, SECTION, SPAN, SUITE. On a ship: BRIDGE,
+DECK, HATCH, KEEL. Take home, as income: CLEAR, EARN, MAKE, NET. & Put SPAN with ship parts, STAFF with
+C-\blank\ words and NET with the wizard costume. & Our reading: words with two senses were used in the wrong one.
+SPAN can mean a bridge span, and STAFF a musical staff beside CLEF. \\
+\bottomrule
+\end{tabularx}
+}
+
+\subsection{What Misdirection Looks Like: Four Kinds}\label{sec:misdirection}
+
+Reading the best-guess player's mistakes on the development puzzles, we sort the misdirection into four kinds
+(Figure~\ref{fig:taxonomy}). The sorting is our reading of the boards; the counts below come straight from the
+game logs.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_taxonomy}
+\caption{Four kinds of misdirection, one real example of each from the best-guess player's development games.}
+\label{fig:taxonomy}
+\end{figure}
+
+\begin{enumerate}
+\item \textbf{Double meaning.} A word has two senses: its everyday sense fits one group and the puzzle uses the
+other. PRUNE fits ``make shorter'' but belongs with the wrinkly things. SPAN and STAFF on the 4 Jun 2024 board are the
+same kind.
+\item \textbf{Wordplay in disguise.} The word's real group depends on its letters, its sound or a missing word,
+so its meaning points somewhere else. LEGEND sits naturally beside GLYPH, ICON and SYMBOL, but its real group is
+words that begin with a body part (HANDSOME, HIPPO, LIPID, LEGEND). SHOE and HORSE\blank\ (Figure~\ref{fig:shoe})
+are another case.
+\item \textbf{Phantom group.} Four words that look like a group but come from two or more real groups. BACK,
+BREAST, CHEST and TRUNK look like upper-body words, but they are two swimming-stroke starts and two storage
+containers. The editor builds these on purpose. She once dropped a real group (COOK, KNIGHT, MILLER, SUMMONER, all
+Canterbury Tales pilgrims) and replaced it with CORONA, FLARE, LIGHT and RADIATION, ``to preserve the `Beer
+Brands' fake category'' \cite{parade}.
+\item \textbf{Weak link.} A real group whose last member fits only in an unusual sense. FLIGHT completes ``flavor
+assortment'' only as a flight of beers; the player tried three other words in its place and never FLIGHT.
+\end{enumerate}
+
+\paragraph{How often.} Of the player's 350 wrong guesses, 186 were one away. That is the shape of kinds 1, 2
+and 4: three words of a real group plus one word from elsewhere. Another 77 took two words from each of two
+groups and 82 took two words from one group and one from each of two others, the shape of a phantom group. The
+remaining 5 took one word from each group. In 8 of the 77 two-and-two guesses the system rated the phantom group
+more likely than not to be real. In the one-away guesses, the out-of-place word came from the purple group 79 times
+out of 186 (42\%); an even spread over the four groups would give 25\%.
+
+\paragraph{How the kinds meet the two hurdles.} On all four decoy boards in Figures~\ref{fig:shoe}
+and~\ref{fig:taxonomy} (SHOE, PRUNE, LEGEND, BACK and BREAST), the misplaced word's real group was purple and was
+never suggested. Nothing offered the word a better home, so a decoy was easy to believe: the first hurdle feeds
+the second. The weak link is the reverse case. ``Flavor assortment'' was suggested but scored below decoys, and
+two of the three words tried in FLIGHT's place came from the sitcom group, which was never suggested.
+
+\subsection{The Decoys Are Deliberate: Control Boards}
+
+The editor has said she arranges words ``to trick you''. To measure what this costs, we rebuilt 100 boards from
+groups taken from four different puzzles: every group is real, but no word was placed to mislead.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.72\textwidth]{fig_control}
+\caption{Real development puzzles against control boards built from the same groups (best-guess player).}
+\label{fig:control}
+\end{figure}
+
+The deliberate decoys cost about 16 points of wins (Figure~\ref{fig:control}); groups solved per game rose from
+1.55 to 2.18. They hurt suggesting as well as ranking. This repeats,
+inside our system, the Only Connect finding of Naeini et al.\ \cite{naeini}.
+
+\paragraph{Example: the same group, with and without decoys.} The purple group \blank\ BOYS (BAD, BEACH, HARDY,
+PET SHOP) comes from the 8 Sep 2024 puzzle. On its real board, beside cake-recipe verbs, heartbeat verbs and
+church titles, the 8B model never suggested it in 6 attempts. On a control board beside granola ingredients, ``be
+adjacent to'' and NFL team members, the same model and attempts suggested it once
+(Figure~\ref{fig:boys}). In all, 22 purple groups were suggested on a control board but never on their real
+board.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_control_boys}
+\caption{The same purple group on its real board and on a control board. The 8B model's 6 attempts never
+suggested \blank\ BOYS on the real board and suggested it once on the control board.}
+\label{fig:boys}
+\end{figure}
+
+\subsection{Dimensions of the Problem We Varied}\label{sec:dimensions}
+
+{\small
+\begin{xltabular}{\textwidth}{>{\raggedright\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}p{3.4cm} L}
+\toprule
+Dimension & Values tried & Result \\
+\midrule
+\endfirsthead
+\toprule
+Dimension & Values tried & Result \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+Model size as suggester & 3B, 8B, 14B & Recall 29\%, 40.5\%, 38\%: bigger follows the format better but does not suggest better \\
+Model as checker & 8B, 14B, Qwen3 14B reasoning & 8B rates about 95\% of both real and wrong groups as confident fits; 14B partly separates them (67\% vs 20\%); the reasoning model separates them best (86\% vs 37\%) but is slow, with a median of about two minutes per answer (several running at once) \\
+Number of attempts & 6, 12, 18, 36 & Recall 53.5\% to 73\% (model plus similarity search); best-guess wins 21\%, 23\%, 25\%, 26\% \\
+Sampling temperature & 0.8, 1.0, 1.2 & Recall flat: 40.5\%, 39.8\%, 39.8\% (8B, 3+3 attempts) \\
+Prompt type & Brainstorm; categories first; wordplay only; phrase lists & First two complement each other; wordplay-only found 2 of 100 purples \\
+Wordplay in code & Compounds, sound-alikes, anagrams, hidden words & Covers 11\% of purples with few false candidates \\
+Board size & 16 words; 12 and 8 left after solving groups & With 8 words left the model suggests 86\% of real groups, against 40.5\% on the full board \\
+Board date & 2023 vs 2024 puzzles & All models suggest more real groups on 2023 puzzles (about 48\% vs 40\%) \todo{source file}, including one trained before Connections existed: this suggests puzzles got harder, not that they were memorised \\
+Scorer & Logistic regression vs gradient-boosted trees & Trees rank slightly better (AUC 0.84 vs 0.82) but win fewer games (18\% vs 21\%) \\
+Second model & One model vs two at 36 attempts & Development: $+10$ points \rng{+2}{+18}. Held-out: $+2.0$ \rng{-2.3}{+6.3}; the gain came from more attempts, not a second model \\
+Re-asking on remaining words & During play & Held-out: $+4.6$ \rng{+0.6}{+8.6} for the look-ahead player on the base system; no clear gain on top of the best combination \\
+\end{xltabular}
+}
+
+\paragraph{Example: a group only code found (31 Jan 2024).} \blank\ PIT (BARBECUE, ORCHESTRA, SNAKE, TAR) was
+never suggested in 36 attempts by the 8B model, but the compound-word code found it by checking which words form
+a known phrase with PIT. The board also offers a decoy for it: BAND (booked for a wedding) can be read as fitting beside ORCHESTRA, and both players guessed them
+together. Code found 9 real development groups that the model never suggested in 36 attempts: eight compound-word
+groups such as \blank\ TABLE, \blank STICK and COPY\blank, and one anagram group.
+
+\subsection{Candidate Improvements Screened on Development Puzzles}
+
+Five further improvements were screened on the 100 development puzzles against a baseline of two models plus
+code wordplay (33\% best-guess wins). A candidate qualified if its best-guess win rate was at least the
+baseline's.
+
+{\small
+\noindent\begin{tabularx}{\textwidth}{L l l l}
+\toprule
+Candidate & Best-guess change & Look-ahead change & Qualifies \\
+\midrule
+A. Swap groups after ``one away'' & $+1$ \rng{-2}{+5} & $-3$ \rng{-7}{+1} & Only just \\
+B. Flag groups where a fifth word also fits & $-1$ \rng{-6}{+4} & $+3$ \rng{-1}{+8} & No \\
+C. Reasoning check (Qwen3 14B) on the top contested pair, 2 per puzzle & $+3$ \rng{0}{+7} & $+1$ \rng{-2}{+5} & Yes \\
+D. Letter operations in code & \multicolumn{2}{l}{Not run: found 1 new real group, below the 3 needed} & No \\
+E. Assume one group, split the other 12 words & $-3$ \rng{-7}{0} & $-1$ \rng{-5}{+2} & No \\
+\bottomrule
+\end{tabularx}
+}
+
+C is the only candidate whose range does not fall below zero. Its range touches zero and the set has 100
+puzzles, so it is a candidate for the held-out test, not evidence of a gain.
+
+\subsection{Held-out Test of the Reasoning Check}
+
+\todo{Candidate C and the baseline are to be run on the 350 held-out puzzles. Results go here, labelled with the
+conditions fixed in advance.}
+
+% ---------------- Discussion ----------------
+\section{Discussion of Results: Strengths and Limitations}
+
+Each kind of AI covers a different part of the puzzle, and none covers it alone.
+
+\begin{center}
+\noindent\begin{tabularx}{\textwidth}{l L L}
+\toprule
+Tool & Good at & Misses \\
+\midrule
+Language model & Meaning-based groups, when asked many times & Rare links and letter or sound tricks \\
+More attempts (incl.\ a second model) & Finding rarer groups & Ranking them: rare groups get few votes \\
+Word similarity (embeddings) & Plain meaning & Exactly the overlaps the editor plants \\
+Code with word lists & Compound and sound-alike groups, precisely & Covers only about 11\% of purples \\
+Exact bookkeeping & Using feedback without error & Can only choose among groups already suggested \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\paragraph{Strengths.}
+\begin{itemize}
+\item Reasoning about feedback is exact and inspectable.
+\item Every main gain is measured with a 95\% range. The system-level gains were rechecked on 350 puzzles not used
+for tuning; the hurdle prices and the control-board result come from the 100 development puzzles only.
+\item Failures are located and priced: $+23$ points for perfect suggesting, $+36$ for perfect ranking, and 16 points
+for deliberate decoys (development puzzles).
+\item Everything runs on small open models on one desktop GPU, with cached responses for exact replay.
+\end{itemize}
+
+\paragraph{Limitations.}
+\begin{itemize}
+\item The best system still loses about two-thirds of puzzles.
+\item Suggesting and ranking limit everything downstream; the bookkeeping cannot recover a group that was never
+proposed.
+\item Small models cannot check their own groups; the reasoning model that can is slow.
+\item Some development gains did not replicate (the second model; the 14B checker gave $+5$ on development
+puzzles but $+0.3$ on the held-out set for the best-guess player, though $+3.7$ \rng{+1.1}{+6.6} for look-ahead).
+\item The checker's training coverage was widened after a first look at the 350 puzzles, so those puzzles are not
+fully clean for that component.
+\item We did not compare against large API models.
+\end{itemize}
+
+\subsection{Future Work: The ``Aha'' as Abduction}\label{sec:future}
+
+Nothing in this subsection has been built or run. It states what solving a board involves that our system does
+not do, in the terms of Equations~\eqref{eq:prior} and~\eqref{eq:posterior}, and how we would test it.
+
+\paragraph{The puzzle as the editor builds it.} The editor chooses four category labels
+$\lambda = (\ell_1, \dots, \ell_4)$, such as ``summer gear'' or ``HORSE\blank'', picks four members of each, and
+checks that the board has only one solution. For a label $\ell$, let $F(\ell) \subseteq B$ be the board words it
+could describe and $P(w \mid \ell)$ how typical a member $w$ is. An \emph{explanation} of the board is a choice of
+four labels together with a partition $\pi = (g_1, \dots, g_4)$ such that $g_i \subseteq F(\ell_i)$: every word is
+explained, and explained exactly once. Under this model the explanations are scored by
+\begin{equation}
+P(\lambda, \pi \mid B) \;\propto\; \prod_{i=1}^{4} \Big( P(\ell_i) \prod_{w \in g_i} P(w \mid \ell_i) \Big).
+\label{eq:explain}
+\end{equation}
+Setting the label prior aside, taking logs and averaging over the 16 words turns this into a perplexity. The
+solution is the explanation under which the board is least surprising:
+\begin{equation}
+\operatorname{PPL}(B \mid \lambda, \pi) = \exp\Big( -\frac{1}{16} \sum_{i=1}^{4} \sum_{w \in g_i} \log P(w \mid \ell_i) \Big).
+\label{eq:ppl}
+\end{equation}
+
+\paragraph{The kinds of misdirection in this language.} The four kinds of Section~\ref{sec:misdirection} are three
+structures.
+\begin{itemize}
+\item \textbf{An over-full label}, $|F(\ell')| \ge 5$. One of its words belongs to a different true label. Double
+meaning (PRUNE) and wordplay in disguise (LEGEND, SHOE) are the two ways this happens: the true label uses
+another sense of the word, or its spelling or sound.
+\item \textbf{A phantom label}, $|F(\ell')| = 4$. Its four words fit it well, but the other twelve,
+$B \setminus F(\ell')$, cannot be explained by three labels. Size does not give it away: BACK, BREAST, CHEST and
+TRUNK fit ``upper body'' as well as a real group fits its label, and the editor's ``Beer Brands'' was built the
+same way. Only the rest of the board rules it out.
+\item \textbf{A weak link:} a true label with a member $w$ for which $P(w \mid \ell)$ is small (FLIGHT in ``flavor
+assortment''), so the true explanation looks worse locally than a decoy.
+\end{itemize}
+In every case, the evidence that separates the solution from the decoy lies outside the decoy group: it is whether
+the remaining words can then be explained.
+
+\paragraph{Abduction.} Peirce described abduction as reasoning from a surprising fact to a hypothesis that
+would make it unsurprising: ``The surprising fact, C, is observed; But if A were true, C would be a matter of
+course, Hence, there is reason to suspect that A is true'' \cite{peirce}. Harman later called this inference to
+the best explanation \cite{harman}. Equation~\eqref{eq:explain} scores explanations, and the solution is the
+best one. Abduction has two parts: \emph{generating} hypotheses and \emph{selecting} among those generated.
+Selecting is a calculation. The ``aha'' belongs to generating.
+
+\paragraph{The ``aha'', formally.} A solver can only use labels it has thought of. Let $L$ be that set, and let
+$\Phi(L)$ be the log-probability of the best complete explanation built from it:
+\begin{equation}
+\Phi(L) = \max_{(\lambda, \pi) \,:\, \lambda \subseteq L} \log P(\lambda, \pi \mid B).
+\label{eq:phi}
+\end{equation}
+While a true label $\ell^\star$ is missing, every complete explanation is poor, because some word must be explained by
+a label that barely fits it. The ``aha'' is the moment a single new label raises $\Phi$ sharply:
+\begin{equation}
+\Delta(\ell^\star \mid L) = \Phi\big(L \cup \{\ell^\star\}\big) - \Phi(L) \;\gg\; 0.
+\label{eq:aha}
+\end{equation}
+The jump is large because the gain is not local. On the 6 Apr 2024 board (Figure~\ref{fig:shoe}), without
+HORSE\blank\ every complete explanation must either keep SHOE in summer gear, leaving one summer word with no home,
+or leave FLY, POWER, RADISH and SHOE without a common label. Adding HORSE\blank\ explains those four words at once
+and returns the displaced summer word to its group: five words are better explained after one step
+(Figure~\ref{fig:aha}). Because the
+editor makes the solution unique, the same step collapses the uncertainty. Before it, the probability is spread
+over many poor explanations; after it, it concentrates on one, so the entropy of
+$P(\lambda, \pi \mid B, L \cup \{\ell^\star\})$ is far below that of $P(\lambda, \pi \mid B, L)$.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_aha}
+\caption{The ``aha'' on the 6 Apr 2024 board (an illustration of Equation~\eqref{eq:aha}, not output of our
+system). Without the label HORSE\blank, any complete explanation leaves four words with no shared label. Adding
+that one label explains them and moves HAT back to summer gear.}
+\label{fig:aha}
+\end{figure}
+
+\paragraph{Where our system stands.} Our play stage already does the global half of this. Its prior
+\eqref{eq:prior} is over complete partitions, so a group is likely only if the rest of the board can be covered
+too, and the feedback update \eqref{eq:posterior} is exact. What it lacks is the other half: it never adds a
+label. Every group that was not suggested gets the same floor $\varepsilon$, so $L$ is fixed before the first
+guess and $\Delta$ can never be realised. In Peirce's terms, our system selects among hypotheses but generates
+them only once, before any evidence arrives. The surprising fact that should prompt a new hypothesis, a ``one
+away'' that no candidate group explains, never reaches the suggesters. The 6 Apr 2024 game shows this. After three ``one away'' answers, the
+player had swapped out a different summer word each time, but HORSE\blank\ was never among its candidates, so the
+explanation that resolves the conflict was never available. The perfect-suggesting test of
+Section~\ref{sec:hurdles} supplies the missing labels for free, and is worth $+23$ points.
+
+\paragraph{Proposed: abduction prompted by surprise.} We propose closing the loop in four steps.
+\begin{enumerate}
+\item \textbf{Explain.} Find the best complete explanation $(\hat\lambda, \hat\pi)$ under the current labels,
+scored by Equation~\eqref{eq:explain} rather than by independent group odds.
+\item \textbf{Locate the conflict.} Collect the worst-explained words,
+$W = \{ w : \log P(w \mid \hat\ell(w)) < \tau \}$, where $\hat\ell(w)$ is the label explaining $w$. Add the words
+that feedback has shown are misplaced: after a ``one away'', exactly one of the four guessed words belongs
+elsewhere.
+\item \textbf{Generate targeted labels.} Ask the model what links the conflict words, and run string operations
+on them (compounds, hidden words, sound-alikes). This is a much narrower question than ``find four groups in
+these 16 words''. For the board above it is ``what links SHOE, FLY, POWER and RADISH?''.
+\item \textbf{Accept or reject.} Keep a new label if $\Delta$ exceeds a threshold, then update the beliefs and
+continue.
+\end{enumerate}
+
+\paragraph{What would test it.} First, with no model calls: treat the existing candidate groups as labels, compute
+$\Delta$ for each missing real group on the development boards, and check whether $\Delta$ is large where the
+perfect-suggesting test turned a loss into a win. If it is, $\Delta$ is a usable signal for accepting a new
+label. Second, on the 81 development boards where the best-guess player received a ``one away'', run step 3 on
+the conflict words and measure how often the missing real group appears, against how often the open request
+finds the same groups. Third, play the full loop against the best-guess player on development puzzles, with a
+paired bootstrap, before any held-out test.
+
+% ---------------- Lessons ----------------
+\section{Lessons Learned about AI and Machine Learning Topics}
+
+Each lesson names the course learning outcome (LO) from the syllabus that it bears on.
+
+\begin{itemize}
+\item \textbf{Symbolic and statistical AI each have a place (LO4).} Let the model associate; do inference and
+letter-level wordplay in code. Exact bookkeeping added 9.4 points (12.9 in a fresh rerun); asking the model to repair a one-away guess
+worked 6\% of the time.
+\item \textbf{A component's score is not the system's score (LO5, LO6).} Gradient-boosted trees ranked candidates better but
+won fewer games. More model attempts (6 to 18) raised the model's own recall from 40.5\% to 56\% but wins by only 4 points, because the new groups
+got few votes and were ranked low.
+\item \textbf{Results must be checked on puzzles not used for tuning (LO2, LO6).} Two development gains shrank on the
+held-out set: a second model ($+10$ to $+2.0$, within chance) and a 14B checker for the best-guess player ($+5$ to
+$+0.3$); the checker still helped the look-ahead player ($+3.7$ \rng{+1.1}{+6.6}). This is why the final test is
+pre-registered.
+\item \textbf{Robustness under adversarial inputs (LO7).} Connections boards are designed to mislead, and the control
+boards measured the cost at 16 points. People are misled by the same design \cite{merino}.
+\item \textbf{Bigger is not uniformly better (LO3).} Model size improved format-following and checking, but not
+suggesting.
+\end{itemize}
+
+% ---------------- Challenges ----------------
+\section{Challenges and Goals Not Achieved}
+
+\paragraph{Challenges.}
+\begin{itemize}
+\item Small models produced repetition loops on long outputs (about a third of answers when asked for 25 phrases
+per word) and invalid groups.
+\item One desktop GPU limited how many configurations could run; a scheduling bug once stalled it for about 15
+minutes.
+\item Keeping development and held-out puzzles separate took discipline; one slip is noted under limitations.
+\item Working with several AI coding agents on one development server led to scattered branches and results
+outside the repository, which is why the final repository was rebuilt cleanly.
+\end{itemize}
+
+\paragraph{Goals not achieved.}
+\begin{itemize}
+\item The comparison with large API models promised in the proposal.
+\item A live demo.
+\item The pre-registered test on the 150 final puzzles \todo{update status before submission}.
+\end{itemize}
+
+% ---------------- Tools ----------------
+\section{Use of External Code, Tools and Generative AI}
+
+\begin{itemize}
+\item \textbf{Data:} NYT Connections puzzles from a public dataset (CSymes/connections-data), fetched at a pinned
+commit.
+\item \textbf{Models:} Llama 3.2 3B, Llama 3.1 8B, Qwen 2.5 14B, Qwen3 14B and nomic-embed-text, run locally
+through Ollama.
+\item \textbf{Libraries:} NumPy, SciPy, scikit-learn, Matplotlib, Requests, pytest \todo{add wordplay
+libraries}.
+\item \textbf{Word resources:} WordNet and word lists for the wordplay code.
+\item \textbf{Generative AI:} Claude (Anthropic), through Claude Code, was used to write and test much of the
+code, run experiments, analyse results and draft documents including this report. The team set the questions,
+chose the designs, reviewed the results and owns the judgement of what works and why it fails. The
+category-level framing in Section~\ref{sec:future} grew out of brainstorming with Claude; we kept the parts we endorse and
+wrote them in our own words. \todo{each
+member confirms and adds specifics}
+\end{itemize}
+
+% ---------------- References ----------------
+\begin{thebibliography}{99}
+\bibitem{samadarshi} P.~Samadarshi, M.~Mustafa, A.~Kulkarni, R.~Rothkopf, T.~Chakrabarty, S.~Muresan.
+\emph{Connecting the Dots: Evaluating Abstract Reasoning Capabilities of LLMs Using the New York Times Connections
+Word Game}. arXiv:2406.11012v7, 2024 \todo{arXiv lists no venue; confirm EMNLP 2024 before citing it}.
+\url{https://arxiv.org/abs/2406.11012}
+\bibitem{naeini} S.~Alavi Naeini, R.~Saqur, M.~Saeidi, J.~Giorgi, B.~Taati. \emph{Large Language Models are
+Fixated by Red Herrings: Exploring Creative Problem Solving and Einstellung Effect using the Only Connect Wall
+Dataset}. NeurIPS 2023 Track on Datasets and Benchmarks; arXiv:2306.11167v4.
+\url{https://arxiv.org/abs/2306.11167}
+\bibitem{merino} T.~Merino, S.~Earle, R.~Sudhakaran, S.~Sudhakaran, J.~Togelius. \emph{Making New Connections:
+LLMs as Puzzle Generators for The New York Times' Connections Word Game}. arXiv:2407.11240v1, 2024.
+\url{https://arxiv.org/abs/2407.11240}
+\bibitem{todd} G.~Todd, T.~Merino, S.~Earle, J.~Togelius. \emph{Missed Connections: Lateral Thinking Puzzles for
+Large Language Models}. arXiv:2404.11730v2, 2024. \url{https://arxiv.org/abs/2404.11730}
+\bibitem{loredo} A.~Y.~Loredo Lopez, T.~McDonald, A.~Emami. \emph{NYT-Connections: A Deceptively Simple Text
+Classification Task that Stumps System-1 Thinkers}. COLING 2025; arXiv:2412.01621v3.
+\url{https://arxiv.org/abs/2412.01621}
+\bibitem{doyle} C.~Doyle. \emph{LLMs as Method Actors: A Model for Prompt Engineering and Architecture}.
+arXiv:2411.05778v2, 2024. \url{https://arxiv.org/abs/2411.05778}
+\bibitem{blt} A.~Pagnoni et al. \emph{Byte Latent Transformer: Patches Scale Better Than Tokens}.
+arXiv:2412.09871v1, 2024. \url{https://arxiv.org/abs/2412.09871}
+\bibitem{phonology} A.~Suvarna, H.~Khandelwal, N.~Peng. \emph{PhonologyBench: Evaluating Phonological Skills of
+Large Language Models}. arXiv:2404.02456v2, 2024. \url{https://arxiv.org/abs/2404.02456}
+\bibitem{kambhampati} S.~Kambhampati et al. \emph{LLMs Can't Plan, But Can Help Planning in LLM-Modulo
+Frameworks}. ICML 2024, PMLR 235. \url{https://arxiv.org/abs/2402.01817}
+\bibitem{knuth} D.~E.~Knuth. \emph{The Computer as Master Mind}. Journal of Recreational Mathematics 9(1), 1977.
+\bibitem{kaelbling} L.~P.~Kaelbling, M.~L.~Littman, A.~R.~Cassandra. \emph{Planning and Acting in Partially
+Observable Stochastic Domains}. Artificial Intelligence 101, 1998.
+\bibitem{peirce} C.~S.~Peirce. \emph{Collected Papers of Charles Sanders Peirce}, vol.~5, para.~189. Harvard
+University Press, 1934.
+\bibitem{harman} G.~H.~Harman. \emph{The Inference to the Best Explanation}. The Philosophical Review 74(1),
+88--95, 1965.
+\bibitem{parade} NYT Games editor reveals how Connections is made. Parade, via AOL, October 2025.
+\url{https://www.aol.com/articles/nyt-games-editor-reveals-connections-095000397.html}
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,111 @@
+{
+ "pid": "2024-03-26",
+ "won": true,
+ "mistakes": 2,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  0,
+  2,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BLOOM",
+    "BUD",
+    "CORONA",
+    "SPROUT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5995,
+   "q": 0.7951,
+   "q_map": 0.7923,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9484,
+   "nodes": 15712
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLOOM",
+    "BUD",
+    "SHOOT",
+    "SPROUT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3274,
+   "q": 0.6419,
+   "q_map": 0.6385,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.967,
+   "nodes": 5577
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CORONA",
+    "FOSTER",
+    "RAISE",
+    "REAR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0283,
+   "q": 0.7726,
+   "q_map": 0.772,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 2751
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BASS",
+    "BASSOON",
+    "HARP",
+    "RECORDER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8671,
+   "q": 0.8291,
+   "q_map": 0.8291,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 540
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FOSTER",
+    "NURSE",
+    "RAISE",
+    "REAR"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8713,
+   "q": 0.9275,
+   "q_map": 0.9275,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CORONA",
+    "FLARE",
+    "LIGHT",
+    "RADIATION"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 2.317
+}

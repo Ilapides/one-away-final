@@ -1,0 +1,50 @@
+{
+ "pid": "2025-05-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DOG",
+    "GOOSE",
+    "TURTLE",
+    "WING"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOTTLE",
+    "BRACE",
+    "BREAK",
+    "BUST"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRACE",
+    "BREAK",
+    "BUST",
+    "RELIEF"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "LINK",
+    "POST",
+    "PROP",
+    "RELIEF"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,58 @@
+{
+ "pid": "2025-02-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CAT",
+    "CURVE",
+    "SNAKE",
+    "TURKEY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1027,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BREAK",
+    "CURVE",
+    "SPARE",
+    "STRIKE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0665,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BREAK",
+    "LEAVE",
+    "REST",
+    "SPARE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0867,
+   "n_alive": 2081835
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLOW",
+    "BREAK",
+    "LEAVE",
+    "REST"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0981,
+   "n_alive": 209160
+  }
+ ],
+ "seconds": 0.461
+}

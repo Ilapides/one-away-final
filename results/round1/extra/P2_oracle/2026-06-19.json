@@ -1,0 +1,72 @@
+{
+ "pid": "2026-06-19",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHOPSTICKS",
+    "DIM SUM",
+    "MISO PASTE",
+    "SOY SAUCE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.7449,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "MISO PASTE",
+    "PARMESAN",
+    "SOY SAUCE",
+    "VEGEMITE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3244,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "F\u00dcR ELISE",
+    "HEART AND SOUL",
+    "SPINDERELLA",
+    "THE ENTERTAINER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2704,
+   "n_alive": 5775
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "F\u00dcR ELISE",
+    "HEART AND SOUL",
+    "THE ENTERTAINER",
+    "TIME MACHINE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4683,
+   "n_alive": 1120
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "COINCIDENTALLY",
+    "F\u00dcR ELISE",
+    "HEART AND SOUL",
+    "THE ENTERTAINER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4502,
+   "n_alive": 350
+  }
+ ],
+ "seconds": 0.344
+}

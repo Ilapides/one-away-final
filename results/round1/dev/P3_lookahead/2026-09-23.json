@@ -1,0 +1,97 @@
+{
+ "pid": "2026-09-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BITCOIN",
+    "CAPTCHA",
+    "COOKIE CONSENT",
+    "PAYWALL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1384,
+   "q": 0.2304,
+   "q_map": 0.2304,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4848,
+   "nodes": 22384
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AGE VERIFICATION",
+    "CAPTCHA",
+    "COOKIE CONSENT",
+    "PAYWALL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5197,
+   "q": 0.2375,
+   "q_map": 0.2375,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.8443,
+   "nodes": 6743
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BITCOIN",
+    "KEYS",
+    "PHONE",
+    "WALLET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2959,
+   "q": 0.341,
+   "q_map": 0.341,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 2871
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CONDENSED MILK",
+    "SHAVING CREAM",
+    "SPAM",
+    "SUNGLASSES"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2762,
+   "q": 0.2255,
+   "q_map": 0.2255,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 568
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CONDENSED MILK",
+    "PAINT",
+    "SHAVING CREAM",
+    "SUNGLASSES"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2647,
+   "q": 0.1267,
+   "q_map": 0.1267,
+   "deviates_from_map": false,
+   "n_alive": 336,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.859
+}

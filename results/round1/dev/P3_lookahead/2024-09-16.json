@@ -1,0 +1,97 @@
+{
+ "pid": "2024-09-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOTTLE",
+    "CACTUS",
+    "MUSH",
+    "MUSHROOM"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1696,
+   "q": 0.2613,
+   "q_map": 0.2569,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9643,
+   "nodes": 13678
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CACTUS",
+    "GRADUATE",
+    "HEDGEHOG",
+    "MUSHROOM"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1068,
+   "q": 0.1907,
+   "q_map": 0.1852,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.9553,
+   "nodes": 5567
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHEESE",
+    "GRADUATE",
+    "HEDGEHOG",
+    "SALARY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1349,
+   "q": 0.1407,
+   "q_map": 0.1374,
+   "deviates_from_map": true,
+   "n_alive": 2091075,
+   "trunc_mass": 0.9479,
+   "nodes": 1524
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHIEF",
+    "PREMIER",
+    "PRINCIPAL",
+    "SUPREME"
+   ],
+   "feedback": "correct",
+   "marginal": 0.896,
+   "q": 0.019,
+   "q_map": 0.019,
+   "deviates_from_map": false,
+   "n_alive": 1878135,
+   "trunc_mass": 0.9282,
+   "nodes": 148
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BOTTLE",
+    "CORN",
+    "MUSHROOM",
+    "PINEAPPLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0802,
+   "q": 0.0197,
+   "q_map": 0.0192,
+   "deviates_from_map": true,
+   "n_alive": 3039,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 3.109
+}

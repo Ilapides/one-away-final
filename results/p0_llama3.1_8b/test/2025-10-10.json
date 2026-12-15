@@ -1,0 +1,49 @@
+{
+ "pid": "2025-10-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to the concept of 'cardinal' or 'primary' in various contexts, such as the major arcana in tarot cards, a major sin, a major rank, and a major aspect of a person.\",\n  \"group\": [\"MAJOR\", \"SIN\", \"STAR\", \"IMPORTANT\"]\n}"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "IMPORTANT",
+    "MAGIC",
+    "MAGICIAN",
+    "MAJOR"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "IMPORTANT",
+    "MAGICIAN",
+    "MAJOR",
+    "STAR"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "IMPORTANT",
+    "MAJOR",
+    "SERIOUS",
+    "THIRD"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

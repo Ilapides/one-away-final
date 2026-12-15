@@ -1,0 +1,150 @@
+{
+ "pilot": {
+  "recall_by_colour": [
+   0.76,
+   0.66,
+   0.5,
+   0.22
+  ],
+  "auc": 0.8225671021969113,
+  "true_rank_median": 7.5,
+  "true_in_top4": 0.397196261682243,
+  "true_beaten_by_overlapping_decoy": 0.602803738317757,
+  "win": {
+   "P1_greedy": 0.11,
+   "P2_map": 0.21,
+   "P3_lookahead": 0.18
+  }
+ },
+ "pilot+ver": {
+  "recall_by_colour": [
+   0.76,
+   0.66,
+   0.5,
+   0.22
+  ],
+  "auc": 0.8509448361336418,
+  "true_rank_median": 6.0,
+  "true_in_top4": 0.4532710280373832,
+  "true_beaten_by_overlapping_decoy": 0.5373831775700935,
+  "win": {
+   "P1_greedy": 0.12,
+   "P2_map": 0.26,
+   "P3_lookahead": 0.25
+  }
+ },
+ "s9": {
+  "recall_by_colour": [
+   0.84,
+   0.75,
+   0.62,
+   0.38
+  ],
+  "auc": 0.8241897592281224,
+  "true_rank_median": 10.0,
+  "true_in_top4": 0.3783783783783784,
+  "true_beaten_by_overlapping_decoy": 0.6177606177606177,
+  "win": {
+   "P1_greedy": 0.16,
+   "P2_map": 0.25,
+   "P3_lookahead": 0.28
+  }
+ },
+ "s9+wp": {
+  "recall_by_colour": [
+   0.84,
+   0.75,
+   0.63,
+   0.46
+  ],
+  "auc": 0.8346930999523301,
+  "true_rank_median": 11.5,
+  "true_in_top4": 0.3619402985074627,
+  "true_beaten_by_overlapping_decoy": 0.6044776119402985,
+  "win": {
+   "P1_greedy": 0.17,
+   "P2_map": 0.26,
+   "P3_lookahead": 0.29
+  }
+ },
+ "s9+wp+ver": {
+  "recall_by_colour": [
+   0.84,
+   0.75,
+   0.63,
+   0.46
+  ],
+  "auc": 0.8376741461384037,
+  "true_rank_median": 9.0,
+  "true_in_top4": 0.3805970149253731,
+  "true_beaten_by_overlapping_decoy": 0.585820895522388,
+  "win": {
+   "P1_greedy": 0.19,
+   "P2_map": 0.28,
+   "P3_lookahead": 0.27
+  }
+ },
+ "diff_vs_pilot": {
+  "pilot+ver P1_greedy": [
+   0.01,
+   -0.04,
+   0.06
+  ],
+  "pilot+ver P2_map": [
+   0.05,
+   0.0,
+   0.11
+  ],
+  "pilot+ver P3_lookahead": [
+   0.07,
+   0.01,
+   0.13024999999999637
+  ],
+  "s9 P1_greedy": [
+   0.05,
+   0.0,
+   0.1
+  ],
+  "s9 P2_map": [
+   0.04,
+   -0.03,
+   0.11
+  ],
+  "s9 P3_lookahead": [
+   0.1,
+   0.04,
+   0.17
+  ],
+  "s9+wp P1_greedy": [
+   0.06,
+   0.01,
+   0.12
+  ],
+  "s9+wp P2_map": [
+   0.05,
+   -0.02,
+   0.12
+  ],
+  "s9+wp P3_lookahead": [
+   0.11,
+   0.05,
+   0.18
+  ],
+  "s9+wp+ver P1_greedy": [
+   0.08,
+   0.02,
+   0.14
+  ],
+  "s9+wp+ver P2_map": [
+   0.07,
+   0.0,
+   0.14
+  ],
+  "s9+wp+ver P3_lookahead": [
+   0.09,
+   0.02,
+   0.16
+  ]
+ },
+ "n": 100
+}

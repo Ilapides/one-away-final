@@ -1,0 +1,115 @@
+{
+ "pid": "2024-06-19",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DROVE",
+    "FOR",
+    "HOST",
+    "PACK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1086,
+   "q": 0.175,
+   "q_map": 0.173,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8229,
+   "nodes": 17855
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AYE",
+    "SEE",
+    "WOO",
+    "YEA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.7367,
+   "q": 0.1636,
+   "q_map": 0.1636,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.9434,
+   "nodes": 6475
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AYE",
+    "FOR",
+    "PRO",
+    "YEA"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0648,
+   "q": 0.0301,
+   "q_map": 0.028,
+   "deviates_from_map": true,
+   "n_alive": 235200,
+   "trunc_mass": 0.7319,
+   "nodes": 1599
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DROVE",
+    "HOST",
+    "PACK",
+    "SEE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3932,
+   "q": 0.221,
+   "q_map": 0.221,
+   "deviates_from_map": false,
+   "n_alive": 315,
+   "trunc_mass": 1.0,
+   "nodes": 446
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DROVE",
+    "HOST",
+    "PACK",
+    "SEA"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5702,
+   "q": 0.0997,
+   "q_map": 0.0997,
+   "deviates_from_map": false,
+   "n_alive": 280,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "COURT",
+    "DATE",
+    "TEA",
+    "WOO"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1748,
+   "q": 0.1748,
+   "q_map": 0.1748,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.51
+}

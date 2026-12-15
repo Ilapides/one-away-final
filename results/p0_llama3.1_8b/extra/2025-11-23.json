@@ -1,0 +1,53 @@
+{
+ "pid": "2025-11-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BURROW",
+    "DEN",
+    "LODGE",
+    "PLATOON"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BURROW",
+    "DEN",
+    "LODGE",
+    "TROUPER"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BURROW",
+    "DEN",
+    "LODGE",
+    "SLACK"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "NIXON",
+    "QUEEN",
+    "TROUPER",
+    "WARREN"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

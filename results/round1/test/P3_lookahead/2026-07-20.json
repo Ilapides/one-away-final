@@ -1,0 +1,78 @@
+{
+ "pid": "2026-07-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MEADOW",
+    "OYSTER",
+    "PORTOBELLO",
+    "SAKES"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3012,
+   "q": 0.2965,
+   "q_map": 0.2965,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7312,
+   "nodes": 21469
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUBBLE TEA",
+    "OYSTER",
+    "PORTOBELLO",
+    "SAKES"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.161,
+   "q": 0.1822,
+   "q_map": 0.1784,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.8963,
+   "nodes": 7048
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MEADOW",
+    "OYSTER",
+    "SAKES",
+    "SWINE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.31,
+   "q": 0.1109,
+   "q_map": 0.1109,
+   "deviates_from_map": false,
+   "n_alive": 190575,
+   "trunc_mass": 0.9401,
+   "nodes": 1550
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUTTON",
+    "MEADOW",
+    "PORTOBELLO",
+    "SAKES"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.825,
+   "q": 0.0207,
+   "q_map": 0.0207,
+   "deviates_from_map": false,
+   "n_alive": 115500,
+   "trunc_mass": 0.9622,
+   "nodes": 154
+  }
+ ],
+ "seconds": 3.832
+}

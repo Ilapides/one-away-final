@@ -1,0 +1,50 @@
+{
+ "pid": "2024-12-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ALLIGATOR",
+    "CROCODILE",
+    "CROQUET",
+    "POLO PLAYER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CROQUET",
+    "POLO PLAYER",
+    "TRUMPET",
+    "XYLOPHONE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BROADCAST",
+    "HERALD",
+    "PAPER",
+    "VIDEO"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BROADCAST",
+    "DECLARE",
+    "HERALD",
+    "VIDEO"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

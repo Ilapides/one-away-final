@@ -1,0 +1,85 @@
+{
+ "pid": "2026-07-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CAPTAIN",
+    "DIRECT",
+    "HEAD",
+    "LEAD"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5943,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ANNAPOLIS",
+    "EMPIRE",
+    "EVEREST",
+    "FUJI"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4346,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CLARKS",
+    "CONVERSE",
+    "CROCS",
+    "EMPIRE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2107,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CAMPER",
+    "CLARKS",
+    "CONVERSE",
+    "CROCS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2431,
+   "n_alive": 945
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ANNAPOLIS",
+    "EMPIRE",
+    "GALA",
+    "HONEYCRISP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1668,
+   "n_alive": 18
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "EVEREST",
+    "FUJI",
+    "GALA",
+    "OTTOMAN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3811,
+   "n_alive": 8
+  }
+ ],
+ "seconds": 0.225
+}

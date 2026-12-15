@@ -1,0 +1,115 @@
+{
+ "pid": "2024-04-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUNK",
+    "CROCK",
+    "HOGWASH",
+    "HORSEFEATHERS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2785,
+   "q": 0.1588,
+   "q_map": 0.1588,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5621,
+   "nodes": 21572
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BEND",
+    "HAMMER",
+    "HURDLE",
+    "PITCHFORK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0505,
+   "q": 0.2282,
+   "q_map": 0.2229,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8550
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOWLINE",
+    "HITCH",
+    "HURDLE",
+    "SHEEPSHANK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0675,
+   "q": 0.0922,
+   "q_map": 0.0912,
+   "deviates_from_map": true,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2903
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BEND",
+    "BOWLINE",
+    "HITCH",
+    "SHEEPSHANK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1998,
+   "q": 0.0846,
+   "q_map": 0.0846,
+   "deviates_from_map": false,
+   "n_alive": 945,
+   "trunc_mass": 1.0,
+   "nodes": 597
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GOATEE",
+    "HURDLE",
+    "PITCHFORK",
+    "TAIL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0626,
+   "q": 0.2273,
+   "q_map": 0.2237,
+   "deviates_from_map": true,
+   "n_alive": 30,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "GOATEE",
+    "HAMMER",
+    "HURDLE",
+    "TAIL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1435,
+   "q": 0.1435,
+   "q_map": 0.1435,
+   "deviates_from_map": false,
+   "n_alive": 14,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 3.019
+}

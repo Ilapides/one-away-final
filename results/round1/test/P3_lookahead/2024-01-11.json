@@ -1,0 +1,94 @@
+{
+ "pid": "2024-01-11",
+ "won": true,
+ "mistakes": 1,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  0,
+  2,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GREAT",
+    "HERO",
+    "ICON",
+    "LEGEND"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1888,
+   "q": 0.3939,
+   "q_map": 0.3924,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7269,
+   "nodes": 20923
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GAS",
+    "LIQUID",
+    "PLASMA",
+    "SOLID"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5481,
+   "q": 0.7518,
+   "q_map": 0.7518,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7594
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FEVER",
+    "PHAT",
+    "PHEW",
+    "PHISH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3224,
+   "q": 0.9695,
+   "q_map": 0.9695,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 1720
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "PHAT",
+    "PHEW",
+    "PHILLY",
+    "PHISH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6904,
+   "q": 0.9697,
+   "q_map": 0.9697,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ELEVATOR",
+    "FEVER",
+    "PERFECT",
+    "SALES"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 2.44
+}

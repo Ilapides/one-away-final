@@ -1,0 +1,85 @@
+{
+ "pid": "2026-09-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLASSY",
+    "FANCY",
+    "POSH",
+    "SWANK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.7065,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ESCAPEMENT",
+    "PENDULUM",
+    "RATCHET",
+    "SPRING"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2088,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CLASSY",
+    "POSH",
+    "RATHER",
+    "SWANK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1512,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BORDER",
+    "FANCY",
+    "POSH",
+    "SWANK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1232,
+   "n_alive": 735
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BOUGIE",
+    "FANCY",
+    "POSH",
+    "SWANK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2605,
+   "n_alive": 280
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "AYKROYD",
+    "GENIUS",
+    "LEVY",
+    "SAVAGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1922,
+   "n_alive": 35
+  }
+ ],
+ "seconds": 0.206
+}

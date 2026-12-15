@@ -1,0 +1,53 @@
+{
+ "pid": "2024-09-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MONARCHY",
+    "STARS",
+    "STRIPES",
+    "THUMBS"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHECKERS",
+    "MONARCHY",
+    "STARS",
+    "STRIPES"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHECKERS",
+    "DECK OF CARDS",
+    "GIVE",
+    "PASS"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "KINDS",
+    "PERCENTAGE",
+    "SORTS",
+    "TYPES"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  }
+ ]
+}

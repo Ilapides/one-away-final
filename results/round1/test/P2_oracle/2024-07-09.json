@@ -1,0 +1,72 @@
+{
+ "pid": "2024-07-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MOP",
+    "SCRUB",
+    "TRIMMER",
+    "WEED"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5528,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "JOURNAL",
+    "LOG",
+    "RECORD",
+    "REGISTER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2383,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHEER",
+    "FRIEND",
+    "FUND",
+    "SHOCK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.11,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHEER",
+    "FRIEND",
+    "MOP",
+    "SCRUB"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0957,
+   "n_alive": 3834
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FRIEND",
+    "FUND",
+    "MOP",
+    "SCRUB"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2641,
+   "n_alive": 760
+  }
+ ],
+ "seconds": 0.409
+}

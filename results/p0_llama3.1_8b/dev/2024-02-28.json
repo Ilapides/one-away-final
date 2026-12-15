@@ -1,0 +1,66 @@
+{
+ "pid": "2024-02-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AMERICAN",
+    "CUBAN",
+    "DUTCH",
+    "SWISS"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HAMMER",
+    "HURDLE",
+    "JAVELIN",
+    "POLE"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BLUE",
+    "DATE",
+    "JACK",
+    "SPACE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLUE",
+    "DATE",
+    "KITTEN",
+    "WEDGE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "AMERICAN",
+    "CUBAN",
+    "STILETTO",
+    "SWISS"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

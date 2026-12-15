@@ -1,0 +1,66 @@
+{
+ "pid": "2024-10-19",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CANDLE",
+    "INCENSE",
+    "LOTION",
+    "SOAP"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GENERATE",
+    "INSPIRE",
+    "INSULT",
+    "PROMPT"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "INSPIRE",
+    "NETTLE",
+    "PROMPT",
+    "PROVOKE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GENERATE",
+    "INSPIRE",
+    "INSULT",
+    "PROVOKE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "INSULT",
+    "NETTLE",
+    "PROVOKE",
+    "WASP"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

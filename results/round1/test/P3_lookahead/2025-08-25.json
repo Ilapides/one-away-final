@@ -1,0 +1,128 @@
+{
+ "pid": "2025-08-25",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  2,
+  3,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FEATHERS",
+    "MESS",
+    "SAD",
+    "WILLING"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0894,
+   "q": 0.1571,
+   "q_map": 0.1522,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4253,
+   "nodes": 22804
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "MOTHBALL",
+    "PEA",
+    "PEARL",
+    "POM-POM"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0915,
+   "q": 0.1071,
+   "q_map": 0.095,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.7779,
+   "nodes": 7078
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FIX",
+    "GUZZLE",
+    "JAM",
+    "TAMPER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1974,
+   "q": 0.446,
+   "q_map": 0.4419,
+   "deviates_from_map": true,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2645
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FILTER",
+    "GUZZLE",
+    "LIGHTER",
+    "PIPE CLEANER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2323,
+   "q": 0.2621,
+   "q_map": 0.2345,
+   "deviates_from_map": true,
+   "n_alive": 768,
+   "trunc_mass": 1.0,
+   "nodes": 564
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FILTER",
+    "LIGHTER",
+    "PIPE CLEANER",
+    "TAMPER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5741,
+   "q": 0.3519,
+   "q_map": 0.3519,
+   "deviates_from_map": false,
+   "n_alive": 252,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "FEATHERS",
+    "GUZZLE",
+    "SAD",
+    "WILLING"
+   ],
+   "feedback": "correct",
+   "marginal": 0.613,
+   "q": 0.613,
+   "q_map": 0.613,
+   "deviates_from_map": false,
+   "n_alive": 12,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "FIX",
+    "JAM",
+    "MESS",
+    "PICKLE"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 2.776
+}

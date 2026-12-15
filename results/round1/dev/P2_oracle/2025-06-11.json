@@ -1,0 +1,72 @@
+{
+ "pid": "2025-06-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CROW",
+    "DAGGER",
+    "ELVES",
+    "LEPRECHAUN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1523,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "EYEBROW",
+    "FLIGHT PATH",
+    "PARENS",
+    "ROOSTER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1076,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ASTERISK",
+    "COUNT",
+    "NUMBER",
+    "PARENS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0935,
+   "n_alive": 2104830
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ASTERISK",
+    "DAGGER",
+    "NUMBER",
+    "PARENS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1088,
+   "n_alive": 219870
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BLUSTER",
+    "COUNT",
+    "SHOW OFF",
+    "STRUT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1142,
+   "n_alive": 5175
+  }
+ ],
+ "seconds": 0.837
+}

@@ -1,0 +1,98 @@
+{
+ "pid": "2024-07-26",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DOWN",
+    "LEFT",
+    "RIGHT",
+    "UP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4719,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHAMPION",
+    "ENDORSE",
+    "STRIKE",
+    "SUPPORT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3387,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHAMPION",
+    "ENDORSE",
+    "SUPPORT",
+    "SYMBOL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2408,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHAMPION",
+    "CON",
+    "ENDORSE",
+    "SUPPORT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4235,
+   "n_alive": 350
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BACK",
+    "CHAMPION",
+    "ENDORSE",
+    "SUPPORT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2461,
+   "n_alive": 210
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CON",
+    "DING",
+    "MINUS",
+    "STRIKE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.31,
+   "n_alive": 35
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "BASE",
+    "LIAR",
+    "LOOT",
+    "SYMBOL"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.191
+}

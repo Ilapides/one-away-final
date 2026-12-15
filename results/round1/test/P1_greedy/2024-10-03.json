@@ -1,0 +1,50 @@
+{
+ "pid": "2024-10-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "JUICE",
+    "MILK",
+    "SODA",
+    "WATER"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "JUICE",
+    "POT",
+    "SODA",
+    "WATER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MILK",
+    "POT",
+    "SODA",
+    "WATER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLOUSE",
+    "PANT",
+    "SOCK",
+    "STICK"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

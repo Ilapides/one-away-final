@@ -1,0 +1,97 @@
+{
+ "pid": "2024-09-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "KINDS",
+    "PERCENTAGE",
+    "SORTS",
+    "TYPES"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2144,
+   "q": 0.2909,
+   "q_map": 0.2904,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5608,
+   "nodes": 21646
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DELIVER",
+    "GIVE",
+    "HAND",
+    "PASS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.309,
+   "q": 0.1326,
+   "q_map": 0.1326,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.795,
+   "nodes": 6849
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHECKERS",
+    "STARS",
+    "STRIPES",
+    "THUMBS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1675,
+   "q": 0.3043,
+   "q_map": 0.2519,
+   "deviates_from_map": true,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2704
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "MONARCHY",
+    "NHL",
+    "STARS",
+    "STRIPES"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1252,
+   "q": 0.2066,
+   "q_map": 0.18,
+   "deviates_from_map": true,
+   "n_alive": 768,
+   "trunc_mass": 1.0,
+   "nodes": 569
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "KINDS",
+    "SORTS",
+    "THUMBS",
+    "TYPES"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2663,
+   "q": 0.055,
+   "q_map": 0.055,
+   "deviates_from_map": false,
+   "n_alive": 512,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.632
+}

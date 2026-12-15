@@ -1,0 +1,72 @@
+{
+ "pid": "2024-08-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HI",
+    "MA",
+    "OK",
+    "PA"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2243,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HI",
+    "MA",
+    "OK",
+    "SO-SO"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4381,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ELEVATOR",
+    "HI",
+    "MA",
+    "PA"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0987,
+   "n_alive": 190575
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HI",
+    "MA",
+    "OR",
+    "PA"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1888,
+   "n_alive": 69300
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ANKLE",
+    "COWBOY",
+    "GO-GO",
+    "YO-YO"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0825,
+   "n_alive": 5775
+  }
+ ],
+ "seconds": 0.221
+}

@@ -1,0 +1,53 @@
+{
+ "pid": "2026-06-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHARACTER",
+    "MANNER",
+    "METHOD",
+    "STAGE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CRUST",
+    "PAGE",
+    "SCUM",
+    "SKIN"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MANNER",
+    "METHOD",
+    "STAGE",
+    "WAY"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CATWALK",
+    "FASHION",
+    "LINE",
+    "WAY"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

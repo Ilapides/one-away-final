@@ -1,0 +1,115 @@
+{
+ "pid": "2025-10-29",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BACKBONE",
+    "COURAGE",
+    "HEART",
+    "SPIRIT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1723,
+   "q": 0.1145,
+   "q_map": 0.1145,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4196,
+   "nodes": 21793
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "MEDIUM",
+    "OUTLET",
+    "PLATFORM",
+    "VENUE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0764,
+   "q": 0.1741,
+   "q_map": 0.1634,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8463
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COMPUTER KEYBOARD",
+    "OUIJA BOARD",
+    "SACRUM",
+    "SCRABBLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1104,
+   "q": 0.7165,
+   "q_map": 0.7165,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 1744
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "SCRABBLE",
+    "SEITAN",
+    "SEYCHELLES",
+    "S\u00c9ANCE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1592,
+   "q": 0.7612,
+   "q_map": 0.725,
+   "deviates_from_map": true,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ABECEDARIUM",
+    "SCRABBLE",
+    "SEITAN",
+    "SEYCHELLES"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4051,
+   "q": 0.7979,
+   "q_map": 0.7979,
+   "deviates_from_map": false,
+   "n_alive": 6,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "OUIJA BOARD",
+    "SEITAN",
+    "SEYCHELLES",
+    "S\u00c9ANCE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3333,
+   "q": 0.3333,
+   "q_map": 0.3333,
+   "deviates_from_map": false,
+   "n_alive": 3,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.755
+}

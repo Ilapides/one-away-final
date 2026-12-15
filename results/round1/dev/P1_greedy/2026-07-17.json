@@ -1,0 +1,73 @@
+{
+ "pid": "2026-07-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "EPILOGUE",
+    "FAREWELL",
+    "LAST DANCE",
+    "SWAN SONG"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "PINBALL",
+    "SUITS",
+    "TICKETS",
+    "TOKENS"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CRANE GAME",
+    "PINBALL",
+    "TICKETS",
+    "TOKENS"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "PLOT SPOILER",
+    "ROBIN HOOD",
+    "SATIRES",
+    "SUITS"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CARDINAL DIRECTIONS",
+    "CLASSICAL ELEMENTS",
+    "SUITS",
+    "TREE TRUNK"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "ROBIN HOOD",
+    "SATIRES",
+    "SEASONS",
+    "SUITS"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

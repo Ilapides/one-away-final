@@ -1,0 +1,72 @@
+{
+ "pid": "2026-01-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BATMOBILE",
+    "JOKER",
+    "PENGUIN",
+    "ROBIN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2368,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BALLROOM",
+    "BASEMENT",
+    "BATMOBILE",
+    "CAPSTONE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.058,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CARD",
+    "CHARACTER",
+    "PENGUIN",
+    "ROBIN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1125,
+   "n_alive": 5460
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FLYER",
+    "MAID",
+    "PENGUIN",
+    "ROBIN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1033,
+   "n_alive": 4375
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CUTUP",
+    "DEVIL",
+    "FLYER",
+    "PENGUIN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1329,
+   "n_alive": 3490
+  }
+ ],
+ "seconds": 0.405
+}

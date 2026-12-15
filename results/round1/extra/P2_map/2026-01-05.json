@@ -1,0 +1,58 @@
+{
+ "pid": "2026-01-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRUTAL",
+    "EXTREME",
+    "REAL",
+    "VERY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1802,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "LIKE",
+    "OPPOSITE",
+    "VERSUS",
+    "VERY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0426,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRUTAL",
+    "EXTREME",
+    "OPPOSITE",
+    "VERSUS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0424,
+   "n_alive": 2081835
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COMMENT",
+    "OPPOSITE",
+    "POST",
+    "VERSUS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0401,
+   "n_alive": 1856400
+  }
+ ],
+ "seconds": 0.757
+}

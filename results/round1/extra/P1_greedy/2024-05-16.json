@@ -1,0 +1,50 @@
+{
+ "pid": "2024-05-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CINCH",
+    "LOCK",
+    "SECURE",
+    "SNAP"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CINCH",
+    "PIC",
+    "SHOT",
+    "SNAP"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "LOCK",
+    "SECURE",
+    "SHOT",
+    "SNAP"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "LOCK",
+    "PIC",
+    "SECURE",
+    "SNAP"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

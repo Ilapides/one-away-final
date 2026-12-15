@@ -1,0 +1,58 @@
+{
+ "pid": "2025-12-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COLONEL",
+    "EMPEROR",
+    "NAPOLEON",
+    "PRINCESS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6461,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BABE",
+    "CALF",
+    "DUCKLING",
+    "FAWN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2802,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FLATTER",
+    "GUSH",
+    "PRAISE",
+    "WOULD"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1342,
+   "n_alive": 2104830
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BABE",
+    "FLATTER",
+    "GUSH",
+    "PRAISE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1517,
+   "n_alive": 202464
+  }
+ ],
+ "seconds": 0.518
+}

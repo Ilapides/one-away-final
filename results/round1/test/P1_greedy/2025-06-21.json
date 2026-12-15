@@ -1,0 +1,50 @@
+{
+ "pid": "2025-06-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRANDY",
+    "CIDER",
+    "PORT",
+    "STOUT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BRANDY",
+    "CIDER",
+    "MALT",
+    "STOUT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FIRM",
+    "SOLID",
+    "STOUT",
+    "THICK"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BRANDY",
+    "CIDER",
+    "MALT",
+    "PORT"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

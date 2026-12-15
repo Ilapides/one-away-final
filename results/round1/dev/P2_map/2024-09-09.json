@@ -1,0 +1,72 @@
+{
+ "pid": "2024-09-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BLOSSOM",
+    "BLUSH",
+    "BURN",
+    "GLOW"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2139,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLUSH",
+    "BURN",
+    "FLUSH",
+    "GLOW"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3837,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COMMUNITY",
+    "PLATTER",
+    "SAMPLER",
+    "TASTING"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1698,
+   "n_alive": 5775
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "PLATTER",
+    "SAMPLER",
+    "SOLID",
+    "TASTING"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3866,
+   "n_alive": 1120
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FULL HOUSE",
+    "PLATTER",
+    "SAMPLER",
+    "TASTING"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2412,
+   "n_alive": 350
+  }
+ ],
+ "seconds": 0.229
+}

@@ -1,0 +1,128 @@
+{
+ "pid": "2026-08-25",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  2,
+  0,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HYPERSPACE",
+    "PARALLEL UNIVERSE",
+    "TELEPORTATION",
+    "TIME WARP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.892,
+   "q": 0.8278,
+   "q_map": 0.8278,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9816,
+   "nodes": 14620
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GREEN MILE",
+    "HARLEM SHAKE",
+    "RUNNING MAN",
+    "SHAWSHANK REDEMPTION"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.226,
+   "q": 0.8856,
+   "q_map": 0.8849,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 6986
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COSMETIC",
+    "INSIDE SCOOP",
+    "SKIN-DEEP",
+    "SUPERFICIAL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.9069,
+   "q": 0.8463,
+   "q_map": 0.8463,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2469
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "INSIDE SCOOP",
+    "LICKETY-SPLIT",
+    "SKIN-DEEP",
+    "SUPERFICIAL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2126,
+   "q": 0.2177,
+   "q_map": 0.2171,
+   "deviates_from_map": true,
+   "n_alive": 336,
+   "trunc_mass": 1.0,
+   "nodes": 549
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GREEN MILE",
+    "LONG WALK",
+    "RUNNING MAN",
+    "SHAWSHANK REDEMPTION"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3022,
+   "q": 0.071,
+   "q_map": 0.071,
+   "deviates_from_map": false,
+   "n_alive": 204,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "COSMETIC",
+    "ONE-DIMENSIONAL",
+    "SKIN-DEEP",
+    "SUPERFICIAL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2349,
+   "q": 0.2349,
+   "q_map": 0.2349,
+   "deviates_from_map": false,
+   "n_alive": 9,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "HARLEM SHAKE",
+    "INSIDE SCOOP",
+    "LICKETY-SPLIT",
+    "TRAFFIC CONE"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 1.908
+}

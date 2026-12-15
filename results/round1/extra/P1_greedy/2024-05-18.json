@@ -1,0 +1,50 @@
+{
+ "pid": "2024-05-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CATFISH",
+    "DOGLEG",
+    "FISHBOWL",
+    "TURTLEDOVE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CATFISH",
+    "DOGLEG",
+    "MOUSETRAP",
+    "TURTLEDOVE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CATFISH",
+    "DOGLEG",
+    "FISHBOWL",
+    "MOUSETRAP"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BULLDOG",
+    "DOGLEG",
+    "TURTLEDOVE",
+    "WEREWOLF"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,78 @@
+{
+ "pid": "2025-06-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHEMICAL",
+    "COUNT",
+    "CURRENT",
+    "MARX"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0913,
+   "q": 0.0542,
+   "q_map": 0.0542,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.2932,
+   "nodes": 22689
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLUES",
+    "COUNT",
+    "CURRENT",
+    "HAPPENING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0735,
+   "q": 0.0233,
+   "q_map": 0.0233,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.2268,
+   "nodes": 7102
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BLUES",
+    "HAPPENING",
+    "MONSTER",
+    "ROBE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0148,
+   "q": 0.0089,
+   "q_map": 0.0079,
+   "deviates_from_map": true,
+   "n_alive": 2091075,
+   "trunc_mass": 0.2031,
+   "nodes": 1618
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLOOD",
+    "CHEMICAL",
+    "CURRENT",
+    "FRESH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0375,
+   "q": 0.0019,
+   "q_map": 0.0019,
+   "deviates_from_map": false,
+   "n_alive": 1878135,
+   "trunc_mass": 0.21,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.446
+}

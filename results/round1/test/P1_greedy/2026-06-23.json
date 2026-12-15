@@ -1,0 +1,73 @@
+{
+ "pid": "2026-06-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MODERN",
+    "POPULAR",
+    "RECENT",
+    "TRENDING"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FOXTROT",
+    "MODERN",
+    "SWING",
+    "TAP"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FEATURED",
+    "POPULAR",
+    "RECENT",
+    "TRENDING"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DEED",
+    "EARTH",
+    "FIREPLACE",
+    "TOKEN"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DEED",
+    "EARTH",
+    "MONEY",
+    "TOKEN"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "EARTH",
+    "EMPEROR",
+    "MONEY",
+    "TOKEN"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,62 @@
+{
+ "pid": "2023-12-19",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRACELET",
+    "CHARM",
+    "TIE",
+    "WATCH"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BELT",
+    "CHARM",
+    "STONE",
+    "TIE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "APPEAL",
+    "DRAW",
+    "PULL",
+    "TIE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BELT",
+    "BRACELET",
+    "TIE",
+    "WATCH"
+   ],
+   "feedback": "correct",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the solved group BELT, BRACELET, TIE, WATCH and the previous 'one away' guess APPEAL, DRAW, PULL, TIE, I'll try to find a connection between words that are related to a type of fastening or accessory.\",\n  \"group\": [\"BELT\", \"BRACELET\", \"TIE\", \"APPEAL\"]\n}"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "pid": "2026-07-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHINA",
+    "CUBA",
+    "GUINEA-BISSAU",
+    "NIGERIA"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CUBA",
+    "DOMINICAN REPUBLIC",
+    "GUINEA-BISSAU",
+    "NIGERIA"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHINA",
+    "DOMINICAN REPUBLIC",
+    "GUINEA-BISSAU",
+    "NIGERIA"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHICAGO",
+    "FARGO",
+    "INDIANAPOLIS",
+    "LONG ISLAND"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,97 @@
+{
+ "pid": "2025-04-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHEF",
+    "FISH",
+    "GOLDFISH",
+    "MEATBALL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2699,
+   "q": 0.4944,
+   "q_map": 0.4935,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8628,
+   "nodes": 18589
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FISH",
+    "GOLDFISH",
+    "MEATBALL",
+    "TAKI"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.29,
+   "q": 0.3649,
+   "q_map": 0.3547,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.9428,
+   "nodes": 6537
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "EQUALS",
+    "MINUS",
+    "PERCENT",
+    "TIMES"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7699,
+   "q": 0.3301,
+   "q_map": 0.3301,
+   "deviates_from_map": false,
+   "n_alive": 190575,
+   "trunc_mass": 0.9379,
+   "nodes": 1525
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "RUFFLE",
+    "SHOCK",
+    "THATCH",
+    "TUFT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2468,
+   "q": 0.3978,
+   "q_map": 0.3918,
+   "deviates_from_map": true,
+   "n_alive": 735,
+   "trunc_mass": 1.0,
+   "nodes": 556
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "LOCK",
+    "RUFFLE",
+    "SHOCK",
+    "THATCH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4467,
+   "q": 0.3121,
+   "q_map": 0.3121,
+   "deviates_from_map": false,
+   "n_alive": 204,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.885
+}

@@ -1,0 +1,97 @@
+{
+ "pid": "2025-10-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRANCH",
+    "CHERRY",
+    "OLIVE",
+    "PETIT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2465,
+   "q": 0.6041,
+   "q_map": 0.6011,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9817,
+   "nodes": 14296
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "JUST",
+    "MERELY",
+    "ONLY",
+    "SIMPLY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.9168,
+   "q": 0.2733,
+   "q_map": 0.2733,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.9566,
+   "nodes": 5820
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRANCH",
+    "RADIATE",
+    "SPREAD",
+    "TWIST"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1688,
+   "q": 0.2831,
+   "q_map": 0.2831,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2862
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CONNECT",
+    "RADIATE",
+    "SPREAD",
+    "TWIST"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3814,
+   "q": 0.2957,
+   "q_map": 0.2957,
+   "deviates_from_map": false,
+   "n_alive": 945,
+   "trunc_mass": 1.0,
+   "nodes": 536
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BRANCH",
+    "FAN",
+    "SPREAD",
+    "TWIST"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5001,
+   "q": 0.0867,
+   "q_map": 0.0867,
+   "deviates_from_map": false,
+   "n_alive": 675,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.566
+}

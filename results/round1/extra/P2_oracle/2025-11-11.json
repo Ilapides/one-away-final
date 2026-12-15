@@ -1,0 +1,72 @@
+{
+ "pid": "2025-11-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "EXTENT",
+    "RANGE",
+    "SCALE",
+    "SCOPE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3882,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FOUNDATION",
+    "HOLDER",
+    "REST",
+    "STAND"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1242,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BASE",
+    "FOUNDATION",
+    "HOLDER",
+    "STAND"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2149,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COMPASS",
+    "FOUNDATION",
+    "HOLDER",
+    "STAND"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.328,
+   "n_alive": 350
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BASE",
+    "FOUNDATION",
+    "REST",
+    "STAND"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4998,
+   "n_alive": 105
+  }
+ ],
+ "seconds": 0.186
+}

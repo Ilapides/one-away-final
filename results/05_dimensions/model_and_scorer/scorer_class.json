@@ -1,0 +1,46 @@
+{
+ "LR": {
+  "auc": 0.8225671021969113,
+  "true_rank_median": 7.5,
+  "true_in_top4_share": 0.397196261682243,
+  "precision_top4": 0.2125,
+  "win": {
+   "P1_greedy": 0.11,
+   "P2_map": 0.21,
+   "P3_lookahead": 0.18
+  }
+ },
+ "GBM": {
+  "auc": 0.8420848330863152,
+  "true_rank_median": 10.0,
+  "true_in_top4_share": 0.37850467289719625,
+  "precision_top4": 0.2025,
+  "win": {
+   "P1_greedy": 0.09,
+   "P2_map": 0.18,
+   "P3_lookahead": 0.2
+  }
+ },
+ "repro_LR_vs_committed": {
+  "P1_greedy": 1.0,
+  "P2_map": 1.0,
+  "P3_lookahead": 1.0
+ },
+ "diff_GBM_minus_LR": {
+  "P1_greedy": [
+   -0.02,
+   -0.06,
+   0.02
+  ],
+  "P2_map": [
+   -0.03,
+   -0.08,
+   0.02
+  ],
+  "P3_lookahead": [
+   0.02,
+   -0.02,
+   0.06
+  ]
+ }
+}

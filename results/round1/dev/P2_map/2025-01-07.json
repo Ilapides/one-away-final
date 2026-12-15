@@ -1,0 +1,85 @@
+{
+ "pid": "2025-01-07",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "A CAPPELLA",
+    "BARBERSHOP",
+    "DOO-WOP",
+    "MADRIGAL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8335,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CERTAIN",
+    "ENOUGH",
+    "SOME",
+    "VARIOUS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.7515,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "A ROSE",
+    "CERTAIN",
+    "SOME",
+    "VARIOUS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.297,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "A ROSE",
+    "CERTAIN",
+    "ENOUGH",
+    "VARIOUS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2197,
+   "n_alive": 350
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "A FEW",
+    "CERTAIN",
+    "SOME",
+    "VARIOUS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2868,
+   "n_alive": 245
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "A DEAL",
+    "A ROSE",
+    "ENOUGH",
+    "PART ONE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2112,
+   "n_alive": 35
+  }
+ ],
+ "seconds": 0.211
+}

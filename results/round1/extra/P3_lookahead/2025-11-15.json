@@ -1,0 +1,97 @@
+{
+ "pid": "2025-11-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FLAVOR",
+    "SALT",
+    "SEASON",
+    "SPICE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3936,
+   "q": 0.1879,
+   "q_map": 0.1879,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5469,
+   "nodes": 20043
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHARACTER",
+    "METHOD",
+    "STAGE",
+    "TIME"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0563,
+   "q": 0.2388,
+   "q_map": 0.2344,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8529
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHARACTER",
+    "COLON",
+    "METHOD",
+    "STAGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.276,
+   "q": 0.3055,
+   "q_map": 0.3055,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2718
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHARACTER",
+    "METHOD",
+    "PERIOD",
+    "STAGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4398,
+   "q": 0.2408,
+   "q_map": 0.2408,
+   "deviates_from_map": false,
+   "n_alive": 350,
+   "trunc_mass": 1.0,
+   "nodes": 499
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHARACTER",
+    "METHOD",
+    "STAGE",
+    "TWILIGHT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2591,
+   "q": 0.0857,
+   "q_map": 0.0857,
+   "deviates_from_map": false,
+   "n_alive": 210,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.24
+}

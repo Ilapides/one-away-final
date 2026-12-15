@@ -1,0 +1,115 @@
+{
+ "pid": "2025-07-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FESTIVAL",
+    "HALLOWEEN",
+    "PICNIC",
+    "TAILGATE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1262,
+   "q": 0.1815,
+   "q_map": 0.1805,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4897,
+   "nodes": 22831
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ELEMENTARY",
+    "GRADE",
+    "GRAMMAR",
+    "PRIMARY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1677,
+   "q": 0.1486,
+   "q_map": 0.1485,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.821,
+   "nodes": 6905
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BLOCK PARTY",
+    "FESTIVAL",
+    "PICNIC",
+    "TAILGATE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5109,
+   "q": 0.3809,
+   "q_map": 0.3809,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2558
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHILD\u2019S PLAY",
+    "HALLOWEEN",
+    "HEARTS",
+    "PIECE OF CAKE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0995,
+   "q": 0.5919,
+   "q_map": 0.5683,
+   "deviates_from_map": true,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "EASY",
+    "HALLOWEEN",
+    "NO SWEAT",
+    "PIECE OF CAKE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.311,
+   "q": 0.534,
+   "q_map": 0.534,
+   "deviates_from_map": false,
+   "n_alive": 18,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CON GAME",
+    "HEARTS",
+    "MAGIC SHOW",
+    "PIECE OF CAKE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.426,
+   "q": 0.426,
+   "q_map": 0.426,
+   "deviates_from_map": false,
+   "n_alive": 8,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.684
+}

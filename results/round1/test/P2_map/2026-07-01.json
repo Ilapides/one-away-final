@@ -1,0 +1,58 @@
+{
+ "pid": "2026-07-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHICAGO",
+    "FARGO",
+    "INDIANAPOLIS",
+    "LONG ISLAND"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2676,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHINA",
+    "CUBA",
+    "GUINEA-BISSAU",
+    "NIGERIA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2095,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHINA",
+    "INDIANAPOLIS",
+    "NIGERIA",
+    "SINGAPORE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0494,
+   "n_alive": 2104830
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CASABLANCA",
+    "CHICAGO",
+    "MOSCOW",
+    "MUNICH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0403,
+   "n_alive": 1868055
+  }
+ ],
+ "seconds": 0.777
+}

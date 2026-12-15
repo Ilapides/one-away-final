@@ -1,0 +1,53 @@
+{
+ "pid": "2024-08-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HI",
+    "MA",
+    "OK",
+    "OR"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GO-GO",
+    "HI",
+    "THIGH-HIGH",
+    "YO-YO"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COWBOY",
+    "GO-GO",
+    "THIGH-HIGH",
+    "YO-YO"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ELEVATOR",
+    "FAIR",
+    "SUN",
+    "TIDE"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  }
+ ]
+}

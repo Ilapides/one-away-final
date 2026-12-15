@@ -1,0 +1,72 @@
+{
+ "pid": "2026-05-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ADJUST",
+    "ARGUMENT",
+    "BASIS",
+    "CAUSE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.094,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARGUMENT",
+    "BASIS",
+    "CAUSE",
+    "MARKUP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2159,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ADJUST",
+    "BASIS",
+    "CAUSE",
+    "MARKUP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.473,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARGUMENT",
+    "BASIS",
+    "CAUSE",
+    "GROUNDS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4501,
+   "n_alive": 63525
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ADJUST",
+    "BEAN",
+    "BELLY",
+    "CROP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0997,
+   "n_alive": 5775
+  }
+ ],
+ "seconds": 0.21
+}

@@ -1,0 +1,53 @@
+{
+ "pid": "2024-04-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRUSH",
+    "COAT",
+    "COMB",
+    "IRON"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BRUSH",
+    "COAT",
+    "DRYER",
+    "IRON"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRUSH",
+    "COAT",
+    "COMB",
+    "DRYER"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BRUSH",
+    "COAT",
+    "COMB",
+    "SHIELD"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

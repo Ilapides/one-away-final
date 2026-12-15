@@ -1,0 +1,62 @@
+{
+ "pid": "2025-07-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MA",
+    "MARY",
+    "MOTHER",
+    "MUM"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "OK",
+    "PRIVATE",
+    "QUIET",
+    "SECRET"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BALL",
+    "FAIR",
+    "FOUL",
+    "OUT"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "MARY",
+    "MOTHER",
+    "MUM",
+    "OK"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "OH",
+    "OK",
+    "PRIVATE",
+    "QUIET"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

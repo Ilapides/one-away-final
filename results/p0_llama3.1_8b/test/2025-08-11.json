@@ -1,0 +1,53 @@
+{
+ "pid": "2025-08-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MATTER",
+    "MEASURE",
+    "VOLUME",
+    "WEIGHT"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AGES",
+    "CHOCOLATE",
+    "MAROON",
+    "VANILLA"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HORSE",
+    "PLAIN",
+    "STANDARD",
+    "STRAND"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AGES",
+    "DESERT",
+    "PLAIN",
+    "STRAND"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

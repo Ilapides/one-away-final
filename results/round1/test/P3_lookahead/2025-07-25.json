@@ -1,0 +1,97 @@
+{
+ "pid": "2025-07-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MA",
+    "MARY",
+    "MOTHER",
+    "MUM"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.915,
+   "q": 0.8578,
+   "q_map": 0.8578,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9913,
+   "nodes": 14141
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BALL",
+    "FAIR",
+    "FOUL",
+    "OUT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5842,
+   "q": 0.4347,
+   "q_map": 0.4347,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.833,
+   "nodes": 6169
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BED",
+    "BEE",
+    "MA",
+    "MUM"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3465,
+   "q": 0.5911,
+   "q_map": 0.5824,
+   "deviates_from_map": true,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2757
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "OK",
+    "PRIVATE",
+    "QUIET",
+    "SECRET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.468,
+   "q": 0.3038,
+   "q_map": 0.3038,
+   "deviates_from_map": false,
+   "n_alive": 3665,
+   "trunc_mass": 1.0,
+   "nodes": 610
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BED",
+    "PRIVATE",
+    "QUIET",
+    "SECRET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3777,
+   "q": 0.1194,
+   "q_map": 0.1194,
+   "deviates_from_map": false,
+   "n_alive": 512,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.556
+}

@@ -1,0 +1,62 @@
+{
+ "pid": "2024-03-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GAB",
+    "GAG",
+    "POP",
+    "YAP"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COW",
+    "DOE",
+    "EWE",
+    "YAK"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COW",
+    "DOE",
+    "EWE",
+    "HEN"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "POP",
+    "SAT",
+    "YAK",
+    "YAP"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "MAR",
+    "POP",
+    "YAK",
+    "YAP"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

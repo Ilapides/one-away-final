@@ -1,0 +1,50 @@
+{
+ "pid": "2024-12-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MULLET",
+    "SOLE",
+    "TANG",
+    "YUAN"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ONCE",
+    "SOL",
+    "SOLE",
+    "TWICE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "POUND",
+    "SOLE",
+    "TANG",
+    "YUAN"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "SOL",
+    "SOLE",
+    "TANG",
+    "YUAN"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

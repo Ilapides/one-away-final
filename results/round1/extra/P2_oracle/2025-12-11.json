@@ -1,0 +1,58 @@
+{
+ "pid": "2025-12-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOWL",
+    "GRILL",
+    "SHED",
+    "SPRINKLER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1226,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GRILL",
+    "SEAR",
+    "SHED",
+    "SPRINKLER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1807,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GRILL",
+    "JACKET",
+    "SHED",
+    "SPRINKLER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2481,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARE",
+    "GRILL",
+    "SHED",
+    "SPRINKLER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3433,
+   "n_alive": 57750
+  }
+ ],
+ "seconds": 0.227
+}

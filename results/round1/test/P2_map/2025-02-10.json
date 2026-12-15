@@ -1,0 +1,58 @@
+{
+ "pid": "2025-02-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AUNT",
+    "MERCY",
+    "TRUCE",
+    "UNCLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1602,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AUNT",
+    "EITHER",
+    "MERCY",
+    "UNCLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2394,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AUNT",
+    "STOP",
+    "TRUCE",
+    "UNCLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4184,
+   "n_alive": 190575
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AUNT",
+    "TOMATO",
+    "TRUCE",
+    "UNCLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4614,
+   "n_alive": 69300
+  }
+ ],
+ "seconds": 0.22
+}

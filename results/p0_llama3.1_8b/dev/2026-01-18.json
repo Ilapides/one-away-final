@@ -1,0 +1,66 @@
+{
+ "pid": "2026-01-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FEATHERS",
+    "PECK",
+    "WEBBING",
+    "WINGS"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AUTHOR",
+    "PRICE",
+    "QUOTE",
+    "TITLE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AUTHOR",
+    "GRANT",
+    "PRICE",
+    "TITLE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BREAK",
+    "DAMAGE",
+    "TOTAL",
+    "WRECK"
+   ],
+   "feedback": "correct",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "AUTHOR",
+    "BILL",
+    "COOPER",
+    "GRANT"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

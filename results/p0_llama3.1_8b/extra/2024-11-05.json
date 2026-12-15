@@ -1,0 +1,53 @@
+{
+ "pid": "2024-11-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLAM",
+    "DRAGON",
+    "OGRE",
+    "TURTLE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CARPET",
+    "FLEECE",
+    "NUT",
+    "PEACH"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CARPET",
+    "KINGDOM",
+    "MARKER",
+    "PRINCESS"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CARPET",
+    "DRAGON",
+    "KINGDOM",
+    "PRINCESS"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

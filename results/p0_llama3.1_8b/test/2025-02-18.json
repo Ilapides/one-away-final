@@ -1,0 +1,66 @@
+{
+ "pid": "2025-02-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CAVITY",
+    "CHIPPY",
+    "HOLE",
+    "HOLLOW"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CAVITY",
+    "HOLE",
+    "HOLLOW",
+    "PIT"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHIPPY",
+    "FILLING",
+    "SOLID",
+    "SQUARE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HANDY",
+    "HEARTY",
+    "NEARBY",
+    "READY"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "AVAILABLE",
+    "BUTTY",
+    "FOOTY",
+    "TELLY"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "pid": "2026-08-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "JOBBER",
+    "KAYFABE",
+    "MULLET",
+    "PIKE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARCH",
+    "EYELET",
+    "HEEL",
+    "SOLE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ARCH",
+    "CHIEF",
+    "MAIN",
+    "PRIME"
+   ],
+   "feedback": "correct",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BESET",
+    "EYELET",
+    "HEEL",
+    "SOLE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "EX-LOVE",
+    "JOBBER",
+    "KAYFABE",
+    "MULLET"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

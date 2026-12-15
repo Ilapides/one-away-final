@@ -1,0 +1,62 @@
+{
+ "pid": "2025-11-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CARGO",
+    "FREIGHT",
+    "HAUL",
+    "LOAD"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CRAMP",
+    "REDDEN",
+    "SAG",
+    "SWEAT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "REDDEN",
+    "SAG",
+    "SWEAT",
+    "TAN"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "KHAKI",
+    "PANT",
+    "SWEAT",
+    "TAN"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CAPRI",
+    "KHAKI",
+    "PANT",
+    "TAN"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

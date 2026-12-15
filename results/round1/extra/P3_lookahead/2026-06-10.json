@@ -1,0 +1,97 @@
+{
+ "pid": "2026-06-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "LINE",
+    "MANNER",
+    "METHOD",
+    "WAY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3399,
+   "q": 0.4356,
+   "q_map": 0.4274,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8018,
+   "nodes": 20559
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FASHION",
+    "MANNER",
+    "METHOD",
+    "WAY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2165,
+   "q": 0.2137,
+   "q_map": 0.2101,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.8868,
+   "nodes": 6776
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHARACTER",
+    "FILM",
+    "PAGE",
+    "STAGE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0972,
+   "q": 0.531,
+   "q_map": 0.5195,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 2865
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CRUST",
+    "PIT",
+    "SCUM",
+    "SKIN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3769,
+   "q": 0.3731,
+   "q_map": 0.3731,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 612
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CRUST",
+    "LINE",
+    "SCUM",
+    "SKIN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4656,
+   "q": 0.1395,
+   "q_map": 0.1395,
+   "deviates_from_map": false,
+   "n_alive": 768,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.674
+}

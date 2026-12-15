@@ -1,0 +1,62 @@
+{
+ "pid": "2024-04-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AD-LIB",
+    "BABBLE",
+    "FREESTYLE",
+    "IMPROV"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AD-LIB",
+    "BABBLE",
+    "COO",
+    "CRAWL"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COSMETIC",
+    "EXTERNAL",
+    "SHALLOW",
+    "SURFACE"
+   ],
+   "feedback": "correct",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DOMINO",
+    "NURSE",
+    "PLACEBO",
+    "SIDE"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words DOMINO, PLACEBO, SIDE, and NURSE all relate to medical or therapeutic contexts.\",\n  \"group\": [\"DOMINO\", \"PLACEBO\", \"SIDE\", \"NURSE\"]\n}"
+  }
+ ]
+}

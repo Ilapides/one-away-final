@@ -1,0 +1,97 @@
+{
+ "pid": "2024-10-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ARTICLE",
+    "COLUMN",
+    "FEATURE",
+    "STORY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4889,
+   "q": 0.3391,
+   "q_map": 0.3391,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7432,
+   "nodes": 20308
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BALL",
+    "NET",
+    "PADDLE",
+    "RACKET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2221,
+   "q": 0.4516,
+   "q_map": 0.4416,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8090
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BALL",
+    "NET",
+    "RACKET",
+    "TABLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6026,
+   "q": 0.5594,
+   "q_map": 0.5594,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2607
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BALL",
+    "CLATTER",
+    "NET",
+    "RACKET"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2129,
+   "q": 0.2561,
+   "q_map": 0.1695,
+   "deviates_from_map": true,
+   "n_alive": 350,
+   "trunc_mass": 1.0,
+   "nodes": 482
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BALL",
+    "PADDLE",
+    "RACKET",
+    "TABLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.8281,
+   "q": 0.1436,
+   "q_map": 0.1436,
+   "deviates_from_map": false,
+   "n_alive": 105,
+   "trunc_mass": 1.0,
+   "nodes": 8
+  }
+ ],
+ "seconds": 2.364
+}

@@ -1,0 +1,50 @@
+{
+ "pid": "2023-09-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FLASH",
+    "GLEAM",
+    "GLITTER",
+    "SPARKLE"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The solved groups are all related to light or shine, so I'm looking for words related to light or illumination.\",\n  \"group\": [\"BULB\", \"SPARK\", \"GLEAM\", \"BEER\"]\n}"
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The solved groups are all related to light or shine, so I'm looking for words that fit this theme. 'BULB' and 'DRILL' could be related to light sources, and 'SPARKLE' is already solved.\",\n  \"group\": [\"BULB\", \"DRILL\", \"SPARKLE\", \"GLEAM\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The solved groups are all related to light or shine, so I'm looking for words that fit this theme. The word 'SPARKLE' is already solved, and it's a verb that means to shine brightly, so I'm looking for other verbs that fit this theme.\",\n  \"group\": [\"SPARKLE\", \"GLEAM\", \"SHINE\", \"BUL"
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The solved groups are all related to light or shine, so I'm looking for words that fit this theme. The word 'SPARKLE' is already solved, and it's a verb that means to shine brightly, so I'm looking for other verbs that fit this theme.\",\n  \"group\": [\"SPARKLE\", \"GLEAM\", \"SHINE\", \"BUL"
+  }
+ ]
+}

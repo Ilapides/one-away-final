@@ -1,0 +1,58 @@
+{
+ "pid": "2025-02-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ANGEL",
+    "DEAR",
+    "DOLL",
+    "GENIE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2301,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ANGEL",
+    "DOLL",
+    "GENIE",
+    "YO-YO"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5785,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HESITATE",
+    "MIND",
+    "WAVER",
+    "WITS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1774,
+   "n_alive": 190575
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BELL",
+    "MARBLES",
+    "PEACH",
+    "WAFFLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1046,
+   "n_alive": 162540
+  }
+ ],
+ "seconds": 0.243
+}

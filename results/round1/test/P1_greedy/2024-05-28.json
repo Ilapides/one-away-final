@@ -1,0 +1,62 @@
+{
+ "pid": "2024-05-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "LIT",
+    "SCENTED",
+    "WAXY",
+    "WICKED"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BEGINNER",
+    "EASY",
+    "FLEXIBLE",
+    "RECEPTIVE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BEGINNER",
+    "EASY",
+    "OPEN",
+    "RECEPTIVE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AMAZING",
+    "GENIUS",
+    "OPEN",
+    "RECEPTIVE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "AMAZING",
+    "EASY",
+    "FLEXIBLE",
+    "RECEPTIVE"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

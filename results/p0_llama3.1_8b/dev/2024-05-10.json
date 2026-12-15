@@ -1,0 +1,53 @@
+{
+ "pid": "2024-05-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRASS",
+    "COLLAR",
+    "HALTER",
+    "HARNESS"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BRASS",
+    "GALL",
+    "LEAD",
+    "MERCURY"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRASS",
+    "COLLAR",
+    "HALTER",
+    "LEAD"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BRASS",
+    "HARNESS",
+    "PLANT",
+    "RECORD"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

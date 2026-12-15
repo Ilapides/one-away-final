@@ -1,0 +1,62 @@
+{
+ "pid": "2024-01-29",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COUPLE",
+    "DEUCE",
+    "JACK",
+    "PAIR"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COUPLE",
+    "ITEM",
+    "PAIR",
+    "THING"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words DEUCE, JACK, and PAIR are all related to card games, and PLUG is a card abbreviation.\",\n  \"group\": [\"DEUCE\", \"JACK\", \"PAIR\", \"PLUG\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DEUCE",
+    "PITCH",
+    "PLUG",
+    "PROMOTE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "AD",
+    "ALL",
+    "LOVE",
+    "PASSION"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

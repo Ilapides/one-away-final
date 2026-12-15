@@ -1,0 +1,78 @@
+{
+ "pid": "2025-12-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COLONEL",
+    "EMPEROR",
+    "NAPOLEON",
+    "PRINCESS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6461,
+   "q": 0.5716,
+   "q_map": 0.5716,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9158,
+   "nodes": 17269
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BABE",
+    "CALF",
+    "DUCKLING",
+    "FAWN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2802,
+   "q": 0.1606,
+   "q_map": 0.1606,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.6372,
+   "nodes": 6411
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FLATTER",
+    "GUSH",
+    "PRAISE",
+    "WOULD"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1342,
+   "q": 0.0289,
+   "q_map": 0.0289,
+   "deviates_from_map": false,
+   "n_alive": 2104830,
+   "trunc_mass": 0.2887,
+   "nodes": 1601
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FLATTER",
+    "GUSH",
+    "PORKY",
+    "PRAISE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1186,
+   "q": 0.0048,
+   "q_map": 0.0027,
+   "deviates_from_map": true,
+   "n_alive": 202464,
+   "trunc_mass": 0.6045,
+   "nodes": 156
+  }
+ ],
+ "seconds": 2.938
+}

@@ -1,0 +1,74 @@
+{
+ "pid": "2026-07-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLARKS",
+    "CONVERSE",
+    "CROCS",
+    "EMPIRE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CAMPER",
+    "CLARKS",
+    "CONVERSE",
+    "CROCS"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CAPTAIN",
+    "DIRECT",
+    "HEAD",
+    "LEAD"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ANNAPOLIS",
+    "BOBSLED",
+    "EVEREST",
+    "FUJI"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "EMPIRE",
+    "GALA",
+    "HONEYCRISP",
+    "OTTOMAN"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 5,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words ANNAPOLIS, BOBSLED, EVEREST, and FUJI are all related to winter sports or mountain climbing, but a more specific connection is that they are all names of mountains or mountain ranges that are associated with a particular winter sport or activity.\",\n  \"group\": [\"ANNAPOLIS\""
+  }
+ ]
+}

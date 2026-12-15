@@ -1,0 +1,72 @@
+{
+ "pid": "2025-06-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHEER",
+    "CLAP",
+    "REFRAIN",
+    "WHISTLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6089,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHEER",
+    "CHORUS",
+    "CLAP",
+    "REFRAIN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.202,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRIDGE",
+    "CHEER",
+    "CLAP",
+    "WHISTLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2202,
+   "n_alive": 190575
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHEER",
+    "CLAP",
+    "ROOT",
+    "WHISTLE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2438,
+   "n_alive": 69300
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BENCH",
+    "COAT RACK",
+    "CONSOLE",
+    "HOOK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2123,
+   "n_alive": 5775
+  }
+ ],
+ "seconds": 0.313
+}

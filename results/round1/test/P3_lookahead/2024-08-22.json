@@ -1,0 +1,97 @@
+{
+ "pid": "2024-08-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "EGG",
+    "REEL",
+    "STORY",
+    "TOILET PAPER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.061,
+   "q": 0.167,
+   "q_map": 0.1626,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6074,
+   "nodes": 22643
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GLOBE",
+    "MOON",
+    "STREAK",
+    "SUN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1254,
+   "q": 0.0728,
+   "q_map": 0.067,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.5772,
+   "nodes": 7156
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "PROJECTOR",
+    "REEL",
+    "SCREEN",
+    "SPEAKER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0413,
+   "q": 0.0116,
+   "q_map": 0.0064,
+   "deviates_from_map": true,
+   "n_alive": 2104830,
+   "trunc_mass": 0.4839,
+   "nodes": 1615
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DECK",
+    "FLOOR",
+    "LEVEL",
+    "POST"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1334,
+   "q": 0.1031,
+   "q_map": 0.1031,
+   "deviates_from_map": false,
+   "n_alive": 4410,
+   "trunc_mass": 1.0,
+   "nodes": 612
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DECK",
+    "EGG",
+    "FLOOR",
+    "POST"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1686,
+   "q": 0.0485,
+   "q_map": 0.0485,
+   "deviates_from_map": false,
+   "n_alive": 720,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 3.25
+}

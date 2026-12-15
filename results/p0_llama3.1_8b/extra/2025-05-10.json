@@ -1,0 +1,62 @@
+{
+ "pid": "2025-05-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ABSENT",
+    "BACON",
+    "SANS",
+    "SINCERELY"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ABSENT",
+    "MINUS",
+    "SANS",
+    "WANTING"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The connection between the solved groups ABSENT, MINUS, SANS, and WANTING is the prefix 'S' or 'W' meaning 'without', so I'll look for words that fit this pattern.\",\n  \"group\": [\"SINCERELY\", \"SANS\", \"ABSENT\", \"WANTING\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BACON",
+    "BEANS",
+    "PEP",
+    "ZIP"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHEERS",
+    "LOVE",
+    "SINCERELY",
+    "SUNSET"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

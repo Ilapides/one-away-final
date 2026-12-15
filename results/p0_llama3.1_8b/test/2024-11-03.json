@@ -1,0 +1,74 @@
+{
+ "pid": "2024-11-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FEELING",
+    "HEARING",
+    "LISTENING",
+    "SENSE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHAIR",
+    "FEELING",
+    "TENDER",
+    "TOUCHING"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FEELING",
+    "HUNCH",
+    "IMPRESSION",
+    "SENSE"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HEARING",
+    "INQUIRY",
+    "LISTENING",
+    "PROCEEDING"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HEARING",
+    "INQUIRY",
+    "PROCEEDING",
+    "TRIAL"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 5,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Given the correct group FEELING, HUNCH, IMPRESSION, SENSE and the one away group HEARING, INQUIRY, LISTENING, PROCEEDING, I noticed that LISTENING is the common thread in both groups, so I'm trying to find a new group with LISTENING as a connection.\",\n  \"group\": [\"LISTENING\", \"HEAR"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "win": {
+  "pilot": {
+   "P1_greedy": 0.11,
+   "P2_map": 0.21,
+   "P3_lookahead": 0.18
+  },
+  "top-rank": {
+   "P1_greedy": 0.37,
+   "P2_map": 0.57,
+   "P3_lookahead": 0.47
+  },
+  "certain": {
+   "P1_greedy": 0.37,
+   "P2_map": 0.61,
+   "P3_lookahead": 0.47
+  }
+ },
+ "diff_vs_pilot": {
+  "P1_greedy top-rank": [
+   0.26,
+   0.18,
+   0.35
+  ],
+  "P2_map top-rank": [
+   0.36,
+   0.27,
+   0.46
+  ],
+  "P3_lookahead top-rank": [
+   0.29,
+   0.2,
+   0.38
+  ],
+  "P1_greedy certain": [
+   0.26,
+   0.18,
+   0.35
+  ],
+  "P2_map certain": [
+   0.4,
+   0.31,
+   0.5
+  ],
+  "P3_lookahead certain": [
+   0.29,
+   0.2,
+   0.38
+  ]
+ },
+ "repro_pilot_vs_committed": {
+  "P1_greedy": 1.0,
+  "P2_map": 1.0,
+  "P3_lookahead": 1.0
+ },
+ "boards_by_n_true_proposed": {
+  "0": 7,
+  "1": 14,
+  "2": 44,
+  "3": 28,
+  "4": 7
+ },
+ "certain_P2_win_by_n_proposed": {
+  "0": 0.0,
+  "1": 0.0,
+  "2": 0.5909090909090909,
+  "3": 1.0,
+  "4": 1.0
+ }
+}

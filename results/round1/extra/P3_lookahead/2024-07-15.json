@@ -1,0 +1,115 @@
+{
+ "pid": "2024-07-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ACCEPT",
+    "BELIEVE",
+    "BUY",
+    "TRUST"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2495,
+   "q": 0.285,
+   "q_map": 0.285,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6801,
+   "nodes": 21061
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BASE",
+    "BRACKET",
+    "HANDLE",
+    "MOUNT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1376,
+   "q": 0.379,
+   "q_map": 0.3545,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8439
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BASE",
+    "BRACKET",
+    "MOUNT",
+    "PINT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1993,
+   "q": 0.1937,
+   "q_map": 0.1937,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2769
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BASE",
+    "BRACKET",
+    "FRONT",
+    "MOUNT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.258,
+   "q": 0.1376,
+   "q_map": 0.1376,
+   "deviates_from_map": false,
+   "n_alive": 350,
+   "trunc_mass": 1.0,
+   "nodes": 543
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BASE",
+    "BRACKET",
+    "MOUNT",
+    "STAND"
+   ],
+   "feedback": "correct",
+   "marginal": 0.538,
+   "q": 0.08,
+   "q_map": 0.08,
+   "deviates_from_map": false,
+   "n_alive": 210,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "HANDLE",
+    "LITER",
+    "PINT",
+    "SHOW"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1488,
+   "q": 0.1488,
+   "q_map": 0.1488,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.544
+}

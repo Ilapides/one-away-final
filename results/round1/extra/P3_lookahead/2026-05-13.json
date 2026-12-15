@@ -1,0 +1,78 @@
+{
+ "pid": "2026-05-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ADJUST",
+    "ARGUMENT",
+    "BASIS",
+    "CAUSE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0937,
+   "q": 0.1114,
+   "q_map": 0.1114,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.2953,
+   "nodes": 22616
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARGUMENT",
+    "BASIS",
+    "CAUSE",
+    "MARKUP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2151,
+   "q": 0.0699,
+   "q_map": 0.0525,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.6579,
+   "nodes": 6878
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DONUT",
+    "HOAGIE",
+    "ROLL",
+    "SUB"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0862,
+   "q": 0.0482,
+   "q_map": 0.0468,
+   "deviates_from_map": true,
+   "n_alive": 80850,
+   "trunc_mass": 0.8546,
+   "nodes": 1481
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ADJUST",
+    "BASIS",
+    "CAUSE",
+    "MARKUP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.467,
+   "q": 0.0068,
+   "q_map": 0.0068,
+   "deviates_from_map": false,
+   "n_alive": 68040,
+   "trunc_mass": 0.8637,
+   "nodes": 145
+  }
+ ],
+ "seconds": 2.949
+}

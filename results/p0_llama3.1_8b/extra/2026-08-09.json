@@ -1,0 +1,78 @@
+{
+ "pid": "2026-08-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUDDY COP",
+    "NEO-NOIR",
+    "SPACE OPERA",
+    "SPAGHETTI WESTERN"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHANGE TACK",
+    "COURSE-CORRECT",
+    "RECALIBRATE",
+    "SHIFT GEARS"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BAD DREAM",
+    "ESCAPE ROOM",
+    "LABYRINTH",
+    "MADELINE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CAPS FOR SALE",
+    "CORDUROY",
+    "GOODNIGHT MOON",
+    "LABYRINTH"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CAPS FOR SALE",
+    "CORDUROY",
+    "JURY DUTY",
+    "MADELINE"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BAD DREAM",
+    "ESCAPE ROOM",
+    "GOODNIGHT MOON",
+    "LABYRINTH"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "pid": "2023-12-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOAT",
+    "CAR",
+    "PLANE",
+    "TRAIN"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DASH",
+    "GOOSE",
+    "RASP",
+    "SPLASH"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DOWN",
+    "DROP",
+    "PINCH",
+    "STRAW"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLUE",
+    "DOWN",
+    "DROP",
+    "ON BOARD"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DOWN",
+    "DROP",
+    "ON BOARD",
+    "PINCH"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

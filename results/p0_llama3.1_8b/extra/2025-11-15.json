@@ -1,0 +1,66 @@
+{
+ "pid": "2025-11-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COLON",
+    "DASH",
+    "PERIOD",
+    "SLASH"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUFFER",
+    "CHARACTER",
+    "COMFORT",
+    "SEASON"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHARACTER",
+    "METHOD",
+    "STAGE",
+    "TWILIGHT"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COMFORT",
+    "SALT",
+    "SEASON",
+    "SPICE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BUFFER",
+    "FILM",
+    "SEASON",
+    "TIME"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

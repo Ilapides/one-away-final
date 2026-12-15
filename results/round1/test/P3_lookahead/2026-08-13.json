@@ -1,0 +1,115 @@
+{
+ "pid": "2026-08-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "EDGE",
+    "FEET",
+    "INCH",
+    "MILES"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6494,
+   "q": 0.4795,
+   "q_map": 0.4795,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9233,
+   "nodes": 18948
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CARRY ON",
+    "CONTINUE",
+    "MAKE IT",
+    "PERSIST"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4099,
+   "q": 0.1039,
+   "q_map": 0.1039,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.6571,
+   "nodes": 6986
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHECKED BAGS",
+    "MILES",
+    "TURKEY",
+    "UPGRADE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.109,
+   "q": 0.1357,
+   "q_map": 0.1357,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2881
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHECKED BAGS",
+    "LOUNGE",
+    "TURKEY",
+    "UPGRADE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.119,
+   "q": 0.136,
+   "q_map": 0.1242,
+   "deviates_from_map": true,
+   "n_alive": 945,
+   "trunc_mass": 1.0,
+   "nodes": 582
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHECKED BAGS",
+    "LOUNGE",
+    "MILES",
+    "UPGRADE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.251,
+   "q": 0.1554,
+   "q_map": 0.1554,
+   "deviates_from_map": false,
+   "n_alive": 252,
+   "trunc_mass": 1.0,
+   "nodes": 11
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "FEET",
+    "INCH",
+    "SHOULDER",
+    "TURKEY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6193,
+   "q": 0.6193,
+   "q_map": 0.6193,
+   "deviates_from_map": false,
+   "n_alive": 30,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 3.852
+}

@@ -1,0 +1,58 @@
+{
+ "pid": "2024-09-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHIEF",
+    "PREMIER",
+    "PRINCIPAL",
+    "SUPREME"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The connection between the solved groups is related to leadership or high-ranking positions, so I'm looking for words related to this theme. The word 'GRADUATE' seems like a strong candidate for this group.\",\n  \"group\": [\"GRADUATE\", \"MACE\", \"CHIEF\", \"PREMIER\"]\n}"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOTTLE",
+    "CORN",
+    "PAP",
+    "PINEAPPLE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHEESE",
+    "GRADUATE",
+    "MACE",
+    "PAP"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The solved groups are all related to leadership or high-ranking positions, so I'm looking for a group of words that are also related to leadership or hierarchy.\",\n  \"group\": [\"CHEESE\", \"GRADUATE\", \"MACE\", \"CHIEF\"]\n}"
+  }
+ ]
+}

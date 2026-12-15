@@ -1,0 +1,53 @@
+{
+ "pid": "2024-09-19",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BIRTHDAY",
+    "COCKTAIL",
+    "REUNION",
+    "SURPRISE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "MASTERPIECE",
+    "NICE",
+    "NOVA",
+    "SUPER"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "EXTRA",
+    "FRONTLINE",
+    "HYPER",
+    "OVER"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHAMPAGNE",
+    "MASTERPIECE",
+    "NATURE",
+    "NOVA"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "pid": "2026-02-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CROSSROADS",
+    "LANDMARK",
+    "STATUE OF LIBERTY",
+    "WATERSHED"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2775,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CROSSROADS",
+    "LANDMARK",
+    "MILESTONE",
+    "WATERSHED"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3099,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GRASSHOPPER",
+    "PRETTY",
+    "SHAMROCK",
+    "WASABI"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1496,
+   "n_alive": 5775
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHECK",
+    "GRASSHOPPER",
+    "SHAMROCK",
+    "WASABI"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.155,
+   "n_alive": 1120
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GRASSHOPPER",
+    "SHAMROCK",
+    "STATUE OF LIBERTY",
+    "WASABI"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4424,
+   "n_alive": 350
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "ATTENTION",
+    "CHECK",
+    "PRETTY",
+    "TIMING"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5698,
+   "n_alive": 35
+  }
+ ],
+ "seconds": 0.207
+}

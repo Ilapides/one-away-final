@@ -1,0 +1,53 @@
+{
+ "pid": "2025-06-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CRUD",
+    "FUDGE",
+    "JAVA",
+    "ROCKET FUEL"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CRUD",
+    "FUDGE",
+    "JAVA",
+    "MUD"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BLAST",
+    "BURST",
+    "CRUD",
+    "CURSES"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BREW",
+    "FUDGE",
+    "JAVA",
+    "SODA"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

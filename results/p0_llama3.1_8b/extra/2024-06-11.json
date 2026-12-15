@@ -1,0 +1,53 @@
+{
+ "pid": "2024-06-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BI",
+    "DUB",
+    "LO",
+    "TRI"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BI",
+    "BY",
+    "DUB",
+    "TRI"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BI",
+    "DUB",
+    "QUAD",
+    "TRI"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BY",
+    "BYE",
+    "HI",
+    "LO"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

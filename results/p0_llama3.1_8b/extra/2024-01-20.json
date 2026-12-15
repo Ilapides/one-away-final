@@ -1,0 +1,53 @@
+{
+ "pid": "2024-01-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DIP",
+    "DROP",
+    "SHOWER",
+    "SINK"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DIP",
+    "DROP",
+    "FALL",
+    "FLY"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DROP",
+    "FALL",
+    "FLY",
+    "SWING"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLAZE",
+    "BOOM",
+    "RACE",
+    "TALK"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

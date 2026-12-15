@@ -1,0 +1,74 @@
+{
+ "pid": "2025-11-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  3,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "INTONATION",
+    "LOUDNESS",
+    "RHYTHM",
+    "STRESS"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BEAT",
+    "PEG",
+    "PICKUP",
+    "STRING"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FAIR",
+    "JUST",
+    "PROPER",
+    "RIGHT"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BEAT",
+    "BEST",
+    "FRET",
+    "WORST"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "PEG",
+    "PICKUP",
+    "STRING",
+    "TAKE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 5,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words BEAT, PEG, PICKUP, and STRING are all related to musical instruments or components, but a different combination of words from the previous attempts.\",\n  \"group\": [\"BEAT\", \"PEG\", \"PICKUP\", \"STRING\"]\n}"
+  }
+ ]
+}

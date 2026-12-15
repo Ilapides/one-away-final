@@ -1,0 +1,66 @@
+{
+ "pid": "2024-11-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FLANNEL",
+    "OXFORD",
+    "POLO",
+    "TEE"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOBA",
+    "CORAL",
+    "SPONGE",
+    "TAPIOCA"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CORAL",
+    "PEARL",
+    "SPONGE",
+    "STAR"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOBA",
+    "PEARL",
+    "PENN",
+    "TORTE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BOBA",
+    "PEARL",
+    "TAPIOCA",
+    "TORTE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

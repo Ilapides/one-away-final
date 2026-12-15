@@ -1,0 +1,115 @@
+{
+ "pid": "2025-02-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DANCE",
+    "MONOLOGUE",
+    "SKETCH",
+    "SONG"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1746,
+   "q": 0.3097,
+   "q_map": 0.3097,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7902,
+   "nodes": 18180
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CERTIFICATE",
+    "DEED",
+    "RECEIPT",
+    "TITLE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8475,
+   "q": 0.7066,
+   "q_map": 0.7066,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7024
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DONUT",
+    "RATTLESNAKE",
+    "SAXOPHONE",
+    "SHAKESPEARE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1603,
+   "q": 0.8082,
+   "q_map": 0.8082,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 1740
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "PACIFIER",
+    "RATTLESNAKE",
+    "SHAKESPEARE",
+    "SKATEBOARD"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1955,
+   "q": 0.6405,
+   "q_map": 0.6405,
+   "deviates_from_map": false,
+   "n_alive": 18,
+   "trunc_mass": 1.0,
+   "nodes": 583
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "PACIFIER",
+    "ROLLERBLADE",
+    "SAXOPHONE",
+    "SHAKESPEARE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3144,
+   "q": 0.6389,
+   "q_map": 0.6389,
+   "deviates_from_map": false,
+   "n_alive": 9,
+   "trunc_mass": 1.0,
+   "nodes": 23
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "RATTLESNAKE",
+    "ROLLERBLADE",
+    "SAXOPHONE",
+    "SKATEBOARD"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.25,
+   "q": 0.25,
+   "q_map": 0.25,
+   "deviates_from_map": false,
+   "n_alive": 4,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.104
+}

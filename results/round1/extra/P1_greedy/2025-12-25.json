@@ -1,0 +1,50 @@
+{
+ "pid": "2025-12-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHERRY",
+    "FLOWER",
+    "FLOWERY",
+    "PURPLE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHERRY",
+    "FLOWER",
+    "MIRE",
+    "WINE GLASS"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "EXCESSIVE",
+    "FASHION",
+    "FLOWER",
+    "FLOWERY"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FASHION",
+    "FLOWER",
+    "FLOWERY",
+    "MIRE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

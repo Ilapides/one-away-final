@@ -1,0 +1,66 @@
+{
+ "pid": "2025-12-28",
+ "won": true,
+ "mistakes": 1,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  2,
+  0,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CONSTANT",
+    "STATIC",
+    "STATIONARY",
+    "STILL"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GEAR",
+    "PAWL",
+    "RATCHET",
+    "TUBE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GEAR",
+    "PAWL",
+    "RATCHET",
+    "SPRING"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOX",
+    "ENVELOPE",
+    "MAILER",
+    "TUBE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DUSKY",
+    "NOODLE",
+    "PERRIER",
+    "SOXER"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.0
+}

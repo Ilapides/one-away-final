@@ -1,0 +1,50 @@
+{
+ "pid": "2024-11-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CORE",
+    "CRUNCH",
+    "PUSH-UP",
+    "THRUST"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CORE",
+    "CRUNCH",
+    "MEAT",
+    "SUBSTANCE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DEMI",
+    "DOVE",
+    "LADY",
+    "SUE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BIG",
+    "CRUNCH",
+    "PUSH-UP",
+    "THRUST"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,62 @@
+{
+ "pid": "2024-06-19",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COURT",
+    "HOST",
+    "PALM",
+    "SEA"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AYE",
+    "DATE",
+    "WOO",
+    "YEA"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AURA",
+    "PALM",
+    "SEA",
+    "TAROT"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AYE",
+    "FOR",
+    "PRO",
+    "YEA"
+   ],
+   "feedback": "correct",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the previously solved group AYE, FOR, PRO, YEA, and the remaining words, I'm looking for a connection that relates to affirmative or positive responses.\",\n  \"group\": [\"AYE\", \"WOO\", \"YEA\", \"DATE\"]\n}"
+  }
+ ]
+}

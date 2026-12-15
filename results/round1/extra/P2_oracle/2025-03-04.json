@@ -1,0 +1,72 @@
+{
+ "pid": "2025-03-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DEWY",
+    "FRESH",
+    "GLOWING",
+    "SMOOTH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7956,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "SCROOGE",
+    "TANGLE",
+    "THATCH",
+    "TWIST"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4244,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DAISY",
+    "PIP",
+    "TANGLE",
+    "TWIST"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2057,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DAISY",
+    "PIP",
+    "SCROOGE",
+    "THATCH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.143,
+   "n_alive": 3665
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BUCKET",
+    "MAT",
+    "MOP",
+    "MOUNTAIN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1019,
+   "n_alive": 2910
+  }
+ ],
+ "seconds": 0.184
+}

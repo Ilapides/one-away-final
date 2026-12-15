@@ -1,0 +1,72 @@
+{
+ "pid": "2025-06-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CUP",
+    "LITTLE SPOON",
+    "SCOOP",
+    "WATER BOTTLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3036,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ANGLE",
+    "CONE",
+    "IRIS",
+    "LENS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.244,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CUP",
+    "DOG",
+    "SCOOP",
+    "WATER BOTTLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1314,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CONE",
+    "CUP",
+    "LITTLE SPOON",
+    "SCOOP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1941,
+   "n_alive": 162540
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CLOSING TIME",
+    "ONE WEEK",
+    "POINT OF VIEW",
+    "TOO CLOSE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1754,
+   "n_alive": 5460
+  }
+ ],
+ "seconds": 0.244
+}

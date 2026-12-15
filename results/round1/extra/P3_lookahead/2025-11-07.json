@@ -1,0 +1,94 @@
+{
+ "pid": "2025-11-07",
+ "won": true,
+ "mistakes": 1,
+ "groups_solved": 4,
+ "solved_levels": [
+  2,
+  1,
+  3,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BAGEL",
+    "HULA HOOP",
+    "INNER TUBE",
+    "WASHER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2866,
+   "q": 0.5625,
+   "q_map": 0.5573,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8312,
+   "nodes": 16098
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHIMICHURRI",
+    "PESTO",
+    "RELISH",
+    "SALSA VERDE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7829,
+   "q": 0.9052,
+   "q_map": 0.9041,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 6323
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ANIMAL PRINT",
+    "BARNEY THE DINOSAUR",
+    "POLKA DOT",
+    "SWING STATE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0069,
+   "q": 0.9882,
+   "q_map": 0.9868,
+   "deviates_from_map": true,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 1744
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BARNEY THE DINOSAUR",
+    "EGGPLANT",
+    "PEOPLE EATER",
+    "SWING STATE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.9825,
+   "q": 0.9934,
+   "q_map": 0.9934,
+   "deviates_from_map": false,
+   "n_alive": 18,
+   "trunc_mass": 1.0,
+   "nodes": 580
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ANIMAL PRINT",
+    "HERRINGBONE",
+    "HOUNDSTOOTH",
+    "POLKA DOT"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 2.163
+}

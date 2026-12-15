@@ -1,0 +1,73 @@
+{
+ "pid": "2024-05-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GRIDDLE",
+    "KETTLE",
+    "PAN",
+    "POT"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FRILL",
+    "FRINGE",
+    "RUFFLE",
+    "TRIM"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "PUT",
+    "SEIZE",
+    "SET",
+    "TEASE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "LAY",
+    "PUT",
+    "SEIZE",
+    "SET"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "LAY",
+    "SEIZE",
+    "SET",
+    "TEASE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "LAY",
+    "PLACE",
+    "SEIZE",
+    "SET"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,111 @@
+{
+ "pid": "2026-09-28",
+ "won": true,
+ "mistakes": 2,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  2,
+  0,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HORSERADISH",
+    "LEMON",
+    "MIGNONETTE",
+    "TABASCO"
+   ],
+   "feedback": "correct",
+   "marginal": 0.086,
+   "q": 0.1956,
+   "q_map": 0.1951,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5593,
+   "nodes": 20971
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHALLENGER",
+    "CHARGER",
+    "DURANGO",
+    "VIPER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5354,
+   "q": 0.5321,
+   "q_map": 0.5321,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7897
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHIHUAHUA",
+    "CORN",
+    "POSSESSES",
+    "SPRINGING"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0513,
+   "q": 0.8564,
+   "q_map": 0.8345,
+   "deviates_from_map": true,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 1716
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARKANSANS",
+    "BAMBOO",
+    "CELERY",
+    "POSSESSES"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0858,
+   "q": 0.862,
+   "q_map": 0.8221,
+   "deviates_from_map": true,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BAMBOO",
+    "CELERY",
+    "CORN",
+    "WHEAT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7702,
+   "q": 0.8752,
+   "q_map": 0.8752,
+   "deviates_from_map": false,
+   "n_alive": 9,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "ARKANSANS",
+    "CHIHUAHUA",
+    "POSSESSES",
+    "SPRINGING"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 2.171
+}

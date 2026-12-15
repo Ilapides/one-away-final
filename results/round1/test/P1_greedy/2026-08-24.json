@@ -1,0 +1,50 @@
+{
+ "pid": "2026-08-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHIEF",
+    "MAIN",
+    "PRIME",
+    "SOLE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARCH",
+    "EYELET",
+    "HEEL",
+    "SOLE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MAIN",
+    "PRIME",
+    "SOLE",
+    "TANG"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHIEF",
+    "MAIN",
+    "PRIME",
+    "TANG"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,73 @@
+{
+ "pid": "2025-04-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CABLE",
+    "CHARGE",
+    "CURRENT",
+    "VOLTAGE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHARGE",
+    "CURRENT",
+    "RESISTANCE",
+    "VOLTAGE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COOL",
+    "DISTANT",
+    "REMOTE",
+    "RESERVED"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CABLE",
+    "GAS",
+    "PIZZA",
+    "TRASH"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GAS",
+    "PIZZA",
+    "TRASH",
+    "WATER"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "GAS",
+    "HIP",
+    "PIZZA",
+    "WATER"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

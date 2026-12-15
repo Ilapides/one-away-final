@@ -1,0 +1,78 @@
+{
+ "pid": "2026-03-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "LATER",
+    "NAH",
+    "NEXT TIME",
+    "PHEW"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1014,
+   "q": 0.1229,
+   "q_map": 0.122,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4015,
+   "nodes": 22129
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BRICK",
+    "NUN",
+    "PASS",
+    "SUM"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0587,
+   "q": 0.0566,
+   "q_map": 0.0541,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.7343,
+   "nodes": 7126
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BERLIN",
+    "BRICK",
+    "GREAT",
+    "PASS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0388,
+   "q": 0.0205,
+   "q_map": 0.0132,
+   "deviates_from_map": true,
+   "n_alive": 235200,
+   "trunc_mass": 0.7242,
+   "nodes": 1616
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AWL",
+    "IRRATIONAL",
+    "PERFECT",
+    "PRIME"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1762,
+   "q": 0.0171,
+   "q_map": 0.0047,
+   "deviates_from_map": true,
+   "n_alive": 34960,
+   "trunc_mass": 0.9743,
+   "nodes": 156
+  }
+ ],
+ "seconds": 2.719
+}

@@ -1,0 +1,50 @@
+{
+ "pid": "2025-10-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CRUISE",
+    "DODGE",
+    "FLOAT",
+    "SKATE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CRUISE",
+    "FLOAT",
+    "PEDAL",
+    "SKATE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COAST",
+    "CRUISE",
+    "PEDAL",
+    "SKATE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DODGE",
+    "FLOAT",
+    "PEDAL",
+    "SKATE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

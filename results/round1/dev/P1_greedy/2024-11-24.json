@@ -1,0 +1,50 @@
+{
+ "pid": "2024-11-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HOUSE",
+    "JUNGLE",
+    "PLACE",
+    "TREE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "IDEA",
+    "REEL",
+    "THING",
+    "TREE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HOUSE",
+    "PLACE",
+    "THING",
+    "TREE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "IDEA",
+    "REEL",
+    "THING",
+    "TRAY"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

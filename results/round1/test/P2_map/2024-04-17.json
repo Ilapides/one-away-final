@@ -1,0 +1,85 @@
+{
+ "pid": "2024-04-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COLUMN",
+    "PILLAR",
+    "POLE",
+    "POST"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6723,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FOLLOW",
+    "OBSERVE",
+    "REGARD",
+    "SHARE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6662,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "OBSERVE",
+    "REGARD",
+    "SHARE",
+    "STAKE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2508,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FOLLOW",
+    "INTEREST",
+    "OBSERVE",
+    "SHARE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2463,
+   "n_alive": 735
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FOLLOW",
+    "MIND",
+    "OBSERVE",
+    "REGARD"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3057,
+   "n_alive": 420
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "INFORMATION",
+    "INTELLIGENCE",
+    "INTEREST",
+    "SECRETS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.168,
+   "n_alive": 35
+  }
+ ],
+ "seconds": 0.267
+}

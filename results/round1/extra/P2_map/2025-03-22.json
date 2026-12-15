@@ -1,0 +1,85 @@
+{
+ "pid": "2025-03-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "TCHOTCHKE",
+    "THINGAMAJIG",
+    "TRIFLE",
+    "TRINKET"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3764,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "THEREMIN",
+    "TIMPANI",
+    "TRIANGLE",
+    "TROMBONE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1991,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "TAMBOURINE",
+    "THEREMIN",
+    "TIMPANI",
+    "TROMBONE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.174,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "TOUCHDOWN",
+    "TRIDENT",
+    "TRILOBITE",
+    "TUBERCULOSIS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1359,
+   "n_alive": 35
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "TELEVISION",
+    "TRADEMARK",
+    "TRIDENT",
+    "TRILOBITE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1807,
+   "n_alive": 18
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "TRADEMARK",
+    "TRILLION",
+    "TRILOBITE",
+    "TUBERCULOSIS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3565,
+   "n_alive": 9
+  }
+ ],
+ "seconds": 0.309
+}

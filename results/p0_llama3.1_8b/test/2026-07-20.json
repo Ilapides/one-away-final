@@ -1,0 +1,62 @@
+{
+ "pid": "2026-07-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUTTON",
+    "OYSTER",
+    "PORTOBELLO",
+    "SAKES"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ALEXA",
+    "BLARE",
+    "SOUND",
+    "TRUMPET"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUTTON",
+    "ICON",
+    "LINK",
+    "MENU"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUBBLE TEA",
+    "OYSTER",
+    "PORTOBELLO",
+    "SAKES"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Given the solved group BUTTON, ICON, LINK, MENU, which are all related to computer interfaces, and the presence of ALEXA, I'll try a new group related to digital assistants and their sounds.\",\n  \"group\": [\"ALEXA\", \"BLARE\", \"SOUND\", \"TRUMPET\"]\n}"
+  }
+ ]
+}

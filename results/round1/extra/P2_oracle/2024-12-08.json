@@ -1,0 +1,58 @@
+{
+ "pid": "2024-12-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BELT",
+    "SHOEHORN",
+    "SOCK",
+    "WRAP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1201,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BELT",
+    "GREYHOUND",
+    "INDY",
+    "PUMA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1633,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BELT",
+    "BLOW",
+    "SQUEEZE",
+    "WRAP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0908,
+   "n_alive": 2081835
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CATERPILLAR",
+    "DOVE",
+    "PUMA",
+    "SLUG"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0509,
+   "n_alive": 1846740
+  }
+ ],
+ "seconds": 0.58
+}

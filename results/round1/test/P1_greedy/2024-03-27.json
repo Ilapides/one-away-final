@@ -1,0 +1,62 @@
+{
+ "pid": "2024-03-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BINGO",
+    "LOTTERY",
+    "POKER",
+    "ROULETTE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AMEND",
+    "CORRECT",
+    "FIX",
+    "REVISE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FIGHT",
+    "SCRAP",
+    "TIFF",
+    "WAR"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BINGO",
+    "POKER",
+    "ROULETTE",
+    "TIFF"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BINGO",
+    "COMPUTER",
+    "POKER",
+    "ROULETTE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

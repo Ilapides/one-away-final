@@ -1,0 +1,50 @@
+{
+ "pid": "2025-03-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ABE",
+    "DICK",
+    "PANDA",
+    "TEDDY"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CAL",
+    "CROSSWORD",
+    "DAY",
+    "TUXEDO"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DICK",
+    "MUD",
+    "PANDA",
+    "TEDDY"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ABE",
+    "ABEL",
+    "DICK",
+    "TEDDY"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

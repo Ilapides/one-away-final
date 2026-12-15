@@ -1,0 +1,85 @@
+{
+ "pid": "2024-02-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GOAD",
+    "SPUR",
+    "STEADY",
+    "URGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.8458,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GOAD",
+    "JAWBREAKER",
+    "SPUR",
+    "URGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3987,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "EGG",
+    "GOAD",
+    "SPUR",
+    "URGE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3127,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BANANAS",
+    "MEATBALL",
+    "MOZZARELLA",
+    "ORANGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.195,
+   "n_alive": 5775
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "JAWBREAKER",
+    "MEATBALL",
+    "MOZZARELLA",
+    "ORANGE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3199,
+   "n_alive": 1120
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BANANAS",
+    "DAIRY",
+    "PRODUCE",
+    "SNACK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0815,
+   "n_alive": 35
+  }
+ ],
+ "seconds": 0.21
+}

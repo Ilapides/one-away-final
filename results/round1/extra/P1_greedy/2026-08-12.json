@@ -1,0 +1,50 @@
+{
+ "pid": "2026-08-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BULL",
+    "GREEN",
+    "LEMON",
+    "TREE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GREEN",
+    "LEMON",
+    "MAINTAIN",
+    "TREE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FINE PRINT",
+    "GOODBYE",
+    "GREEN",
+    "MAINTAIN"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BULL",
+    "GREEN",
+    "SCOTT",
+    "TREE"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,72 @@
+{
+ "pid": "2026-07-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ATTITUDE",
+    "MIND",
+    "OPINION",
+    "VIEW"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2533,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CARRY",
+    "DOUBLE DRIBBLE",
+    "GOALTEND",
+    "SCORE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2893,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CULTURE",
+    "HEALTH",
+    "LIVES",
+    "TIME"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3699,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HEALTH",
+    "LIVES",
+    "TIME",
+    "TRAVEL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5487,
+   "n_alive": 336
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CARRY",
+    "FLY",
+    "GOALTEND",
+    "SCORE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3374,
+   "n_alive": 116
+  }
+ ],
+ "seconds": 0.277
+}

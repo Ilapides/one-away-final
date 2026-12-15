@@ -1,0 +1,78 @@
+{
+ "pid": "2024-02-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUCKLE",
+    "LOOP",
+    "SANDAL",
+    "STRAP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3464,
+   "q": 0.3709,
+   "q_map": 0.3709,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7595,
+   "nodes": 21112
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BREAK",
+    "BUCKLE",
+    "SANDAL",
+    "STRAP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4607,
+   "q": 0.2445,
+   "q_map": 0.2445,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.9166,
+   "nodes": 6612
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BREAK",
+    "DRIFT",
+    "LEAVE",
+    "RECESS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2191,
+   "q": 0.0857,
+   "q_map": 0.0844,
+   "deviates_from_map": true,
+   "n_alive": 190575,
+   "trunc_mass": 0.8589,
+   "nodes": 1587
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HOLI",
+    "HOLIDAY",
+    "HOLLY",
+    "HOLY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.251,
+   "q": 0.0089,
+   "q_map": 0.0058,
+   "deviates_from_map": true,
+   "n_alive": 29715,
+   "trunc_mass": 0.9909,
+   "nodes": 156
+  }
+ ],
+ "seconds": 2.994
+}

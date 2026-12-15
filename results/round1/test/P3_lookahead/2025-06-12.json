@@ -1,0 +1,97 @@
+{
+ "pid": "2025-06-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUZZING",
+    "MISSING",
+    "SEWING",
+    "WHISPERING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0712,
+   "q": 0.4359,
+   "q_map": 0.4343,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9237,
+   "nodes": 14984
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CUDDLING",
+    "HUGGING",
+    "SNUGGLING",
+    "SPOONING"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8497,
+   "q": 0.3364,
+   "q_map": 0.3364,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.9068,
+   "nodes": 6018
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOWLING",
+    "DOCTORING",
+    "MISSING",
+    "WRESTLING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0771,
+   "q": 0.3562,
+   "q_map": 0.3546,
+   "deviates_from_map": true,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2875
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUZZING",
+    "SIRING",
+    "SPILLING",
+    "WHISPERING"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0763,
+   "q": 0.1094,
+   "q_map": 0.1085,
+   "deviates_from_map": true,
+   "n_alive": 3645,
+   "trunc_mass": 1.0,
+   "nodes": 612
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BUZZING",
+    "MISSING",
+    "SIRING",
+    "SPILLING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3147,
+   "q": 0.1292,
+   "q_map": 0.1292,
+   "deviates_from_map": false,
+   "n_alive": 624,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.52
+}

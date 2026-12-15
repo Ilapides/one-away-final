@@ -1,0 +1,62 @@
+{
+ "pid": "2024-09-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BISHOP",
+    "PASTOR",
+    "POPE",
+    "PRIOR"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BEAT",
+    "POUND",
+    "RACE",
+    "THROB"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BAKE",
+    "BEAT",
+    "POUND",
+    "PREHEAT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BEAT",
+    "PUMP",
+    "RACE",
+    "THROB"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BAD",
+    "BEAT",
+    "POUND",
+    "PUMP"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

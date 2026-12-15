@@ -1,0 +1,54 @@
+{
+ "pid": "2024-04-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COLUMN",
+    "PILLAR",
+    "POLE",
+    "POST"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to vertical structures or concepts, which fits with the solved groups.\",\n  \"group\": [\"POST\", \"POLE\", \"STAKE\", \"PILLAR\"]\n}"
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to vertical structures or concepts, given the solved groups and the presence of words like POST, POLE, COLUMN, and PILLAR.\",\n  \"group\": [\"POST\", \"POLE\", \"COLUMN\", \"PILLAR\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to vertical structures or supports, which is consistent with the solved groups.\",\n  \"group\": [\"POST\", \"POLE\", \"STAKE\", \"PILLAR\"]\n}"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "INTEREST",
+    "REGARD",
+    "SHARE",
+    "STAKE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

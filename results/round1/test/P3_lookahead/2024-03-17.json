@@ -1,0 +1,115 @@
+{
+ "pid": "2024-03-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHEESE",
+    "FAKE",
+    "GARBAGE",
+    "SKUNK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5313,
+   "q": 0.6609,
+   "q_map": 0.6415,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9794,
+   "nodes": 16203
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHEESE",
+    "GARBAGE",
+    "SIX",
+    "SKUNK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2621,
+   "q": 0.4395,
+   "q_map": 0.414,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.9922,
+   "nodes": 5760
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHEESE",
+    "CUT",
+    "GARBAGE",
+    "SKUNK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4399,
+   "q": 0.3476,
+   "q_map": 0.3313,
+   "deviates_from_map": true,
+   "n_alive": 80850,
+   "trunc_mass": 0.9975,
+   "nodes": 1436
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ABSURDITY",
+    "FOLLY",
+    "MADNESS",
+    "NONSENSE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8991,
+   "q": 0.1136,
+   "q_map": 0.1136,
+   "deviates_from_map": false,
+   "n_alive": 57750,
+   "trunc_mass": 0.9975,
+   "nodes": 156
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHEESE",
+    "FEET",
+    "GARBAGE",
+    "SKUNK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4735,
+   "q": 0.1261,
+   "q_map": 0.1261,
+   "deviates_from_map": false,
+   "n_alive": 210,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CUT",
+    "FAKE",
+    "PROGRESS",
+    "SIX"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2662,
+   "q": 0.2662,
+   "q_map": 0.2662,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.293
+}

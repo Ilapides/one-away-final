@@ -1,0 +1,62 @@
+{
+ "pid": "2025-08-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOO-BOO",
+    "LA-LA",
+    "NEVER NEVER",
+    "NO-NO"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOO-BOO",
+    "DIPSY",
+    "FLUB",
+    "GAFFE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DREAM",
+    "FANTASY",
+    "LA-LA",
+    "TELETUBBY"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOO-BOO",
+    "FLUB",
+    "GAFFE",
+    "NO-NO"
+   ],
+   "feedback": "correct",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the solved group BOO-BOO, FLUB, GAFFE, NO-NO and the previous 'one away' guess BOO-BOO, DIPSY, FLUB, GAFFE, I'll try to find a connection between BOO-BOO and DIPSY.\",\n  \"group\": [\"BOO-BOO\", \"DIPSY\", \"LA-LA\", \"YANKEE\"]\n}"
+  }
+ ]
+}

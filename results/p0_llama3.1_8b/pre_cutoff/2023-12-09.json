@@ -1,0 +1,62 @@
+{
+ "pid": "2023-12-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOLT",
+    "NAIL",
+    "RIVET",
+    "SCREW"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words all relate to types of fasteners, but the previous group was a specific type of fastener, so I'm looking for a more general category.\",\n  \"group\": [\"NAIL\", \"SCREW\", \"RIVET\", \"BOLT\"]\n}"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CORN",
+    "OLIVE",
+    "PEANUT",
+    "RICE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FINGERS",
+    "PALM",
+    "SHAKE",
+    "WICKET"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FLOAT",
+    "NOTE",
+    "SHAKE",
+    "SUNDAE"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  }
+ ]
+}

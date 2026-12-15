@@ -1,0 +1,128 @@
+{
+ "pid": "2024-09-15",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  0,
+  3,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLOWN",
+    "DWARF",
+    "DWEEB",
+    "TURKEY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3013,
+   "q": 0.5924,
+   "q_map": 0.5909,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9503,
+   "nodes": 14712
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLOWN",
+    "DWEEB",
+    "TURKEY",
+    "WONDER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4195,
+   "q": 0.6199,
+   "q_map": 0.6132,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.989,
+   "nodes": 5717
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DECLINE",
+    "DROP",
+    "DWINDLE",
+    "EBB"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8391,
+   "q": 0.5735,
+   "q_map": 0.5731,
+   "deviates_from_map": true,
+   "n_alive": 80850,
+   "trunc_mass": 0.9946,
+   "nodes": 1429
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CLOWN",
+    "DWEEB",
+    "SEA",
+    "TURKEY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5034,
+   "q": 0.6685,
+   "q_map": 0.668,
+   "deviates_from_map": true,
+   "n_alive": 350,
+   "trunc_mass": 1.0,
+   "nodes": 483
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DWELL",
+    "INHABIT",
+    "LIVE",
+    "STAY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8894,
+   "q": 0.4447,
+   "q_map": 0.4447,
+   "deviates_from_map": false,
+   "n_alive": 210,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "DWARF",
+    "SEA",
+    "SIN",
+    "WONDER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5,
+   "q": 0.5,
+   "q_map": 0.5,
+   "deviates_from_map": false,
+   "n_alive": 2,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "CLOWN",
+    "DWEEB",
+    "SAP",
+    "TURKEY"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 2.253
+}

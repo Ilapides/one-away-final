@@ -1,0 +1,78 @@
+{
+ "pid": "2026-09-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BLUEGRASS",
+    "BOURBON",
+    "FRIED CHICKEN",
+    "TORTILLA"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0504,
+   "q": 0.1127,
+   "q_map": 0.1094,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.3292,
+   "nodes": 23045
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLU-RAY",
+    "BOURBON",
+    "FRIED CHICKEN",
+    "TORTILLA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1689,
+   "q": 0.109,
+   "q_map": 0.109,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.6887,
+   "nodes": 6926
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COASTER",
+    "DERBY",
+    "HOVER",
+    "SKATE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1213,
+   "q": 0.0549,
+   "q_map": 0.0546,
+   "deviates_from_map": true,
+   "n_alive": 190575,
+   "trunc_mass": 0.6949,
+   "nodes": 1596
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLADE",
+    "BLUEGRASS",
+    "FRIED CHICKEN",
+    "TORTILLA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2337,
+   "q": 0.013,
+   "q_map": 0.013,
+   "deviates_from_map": false,
+   "n_alive": 162540,
+   "trunc_mass": 0.6233,
+   "nodes": 156
+  }
+ ],
+ "seconds": 2.903
+}

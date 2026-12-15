@@ -1,0 +1,53 @@
+{
+ "pid": "2025-11-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOGO",
+    "BOZO",
+    "JUDO",
+    "SUMO"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOGO",
+    "JUDO",
+    "POCO",
+    "SUMO"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOZO",
+    "JUDO",
+    "POCO",
+    "SUMO"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOGO",
+    "POCO",
+    "POLO",
+    "YOLO"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

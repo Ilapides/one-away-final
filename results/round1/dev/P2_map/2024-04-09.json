@@ -1,0 +1,85 @@
+{
+ "pid": "2024-04-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DRYER",
+    "IRON",
+    "KETTLE",
+    "RANGE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3054,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARMS",
+    "COAT",
+    "CREST",
+    "SHIELD"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1637,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "EAR",
+    "EXTENT",
+    "REACH",
+    "SCOPE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1026,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "EXTENT",
+    "RANGE",
+    "REACH",
+    "SCOPE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2462,
+   "n_alive": 768
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BRUSH",
+    "DRYER",
+    "IRON",
+    "OIL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1673,
+   "n_alive": 30
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "DRYER",
+    "IRON",
+    "OIL",
+    "STEEL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0714,
+   "n_alive": 14
+  }
+ ],
+ "seconds": 0.774
+}

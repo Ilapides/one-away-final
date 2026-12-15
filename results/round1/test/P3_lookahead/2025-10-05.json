@@ -1,0 +1,97 @@
+{
+ "pid": "2025-10-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FLOOR",
+    "POT",
+    "SEED",
+    "SOIL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1171,
+   "q": 0.1207,
+   "q_map": 0.1207,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4949,
+   "nodes": 23162
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GETAWAY",
+    "HOLIDAY",
+    "MUSIC",
+    "SPORTS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0855,
+   "q": 0.072,
+   "q_map": 0.0713,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.7725,
+   "nodes": 7025
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "POT",
+    "ROCK",
+    "SEED",
+    "SOIL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2367,
+   "q": 0.0178,
+   "q_map": 0.0178,
+   "deviates_from_map": false,
+   "n_alive": 235200,
+   "trunc_mass": 0.7805,
+   "nodes": 1599
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "POT",
+    "SEED",
+    "SOIL",
+    "WATER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2812,
+   "q": 0.0072,
+   "q_map": 0.0072,
+   "deviates_from_map": false,
+   "n_alive": 68040,
+   "trunc_mass": 0.9177,
+   "nodes": 156
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "MUSIC",
+    "ROCK",
+    "SHAKE",
+    "SPORTS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0676,
+   "q": 0.0234,
+   "q_map": 0.0234,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 3.025
+}

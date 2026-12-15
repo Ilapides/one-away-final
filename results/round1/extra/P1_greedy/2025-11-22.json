@@ -1,0 +1,62 @@
+{
+ "pid": "2025-11-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DAB",
+    "DROP",
+    "SPLASH",
+    "SWAB"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BITTER MELON",
+    "CHAYOTE",
+    "DURIAN",
+    "SOURSOP"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DROP",
+    "PLEA",
+    "SWEETHEART",
+    "TOUCH"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BIG",
+    "PLEA",
+    "SWEETHEART",
+    "TOUCH"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "SKIPPER",
+    "SWAB",
+    "SWEETHEART",
+    "TAR"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

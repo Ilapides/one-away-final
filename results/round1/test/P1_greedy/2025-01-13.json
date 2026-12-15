@@ -1,0 +1,62 @@
+{
+ "pid": "2025-01-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRAKE",
+    "COACH",
+    "TRAIN",
+    "TURN"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BANK",
+    "POOL",
+    "RESERVE",
+    "STORE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRAKE",
+    "GUIDE",
+    "SIGNAL",
+    "TURN"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BRAKE",
+    "COACH",
+    "SIGNAL",
+    "TURN"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BRAKE",
+    "SIGNAL",
+    "TRAIN",
+    "TURN"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

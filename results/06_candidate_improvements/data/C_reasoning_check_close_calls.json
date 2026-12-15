@@ -1,0 +1,44 @@
+{
+ "run": "C_reasoning_check_close_calls",
+ "n_puzzles": 100,
+ "recall": {
+  "all": 0.75,
+  "purple": 0.55
+ },
+ "best-guess": {
+  "win": 0.36,
+  "groups_solved": 2.06,
+  "diff_vs_baseline": {
+   "diff": 0.03,
+   "lo": 0.0,
+   "hi": 0.07
+  }
+ },
+ "look-ahead": {
+  "win": 0.35,
+  "groups_solved": 2.03,
+  "diff_vs_baseline": {
+   "diff": 0.01,
+   "lo": -0.02,
+   "hi": 0.05
+  }
+ },
+ "passes_inclusion_rule": true,
+ "cap_checks_per_puzzle": 2,
+ "gpu": {
+  "trainfit": {
+   "model_calls_recorded": 240,
+   "skipped_by_deadline": 0,
+   "errors": 0
+  },
+  "dev": {
+   "model_calls_recorded": 200,
+   "skipped_by_deadline": 0,
+   "errors": 0
+  }
+ },
+ "checked_groups_that_are_true": {
+  "dev": 59
+ },
+ "note": "qwen3:14b with thinking, same prompt as the earlier reasoning checker; both groups of the highest-scoring contested pair per puzzle (cap cut from 4 to 2 to fit the 5-hour budget)."
+}

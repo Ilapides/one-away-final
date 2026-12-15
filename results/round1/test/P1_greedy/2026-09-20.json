@@ -1,0 +1,62 @@
+{
+ "pid": "2026-09-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COASTER",
+    "DERBY",
+    "HOVER",
+    "SKATE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLADE",
+    "COASTER",
+    "HOVER",
+    "SKATE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "NEAR DARK",
+    "SNOW",
+    "SURF",
+    "TWILIGHT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HOVER",
+    "SKATE",
+    "SNOW",
+    "SURF"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BLADE",
+    "BLU-RAY",
+    "BLUEGRASS",
+    "BOURBON"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

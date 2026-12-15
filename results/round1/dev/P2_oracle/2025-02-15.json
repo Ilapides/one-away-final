@@ -1,0 +1,98 @@
+{
+ "pid": "2025-02-15",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  3,
+  2,
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHEESE",
+    "CUP",
+    "DISH",
+    "PAN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2702,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CUP",
+    "DISH",
+    "PAN",
+    "SPILL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4091,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHEESE",
+    "CUP",
+    "PAN",
+    "POPULAR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1777,
+   "n_alive": 190575
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHEESE",
+    "CUP",
+    "PAN",
+    "SHORT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3768,
+   "n_alive": 69300
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ALTERNATIVE",
+    "EMOTIONAL",
+    "POPULAR",
+    "PROGRESSIVE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2126,
+   "n_alive": 5775
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "COMMAND",
+    "CONTROL",
+    "OPTION",
+    "RETURN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4423,
+   "n_alive": 35
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "BLAB",
+    "DISH",
+    "SPILL",
+    "TELL"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.305
+}

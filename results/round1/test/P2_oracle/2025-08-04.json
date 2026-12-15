@@ -1,0 +1,85 @@
+{
+ "pid": "2025-08-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BEECH",
+    "CEDAR",
+    "PINE",
+    "YEW"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8748,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "APHID",
+    "BEETLE",
+    "MITE",
+    "TICK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8816,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "APPLE",
+    "COOKIE",
+    "VENDETTA",
+    "ZITI"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.7706,
+   "n_alive": 35
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DECAY",
+    "EASY",
+    "EFFORT",
+    "VENDETTA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4494,
+   "n_alive": 16
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "APPLE",
+    "COOKIE",
+    "EASY",
+    "VENDETTA"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.316,
+   "n_alive": 9
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "COOKIE",
+    "EASY",
+    "VENDETTA",
+    "ZITI"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4972,
+   "n_alive": 4
+  }
+ ],
+ "seconds": 0.206
+}

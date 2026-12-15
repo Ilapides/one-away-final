@@ -1,0 +1,73 @@
+{
+ "pid": "2024-10-19",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CANDLE",
+    "INCENSE",
+    "LOTION",
+    "SOAP"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "INSPIRE",
+    "INSULT",
+    "MADDEN",
+    "PROVOKE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GENERATE",
+    "INSPIRE",
+    "PROMPT",
+    "PROVOKE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HALO",
+    "JELLYFISH",
+    "NETTLE",
+    "WASP"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HALO",
+    "METROID",
+    "NETTLE",
+    "WASP"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CIVILIZATION",
+    "JELLYFISH",
+    "NETTLE",
+    "WASP"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

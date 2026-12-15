@@ -1,0 +1,78 @@
+{
+ "pid": "2026-02-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MORGAN",
+    "MULE",
+    "SHARP",
+    "THORN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0711,
+   "q": 0.0995,
+   "q_map": 0.093,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.3829,
+   "nodes": 22727
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BANGER",
+    "BOP",
+    "HYPE",
+    "JAM"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0851,
+   "q": 0.081,
+   "q_map": 0.0797,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.7006,
+   "nodes": 7268
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BANGER",
+    "BOOST",
+    "BOP",
+    "HYPE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2621,
+   "q": 0.0758,
+   "q_map": 0.0758,
+   "deviates_from_map": false,
+   "n_alive": 40880,
+   "trunc_mass": 0.9605,
+   "nodes": 1584
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BANGER",
+    "BOP",
+    "JAM",
+    "WEDGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1919,
+   "q": 0.0087,
+   "q_map": 0.0087,
+   "deviates_from_map": false,
+   "n_alive": 27300,
+   "trunc_mass": 0.9802,
+   "nodes": 156
+  }
+ ],
+ "seconds": 2.807
+}

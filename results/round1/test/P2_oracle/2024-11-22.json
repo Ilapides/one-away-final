@@ -1,0 +1,58 @@
+{
+ "pid": "2024-11-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ANGLE",
+    "LENS",
+    "SHUTTER",
+    "ZOOM"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3266,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "MEET",
+    "POSITION",
+    "SLACK",
+    "TEAMS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.082,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MEET",
+    "POSITION",
+    "TEAMS",
+    "TREASURE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1421,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FANTASY",
+    "POSITION",
+    "SLACK",
+    "TEAMS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2059,
+   "n_alive": 162540
+  }
+ ],
+ "seconds": 0.32
+}

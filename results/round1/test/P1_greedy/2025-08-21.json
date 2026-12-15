@@ -1,0 +1,62 @@
+{
+ "pid": "2025-08-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOO-BOO",
+    "FLUB",
+    "GAFFE",
+    "NO-NO"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GOOGLE",
+    "RADIO TOWER",
+    "SATELLITE DISH",
+    "TELETUBBY"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHEESE",
+    "DIPSY",
+    "GOOGLE",
+    "SATELLITE DISH"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GOOGLE",
+    "INSECT",
+    "RADIO TOWER",
+    "SATELLITE DISH"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHEESE",
+    "DREAM",
+    "GOOGLE",
+    "YANKEE"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

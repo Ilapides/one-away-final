@@ -1,0 +1,72 @@
+{
+ "pid": "2024-11-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ANTIC",
+    "CAPER",
+    "STUNT",
+    "SUGGESTIVE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3435,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DILL",
+    "MUSTARD",
+    "SOUR",
+    "SPICY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.222,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ANTIC",
+    "CAPER",
+    "EXPLOIT",
+    "STUNT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1595,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "SOUR",
+    "SPICY",
+    "SUGGESTIVE",
+    "SWEET"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.166,
+   "n_alive": 4620
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BLUE",
+    "CHEESE",
+    "MUSTARD",
+    "SOUR"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0625,
+   "n_alive": 3665
+  }
+ ],
+ "seconds": 0.295
+}

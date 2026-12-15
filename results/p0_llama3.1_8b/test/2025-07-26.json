@@ -1,0 +1,49 @@
+{
+ "pid": "2025-07-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ANISE",
+    "DILL",
+    "PEA",
+    "SAGE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HIKE",
+    "HUNTER",
+    "TRAMP",
+    "TREK"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "LUXE",
+    "MACE",
+    "MARCH",
+    "SARA"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words MACE, LUXE, MARCH, and SARA are all related to the name of a fashion brand or a high-end product, with Mace being a brand of pepper spray and LUXE being a high-end fashion brand.\",\n  \"group\": [\"MACE\", \"LUXE\", \"MARCH\", \"SARA\"]\n}"
+  }
+ ]
+}

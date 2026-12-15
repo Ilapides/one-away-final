@@ -1,0 +1,74 @@
+{
+ "pid": "2025-10-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLICKER",
+    "LASER POINTER",
+    "MAGNET",
+    "PROJECTOR"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLICKER",
+    "LASER POINTER",
+    "PROJECTOR",
+    "SLIDES"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "JACK",
+    "KEY RING",
+    "MAGNET",
+    "THUMBELINA"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BEAUFORT SCALE",
+    "HEAT INDEX",
+    "MAGNET",
+    "WIND CHILL"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BEAUFORT SCALE",
+    "DEWPOINT",
+    "HEAT INDEX",
+    "WIND CHILL"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 5,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the previous 'one away' result with MAGNET, and the solved groups related to measurement or scale, I'll try to find a group related to measurement or scale, and MAGNET might be part of it.\",\n  \"group\": [\"MAGNET\", \"BEAUFORT SCALE\", \"DEWPOINT\", \"HEAT INDEX\"]\n}"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "pid": "2026-07-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUCKET",
+    "DRAWER",
+    "MUG",
+    "UMBRELLA"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUSSIN",
+    "GRILL",
+    "PUMP",
+    "PUSS"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to a type of container or vessel, given the solved groups and the words remaining on the board.\",\n  \"group\": [\"BUSSIN\", \"PUSS\", \"PUMP\", \"GRILL\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to a type of container or vessel, given the solved groups and the words remaining on the board.\",\n  \"group\": [\"BUSSIN\", \"PUSS\", \"PUMP\", \"BUCKET\"]\n}"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GRILL",
+    "KISSER",
+    "PECKISH",
+    "SMACKDOWN"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

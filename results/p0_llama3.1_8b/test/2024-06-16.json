@@ -1,0 +1,53 @@
+{
+ "pid": "2024-06-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FAIRY",
+    "FLAMINGO",
+    "FOUNTAIN",
+    "GNOME"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUSH",
+    "FOLK",
+    "PINWHEEL",
+    "SHAPE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FAIRY",
+    "FLAMINGO",
+    "FOLK",
+    "GNOME"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUSH",
+    "COUNTRY",
+    "STATE",
+    "WOODS"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

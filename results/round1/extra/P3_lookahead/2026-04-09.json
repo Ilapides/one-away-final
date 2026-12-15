@@ -1,0 +1,94 @@
+{
+ "pid": "2026-04-09",
+ "won": true,
+ "mistakes": 1,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  0,
+  3,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BALM",
+    "CREAM",
+    "PASTE",
+    "RUB"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2418,
+   "q": 0.4065,
+   "q_map": 0.404,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8035,
+   "nodes": 20366
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLUE",
+    "DARK",
+    "DOWN",
+    "LOW"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5255,
+   "q": 0.7155,
+   "q_map": 0.7155,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7626
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FISH",
+    "RIP",
+    "SHRED",
+    "YOKE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4155,
+   "q": 0.8992,
+   "q_map": 0.8992,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 1722
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "JACK",
+    "RIP",
+    "SHRED",
+    "YOKE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4773,
+   "q": 0.8809,
+   "q_map": 0.8809,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ARCHER",
+    "FISH",
+    "GOAT",
+    "RAM"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 2.442
+}

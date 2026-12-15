@@ -1,0 +1,72 @@
+{
+ "pid": "2026-03-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CUR",
+    "GALLOP",
+    "PING",
+    "SPIN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4394,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLUR",
+    "CLOUD",
+    "MUDDY",
+    "OBSCURE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2841,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CUR",
+    "PING",
+    "SPIN",
+    "WIRE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2827,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CUR",
+    "FORTUNE",
+    "GALLOP",
+    "SPIN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1641,
+   "n_alive": 735
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHECK",
+    "CUR",
+    "GALLOP",
+    "PING"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2645,
+   "n_alive": 420
+  }
+ ],
+ "seconds": 0.262
+}

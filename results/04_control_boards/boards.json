@@ -1,0 +1,5902 @@
+[
+ {
+  "pid": "mix-000",
+  "words": [
+   "GENERAL",
+   "SPACE",
+   "ENOUGH",
+   "MAJOR",
+   "A ROSE",
+   "LOVE",
+   "ESCAPE",
+   "COLLAR",
+   "LEAD",
+   "CAPTAIN",
+   "PRIVATE",
+   "HARNESS",
+   "HALTER",
+   "A DEAL",
+   "CONTROL",
+   "SHIFT"
+  ],
+  "groups": [
+   [
+    0,
+    3,
+    9,
+    10
+   ],
+   [
+    7,
+    8,
+    11,
+    12
+   ],
+   [
+    1,
+    6,
+    14,
+    15
+   ],
+   [
+    2,
+    4,
+    5,
+    13
+   ]
+  ],
+  "titles": [
+   "ARMY RANKS",
+   "ACCESSORIES FOR DOG WALKING",
+   "KEYBOARD KEYS",
+   "___ IS ___ (IS ___)"
+  ],
+  "sources": [
+   "2026-01-03",
+   "2024-05-10",
+   "2026-08-29",
+   "2025-01-07"
+  ]
+ },
+ {
+  "pid": "mix-001",
+  "words": [
+   "PEE-WEE",
+   "FERRIS",
+   "CLUE",
+   "HONEY",
+   "AIRPLANE",
+   "TEXT BOX",
+   "IMAGE",
+   "INDIANA",
+   "TWINS",
+   "CHART",
+   "NUTS",
+   "OATS",
+   "HEATHER",
+   "SEEDS",
+   "TABLE",
+   "BIG"
+  ],
+  "groups": [
+   [
+    3,
+    10,
+    11,
+    13
+   ],
+   [
+    5,
+    6,
+    9,
+    14
+   ],
+   [
+    2,
+    4,
+    8,
+    15
+   ],
+   [
+    0,
+    1,
+    7,
+    12
+   ]
+  ],
+  "titles": [
+   "GRANOLA INGREDIENTS",
+   "THINGS YOU CAN INSERT IN A DOCUMENT",
+   "'80S COMEDIES",
+   "TITLE CHARACTERS IN '80S MOVIES"
+  ],
+  "sources": [
+   "2026-07-05",
+   "2025-06-10",
+   "2026-05-26",
+   "2025-09-23"
+  ]
+ },
+ {
+  "pid": "mix-002",
+  "words": [
+   "NEIGHBOR",
+   "FLANK",
+   "OATS",
+   "RAM",
+   "HONEY",
+   "JET",
+   "TOUCH",
+   "NUTS",
+   "ABUT",
+   "SEEDS",
+   "RAVEN",
+   "BAD",
+   "BEACH",
+   "PET SHOP",
+   "HARDY",
+   "COWBOY"
+  ],
+  "groups": [
+   [
+    2,
+    4,
+    7,
+    9
+   ],
+   [
+    0,
+    1,
+    6,
+    8
+   ],
+   [
+    3,
+    5,
+    10,
+    15
+   ],
+   [
+    11,
+    12,
+    13,
+    14
+   ]
+  ],
+  "titles": [
+   "GRANOLA INGREDIENTS",
+   "BE ADJACENT TO",
+   "N.F.L. TEAM MEMBER",
+   "___ BOYS"
+  ],
+  "sources": [
+   "2026-07-05",
+   "2026-03-03",
+   "2024-11-10",
+   "2024-09-08"
+  ]
+ },
+ {
+  "pid": "mix-003",
+  "words": [
+   "ROCKET FUEL",
+   "SORT",
+   "KIND",
+   "BIRD",
+   "JAVA",
+   "CHALLENGE",
+   "GORILLA",
+   "CONTEST",
+   "MONKEY",
+   "DISPUTE",
+   "BREW",
+   "MUD",
+   "QUESTION",
+   "STYLE",
+   "TYPE",
+   "BEETLE"
+  ],
+  "groups": [
+   [
+    0,
+    4,
+    10,
+    11
+   ],
+   [
+    1,
+    2,
+    13,
+    14
+   ],
+   [
+    5,
+    7,
+    9,
+    12
+   ],
+   [
+    3,
+    6,
+    8,
+    15
+   ]
+  ],
+  "titles": [
+   "SLANG FOR COFFEE",
+   "VARIETY",
+   "TAKE ISSUE WITH",
+   "SINGLE ANIMAL IN A CREATIVELY SPELLED BAND NAME"
+  ],
+  "sources": [
+   "2025-06-15",
+   "2024-06-05",
+   "2025-02-01",
+   "2025-08-03"
+  ]
+ },
+ {
+  "pid": "mix-004",
+  "words": [
+   "COMBO",
+   "STAFF",
+   "HAT",
+   "BEARD",
+   "GOLDFISH",
+   "ROBE",
+   "PRIMARY",
+   "TAKI",
+   "BOLT",
+   "STRIKE",
+   "FIRST",
+   "RUFFLE",
+   "ORIGINAL",
+   "BUG",
+   "ROD",
+   "INITIAL"
+  ],
+  "groups": [
+   [
+    6,
+    10,
+    12,
+    15
+   ],
+   [
+    1,
+    2,
+    3,
+    5
+   ],
+   [
+    0,
+    4,
+    7,
+    11
+   ],
+   [
+    8,
+    9,
+    13,
+    14
+   ]
+  ],
+  "titles": [
+   "FOREMOST",
+   "PARTS OF A WIZARD COSTUME",
+   "SALTY SNACK UNIT",
+   "LIGHTNING ___"
+  ],
+  "sources": [
+   "2025-07-28",
+   "2024-06-04",
+   "2025-04-27",
+   "2024-06-20"
+  ]
+ },
+ {
+  "pid": "mix-005",
+  "words": [
+   "ALL OUT",
+   "HOUSE",
+   "BETWEEN",
+   "CHOPPED",
+   "SKIM",
+   "LEAF",
+   "KART",
+   "COASTER",
+   "THUMB",
+   "FLIP",
+   "GREEK",
+   "RECORD",
+   "WEDGE",
+   "PANCAKE",
+   "FRISBEE",
+   "STEADY"
+  ],
+  "groups": [
+   [
+    7,
+    11,
+    13,
+    14
+   ],
+   [
+    1,
+    3,
+    10,
+    12
+   ],
+   [
+    4,
+    5,
+    8,
+    9
+   ],
+   [
+    0,
+    2,
+    6,
+    15
+   ]
+  ],
+  "titles": [
+   "ROUND FLAT THINGS",
+   "KINDS OF SALAD",
+   "RIFFLE (THROUGH)",
+   "WORDS AFTER \u201cGO\u201d"
+  ],
+  "sources": [
+   "2025-05-27",
+   "2026-08-29",
+   "2026-02-17",
+   "2025-04-11"
+  ]
+ },
+ {
+  "pid": "mix-006",
+  "words": [
+   "TORT",
+   "TAR",
+   "CRAB",
+   "SOY",
+   "FORD",
+   "CRUISE",
+   "OYSTER",
+   "COBBLE",
+   "PI",
+   "BACON",
+   "PLUM",
+   "GRUMBLE",
+   "CAGE",
+   "BELLYACHE",
+   "CARP",
+   "HOISIN"
+  ],
+  "groups": [
+   [
+    2,
+    11,
+    13,
+    14
+   ],
+   [
+    3,
+    6,
+    10,
+    15
+   ],
+   [
+    4,
+    5,
+    9,
+    12
+   ],
+   [
+    0,
+    1,
+    7,
+    8
+   ]
+  ],
+  "titles": [
+   "COMPLAIN",
+   "SAUCES IN CHINESE CUISINE",
+   "PROLIFIC ACTORS",
+   "DESSERTS MINUS LAST LETTER"
+  ],
+  "sources": [
+   "2024-11-12",
+   "2026-02-17",
+   "2025-10-18",
+   "2026-09-05"
+  ]
+ },
+ {
+  "pid": "mix-007",
+  "words": [
+   "PURSE",
+   "SURE THING",
+   "OF COURSE",
+   "OKEY-DOKE",
+   "RUBBER",
+   "LOS ANGELES",
+   "BUMPER",
+   "LOUISIANA",
+   "LANTHANUM",
+   "BABY",
+   "PUCKER",
+   "CURL",
+   "BUGGY",
+   "SMACK",
+   "ABSOLUTELY",
+   "MUSICAL NOTE"
+  ],
+  "groups": [
+   [
+    1,
+    2,
+    3,
+    14
+   ],
+   [
+    4,
+    6,
+    9,
+    12
+   ],
+   [
+    5,
+    7,
+    8,
+    15
+   ],
+   [
+    0,
+    10,
+    11,
+    13
+   ]
+  ],
+  "titles": [
+   "\"YOU BET\"",
+   "\"RUBBER BABY BUGGY BUMPER\"",
+   "WHAT \u201cLA\u201d MIGHT REFER TO",
+   "THINGS YOU CAN DO WITH YOUR LIPS"
+  ],
+  "sources": [
+   "2025-11-17",
+   "2025-09-23",
+   "2025-07-04",
+   "2025-05-12"
+  ]
+ },
+ {
+  "pid": "mix-008",
+  "words": [
+   "PANAMA",
+   "GOLF",
+   "PORKPIE",
+   "TOOTH",
+   "SIXTEEN",
+   "FEDORA",
+   "DAVID-AND-GOLIATH",
+   "TALK",
+   "SQUASH",
+   "UNDERDOG",
+   "RAGS-TO-RICHES",
+   "POTATO",
+   "CINDERELLA",
+   "DERBY",
+   "POLO",
+   "CRICKET"
+  ],
+  "groups": [
+   [
+    0,
+    2,
+    5,
+    13
+   ],
+   [
+    1,
+    8,
+    14,
+    15
+   ],
+   [
+    6,
+    9,
+    10,
+    12
+   ],
+   [
+    3,
+    4,
+    7,
+    11
+   ]
+  ],
+  "titles": [
+   "KINDS OF HATS",
+   "SPORTS",
+   "TYPES OF COME-FROM-BEHIND STORIES",
+   "SWEET ___"
+  ],
+  "sources": [
+   "2026-01-16",
+   "2025-08-03",
+   "2024-06-21",
+   "2025-09-24"
+  ]
+ },
+ {
+  "pid": "mix-009",
+  "words": [
+   "AUTHOR",
+   "TITLE",
+   "SYNOPSIS",
+   "HONK",
+   "OUTLINE",
+   "DRAFT",
+   "WARBLE",
+   "GOBBLE",
+   "ROD",
+   "STRIKE",
+   "BOLT",
+   "COO",
+   "BUG",
+   "PLAN",
+   "SKETCH",
+   "QUOTE"
+  ],
+  "groups": [
+   [
+    4,
+    5,
+    13,
+    14
+   ],
+   [
+    3,
+    6,
+    7,
+    11
+   ],
+   [
+    0,
+    1,
+    2,
+    15
+   ],
+   [
+    8,
+    9,
+    10,
+    12
+   ]
+  ],
+  "titles": [
+   "EARLY ITERATION",
+   "BIRD ONOMATOPOEIA",
+   "FOUND ON A BOOK JACKET",
+   "LIGHTNING ___"
+  ],
+  "sources": [
+   "2024-05-14",
+   "2026-09-05",
+   "2026-01-18",
+   "2024-06-20"
+  ]
+ },
+ {
+  "pid": "mix-010",
+  "words": [
+   "NONSTOP",
+   "FOWL",
+   "SOLID",
+   "MIEN",
+   "LENGTH",
+   "GULP",
+   "OFFAL",
+   "SLUG",
+   "PERIMETER",
+   "SHOT",
+   "AREA",
+   "STRAIGHT",
+   "VIAL",
+   "BELT",
+   "CONSECUTIVE",
+   "VOLUME"
+  ],
+  "groups": [
+   [
+    4,
+    8,
+    10,
+    15
+   ],
+   [
+    0,
+    2,
+    11,
+    14
+   ],
+   [
+    5,
+    7,
+    9,
+    13
+   ],
+   [
+    1,
+    3,
+    6,
+    12
+   ]
+  ],
+  "titles": [
+   "BASIC GEOMETRIC CALCULATIONS",
+   "CONTINUOUS",
+   "SWIG",
+   "HOMOPHONES OF SYNONYMS FOR \u201cDESPICABLE\u201d"
+  ],
+  "sources": [
+   "2025-09-22",
+   "2024-09-09",
+   "2025-09-09",
+   "2025-07-11"
+  ]
+ },
+ {
+  "pid": "mix-011",
+  "words": [
+   "SLIGHT",
+   "JAB",
+   "MAC",
+   "APPLE",
+   "NURSE",
+   "HANGAR",
+   "WILLY",
+   "APRON",
+   "BROTHER",
+   "TERMINAL",
+   "DIG",
+   "BAR",
+   "RUNWAY",
+   "BLANKET",
+   "BURN",
+   "DIPPER"
+  ],
+  "groups": [
+   [
+    2,
+    3,
+    8,
+    15
+   ],
+   [
+    0,
+    1,
+    10,
+    14
+   ],
+   [
+    5,
+    7,
+    9,
+    12
+   ],
+   [
+    4,
+    6,
+    11,
+    13
+   ]
+  ],
+  "titles": [
+   "\"BIG\" THINGS",
+   "INSULT",
+   "PARTS OF AN AIRPORT",
+   "WET ___"
+  ],
+  "sources": [
+   "2026-03-03",
+   "2024-07-19",
+   "2026-07-23",
+   "2026-01-03"
+  ]
+ },
+ {
+  "pid": "mix-012",
+  "words": [
+   "SHAR PEI",
+   "BLUE",
+   "TELL",
+   "BRAIN",
+   "LEMON",
+   "SPILL",
+   "USHER",
+   "BLAB",
+   "WHEAT",
+   "CRAB",
+   "CREPE PAPER",
+   "PILOT",
+   "PRUNE",
+   "SHEPHERD",
+   "DISH",
+   "STEER"
+  ],
+  "groups": [
+   [
+    2,
+    5,
+    7,
+    14
+   ],
+   [
+    6,
+    11,
+    13,
+    15
+   ],
+   [
+    0,
+    3,
+    10,
+    12
+   ],
+   [
+    1,
+    4,
+    8,
+    9
+   ]
+  ],
+  "titles": [
+   "DIVULGE",
+   "GUIDE",
+   "WRINKLY THINGS",
+   "___GRASS"
+  ],
+  "sources": [
+   "2025-02-15",
+   "2024-11-10",
+   "2025-09-24",
+   "2026-09-14"
+  ]
+ },
+ {
+  "pid": "mix-013",
+  "words": [
+   "CRAMP",
+   "SIT",
+   "PANT",
+   "CLOUD",
+   "RAINFOREST",
+   "RIVER",
+   "MUDDY",
+   "PRIME",
+   "KINDLE",
+   "BLUR",
+   "SWEAT",
+   "OBSCURE",
+   "REDDEN",
+   "HEEL",
+   "COME",
+   "STAY"
+  ],
+  "groups": [
+   [
+    3,
+    6,
+    9,
+    11
+   ],
+   [
+    1,
+    13,
+    14,
+    15
+   ],
+   [
+    0,
+    2,
+    10,
+    12
+   ],
+   [
+    4,
+    5,
+    7,
+    8
+   ]
+  ],
+  "titles": [
+   "OBFUSCATE",
+   "DOG COMMANDS",
+   "SHOW SIGNS OF PHYSICAL EXERTION",
+   "AMAZON ___"
+  ],
+  "sources": [
+   "2026-03-25",
+   "2025-01-09",
+   "2025-11-02",
+   "2024-10-18"
+  ]
+ },
+ {
+  "pid": "mix-014",
+  "words": [
+   "PAINT",
+   "BLANKET",
+   "BUMPER",
+   "BUGGY",
+   "SHAVING CREAM",
+   "RUBBER",
+   "NURSE",
+   "BABY",
+   "OATS",
+   "SPAM",
+   "SEEDS",
+   "WILLY",
+   "CONDENSED MILK",
+   "HONEY",
+   "BAR",
+   "NUTS"
+  ],
+  "groups": [
+   [
+    8,
+    10,
+    13,
+    15
+   ],
+   [
+    2,
+    3,
+    5,
+    7
+   ],
+   [
+    0,
+    4,
+    9,
+    12
+   ],
+   [
+    1,
+    6,
+    11,
+    14
+   ]
+  ],
+  "titles": [
+   "GRANOLA INGREDIENTS",
+   "\"RUBBER BABY BUGGY BUMPER\"",
+   "THINGS THAT COME IN CANS",
+   "WET ___"
+  ],
+  "sources": [
+   "2026-07-05",
+   "2025-09-23",
+   "2026-09-23",
+   "2026-01-03"
+  ]
+ },
+ {
+  "pid": "mix-015",
+  "words": [
+   "SHADY",
+   "COOL",
+   "SOCKET",
+   "NICE",
+   "OUTLET",
+   "CARRY-ON",
+   "PORT",
+   "PICKINGS",
+   "DUFFEL",
+   "JIM",
+   "SICK",
+   "HARD-SHELL",
+   "ROLLER",
+   "JACK",
+   "SWEET",
+   "FIT"
+  ],
+  "groups": [
+   [
+    1,
+    3,
+    10,
+    14
+   ],
+   [
+    2,
+    4,
+    6,
+    13
+   ],
+   [
+    5,
+    8,
+    11,
+    12
+   ],
+   [
+    0,
+    7,
+    9,
+    15
+   ]
+  ],
+  "titles": [
+   "\u201cAWESOME!\u201d",
+   "PLACE TO PLUG SOMETHING IN",
+   "KINDS OF LUGGAGE",
+   "SLIM ___"
+  ],
+  "sources": [
+   "2024-06-05",
+   "2024-06-26",
+   "2025-09-23",
+   "2024-05-14"
+  ]
+ },
+ {
+  "pid": "mix-016",
+  "words": [
+   "CLOUD",
+   "LIFESAVER",
+   "MINUS",
+   "ALABAMA",
+   "BAGEL",
+   "APPLE",
+   "BANANARAMA",
+   "PIPE",
+   "SANTANA",
+   "PERCENT",
+   "BOWLER",
+   "WREATH",
+   "TIMES",
+   "KANSAS",
+   "EQUALS",
+   "TIRE"
+  ],
+  "groups": [
+   [
+    2,
+    9,
+    12,
+    14
+   ],
+   [
+    1,
+    4,
+    11,
+    15
+   ],
+   [
+    3,
+    6,
+    8,
+    13
+   ],
+   [
+    0,
+    5,
+    7,
+    10
+   ]
+  ],
+  "titles": [
+   "CALCULATOR BUTTONS",
+   "TORUS-SHAPED THINGS",
+   "MUSICAL ACTS WITH \"A\" AS THE ONLY VOWEL",
+   "IMAGERY IN MAGRITTE PAINTINGS"
+  ],
+  "sources": [
+   "2025-04-27",
+   "2024-08-26",
+   "2026-01-16",
+   "2025-06-04"
+  ]
+ },
+ {
+  "pid": "mix-017",
+  "words": [
+   "HAMMER",
+   "GOTHIC",
+   "MONKEY",
+   "TYPEWRITER",
+   "POLE",
+   "JACK",
+   "BATON",
+   "HURDLE",
+   "ROMAN",
+   "SANS",
+   "BIRD",
+   "AMERICAN",
+   "SWISS",
+   "BLUE",
+   "BEETLE",
+   "GORILLA"
+  ],
+  "groups": [
+   [
+    5,
+    11,
+    12,
+    13
+   ],
+   [
+    0,
+    4,
+    6,
+    7
+   ],
+   [
+    1,
+    3,
+    8,
+    9
+   ],
+   [
+    2,
+    10,
+    14,
+    15
+   ]
+  ],
+  "titles": [
+   "CHEESES, FAMILIARLY",
+   "TRACK AND FIELD EQUIPMENT",
+   "FONT-MODIFYING WORDS",
+   "SINGLE ANIMAL IN A CREATIVELY SPELLED BAND NAME"
+  ],
+  "sources": [
+   "2024-02-28",
+   "2024-04-20",
+   "2025-04-13",
+   "2025-08-03"
+  ]
+ },
+ {
+  "pid": "mix-018",
+  "words": [
+   "TUNGSTEN",
+   "EVERYDAY",
+   "SHAVING CREAM",
+   "CONDENSED MILK",
+   "NICK",
+   "POCKET",
+   "PAINT",
+   "WITH",
+   "SWIPE",
+   "BANAL",
+   "HUMDRUM",
+   "PINCH",
+   "WIN",
+   "SPAM",
+   "WEST",
+   "PEDESTRIAN"
+  ],
+  "groups": [
+   [
+    4,
+    5,
+    8,
+    11
+   ],
+   [
+    1,
+    9,
+    10,
+    15
+   ],
+   [
+    2,
+    3,
+    6,
+    13
+   ],
+   [
+    0,
+    7,
+    12,
+    14
+   ]
+  ],
+  "titles": [
+   "STEAL",
+   "RUN-OF-THE-MILL",
+   "THINGS THAT COME IN CANS",
+   "WHAT \"W\" MIGHT STAND FOR"
+  ],
+  "sources": [
+   "2025-04-13",
+   "2025-11-16",
+   "2026-09-23",
+   "2026-07-05"
+  ]
+ },
+ {
+  "pid": "mix-019",
+  "words": [
+   "SOY",
+   "TILT-A-WHIRL",
+   "GAME",
+   "TRUCK",
+   "ARMS",
+   "CREST",
+   "ROLLER COASTER",
+   "PLUM",
+   "OYSTER",
+   "FERRIS WHEEL",
+   "ARTIST",
+   "MERRY-GO-ROUND",
+   "COAT",
+   "HOISIN",
+   "STICKS",
+   "SHIELD"
+  ],
+  "groups": [
+   [
+    1,
+    6,
+    9,
+    11
+   ],
+   [
+    0,
+    7,
+    8,
+    13
+   ],
+   [
+    4,
+    5,
+    12,
+    15
+   ],
+   [
+    2,
+    3,
+    10,
+    14
+   ]
+  ],
+  "titles": [
+   "AMUSEMENT PARK RIDES",
+   "SAUCES IN CHINESE CUISINE",
+   "HERALDRY TERMS",
+   "PICK-UP ___"
+  ],
+  "sources": [
+   "2024-06-21",
+   "2026-02-17",
+   "2024-04-09",
+   "2026-04-22"
+  ]
+ },
+ {
+  "pid": "mix-020",
+  "words": [
+   "THREAD",
+   "THING",
+   "STRING",
+   "IDEA",
+   "MUSHROOM",
+   "PLACE",
+   "CROSSBODY",
+   "SALARY",
+   "PERSON",
+   "STRAND",
+   "MESSENGER",
+   "BOTTLE",
+   "GRADUATE",
+   "SADDLE",
+   "HOBO",
+   "FIBER"
+  ],
+  "groups": [
+   [
+    0,
+    2,
+    9,
+    15
+   ],
+   [
+    1,
+    3,
+    5,
+    8
+   ],
+   [
+    6,
+    10,
+    13,
+    14
+   ],
+   [
+    4,
+    7,
+    11,
+    12
+   ]
+  ],
+  "titles": [
+   "FILAMENT",
+   "WHAT A NOUN MIGHT BE",
+   "KINDS OF BAGS",
+   "THINGS THAT ARE CAPPED"
+  ],
+  "sources": [
+   "2025-03-17",
+   "2024-11-24",
+   "2026-04-21",
+   "2024-09-16"
+  ]
+ },
+ {
+  "pid": "mix-021",
+  "words": [
+   "TRIAL",
+   "THIMBLE",
+   "AUTHOR",
+   "TOP HAT",
+   "PRELIMINARY",
+   "WRITE",
+   "CANYON",
+   "BAHAMA",
+   "BOOT",
+   "PEN",
+   "EXPLORATORY",
+   "IRON",
+   "COMPOSE",
+   "PIANO",
+   "PILOT",
+   "SLAM"
+  ],
+  "groups": [
+   [
+    2,
+    5,
+    9,
+    12
+   ],
+   [
+    0,
+    4,
+    10,
+    14
+   ],
+   [
+    1,
+    3,
+    8,
+    11
+   ],
+   [
+    6,
+    7,
+    13,
+    15
+   ]
+  ],
+  "titles": [
+   "COMMIT TO PAPER",
+   "EXPERIMENTAL",
+   "ORIGINAL MONOPOLY TOKENS",
+   "GRAND ___"
+  ],
+  "sources": [
+   "2025-05-08",
+   "2024-07-16",
+   "2026-02-20",
+   "2026-01-16"
+  ]
+ },
+ {
+  "pid": "mix-022",
+  "words": [
+   "FLOP",
+   "BLACK",
+   "GREEK",
+   "NFL PLAYER",
+   "CHOPPED",
+   "DUD",
+   "COWBOY",
+   "BUST",
+   "JET",
+   "RAVEN",
+   "HOT TUB NOZZLE",
+   "AIRPLANE",
+   "MISS",
+   "RAM",
+   "WEDGE",
+   "HOUSE"
+  ],
+  "groups": [
+   [
+    0,
+    5,
+    7,
+    12
+   ],
+   [
+    2,
+    4,
+    14,
+    15
+   ],
+   [
+    6,
+    8,
+    9,
+    13
+   ],
+   [
+    1,
+    3,
+    10,
+    11
+   ]
+  ],
+  "titles": [
+   "CLUNKER",
+   "KINDS OF SALAD",
+   "N.F.L. TEAM MEMBER",
+   "WHAT \u201cJET\u201d MIGHT REFER TO"
+  ],
+  "sources": [
+   "2024-10-18",
+   "2026-08-29",
+   "2024-11-10",
+   "2025-06-30"
+  ]
+ },
+ {
+  "pid": "mix-023",
+  "words": [
+   "ASTERISK",
+   "SNOB",
+   "DIPPER",
+   "PARENS",
+   "BUGGY",
+   "MAC",
+   "BROTHER",
+   "BUMPER",
+   "CRITIC",
+   "RUBBER",
+   "CONNOISSEUR",
+   "EXPERT",
+   "APPLE",
+   "BABY",
+   "NUMBER",
+   "DAGGER"
+  ],
+  "groups": [
+   [
+    2,
+    5,
+    6,
+    12
+   ],
+   [
+    4,
+    7,
+    9,
+    13
+   ],
+   [
+    1,
+    8,
+    10,
+    11
+   ],
+   [
+    0,
+    3,
+    14,
+    15
+   ]
+  ],
+  "titles": [
+   "\"BIG\" THINGS",
+   "\"RUBBER BABY BUGGY BUMPER\"",
+   "ONES WITH DISCERNING TASTES",
+   "WAYS TO DENOTE A CITATION"
+  ],
+  "sources": [
+   "2026-03-03",
+   "2025-09-23",
+   "2025-01-31",
+   "2025-06-11"
+  ]
+ },
+ {
+  "pid": "mix-024",
+  "words": [
+   "DUMMY",
+   "MIEN",
+   "LAB",
+   "SLEEPY",
+   "ERSATZ",
+   "VIAL",
+   "HAMMER",
+   "INCUBATOR",
+   "JUG",
+   "FAUX",
+   "MOCK",
+   "OFFAL",
+   "TEST BED",
+   "FOWL",
+   "SANDBOX",
+   "BOBBLE"
+  ],
+  "groups": [
+   [
+    0,
+    4,
+    9,
+    10
+   ],
+   [
+    2,
+    7,
+    12,
+    14
+   ],
+   [
+    3,
+    6,
+    8,
+    15
+   ],
+   [
+    1,
+    5,
+    11,
+    13
+   ]
+  ],
+  "titles": [
+   "IMITATION",
+   "PLACES WHERE IDEAS ARE DEVELOPED",
+   "___HEAD",
+   "HOMOPHONES OF SYNONYMS FOR \u201cDESPICABLE\u201d"
+  ],
+  "sources": [
+   "2026-03-30",
+   "2026-03-05",
+   "2026-09-05",
+   "2025-07-11"
+  ]
+ },
+ {
+  "pid": "mix-025",
+  "words": [
+   "PRICE",
+   "BASKETBALL",
+   "CROW",
+   "FLOATIE",
+   "BLUSTER",
+   "SHOW OFF",
+   "INSERT",
+   "SLEEVE",
+   "STRUT",
+   "JACKET",
+   "BALLOON",
+   "PECK",
+   "TIRE",
+   "COOPER",
+   "RECORD",
+   "GRANT"
+  ],
+  "groups": [
+   [
+    2,
+    4,
+    5,
+    8
+   ],
+   [
+    1,
+    3,
+    10,
+    12
+   ],
+   [
+    6,
+    7,
+    9,
+    14
+   ],
+   [
+    0,
+    11,
+    13,
+    15
+   ]
+  ],
+  "titles": [
+   "BOAST",
+   "THINGS THAT ARE INFLATED",
+   "COMPONENTS OF AN LP",
+   "CLASSIC HOLLYWOOD ACTORS"
+  ],
+  "sources": [
+   "2025-06-11",
+   "2024-08-21",
+   "2024-05-31",
+   "2026-01-18"
+  ]
+ },
+ {
+  "pid": "mix-026",
+  "words": [
+   "COG",
+   "CROCK",
+   "PINION",
+   "WADE",
+   "SLIP",
+   "LUXOR",
+   "LOAF",
+   "ENCORE",
+   "HOGWASH",
+   "EXCALIBUR",
+   "SNEAK",
+   "BUNK",
+   "GEAR",
+   "ARIA",
+   "HORSEFEATHERS",
+   "SPROCKET"
+  ],
+  "groups": [
+   [
+    1,
+    8,
+    11,
+    14
+   ],
+   [
+    0,
+    2,
+    12,
+    15
+   ],
+   [
+    5,
+    7,
+    9,
+    13
+   ],
+   [
+    3,
+    4,
+    6,
+    10
+   ]
+  ],
+  "titles": [
+   "BALDERDASH",
+   "TOOTHED WHEELS",
+   "LAS VEGAS CASINO HOTELS",
+   "FOOTWEAR MINUS \u201cER\u201d SOUND"
+  ],
+  "sources": [
+   "2024-04-20",
+   "2026-03-15",
+   "2025-09-22",
+   "2024-08-26"
+  ]
+ },
+ {
+  "pid": "mix-027",
+  "words": [
+   "SHEEPSHANK",
+   "MISS",
+   "BOWLINE",
+   "PENN",
+   "WINDY",
+   "MASS",
+   "HITCH",
+   "COOKIE CONSENT",
+   "CAPTCHA",
+   "COLD",
+   "PAYWALL",
+   "AGE VERIFICATION",
+   "WET",
+   "WASH",
+   "BEND",
+   "GRAY"
+  ],
+  "groups": [
+   [
+    4,
+    9,
+    12,
+    15
+   ],
+   [
+    7,
+    8,
+    10,
+    11
+   ],
+   [
+    1,
+    3,
+    5,
+    13
+   ],
+   [
+    0,
+    2,
+    6,
+    14
+   ]
+  ],
+  "titles": [
+   "QUALITIES OF A RAINY DAY",
+   "WEBSITE HURDLES",
+   "U.S. STATE ABBREVIATIONS",
+   "TYPES OF KNOTS"
+  ],
+  "sources": [
+   "2025-06-18",
+   "2026-09-23",
+   "2026-03-10",
+   "2024-04-20"
+  ]
+ },
+ {
+  "pid": "mix-028",
+  "words": [
+   "REFLECT",
+   "FIRE",
+   "SPICE",
+   "HEAT",
+   "DELIBERATE",
+   "DAGGER",
+   "NOODLE",
+   "MAJOR",
+   "MUSE",
+   "GENERAL",
+   "PRIVATE",
+   "CAPTAIN",
+   "NUMBER",
+   "KICK",
+   "PARENS",
+   "ASTERISK"
+  ],
+  "groups": [
+   [
+    7,
+    9,
+    10,
+    11
+   ],
+   [
+    1,
+    2,
+    3,
+    13
+   ],
+   [
+    0,
+    4,
+    6,
+    8
+   ],
+   [
+    5,
+    12,
+    14,
+    15
+   ]
+  ],
+  "titles": [
+   "ARMY RANKS",
+   "CHILI PEPPER QUALITY",
+   "PONDER",
+   "WAYS TO DENOTE A CITATION"
+  ],
+  "sources": [
+   "2026-01-03",
+   "2024-08-27",
+   "2025-11-09",
+   "2025-06-11"
+  ]
+ },
+ {
+  "pid": "mix-029",
+  "words": [
+   "QUICKSAND",
+   "FLEETWOOD",
+   "GENERAL",
+   "ALLEY-OOP",
+   "FINGER ROLL",
+   "SOME",
+   "BRISKET",
+   "MAJOR",
+   "CERTAIN",
+   "FADEAWAY",
+   "PRIVATE",
+   "A FEW",
+   "VARIOUS",
+   "CAPTAIN",
+   "FASTIDIOUS",
+   "SLAM DUNK"
+  ],
+  "groups": [
+   [
+    2,
+    7,
+    10,
+    13
+   ],
+   [
+    5,
+    8,
+    11,
+    12
+   ],
+   [
+    3,
+    4,
+    9,
+    15
+   ],
+   [
+    0,
+    1,
+    6,
+    14
+   ]
+  ],
+  "titles": [
+   "ARMY RANKS",
+   "A HANDFUL OF",
+   "BASKETBALL SHOTS",
+   "STARTING WITH SYNONYMS FOR \"SPEEDY\""
+  ],
+  "sources": [
+   "2024-06-26",
+   "2025-01-07",
+   "2025-11-17",
+   "2026-03-03"
+  ]
+ },
+ {
+  "pid": "mix-030",
+  "words": [
+   "CLOUD",
+   "MUDDY",
+   "WEDGE",
+   "STILETTO",
+   "HINT",
+   "MASSAGE",
+   "KITTEN",
+   "CUBAN",
+   "TRACE",
+   "FISH",
+   "BLUR",
+   "OBSCURE",
+   "MEATBALL",
+   "SIGN",
+   "EVIDENCE",
+   "CHEF"
+  ],
+  "groups": [
+   [
+    0,
+    1,
+    10,
+    11
+   ],
+   [
+    4,
+    8,
+    13,
+    14
+   ],
+   [
+    2,
+    3,
+    6,
+    7
+   ],
+   [
+    5,
+    9,
+    12,
+    15
+   ]
+  ],
+  "titles": [
+   "OBFUSCATE",
+   "INDICATION",
+   "KINDS OF HEELS",
+   "SWEDISH ___"
+  ],
+  "sources": [
+   "2026-03-25",
+   "2025-07-28",
+   "2024-02-28",
+   "2025-04-27"
+  ]
+ },
+ {
+  "pid": "mix-031",
+  "words": [
+   "KICK",
+   "NOODLE",
+   "REFRAIN",
+   "SPICE",
+   "MUSE",
+   "SUN",
+   "GEOMETRY",
+   "FIRE",
+   "AQUARIUM",
+   "TAMPA BAY",
+   "REFLECT",
+   "DELIBERATE",
+   "BRIDGE",
+   "HEAT",
+   "HOOK",
+   "CHORUS"
+  ],
+  "groups": [
+   [
+    2,
+    12,
+    14,
+    15
+   ],
+   [
+    0,
+    3,
+    7,
+    13
+   ],
+   [
+    1,
+    4,
+    10,
+    11
+   ],
+   [
+    5,
+    6,
+    8,
+    9
+   ]
+  ],
+  "titles": [
+   "PARTS OF A SONG",
+   "CHILI PEPPER QUALITY",
+   "PONDER",
+   "THEY HAVE RAYS"
+  ],
+  "sources": [
+   "2025-06-04",
+   "2024-08-27",
+   "2025-11-09",
+   "2025-01-19"
+  ]
+ },
+ {
+  "pid": "mix-032",
+  "words": [
+   "PAGE VIEW",
+   "TELL",
+   "SPILL",
+   "GEM",
+   "DISH",
+   "HIT",
+   "TYPE",
+   "SORT",
+   "SAG",
+   "STYLE",
+   "CAPRI",
+   "VISIT",
+   "CLICK",
+   "KIND",
+   "AQUA",
+   "BLAB"
+  ],
+  "groups": [
+   [
+    1,
+    2,
+    4,
+    15
+   ],
+   [
+    6,
+    7,
+    9,
+    13
+   ],
+   [
+    0,
+    5,
+    11,
+    12
+   ],
+   [
+    3,
+    8,
+    10,
+    14
+   ]
+  ],
+  "titles": [
+   "DIVULGE",
+   "VARIETY",
+   "THINGS TRACKED BY WEB ANALYTICS",
+   "STARTS OF ZODIAC SIGNS"
+  ],
+  "sources": [
+   "2025-02-15",
+   "2024-06-05",
+   "2025-05-12",
+   "2025-11-02"
+  ]
+ },
+ {
+  "pid": "mix-033",
+  "words": [
+   "SQUASH",
+   "CONTROL",
+   "RABBIT",
+   "SPACE",
+   "LOAD",
+   "POLO",
+   "HAUL",
+   "FREIGHT",
+   "GOLF",
+   "PAN",
+   "CARGO",
+   "PARKER",
+   "SHIFT",
+   "ESCAPE",
+   "PIPER",
+   "CRICKET"
+  ],
+  "groups": [
+   [
+    4,
+    6,
+    7,
+    10
+   ],
+   [
+    0,
+    5,
+    8,
+    15
+   ],
+   [
+    1,
+    3,
+    12,
+    13
+   ],
+   [
+    2,
+    9,
+    11,
+    14
+   ]
+  ],
+  "titles": [
+   "GOODS TO BE TRANSPORTED",
+   "SPORTS",
+   "KEYBOARD KEYS",
+   "PETER ___"
+  ],
+  "sources": [
+   "2025-11-02",
+   "2025-08-03",
+   "2026-08-29",
+   "2024-07-16"
+  ]
+ },
+ {
+  "pid": "mix-034",
+  "words": [
+   "ZEST",
+   "RUFFLE",
+   "CANDLE",
+   "PASSION",
+   "SORT",
+   "STYLE",
+   "GOLDFISH",
+   "TYPE",
+   "COMBO",
+   "GUSTO",
+   "YARD",
+   "CHOP",
+   "JOY",
+   "RELISH",
+   "TAKI",
+   "KIND"
+  ],
+  "groups": [
+   [
+    0,
+    3,
+    9,
+    13
+   ],
+   [
+    4,
+    5,
+    7,
+    15
+   ],
+   [
+    1,
+    6,
+    8,
+    14
+   ],
+   [
+    2,
+    10,
+    11,
+    12
+   ]
+  ],
+  "titles": [
+   "ENTHUSIASM",
+   "VARIETY",
+   "SALTY SNACK UNIT",
+   "___STICK"
+  ],
+  "sources": [
+   "2025-02-25",
+   "2024-06-05",
+   "2025-04-27",
+   "2025-05-08"
+  ]
+ },
+ {
+  "pid": "mix-035",
+  "words": [
+   "CYLINDER",
+   "SPEED",
+   "TOKENS",
+   "RESOLUTION",
+   "STORAGE",
+   "CASK",
+   "CIVILIZATION",
+   "METROID",
+   "HALO",
+   "TICKETS",
+   "PINBALL",
+   "CRANE GAME",
+   "RAM",
+   "TANK",
+   "DRUM",
+   "MADDEN"
+  ],
+  "groups": [
+   [
+    0,
+    5,
+    13,
+    14
+   ],
+   [
+    2,
+    9,
+    10,
+    11
+   ],
+   [
+    1,
+    3,
+    4,
+    12
+   ],
+   [
+    6,
+    7,
+    8,
+    15
+   ]
+  ],
+  "titles": [
+   "BARREL-SHAPED CONTAINER",
+   "SEEN IN AN ARCADE",
+   "LAPTOP SPECS",
+   "VIDEO GAME FRANCHISES"
+  ],
+  "sources": [
+   "2024-11-10",
+   "2026-07-17",
+   "2024-11-12",
+   "2024-10-19"
+  ]
+ },
+ {
+  "pid": "mix-036",
+  "words": [
+   "SQUASH",
+   "POLO",
+   "GOLF",
+   "CRICKET",
+   "BAR",
+   "TICKLE",
+   "PLEASE",
+   "PIE",
+   "DUKE",
+   "SUIT",
+   "SOCK",
+   "LINE",
+   "DELIGHT",
+   "BOX",
+   "SLUG",
+   "BUBBLE"
+  ],
+  "groups": [
+   [
+    5,
+    6,
+    9,
+    12
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   [
+    4,
+    7,
+    11,
+    15
+   ],
+   [
+    8,
+    10,
+    13,
+    14
+   ]
+  ],
+  "titles": [
+   "MAKE HAPPY",
+   "SPORTS",
+   "KINDS OF CHARTS",
+   "PUNCH"
+  ],
+  "sources": [
+   "2025-05-11",
+   "2025-08-03",
+   "2024-08-21",
+   "2026-03-10"
+  ]
+ },
+ {
+  "pid": "mix-037",
+  "words": [
+   "WEDGE",
+   "BACK",
+   "BUTTER",
+   "GREEK",
+   "VEST",
+   "ACCORD",
+   "BREAST",
+   "SHOW OFF",
+   "STRUT",
+   "BLUSTER",
+   "AWARD",
+   "CHOPPED",
+   "HOUSE",
+   "GRANT",
+   "CROW",
+   "FREE"
+  ],
+  "groups": [
+   [
+    7,
+    8,
+    9,
+    14
+   ],
+   [
+    0,
+    3,
+    11,
+    12
+   ],
+   [
+    4,
+    5,
+    10,
+    13
+   ],
+   [
+    1,
+    2,
+    6,
+    15
+   ]
+  ],
+  "titles": [
+   "BOAST",
+   "KINDS OF SALAD",
+   "CONFER",
+   "STARTS OF SWIMMING STROKES"
+  ],
+  "sources": [
+   "2025-06-11",
+   "2026-08-29",
+   "2025-10-25",
+   "2025-01-31"
+  ]
+ },
+ {
+  "pid": "mix-038",
+  "words": [
+   "RATCHET",
+   "IDAHO",
+   "CANDLE",
+   "FREUDIAN CONCEPT",
+   "LOTION",
+   "BUG",
+   "INCENSE",
+   "SPRING",
+   "SOAP",
+   "DRIVER LICENSE",
+   "ROD",
+   "STRIKE",
+   "RECOGNIZE",
+   "PAWL",
+   "GEAR",
+   "BOLT"
+  ],
+  "groups": [
+   [
+    1,
+    3,
+    9,
+    12
+   ],
+   [
+    2,
+    4,
+    6,
+    8
+   ],
+   [
+    0,
+    7,
+    13,
+    14
+   ],
+   [
+    5,
+    10,
+    11,
+    15
+   ]
+  ],
+  "titles": [
+   "WHAT \u201cID\u201d MIGHT REFER TO",
+   "THINGS THAT ARE OFTEN SCENTED",
+   "MECHANICAL WATCH PARTS",
+   "LIGHTNING ___"
+  ],
+  "sources": [
+   "2025-07-04",
+   "2024-10-19",
+   "2025-12-28",
+   "2024-06-20"
+  ]
+ },
+ {
+  "pid": "mix-039",
+  "words": [
+   "SHORT",
+   "PLATFORM",
+   "LABEL",
+   "PAN",
+   "MIRROR",
+   "MEDIUM",
+   "CHAIR",
+   "CUP",
+   "VENUE",
+   "DRYER",
+   "CALL",
+   "OUTLET",
+   "DUB",
+   "NAME",
+   "SINK",
+   "CHEESE"
+  ],
+  "groups": [
+   [
+    2,
+    10,
+    12,
+    13
+   ],
+   [
+    1,
+    5,
+    8,
+    11
+   ],
+   [
+    4,
+    6,
+    9,
+    14
+   ],
+   [
+    0,
+    3,
+    7,
+    15
+   ]
+  ],
+  "titles": [
+   "GIVE A TITLE TO",
+   "CHANNEL",
+   "HAIR SALON FIXTURES",
+   "___CAKE"
+  ],
+  "sources": [
+   "2024-12-10",
+   "2025-10-29",
+   "2024-06-20",
+   "2025-02-15"
+  ]
+ },
+ {
+  "pid": "mix-040",
+  "words": [
+   "COOL",
+   "BOUNCE",
+   "RICOCHET",
+   "MATCH",
+   "POSE",
+   "BANK",
+   "SWEAT",
+   "NICE",
+   "CRAMP",
+   "CHORD",
+   "DEAL",
+   "SICK",
+   "REDDEN",
+   "PANT",
+   "SWEET",
+   "CAROM"
+  ],
+  "groups": [
+   [
+    0,
+    7,
+    11,
+    14
+   ],
+   [
+    1,
+    2,
+    5,
+    15
+   ],
+   [
+    6,
+    8,
+    12,
+    13
+   ],
+   [
+    3,
+    4,
+    9,
+    10
+   ]
+  ],
+  "titles": [
+   "\u201cAWESOME!\u201d",
+   "REBOUND",
+   "SHOW SIGNS OF PHYSICAL EXERTION",
+   "STRIKE A ___"
+  ],
+  "sources": [
+   "2024-06-05",
+   "2025-05-12",
+   "2025-11-02",
+   "2025-02-01"
+  ]
+ },
+ {
+  "pid": "mix-041",
+  "words": [
+   "LITE-BRITE",
+   "JIGSAW PUZZLE",
+   "SHEPHERD",
+   "LEGO SET",
+   "SCHOOL",
+   "SOUR",
+   "PHILOSOPHY",
+   "FIZZ",
+   "APPROACH",
+   "USHER",
+   "PILOT",
+   "PICK-UP STICKS",
+   "METHOD",
+   "STEER",
+   "PUNCH",
+   "SLING"
+  ],
+  "groups": [
+   [
+    4,
+    6,
+    8,
+    12
+   ],
+   [
+    2,
+    9,
+    10,
+    13
+   ],
+   [
+    0,
+    1,
+    3,
+    11
+   ],
+   [
+    5,
+    7,
+    14,
+    15
+   ]
+  ],
+  "titles": [
+   "TECHNIQUE",
+   "GUIDE",
+   "THINGS WITH A LOT OF PIECES",
+   "CLASSIC COCKTAIL TYPES"
+  ],
+  "sources": [
+   "2025-11-16",
+   "2024-11-10",
+   "2025-11-03",
+   "2024-08-21"
+  ]
+ },
+ {
+  "pid": "mix-042",
+  "words": [
+   "FAUX",
+   "TRANCE",
+   "ERSATZ",
+   "SIXTEEN",
+   "JUNGLE",
+   "HOUSE",
+   "POTATO",
+   "TOOTH",
+   "TALK",
+   "SNITCH",
+   "MOCK",
+   "AMBIENT",
+   "RAT",
+   "CANARY",
+   "DUMMY",
+   "STOOLIE"
+  ],
+  "groups": [
+   [
+    0,
+    2,
+    10,
+    14
+   ],
+   [
+    9,
+    12,
+    13,
+    15
+   ],
+   [
+    1,
+    4,
+    5,
+    11
+   ],
+   [
+    3,
+    6,
+    7,
+    8
+   ]
+  ],
+  "titles": [
+   "IMITATION",
+   "INFORMANT",
+   "ELECTRONIC DANCE MUSIC GENRES",
+   "SWEET ___"
+  ],
+  "sources": [
+   "2026-03-30",
+   "2026-09-14",
+   "2024-11-24",
+   "2025-09-24"
+  ]
+ },
+ {
+  "pid": "mix-043",
+  "words": [
+   "DUKE",
+   "PLEASE",
+   "ROBE",
+   "PUT",
+   "DELIGHT",
+   "SAT",
+   "BEARD",
+   "STAFF",
+   "SOCK",
+   "BOX",
+   "HAT",
+   "SLUG",
+   "TICKLE",
+   "LAID",
+   "SUIT",
+   "PLACED"
+  ],
+  "groups": [
+   [
+    1,
+    4,
+    12,
+    14
+   ],
+   [
+    2,
+    6,
+    7,
+    10
+   ],
+   [
+    3,
+    5,
+    13,
+    15
+   ],
+   [
+    0,
+    8,
+    9,
+    11
+   ]
+  ],
+  "titles": [
+   "MAKE HAPPY",
+   "PARTS OF A WIZARD COSTUME",
+   "SITUATED",
+   "PUNCH"
+  ],
+  "sources": [
+   "2025-05-11",
+   "2024-06-04",
+   "2024-06-29",
+   "2026-03-10"
+  ]
+ },
+ {
+  "pid": "mix-044",
+  "words": [
+   "INITIAL",
+   "POWER",
+   "ROOT",
+   "ORIGINAL",
+   "FIRST",
+   "PRIMARY",
+   "STOOLIE",
+   "SNITCH",
+   "RAT",
+   "OUIJA BOARD",
+   "RADICAL",
+   "EXPONENT",
+   "CANARY",
+   "ABECEDARIUM",
+   "SCRABBLE",
+   "COMPUTER KEYBOARD"
+  ],
+  "groups": [
+   [
+    0,
+    3,
+    4,
+    5
+   ],
+   [
+    6,
+    7,
+    8,
+    12
+   ],
+   [
+    1,
+    2,
+    10,
+    11
+   ],
+   [
+    9,
+    13,
+    14,
+    15
+   ]
+  ],
+  "titles": [
+   "FOREMOST",
+   "INFORMANT",
+   "ALGEBRA TERMS",
+   "THINGS FEATURING LETTERS A THROUGH Z"
+  ],
+  "sources": [
+   "2025-07-28",
+   "2026-09-14",
+   "2024-11-09",
+   "2025-10-29"
+  ]
+ },
+ {
+  "pid": "mix-045",
+  "words": [
+   "HEAVY",
+   "CIVIC",
+   "MAJOR",
+   "POWER",
+   "JAB",
+   "CUSTOMS",
+   "ROOT",
+   "EXPONENT",
+   "BURN",
+   "DIG",
+   "PRIVATE",
+   "GENERAL",
+   "CAPTAIN",
+   "RADICAL",
+   "JURY",
+   "SLIGHT"
+  ],
+  "groups": [
+   [
+    2,
+    10,
+    11,
+    12
+   ],
+   [
+    4,
+    8,
+    9,
+    15
+   ],
+   [
+    3,
+    6,
+    7,
+    13
+   ],
+   [
+    0,
+    1,
+    5,
+    14
+   ]
+  ],
+  "titles": [
+   "ARMY RANKS",
+   "INSULT",
+   "ALGEBRA TERMS",
+   "___ DUTY"
+  ],
+  "sources": [
+   "2024-06-26",
+   "2024-07-19",
+   "2024-11-09",
+   "2025-06-10"
+  ]
+ },
+ {
+  "pid": "mix-046",
+  "words": [
+   "RICOCHET",
+   "BOUNCE",
+   "BEN FOLDS",
+   "BANK",
+   "MOCK",
+   "SAMPLER",
+   "MAROON",
+   "PLATTER",
+   "ERSATZ",
+   "CAROM",
+   "FAUX",
+   "DUMMY",
+   "FLIGHT",
+   "TASTING",
+   "JACKSON",
+   "MC"
+  ],
+  "groups": [
+   [
+    4,
+    8,
+    10,
+    11
+   ],
+   [
+    0,
+    1,
+    3,
+    9
+   ],
+   [
+    5,
+    7,
+    12,
+    13
+   ],
+   [
+    2,
+    6,
+    14,
+    15
+   ]
+  ],
+  "titles": [
+   "IMITATION",
+   "REBOUND",
+   "FLAVOR ASSORTMENT",
+   "BANDS MINUS THE NUMBER FIVE"
+  ],
+  "sources": [
+   "2026-03-30",
+   "2025-05-12",
+   "2024-09-09",
+   "2025-03-17"
+  ]
+ },
+ {
+  "pid": "mix-047",
+  "words": [
+   "COBBLE",
+   "GOOGLE",
+   "TAR",
+   "TORT",
+   "GALAXY",
+   "IN",
+   "UBER RATING",
+   "GAME",
+   "PHOTOSHOP",
+   "PI",
+   "AMERICAN FLAG",
+   "ZOOM",
+   "RED CARPET",
+   "UBER",
+   "DOWN",
+   "WILLING"
+  ],
+  "groups": [
+   [
+    1,
+    8,
+    11,
+    13
+   ],
+   [
+    5,
+    7,
+    14,
+    15
+   ],
+   [
+    4,
+    6,
+    10,
+    12
+   ],
+   [
+    0,
+    2,
+    3,
+    9
+   ]
+  ],
+  "titles": [
+   "TRADEMARKS THAT HAVE BECOME VERBS",
+   "ON BOARD",
+   "PLACES TO FIND STARS",
+   "DESSERTS MINUS LAST LETTER"
+  ],
+  "sources": [
+   "2025-07-11",
+   "2026-04-07",
+   "2025-04-11",
+   "2026-09-05"
+  ]
+ },
+ {
+  "pid": "mix-048",
+  "words": [
+   "SILENT",
+   "SHAR PEI",
+   "COMMAND",
+   "FILLING",
+   "CROWN",
+   "OPTION",
+   "CULT",
+   "RETURN",
+   "BRIDGE",
+   "CONTROL",
+   "VENEER",
+   "PRUNE",
+   "DATE",
+   "BRAIN",
+   "CREPE PAPER",
+   "BUDDY"
+  ],
+  "groups": [
+   [
+    3,
+    4,
+    8,
+    10
+   ],
+   [
+    2,
+    5,
+    7,
+    9
+   ],
+   [
+    1,
+    11,
+    13,
+    14
+   ],
+   [
+    0,
+    6,
+    12,
+    15
+   ]
+  ],
+  "titles": [
+   "DENTAL ADDITIONS",
+   "WORDS ON A MAC KEYBOARD",
+   "WRINKLY THINGS",
+   "___ MOVIE"
+  ],
+  "sources": [
+   "2025-06-30",
+   "2025-02-15",
+   "2025-09-24",
+   "2025-07-28"
+  ]
+ },
+ {
+  "pid": "mix-049",
+  "words": [
+   "FUNKY CHICKEN",
+   "TINGE",
+   "SHARE",
+   "TONE",
+   "SHADE",
+   "NETTLE",
+   "CONCERN",
+   "SEA MONKEY",
+   "WASP",
+   "JUMBO SHRIMP",
+   "CLAIM",
+   "JELLYFISH",
+   "INSULT",
+   "HUE",
+   "DARK HORSE",
+   "STAKE"
+  ],
+  "groups": [
+   [
+    1,
+    3,
+    4,
+    13
+   ],
+   [
+    2,
+    6,
+    10,
+    15
+   ],
+   [
+    5,
+    8,
+    11,
+    12
+   ],
+   [
+    0,
+    7,
+    9,
+    14
+   ]
+  ],
+  "titles": [
+   "TINT",
+   "INTEREST",
+   "THINGS THAT MIGHT STING",
+   "ENDING WITH ANIMALS"
+  ],
+  "sources": [
+   "2025-02-01",
+   "2026-04-06",
+   "2024-10-19",
+   "2025-11-03"
+  ]
+ },
+ {
+  "pid": "mix-050",
+  "words": [
+   "GARBAGE",
+   "GLEE",
+   "PICKUP",
+   "HOUSE",
+   "MIRTH",
+   "GREEK",
+   "MONSTER",
+   "CHEER",
+   "FESTIVITY",
+   "CHOPPED",
+   "SUN",
+   "DUMP",
+   "GEOMETRY",
+   "TAMPA BAY",
+   "AQUARIUM",
+   "WEDGE"
+  ],
+  "groups": [
+   [
+    1,
+    4,
+    7,
+    8
+   ],
+   [
+    3,
+    5,
+    9,
+    15
+   ],
+   [
+    0,
+    2,
+    6,
+    11
+   ],
+   [
+    10,
+    12,
+    13,
+    14
+   ]
+  ],
+  "titles": [
+   "MERRIMENT",
+   "KINDS OF SALAD",
+   "KINDS OF TRUCKS",
+   "THEY HAVE RAYS"
+  ],
+  "sources": [
+   "2024-01-31",
+   "2026-08-29",
+   "2025-03-17",
+   "2025-01-19"
+  ]
+ },
+ {
+  "pid": "mix-051",
+  "words": [
+   "HEATHER",
+   "JAB",
+   "LOS ANGELES",
+   "INDIANA",
+   "EASY ANSWER",
+   "LANTHANUM",
+   "MAGIC WAND",
+   "LOUISIANA",
+   "SILVER BULLET",
+   "BURN",
+   "SLIGHT",
+   "PEE-WEE",
+   "PANACEA",
+   "DIG",
+   "FERRIS",
+   "MUSICAL NOTE"
+  ],
+  "groups": [
+   [
+    4,
+    6,
+    8,
+    12
+   ],
+   [
+    1,
+    9,
+    10,
+    13
+   ],
+   [
+    2,
+    5,
+    7,
+    15
+   ],
+   [
+    0,
+    3,
+    11,
+    14
+   ]
+  ],
+  "titles": [
+   "QUICK FIX",
+   "INSULT",
+   "WHAT \u201cLA\u201d MIGHT REFER TO",
+   "TITLE CHARACTERS IN '80S MOVIES"
+  ],
+  "sources": [
+   "2026-02-20",
+   "2024-07-19",
+   "2025-07-04",
+   "2025-09-23"
+  ]
+ },
+ {
+  "pid": "mix-052",
+  "words": [
+   "SWIPE",
+   "CAROUSEL",
+   "TOP",
+   "NICK",
+   "RECORD",
+   "ORCHESTRA",
+   "WREATH",
+   "SNAKE",
+   "BARBECUE",
+   "PINCH",
+   "BAGEL",
+   "TAR",
+   "LIFESAVER",
+   "POCKET",
+   "GLOBE",
+   "TIRE"
+  ],
+  "groups": [
+   [
+    0,
+    3,
+    9,
+    13
+   ],
+   [
+    6,
+    10,
+    12,
+    15
+   ],
+   [
+    1,
+    2,
+    4,
+    14
+   ],
+   [
+    5,
+    7,
+    8,
+    11
+   ]
+  ],
+  "titles": [
+   "STEAL",
+   "TORUS-SHAPED THINGS",
+   "THINGS THAT SPIN",
+   "___ PIT"
+  ],
+  "sources": [
+   "2025-04-13",
+   "2024-08-26",
+   "2024-05-10",
+   "2024-01-31"
+  ]
+ },
+ {
+  "pid": "mix-053",
+  "words": [
+   "BURN",
+   "GOOSE",
+   "EARTH",
+   "BROKE",
+   "JAB",
+   "DIG",
+   "ROOT",
+   "FISH",
+   "SLIGHT",
+   "RUMMAGE",
+   "BURST",
+   "SPLIT",
+   "MAY I",
+   "FUMBLE",
+   "BLEW",
+   "SUPERIOR"
+  ],
+  "groups": [
+   [
+    3,
+    10,
+    11,
+    14
+   ],
+   [
+    0,
+    4,
+    5,
+    8
+   ],
+   [
+    6,
+    7,
+    9,
+    13
+   ],
+   [
+    1,
+    2,
+    12,
+    15
+   ]
+  ],
+  "titles": [
+   "RUPTURED",
+   "INSULT",
+   "FEEL AROUND (FOR)",
+   "MOTHER ___"
+  ],
+  "sources": [
+   "2025-09-06",
+   "2024-07-19",
+   "2024-12-10",
+   "2025-05-11"
+  ]
+ },
+ {
+  "pid": "mix-054",
+  "words": [
+   "TAR",
+   "BALONEY",
+   "ORCHESTRA",
+   "JUDGE",
+   "BILGE",
+   "CHAIR",
+   "MODERATE",
+   "SNAKE",
+   "CLICK",
+   "BULL",
+   "PAGE VIEW",
+   "BUNK",
+   "MEDIATE",
+   "HIT",
+   "VISIT",
+   "BARBECUE"
+  ],
+  "groups": [
+   [
+    3,
+    5,
+    6,
+    12
+   ],
+   [
+    1,
+    4,
+    9,
+    11
+   ],
+   [
+    8,
+    10,
+    13,
+    14
+   ],
+   [
+    0,
+    2,
+    7,
+    15
+   ]
+  ],
+  "titles": [
+   "ARBITRATE",
+   "BALDERDASH",
+   "THINGS TRACKED BY WEB ANALYTICS",
+   "___ PIT"
+  ],
+  "sources": [
+   "2025-06-10",
+   "2026-04-21",
+   "2025-05-12",
+   "2024-01-31"
+  ]
+ },
+ {
+  "pid": "mix-055",
+  "words": [
+   "UBER",
+   "ZOOM",
+   "DUSKY",
+   "PERRIER",
+   "ANOTHER",
+   "PHOTOSHOP",
+   "DRYER",
+   "IRON",
+   "ONE",
+   "EITHER",
+   "GOOGLE",
+   "NEITHER",
+   "NOODLE",
+   "COMB",
+   "BRUSH",
+   "SOXER"
+  ],
+  "groups": [
+   [
+    0,
+    1,
+    5,
+    10
+   ],
+   [
+    6,
+    7,
+    13,
+    14
+   ],
+   [
+    4,
+    8,
+    9,
+    11
+   ],
+   [
+    2,
+    3,
+    12,
+    15
+   ]
+  ],
+  "titles": [
+   "TRADEMARKS THAT HAVE BECOME VERBS",
+   "HAIR TOOLS",
+   "WORDS FOR UNSPECIFIED CHOICES",
+   "DOGS WITH FIRST LETTER CHANGED"
+  ],
+  "sources": [
+   "2025-07-11",
+   "2024-04-09",
+   "2026-04-07",
+   "2025-12-28"
+  ]
+ },
+ {
+  "pid": "mix-056",
+  "words": [
+   "HAMMER",
+   "HONEY",
+   "PING",
+   "POLE",
+   "HURDLE",
+   "BISHOP",
+   "PRIOR",
+   "BATON",
+   "CUR",
+   "POPE",
+   "QUARK",
+   "NUTS",
+   "OATS",
+   "GALLOP",
+   "PASTOR",
+   "SEEDS"
+  ],
+  "groups": [
+   [
+    1,
+    11,
+    12,
+    15
+   ],
+   [
+    0,
+    3,
+    4,
+    7
+   ],
+   [
+    5,
+    6,
+    9,
+    14
+   ],
+   [
+    2,
+    8,
+    10,
+    13
+   ]
+  ],
+  "titles": [
+   "GRANOLA INGREDIENTS",
+   "TRACK AND FIELD EQUIPMENT",
+   "ECCLESIASTICAL TITLES",
+   "UNITS OF VOLUME WITH LAST LETTER CHANGED"
+  ],
+  "sources": [
+   "2026-07-05",
+   "2024-04-20",
+   "2024-09-08",
+   "2026-03-25"
+  ]
+ },
+ {
+  "pid": "mix-057",
+  "words": [
+   "BLAST",
+   "BOOM",
+   "CRUD",
+   "FERRIS",
+   "FUDGE",
+   "ROAR",
+   "LEGAL",
+   "FINANCE",
+   "INDIANA",
+   "PEE-WEE",
+   "CURSES",
+   "SALES",
+   "THUNDER",
+   "CRASH",
+   "IT",
+   "HEATHER"
+  ],
+  "groups": [
+   [
+    1,
+    5,
+    12,
+    13
+   ],
+   [
+    0,
+    2,
+    4,
+    10
+   ],
+   [
+    6,
+    7,
+    11,
+    14
+   ],
+   [
+    3,
+    8,
+    9,
+    15
+   ]
+  ],
+  "titles": [
+   "EXPLOSIVE SOUND",
+   "\"AW, HECK!\"",
+   "CORPORATE DEPARTMENTS",
+   "TITLE CHARACTERS IN '80S MOVIES"
+  ],
+  "sources": [
+   "2024-08-27",
+   "2025-06-15",
+   "2025-01-09",
+   "2025-09-23"
+  ]
+ },
+ {
+  "pid": "mix-058",
+  "words": [
+   "WILD",
+   "HOLES",
+   "CHANCE",
+   "TIME",
+   "PANAMA",
+   "PORKPIE",
+   "MALLET",
+   "AFTER",
+   "DERBY",
+   "LOW",
+   "SHOT",
+   "MOLE",
+   "NIGHT",
+   "TIMER",
+   "FEDORA",
+   "TURN"
+  ],
+  "groups": [
+   [
+    4,
+    5,
+    8,
+    14
+   ],
+   [
+    2,
+    3,
+    10,
+    15
+   ],
+   [
+    1,
+    6,
+    11,
+    13
+   ],
+   [
+    0,
+    7,
+    9,
+    12
+   ]
+  ],
+  "titles": [
+   "KINDS OF HATS",
+   "OPPORTUNITY",
+   "COMPONENTS OF WHAC-A-MOLE",
+   "___LIFE"
+  ],
+  "sources": [
+   "2026-01-16",
+   "2024-10-18",
+   "2026-04-06",
+   "2026-04-07"
+  ]
+ },
+ {
+  "pid": "mix-059",
+  "words": [
+   "CRUISE",
+   "COOT",
+   "NURSE",
+   "LUXOR",
+   "GOOSE",
+   "BAR",
+   "TAKEOFF",
+   "TAXI",
+   "EXCALIBUR",
+   "LOON",
+   "WILLY",
+   "ENCORE",
+   "BLANKET",
+   "ARIA",
+   "TEAL",
+   "TOUCHDOWN"
+  ],
+  "groups": [
+   [
+    1,
+    4,
+    9,
+    14
+   ],
+   [
+    0,
+    6,
+    7,
+    15
+   ],
+   [
+    3,
+    8,
+    11,
+    13
+   ],
+   [
+    2,
+    5,
+    10,
+    12
+   ]
+  ],
+  "titles": [
+   "WATERBIRDS",
+   "PARTS OF A FLIGHT",
+   "LAS VEGAS CASINO HOTELS",
+   "WET ___"
+  ],
+  "sources": [
+   "2026-09-14",
+   "2024-12-10",
+   "2025-09-22",
+   "2026-01-03"
+  ]
+ },
+ {
+  "pid": "mix-060",
+  "words": [
+   "BLEW",
+   "FRYER",
+   "SPLIT",
+   "HURDLE",
+   "FIRE",
+   "BURST",
+   "POLE",
+   "LAP",
+   "CHOIR",
+   "HAMMER",
+   "LIAR",
+   "BATON",
+   "WATCH",
+   "UNDER",
+   "BROKE",
+   "BULL"
+  ],
+  "groups": [
+   [
+    0,
+    2,
+    5,
+    14
+   ],
+   [
+    3,
+    6,
+    9,
+    11
+   ],
+   [
+    1,
+    4,
+    8,
+    10
+   ],
+   [
+    7,
+    12,
+    13,
+    15
+   ]
+  ],
+  "titles": [
+   "RUPTURED",
+   "TRACK AND FIELD EQUIPMENT",
+   "RHYMES",
+   "___DOG"
+  ],
+  "sources": [
+   "2025-09-06",
+   "2024-04-20",
+   "2024-01-31",
+   "2025-09-09"
+  ]
+ },
+ {
+  "pid": "mix-061",
+  "words": [
+   "CINDERELLA",
+   "UNDERDOG",
+   "BREEZE",
+   "THICK",
+   "ON TAP",
+   "RECRUIT",
+   "TIGHT",
+   "WATER",
+   "COMPACT",
+   "RAGS-TO-RICHES",
+   "TELEPHONE",
+   "DENSE",
+   "GAS",
+   "SKETCH",
+   "ELECTRIC",
+   "DAVID-AND-GOLIATH"
+  ],
+  "groups": [
+   [
+    7,
+    10,
+    12,
+    14
+   ],
+   [
+    3,
+    6,
+    8,
+    11
+   ],
+   [
+    0,
+    1,
+    9,
+    15
+   ],
+   [
+    2,
+    4,
+    5,
+    13
+   ]
+  ],
+  "titles": [
+   "UTILITIES",
+   "PACKED",
+   "TYPES OF COME-FROM-BEHIND STORIES",
+   "WHAT \"DRAFT\" MIGHT REFER TO"
+  ],
+  "sources": [
+   "2025-10-22",
+   "2025-11-09",
+   "2024-06-21",
+   "2026-06-30"
+  ]
+ },
+ {
+  "pid": "mix-062",
+  "words": [
+   "HEATHER",
+   "CLASH",
+   "PENCIL",
+   "PICK-UP STICKS",
+   "SCORECARD",
+   "CONTEST",
+   "MATCH",
+   "LEGO SET",
+   "PEE-WEE",
+   "DICE",
+   "INDIANA",
+   "JIGSAW PUZZLE",
+   "FERRIS",
+   "CUP",
+   "LITE-BRITE",
+   "BATTLE"
+  ],
+  "groups": [
+   [
+    1,
+    5,
+    6,
+    15
+   ],
+   [
+    2,
+    4,
+    9,
+    13
+   ],
+   [
+    3,
+    7,
+    11,
+    14
+   ],
+   [
+    0,
+    8,
+    10,
+    12
+   ]
+  ],
+  "titles": [
+   "COMPETITION",
+   "NEEDS FOR PLAYING YAHTZEE",
+   "THINGS WITH A LOT OF PIECES",
+   "TITLE CHARACTERS IN '80S MOVIES"
+  ],
+  "sources": [
+   "2026-04-07",
+   "2025-05-08",
+   "2025-11-03",
+   "2025-09-23"
+  ]
+ },
+ {
+  "pid": "mix-063",
+  "words": [
+   "QUESTION",
+   "SHOE",
+   "BEARS",
+   "LIONS",
+   "SNOUT",
+   "OH MY",
+   "DISPUTE",
+   "RADISH",
+   "HONKER",
+   "SNOOT",
+   "POWER",
+   "TIGERS",
+   "BEAK",
+   "CONTEST",
+   "CHALLENGE",
+   "FLY"
+  ],
+  "groups": [
+   [
+    2,
+    3,
+    5,
+    11
+   ],
+   [
+    4,
+    8,
+    9,
+    12
+   ],
+   [
+    0,
+    6,
+    13,
+    14
+   ],
+   [
+    1,
+    7,
+    10,
+    15
+   ]
+  ],
+  "titles": [
+   "\u201cLIONS AND TIGERS AND BEARS, OH MY!\u201d",
+   "SCHNOZZ",
+   "TAKE ISSUE WITH",
+   "HORSE___"
+  ],
+  "sources": [
+   "2024-12-24",
+   "2025-01-31",
+   "2025-02-01",
+   "2024-04-06"
+  ]
+ },
+ {
+  "pid": "mix-064",
+  "words": [
+   "S\u00c9ANCE",
+   "COBBLE",
+   "BLAST",
+   "CRUD",
+   "ROAR",
+   "SEITAN",
+   "PI",
+   "SACRUM",
+   "CURSES",
+   "TAR",
+   "CRASH",
+   "THUNDER",
+   "BOOM",
+   "FUDGE",
+   "TORT",
+   "SEYCHELLES"
+  ],
+  "groups": [
+   [
+    4,
+    10,
+    11,
+    12
+   ],
+   [
+    2,
+    3,
+    8,
+    13
+   ],
+   [
+    0,
+    5,
+    7,
+    15
+   ],
+   [
+    1,
+    6,
+    9,
+    14
+   ]
+  ],
+  "titles": [
+   "EXPLOSIVE SOUND",
+   "\"AW, HECK!\"",
+   "WORDS STARTING WITH THE \u201cSAY\u201d SOUND",
+   "DESSERTS MINUS LAST LETTER"
+  ],
+  "sources": [
+   "2024-08-27",
+   "2025-06-15",
+   "2025-10-29",
+   "2026-09-05"
+  ]
+ },
+ {
+  "pid": "mix-065",
+  "words": [
+   "CASK",
+   "JACK",
+   "CINDERELLA",
+   "SOCKET",
+   "DAVID-AND-GOLIATH",
+   "CYLINDER",
+   "FULL HOUSE",
+   "DRUM",
+   "UNDERDOG",
+   "TANK",
+   "OUTLET",
+   "BLOSSOM",
+   "COMMUNITY",
+   "RAGS-TO-RICHES",
+   "PORT",
+   "COACH"
+  ],
+  "groups": [
+   [
+    0,
+    5,
+    7,
+    9
+   ],
+   [
+    1,
+    3,
+    10,
+    14
+   ],
+   [
+    2,
+    4,
+    8,
+    13
+   ],
+   [
+    6,
+    11,
+    12,
+    15
+   ]
+  ],
+  "titles": [
+   "BARREL-SHAPED CONTAINER",
+   "PLACE TO PLUG SOMETHING IN",
+   "TYPES OF COME-FROM-BEHIND STORIES",
+   "SITCOMS"
+  ],
+  "sources": [
+   "2024-11-10",
+   "2024-06-26",
+   "2024-06-21",
+   "2024-09-09"
+  ]
+ },
+ {
+  "pid": "mix-066",
+  "words": [
+   "STRUT",
+   "HURDLE",
+   "HOOK",
+   "CROW",
+   "JAVELIN",
+   "SLICE",
+   "SURREAL",
+   "HAMMER",
+   "BLUSTER",
+   "WHIFF",
+   "ROMANTIC",
+   "POLE",
+   "MANNER",
+   "SHANK",
+   "SHOW OFF",
+   "EXPRESSION"
+  ],
+  "groups": [
+   [
+    0,
+    3,
+    8,
+    14
+   ],
+   [
+    1,
+    4,
+    7,
+    11
+   ],
+   [
+    2,
+    5,
+    9,
+    13
+   ],
+   [
+    6,
+    10,
+    12,
+    15
+   ]
+  ],
+  "titles": [
+   "BOAST",
+   "TRACK AND FIELD EQUIPMENT",
+   "BAD GOLF SHOTS",
+   "ART MOVEMENTS, WITH -ISM"
+  ],
+  "sources": [
+   "2025-06-11",
+   "2024-02-28",
+   "2024-08-26",
+   "2024-02-26"
+  ]
+ },
+ {
+  "pid": "mix-067",
+  "words": [
+   "GALL",
+   "DODGE",
+   "BLINDFOLD",
+   "SKIRT",
+   "SWORD",
+   "NERVE",
+   "HOBO",
+   "ROBE",
+   "MESSENGER",
+   "SADDLE",
+   "BRASS",
+   "DUCK",
+   "CROSSBODY",
+   "SCALES",
+   "CHEEK",
+   "SHAKE"
+  ],
+  "groups": [
+   [
+    0,
+    5,
+    10,
+    14
+   ],
+   [
+    1,
+    3,
+    11,
+    15
+   ],
+   [
+    6,
+    8,
+    9,
+    12
+   ],
+   [
+    2,
+    4,
+    7,
+    13
+   ]
+  ],
+  "titles": [
+   "CHUTZPAH",
+   "EVADE",
+   "KINDS OF BAGS",
+   "FEATURES OF JUSTICE PERSONIFIED"
+  ],
+  "sources": [
+   "2024-05-10",
+   "2025-05-11",
+   "2026-04-21",
+   "2024-11-12"
+  ]
+ },
+ {
+  "pid": "mix-068",
+  "words": [
+   "BREAST",
+   "SHANK",
+   "STORY",
+   "SLICE",
+   "MERRY",
+   "SUNNY",
+   "BATH",
+   "BACK",
+   "BUTTER",
+   "BOUNCY",
+   "FREE",
+   "WHIFF",
+   "BRUSHING",
+   "BRIGHT",
+   "PAJAMAS",
+   "HOOK"
+  ],
+  "groups": [
+   [
+    4,
+    5,
+    9,
+    13
+   ],
+   [
+    2,
+    6,
+    12,
+    14
+   ],
+   [
+    1,
+    3,
+    11,
+    15
+   ],
+   [
+    0,
+    7,
+    8,
+    10
+   ]
+  ],
+  "titles": [
+   "CHEERFUL",
+   "COMPONENTS OF A KID\u2019S BEDTIME ROUTINE",
+   "BAD GOLF SHOTS",
+   "STARTS OF SWIMMING STROKES"
+  ],
+  "sources": [
+   "2025-09-23",
+   "2026-01-16",
+   "2024-08-26",
+   "2025-01-31"
+  ]
+ },
+ {
+  "pid": "mix-069",
+  "words": [
+   "LATE",
+   "SURREAL",
+   "COAST",
+   "PAST",
+   "SKATE",
+   "FORMER",
+   "FLOAT",
+   "QUESTION",
+   "CHALLENGE",
+   "DISPUTE",
+   "BREEZE",
+   "PRIOR",
+   "MANNER",
+   "CONTEST",
+   "ROMANTIC",
+   "EXPRESSION"
+  ],
+  "groups": [
+   [
+    2,
+    4,
+    6,
+    10
+   ],
+   [
+    0,
+    3,
+    5,
+    11
+   ],
+   [
+    7,
+    8,
+    9,
+    13
+   ],
+   [
+    1,
+    12,
+    14,
+    15
+   ]
+  ],
+  "titles": [
+   "GLIDE",
+   "ONETIME",
+   "TAKE ISSUE WITH",
+   "ART MOVEMENTS, WITH -ISM"
+  ],
+  "sources": [
+   "2025-10-18",
+   "2025-02-26",
+   "2025-02-01",
+   "2024-02-26"
+  ]
+ },
+ {
+  "pid": "mix-070",
+  "words": [
+   "CASK",
+   "TANK",
+   "DRUM",
+   "TAR",
+   "BARBECUE",
+   "SNAKE",
+   "FLANK",
+   "ORCHESTRA",
+   "ABUT",
+   "TOUCH",
+   "BARCODE",
+   "ZEBRA",
+   "NEIGHBOR",
+   "IBM LOGO",
+   "RUGBY SHIRT",
+   "CYLINDER"
+  ],
+  "groups": [
+   [
+    0,
+    1,
+    2,
+    15
+   ],
+   [
+    6,
+    8,
+    9,
+    12
+   ],
+   [
+    10,
+    11,
+    13,
+    14
+   ],
+   [
+    3,
+    4,
+    5,
+    7
+   ]
+  ],
+  "titles": [
+   "BARREL-SHAPED CONTAINER",
+   "BE ADJACENT TO",
+   "STRIPY THINGS",
+   "___ PIT"
+  ],
+  "sources": [
+   "2024-11-10",
+   "2026-03-03",
+   "2025-11-16",
+   "2024-01-31"
+  ]
+ },
+ {
+  "pid": "mix-071",
+  "words": [
+   "CANON",
+   "NEWSPAPER",
+   "WORKS",
+   "DETECTIVE",
+   "CLUE",
+   "BOX",
+   "SUSPECT",
+   "BRITISH MAGAZINE",
+   "ALIBI",
+   "OKLAHOMA",
+   "CAN",
+   "OEUVRE",
+   "GREENLIGHT",
+   "BODY",
+   "BOTTLE",
+   "MEDIOCRE"
+  ],
+  "groups": [
+   [
+    0,
+    2,
+    11,
+    13
+   ],
+   [
+    3,
+    4,
+    6,
+    8
+   ],
+   [
+    1,
+    5,
+    10,
+    14
+   ],
+   [
+    7,
+    9,
+    12,
+    15
+   ]
+  ],
+  "titles": [
+   "CORPUS",
+   "COMPONENTS OF A MYSTERY",
+   "COMMON RECYCLABLES",
+   "WHAT \u201cOK\u201d MIGHT REFER TO"
+  ],
+  "sources": [
+   "2024-05-31",
+   "2025-02-01",
+   "2026-06-30",
+   "2025-07-04"
+  ]
+ },
+ {
+  "pid": "mix-072",
+  "words": [
+   "AUTHOR",
+   "DAGGER",
+   "ASTERISK",
+   "KEYS",
+   "WALLET",
+   "NUMBER",
+   "UNITE",
+   "SYNOPSIS",
+   "PHONE",
+   "SUNGLASSES",
+   "TIE",
+   "PARENS",
+   "COUPLE",
+   "WED",
+   "TITLE",
+   "QUOTE"
+  ],
+  "groups": [
+   [
+    3,
+    4,
+    8,
+    9
+   ],
+   [
+    6,
+    10,
+    12,
+    13
+   ],
+   [
+    0,
+    7,
+    14,
+    15
+   ],
+   [
+    1,
+    2,
+    5,
+    11
+   ]
+  ],
+  "titles": [
+   "THINGS YOU GRAB BEFORE LEAVING THE HOUSE",
+   "CONNECT",
+   "FOUND ON A BOOK JACKET",
+   "WAYS TO DENOTE A CITATION"
+  ],
+  "sources": [
+   "2026-09-23",
+   "2024-06-29",
+   "2026-01-18",
+   "2025-06-11"
+  ]
+ },
+ {
+  "pid": "mix-073",
+  "words": [
+   "WATER BOTTLE",
+   "SPEED",
+   "POTATO",
+   "PINEAPPLE",
+   "SORT",
+   "CACTUS",
+   "ZIP",
+   "DART",
+   "DOG",
+   "MACE",
+   "TYPE",
+   "VARIETY",
+   "KIND",
+   "HEDGEHOG",
+   "ROD",
+   "FLASH"
+  ],
+  "groups": [
+   [
+    1,
+    6,
+    7,
+    15
+   ],
+   [
+    3,
+    5,
+    9,
+    13
+   ],
+   [
+    4,
+    10,
+    11,
+    12
+   ],
+   [
+    0,
+    2,
+    8,
+    14
+   ]
+  ],
+  "titles": [
+   "ZOOM",
+   "SPIKY THINGS",
+   "ILK",
+   "HOT ___"
+  ],
+  "sources": [
+   "2026-02-17",
+   "2024-09-16",
+   "2024-02-26",
+   "2025-06-13"
+  ]
+ },
+ {
+  "pid": "mix-074",
+  "words": [
+   "COST",
+   "WIGHT",
+   "SPECTER",
+   "WALL",
+   "CRUISE",
+   "RATE",
+   "PRICE",
+   "WILD",
+   "SHADE",
+   "SPIRIT",
+   "FORD",
+   "SUN",
+   "BACON",
+   "CHARGE",
+   "MAY",
+   "CAGE"
+  ],
+  "groups": [
+   [
+    0,
+    5,
+    6,
+    13
+   ],
+   [
+    1,
+    2,
+    8,
+    9
+   ],
+   [
+    4,
+    10,
+    12,
+    15
+   ],
+   [
+    3,
+    7,
+    11,
+    14
+   ]
+  ],
+  "titles": [
+   "EXPENDITURE",
+   "APPARITION",
+   "PROLIFIC ACTORS",
+   "___FLOWER"
+  ],
+  "sources": [
+   "2025-02-26",
+   "2025-09-06",
+   "2025-10-18",
+   "2024-06-29"
+  ]
+ },
+ {
+  "pid": "mix-075",
+  "words": [
+   "SUPREME",
+   "COACH",
+   "SKI",
+   "LEVY",
+   "BLOSSOM",
+   "PREMIER",
+   "PRINCIPAL",
+   "LUGE",
+   "CHARGE",
+   "FULL HOUSE",
+   "CHIEF",
+   "FINE",
+   "SKATE",
+   "ASSESS",
+   "COMMUNITY",
+   "CURL"
+  ],
+  "groups": [
+   [
+    0,
+    5,
+    6,
+    10
+   ],
+   [
+    2,
+    7,
+    12,
+    15
+   ],
+   [
+    3,
+    8,
+    11,
+    13
+   ],
+   [
+    1,
+    4,
+    9,
+    14
+   ]
+  ],
+  "titles": [
+   "FOREMOST",
+   "PARTICIPATE IN SOME WINTER OLYMPICS",
+   "IMPOSE, AS A PENALTY",
+   "SITCOMS"
+  ],
+  "sources": [
+   "2024-09-16",
+   "2026-06-30",
+   "2024-01-25",
+   "2024-09-09"
+  ]
+ },
+ {
+  "pid": "mix-076",
+  "words": [
+   "OREO",
+   "PITCHFORK",
+   "HORNS",
+   "SOUR",
+   "DOMINO",
+   "SODA",
+   "GOATEE",
+   "BURST",
+   "SWEET",
+   "FATHER",
+   "POPULAR",
+   "ORCA",
+   "CROSSWORD",
+   "TAIL",
+   "SALTY",
+   "BITTER"
+  ],
+  "groups": [
+   [
+    3,
+    8,
+    14,
+    15
+   ],
+   [
+    0,
+    4,
+    11,
+    12
+   ],
+   [
+    1,
+    2,
+    6,
+    13
+   ],
+   [
+    5,
+    7,
+    9,
+    10
+   ]
+  ],
+  "titles": [
+   "BASIC TASTES",
+   "BLACK-AND-WHITE THINGS",
+   "PARTS OF A DEVIL COSTUME",
+   "WHAT \u201cPOP\u201d MIGHT MEAN"
+  ],
+  "sources": [
+   "2024-02-26",
+   "2025-09-22",
+   "2024-04-20",
+   "2025-06-15"
+  ]
+ },
+ {
+  "pid": "mix-077",
+  "words": [
+   "RAM",
+   "RAVEN",
+   "ICON",
+   "LEAR",
+   "RANKLE",
+   "COWBOY",
+   "MIRTH",
+   "BARM",
+   "GLEE",
+   "SHIP",
+   "CHEER",
+   "CHARACTER",
+   "FESTIVITY",
+   "JET",
+   "SYMBOL",
+   "GLYPH"
+  ],
+  "groups": [
+   [
+    6,
+    8,
+    10,
+    12
+   ],
+   [
+    2,
+    11,
+    14,
+    15
+   ],
+   [
+    0,
+    1,
+    5,
+    13
+   ],
+   [
+    3,
+    4,
+    7,
+    9
+   ]
+  ],
+  "titles": [
+   "MERRIMENT",
+   "PICTOGRAPH",
+   "N.F.L. TEAM MEMBER",
+   "BODY PART PLUS A STARTING LETTER"
+  ],
+  "sources": [
+   "2024-01-31",
+   "2024-01-25",
+   "2024-11-10",
+   "2025-06-18"
+  ]
+ },
+ {
+  "pid": "mix-078",
+  "words": [
+   "AWARD",
+   "TOUCHDOWN",
+   "PROMPT",
+   "RING",
+   "ACCORD",
+   "STICK",
+   "VEST",
+   "TAXI",
+   "CRUISE",
+   "PROVOKE",
+   "INSPIRE",
+   "TAKEOFF",
+   "TENDER",
+   "GENERATE",
+   "WING",
+   "GRANT"
+  ],
+  "groups": [
+   [
+    2,
+    9,
+    10,
+    13
+   ],
+   [
+    1,
+    7,
+    8,
+    11
+   ],
+   [
+    0,
+    4,
+    6,
+    15
+   ],
+   [
+    3,
+    5,
+    12,
+    14
+   ]
+  ],
+  "titles": [
+   "BRING ABOUT",
+   "PARTS OF A FLIGHT",
+   "CONFER",
+   "FRIED APPETIZER, INFORMALLY"
+  ],
+  "sources": [
+   "2024-10-19",
+   "2024-12-10",
+   "2025-10-25",
+   "2024-06-05"
+  ]
+ },
+ {
+  "pid": "mix-079",
+  "words": [
+   "ORANGE",
+   "POINT",
+   "BASEBALL",
+   "PING",
+   "MESSAGE",
+   "GALLOP",
+   "CUR",
+   "GOLF",
+   "QUARK",
+   "CRICKET",
+   "SQUASH",
+   "MARBLE",
+   "DRIFT",
+   "GLOBE",
+   "POLO",
+   "IDEA"
+  ],
+  "groups": [
+   [
+    0,
+    2,
+    11,
+    13
+   ],
+   [
+    7,
+    9,
+    10,
+    14
+   ],
+   [
+    1,
+    4,
+    12,
+    15
+   ],
+   [
+    3,
+    5,
+    6,
+    8
+   ]
+  ],
+  "titles": [
+   "SPHERICAL THINGS",
+   "SPORTS",
+   "GIST",
+   "UNITS OF VOLUME WITH LAST LETTER CHANGED"
+  ],
+  "sources": [
+   "2026-07-23",
+   "2025-08-03",
+   "2024-06-05",
+   "2026-03-25"
+  ]
+ },
+ {
+  "pid": "mix-080",
+  "words": [
+   "PUG",
+   "BRAIN",
+   "PRUNE",
+   "CHECK",
+   "COPY",
+   "WIRE",
+   "PARROT",
+   "MIRROR",
+   "TRACE",
+   "SHRED",
+   "WALNUT",
+   "OUNCE",
+   "ECHO",
+   "LICK",
+   "CHARGE",
+   "CASH"
+  ],
+  "groups": [
+   [
+    4,
+    6,
+    7,
+    12
+   ],
+   [
+    8,
+    9,
+    11,
+    13
+   ],
+   [
+    3,
+    5,
+    14,
+    15
+   ],
+   [
+    0,
+    1,
+    2,
+    10
+   ]
+  ],
+  "titles": [
+   "EMULATE",
+   "SMALLEST AMOUNT",
+   "PAYMENT METHODS",
+   "WRINKLY THINGS"
+  ],
+  "sources": [
+   "2025-08-03",
+   "2024-11-09",
+   "2026-03-25",
+   "2024-02-01"
+  ]
+ },
+ {
+  "pid": "mix-081",
+  "words": [
+   "SEITAN",
+   "MAKE",
+   "BOWLINE",
+   "S\u00c9ANCE",
+   "BEND",
+   "SHEEPSHANK",
+   "HITCH",
+   "SEYCHELLES",
+   "LIGHT",
+   "DATE",
+   "CLEAR",
+   "STOPWATCH",
+   "ALARM",
+   "NET",
+   "EARN",
+   "SACRUM"
+  ],
+  "groups": [
+   [
+    1,
+    10,
+    13,
+    14
+   ],
+   [
+    8,
+    9,
+    11,
+    12
+   ],
+   [
+    0,
+    3,
+    7,
+    15
+   ],
+   [
+    2,
+    4,
+    5,
+    6
+   ]
+  ],
+  "titles": [
+   "TAKE HOME, AS INCOME",
+   "DIGITAL WATCH FEATURES",
+   "WORDS STARTING WITH THE \u201cSAY\u201d SOUND",
+   "TYPES OF KNOTS"
+  ],
+  "sources": [
+   "2024-06-04",
+   "2025-10-25",
+   "2025-10-29",
+   "2024-04-20"
+  ]
+ },
+ {
+  "pid": "mix-082",
+  "words": [
+   "OUTLET",
+   "WORK",
+   "HAUL",
+   "UMBRELLA",
+   "WATER BOTTLE",
+   "ROD",
+   "SOCKET",
+   "POTATO",
+   "LOAD",
+   "CARGO",
+   "FREIGHT",
+   "JACK",
+   "PORT",
+   "SOS",
+   "DOG",
+   "DIAMONDS"
+  ],
+  "groups": [
+   [
+    2,
+    8,
+    9,
+    10
+   ],
+   [
+    0,
+    6,
+    11,
+    12
+   ],
+   [
+    1,
+    3,
+    13,
+    15
+   ],
+   [
+    4,
+    5,
+    7,
+    14
+   ]
+  ],
+  "titles": [
+   "GOODS TO BE TRANSPORTED",
+   "PLACE TO PLUG SOMETHING IN",
+   "RIHANNA #1 HITS",
+   "HOT ___"
+  ],
+  "sources": [
+   "2025-11-02",
+   "2024-06-26",
+   "2026-01-03",
+   "2025-06-13"
+  ]
+ },
+ {
+  "pid": "mix-083",
+  "words": [
+   "COAST",
+   "SKATE",
+   "GRANT",
+   "EASE",
+   "OUNCE",
+   "PRICE",
+   "PECK",
+   "COOPER",
+   "BEES",
+   "FLOAT",
+   "LICK",
+   "JAYS",
+   "TRACE",
+   "BREEZE",
+   "USE",
+   "SHRED"
+  ],
+  "groups": [
+   [
+    0,
+    1,
+    9,
+    13
+   ],
+   [
+    4,
+    10,
+    12,
+    15
+   ],
+   [
+    3,
+    8,
+    11,
+    14
+   ],
+   [
+    2,
+    5,
+    6,
+    7
+   ]
+  ],
+  "titles": [
+   "GLIDE",
+   "SMALLEST AMOUNT",
+   "WORDS THAT SOUND LIKE PLURAL LETTERS",
+   "CLASSIC HOLLYWOOD ACTORS"
+  ],
+  "sources": [
+   "2025-10-18",
+   "2024-11-09",
+   "2024-12-24",
+   "2026-01-18"
+  ]
+ },
+ {
+  "pid": "mix-084",
+  "words": [
+   "COMBO",
+   "TINSEL",
+   "GOLDFISH",
+   "CONTROL",
+   "OPTION",
+   "ENLIST",
+   "RETURN",
+   "TAKI",
+   "BITTER",
+   "SOUR",
+   "RUFFLE",
+   "SALTY",
+   "SWEET",
+   "LISTEN",
+   "COMMAND",
+   "SILENT"
+  ],
+  "groups": [
+   [
+    8,
+    9,
+    11,
+    12
+   ],
+   [
+    3,
+    4,
+    6,
+    14
+   ],
+   [
+    0,
+    2,
+    7,
+    10
+   ],
+   [
+    1,
+    5,
+    13,
+    15
+   ]
+  ],
+  "titles": [
+   "BASIC TASTES",
+   "WORDS ON A MAC KEYBOARD",
+   "SALTY SNACK UNIT",
+   "ANAGRAMS"
+  ],
+  "sources": [
+   "2024-02-26",
+   "2025-02-15",
+   "2025-04-27",
+   "2026-05-26"
+  ]
+ },
+ {
+  "pid": "mix-085",
+  "words": [
+   "CLAIM",
+   "PICKINGS",
+   "JIM",
+   "SUIT",
+   "NERVE",
+   "SHADY",
+   "CAGE",
+   "CHEEK",
+   "FIT",
+   "BRASS",
+   "GALL",
+   "FORD",
+   "BACON",
+   "CRUISE",
+   "ACTION",
+   "CASE"
+  ],
+  "groups": [
+   [
+    4,
+    7,
+    9,
+    10
+   ],
+   [
+    0,
+    3,
+    14,
+    15
+   ],
+   [
+    6,
+    11,
+    12,
+    13
+   ],
+   [
+    1,
+    2,
+    5,
+    8
+   ]
+  ],
+  "titles": [
+   "CHUTZPAH",
+   "COURT FILING",
+   "PROLIFIC ACTORS",
+   "SLIM ___"
+  ],
+  "sources": [
+   "2024-05-10",
+   "2025-01-19",
+   "2025-10-18",
+   "2024-05-14"
+  ]
+ },
+ {
+  "pid": "mix-086",
+  "words": [
+   "AIRPLANE",
+   "HOT TUB NOZZLE",
+   "PEA",
+   "ASTRONAUT",
+   "THUMBS-UP",
+   "GREEN LIGHT",
+   "SPILL",
+   "BLACK",
+   "COFFEE",
+   "GO-AHEAD",
+   "CLEARANCE",
+   "NFL PLAYER",
+   "WHALE",
+   "TELL",
+   "BLAB",
+   "DISH"
+  ],
+  "groups": [
+   [
+    6,
+    13,
+    14,
+    15
+   ],
+   [
+    4,
+    5,
+    9,
+    10
+   ],
+   [
+    2,
+    3,
+    8,
+    12
+   ],
+   [
+    0,
+    1,
+    7,
+    11
+   ]
+  ],
+  "titles": [
+   "DIVULGE",
+   "APPROVAL",
+   "CONTENTS OF A POD",
+   "WHAT \u201cJET\u201d MIGHT REFER TO"
+  ],
+  "sources": [
+   "2025-02-15",
+   "2024-06-21",
+   "2025-06-18",
+   "2025-06-30"
+  ]
+ },
+ {
+  "pid": "mix-087",
+  "words": [
+   "CANDELABRA",
+   "SEYCHELLES",
+   "MADRIGAL",
+   "CAMEL",
+   "FAWN",
+   "A CAPPELLA",
+   "SEITAN",
+   "TAN",
+   "BARBERSHOP",
+   "CLOCK",
+   "TEACUP",
+   "BEAST",
+   "SACRUM",
+   "DOO-WOP",
+   "KHAKI",
+   "S\u00c9ANCE"
+  ],
+  "groups": [
+   [
+    2,
+    5,
+    8,
+    13
+   ],
+   [
+    3,
+    4,
+    7,
+    14
+   ],
+   [
+    1,
+    6,
+    12,
+    15
+   ],
+   [
+    0,
+    9,
+    10,
+    11
+   ]
+  ],
+  "titles": [
+   "VOCAL MUSIC",
+   "LIGHT BROWN SHADES",
+   "WORDS STARTING WITH THE \u201cSAY\u201d SOUND",
+   "WHAT CHARACTERS WERE TRANSFORMED INTO IN \u201cBEAUTY AND THE BEAST\u201d"
+  ],
+  "sources": [
+   "2025-01-07",
+   "2025-11-02",
+   "2025-10-29",
+   "2025-05-27"
+  ]
+ },
+ {
+  "pid": "mix-088",
+  "words": [
+   "TAN",
+   "KHAKI",
+   "FAWN",
+   "CAPOTE",
+   "MEDAL",
+   "CAMEL",
+   "CUP",
+   "CONDENSED MILK",
+   "MILK",
+   "RAY",
+   "SPAM",
+   "LINCOLN",
+   "PAINT",
+   "SHAVING CREAM",
+   "PENNANT",
+   "RING"
+  ],
+  "groups": [
+   [
+    4,
+    6,
+    14,
+    15
+   ],
+   [
+    0,
+    1,
+    2,
+    5
+   ],
+   [
+    7,
+    10,
+    12,
+    13
+   ],
+   [
+    3,
+    8,
+    9,
+    11
+   ]
+  ],
+  "titles": [
+   "CHAMPIONSHIP AWARDS",
+   "LIGHT BROWN SHADES",
+   "THINGS THAT COME IN CANS",
+   "BEST ACTOR-WINNING BIOPICS"
+  ],
+  "sources": [
+   "2026-05-26",
+   "2025-11-02",
+   "2026-09-23",
+   "2025-10-25"
+  ]
+ },
+ {
+  "pid": "mix-089",
+  "words": [
+   "MESSENGER",
+   "PARROT",
+   "CROSSBODY",
+   "SURREAL",
+   "HOBO",
+   "ECHO",
+   "SHAPE",
+   "MANNER",
+   "TAILOR",
+   "ROMANTIC",
+   "EXPRESSION",
+   "MIRROR",
+   "MOLD",
+   "SADDLE",
+   "FASHION",
+   "COPY"
+  ],
+  "groups": [
+   [
+    1,
+    5,
+    11,
+    15
+   ],
+   [
+    6,
+    8,
+    12,
+    14
+   ],
+   [
+    0,
+    2,
+    4,
+    13
+   ],
+   [
+    3,
+    7,
+    9,
+    10
+   ]
+  ],
+  "titles": [
+   "EMULATE",
+   "ADAPT TO FIT ONE'S NEEDS",
+   "KINDS OF BAGS",
+   "ART MOVEMENTS, WITH -ISM"
+  ],
+  "sources": [
+   "2025-08-03",
+   "2025-10-22",
+   "2026-04-21",
+   "2024-02-26"
+  ]
+ },
+ {
+  "pid": "mix-090",
+  "words": [
+   "SORT",
+   "DART",
+   "FIRE",
+   "KIND",
+   "PHARAOH",
+   "STYLE",
+   "ZIP",
+   "FLASH",
+   "CARPENTER",
+   "COACH",
+   "FULL HOUSE",
+   "TYPE",
+   "ARMY",
+   "SPEED",
+   "COMMUNITY",
+   "BLOSSOM"
+  ],
+  "groups": [
+   [
+    1,
+    6,
+    7,
+    13
+   ],
+   [
+    0,
+    3,
+    5,
+    11
+   ],
+   [
+    2,
+    4,
+    8,
+    12
+   ],
+   [
+    9,
+    10,
+    14,
+    15
+   ]
+  ],
+  "titles": [
+   "ZOOM",
+   "VARIETY",
+   "KINDS OF ANTS",
+   "SITCOMS"
+  ],
+  "sources": [
+   "2026-02-17",
+   "2024-06-05",
+   "2025-10-22",
+   "2024-09-09"
+  ]
+ },
+ {
+  "pid": "mix-091",
+  "words": [
+   "BOGART",
+   "MAROON",
+   "BEN FOLDS",
+   "SLACK",
+   "MC",
+   "JACKSON",
+   "ACTION",
+   "MONOPOLIZE",
+   "OVERALL",
+   "LANGUAGE",
+   "NUDITY",
+   "SMOKING",
+   "JOGGER",
+   "CORNER",
+   "JEAN",
+   "HOG"
+  ],
+  "groups": [
+   [
+    0,
+    7,
+    13,
+    15
+   ],
+   [
+    3,
+    8,
+    12,
+    14
+   ],
+   [
+    6,
+    9,
+    10,
+    11
+   ],
+   [
+    1,
+    2,
+    4,
+    5
+   ]
+  ],
+  "titles": [
+   "GREEDILY CONTROL",
+   "LEGWEAR IN THE SINGULAR",
+   "CONSIDERATIONS FOR MOVIE RATINGS",
+   "BANDS MINUS THE NUMBER FIVE"
+  ],
+  "sources": [
+   "2026-03-15",
+   "2026-01-03",
+   "2025-06-15",
+   "2025-03-17"
+  ]
+ },
+ {
+  "pid": "mix-092",
+  "words": [
+   "MONKEY",
+   "POLISH",
+   "READING",
+   "MATCH",
+   "CLASH",
+   "GORILLA",
+   "WHIRLWIND",
+   "CONTEST",
+   "SOAP OPERA",
+   "NICE",
+   "BIRD",
+   "HERB",
+   "BEETLE",
+   "BATTLE",
+   "CIRCUS",
+   "ROLLER COASTER"
+  ],
+  "groups": [
+   [
+    3,
+    4,
+    7,
+    13
+   ],
+   [
+    6,
+    8,
+    14,
+    15
+   ],
+   [
+    1,
+    2,
+    9,
+    11
+   ],
+   [
+    0,
+    5,
+    10,
+    12
+   ]
+  ],
+  "titles": [
+   "COMPETITION",
+   "METAPHORS FOR A DRAMATIC AND CHAOTIC EVENT",
+   "WORDS PRONOUNCED DIFFERENT WAYS AS PROPER NOUNS",
+   "SINGLE ANIMAL IN A CREATIVELY SPELLED BAND NAME"
+  ],
+  "sources": [
+   "2026-04-07",
+   "2025-06-30",
+   "2026-04-22",
+   "2025-08-03"
+  ]
+ },
+ {
+  "pid": "mix-093",
+  "words": [
+   "ROCKET FUEL",
+   "MUD",
+   "USHER",
+   "SCRABBLE",
+   "STEER",
+   "BREW",
+   "JAVA",
+   "ROD",
+   "HOOK",
+   "OUIJA BOARD",
+   "PILOT",
+   "ABECEDARIUM",
+   "COMPUTER KEYBOARD",
+   "HANGER",
+   "SHEPHERD",
+   "SHELF"
+  ],
+  "groups": [
+   [
+    0,
+    1,
+    5,
+    6
+   ],
+   [
+    2,
+    4,
+    10,
+    14
+   ],
+   [
+    7,
+    8,
+    13,
+    15
+   ],
+   [
+    3,
+    9,
+    11,
+    12
+   ]
+  ],
+  "titles": [
+   "SLANG FOR COFFEE",
+   "GUIDE",
+   "SEEN IN A CLOSET",
+   "THINGS FEATURING LETTERS A THROUGH Z"
+  ],
+  "sources": [
+   "2025-06-15",
+   "2024-11-10",
+   "2026-03-03",
+   "2025-10-29"
+  ]
+ },
+ {
+  "pid": "mix-094",
+  "words": [
+   "WINGS",
+   "SOCKET",
+   "CHEESE",
+   "BAGEL",
+   "PSYCH",
+   "LIFESAVER",
+   "CHILL",
+   "FEATHERS",
+   "DONKEY",
+   "WEBBING",
+   "WREATH",
+   "BILL",
+   "RADICAL",
+   "TIRE",
+   "PLAYING CARD",
+   "WORD"
+  ],
+  "groups": [
+   [
+    0,
+    7,
+    9,
+    11
+   ],
+   [
+    3,
+    5,
+    10,
+    13
+   ],
+   [
+    4,
+    6,
+    12,
+    15
+   ],
+   [
+    1,
+    2,
+    8,
+    14
+   ]
+  ],
+  "titles": [
+   "FEATURES OF A DUCK",
+   "TORUS-SHAPED THINGS",
+   "'80S SLANG",
+   "WHAT \"JACK\" MIGHT REFER TO"
+  ],
+  "sources": [
+   "2026-01-18",
+   "2024-08-26",
+   "2025-06-10",
+   "2026-02-20"
+  ]
+ },
+ {
+  "pid": "mix-095",
+  "words": [
+   "BOND",
+   "HINT",
+   "TRACE",
+   "POTATO",
+   "ROD",
+   "PERIMETER",
+   "JONES",
+   "VOLUME",
+   "EVIDENCE",
+   "OCEAN",
+   "DOG",
+   "AREA",
+   "SIGN",
+   "WATER BOTTLE",
+   "LENGTH",
+   "WICK"
+  ],
+  "groups": [
+   [
+    5,
+    7,
+    11,
+    14
+   ],
+   [
+    1,
+    2,
+    8,
+    12
+   ],
+   [
+    0,
+    6,
+    9,
+    15
+   ],
+   [
+    3,
+    4,
+    10,
+    13
+   ]
+  ],
+  "titles": [
+   "BASIC GEOMETRIC CALCULATIONS",
+   "INDICATION",
+   "HEROES OF ACTION MOVIE FRANCHISES",
+   "HOT ___"
+  ],
+  "sources": [
+   "2025-09-22",
+   "2025-07-28",
+   "2025-05-08",
+   "2025-06-13"
+  ]
+ },
+ {
+  "pid": "mix-096",
+  "words": [
+   "CHEST",
+   "DODGE",
+   "CRATE",
+   "SOCK",
+   "SLUG",
+   "RACQUET",
+   "LEAF",
+   "DUKE",
+   "TRUNK",
+   "SKIM",
+   "PICKLE",
+   "FLIP",
+   "BOX",
+   "THUMB",
+   "CASE",
+   "HAND"
+  ],
+  "groups": [
+   [
+    0,
+    2,
+    8,
+    14
+   ],
+   [
+    1,
+    5,
+    10,
+    15
+   ],
+   [
+    6,
+    9,
+    11,
+    13
+   ],
+   [
+    3,
+    4,
+    7,
+    12
+   ]
+  ],
+  "titles": [
+   "STORAGE CONTAINERS",
+   "WORDS BEFORE \"BALL\" IN SPORTS",
+   "RIFFLE (THROUGH)",
+   "PUNCH"
+  ],
+  "sources": [
+   "2025-01-31",
+   "2025-10-18",
+   "2026-02-17",
+   "2026-03-10"
+  ]
+ },
+ {
+  "pid": "mix-097",
+  "words": [
+   "REST",
+   "TUFT",
+   "VOLUME",
+   "LENGTH",
+   "SHELF",
+   "THRONE",
+   "POWDER",
+   "SHOCK",
+   "HANGER",
+   "AREA",
+   "HOOK",
+   "PERIMETER",
+   "BATH",
+   "LOCK",
+   "THATCH",
+   "ROD"
+  ],
+  "groups": [
+   [
+    2,
+    3,
+    9,
+    11
+   ],
+   [
+    1,
+    7,
+    13,
+    14
+   ],
+   [
+    4,
+    8,
+    10,
+    15
+   ],
+   [
+    0,
+    5,
+    6,
+    12
+   ]
+  ],
+  "titles": [
+   "BASIC GEOMETRIC CALCULATIONS",
+   "AMOUNTS OF HAIR",
+   "SEEN IN A CLOSET",
+   "WORDS BEFORE \u201cROOM\u201d TO MEAN LAVATORY"
+  ],
+  "sources": [
+   "2025-09-22",
+   "2025-04-27",
+   "2026-03-03",
+   "2024-11-09"
+  ]
+ },
+ {
+  "pid": "mix-098",
+  "words": [
+   "HIGHWAY",
+   "THUNDER",
+   "WEREWOLF",
+   "DUMMY",
+   "VELVET",
+   "GREEN CHEESE",
+   "DRIVE",
+   "ECLIPSE",
+   "ERSATZ",
+   "TIDE",
+   "PEAKS",
+   "MOCK",
+   "GOLD",
+   "FAUX",
+   "MOON",
+   "OCTOPUS"
+  ],
+  "groups": [
+   [
+    3,
+    8,
+    11,
+    13
+   ],
+   [
+    2,
+    5,
+    7,
+    9
+   ],
+   [
+    0,
+    4,
+    6,
+    10
+   ],
+   [
+    1,
+    12,
+    14,
+    15
+   ]
+  ],
+  "titles": [
+   "IMITATION",
+   "ASSOCIATED WITH THE MOON",
+   "SECOND WORDS IN DAVID LYNCH TITLES",
+   "STARTS OF ONE-WORD JAMES BOND MOVIE TITLES"
+  ],
+  "sources": [
+   "2026-03-30",
+   "2026-02-20",
+   "2025-06-30",
+   "2026-04-21"
+  ]
+ },
+ {
+  "pid": "mix-099",
+  "words": [
+   "VEST",
+   "WILD",
+   "SUN",
+   "MUD",
+   "TEST BED",
+   "LAB",
+   "INCUBATOR",
+   "WALL",
+   "ROCKET FUEL",
+   "BREW",
+   "GRANT",
+   "MAY",
+   "SANDBOX",
+   "AWARD",
+   "JAVA",
+   "ACCORD"
+  ],
+  "groups": [
+   [
+    3,
+    8,
+    9,
+    14
+   ],
+   [
+    4,
+    5,
+    6,
+    12
+   ],
+   [
+    0,
+    10,
+    13,
+    15
+   ],
+   [
+    1,
+    2,
+    7,
+    11
+   ]
+  ],
+  "titles": [
+   "SLANG FOR COFFEE",
+   "PLACES WHERE IDEAS ARE DEVELOPED",
+   "CONFER",
+   "___FLOWER"
+  ],
+  "sources": [
+   "2025-06-15",
+   "2026-03-05",
+   "2025-10-25",
+   "2024-06-29"
+  ]
+ }
+]

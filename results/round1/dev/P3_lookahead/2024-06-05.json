@@ -1,0 +1,78 @@
+{
+ "pid": "2024-06-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COOL",
+    "KIND",
+    "NICE",
+    "SWEET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2667,
+   "q": 0.163,
+   "q_map": 0.163,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4972,
+   "nodes": 22136
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DRIFT",
+    "RING",
+    "SORT",
+    "STICK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0453,
+   "q": 0.079,
+   "q_map": 0.0662,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.6014,
+   "nodes": 7137
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "POINT",
+    "RING",
+    "STICK",
+    "WING"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.072,
+   "q": 0.0449,
+   "q_map": 0.0297,
+   "deviates_from_map": true,
+   "n_alive": 235200,
+   "trunc_mass": 0.5862,
+   "nodes": 1583
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DRIFT",
+    "POINT",
+    "RING",
+    "WING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2642,
+   "q": 0.0371,
+   "q_map": 0.0371,
+   "deviates_from_map": false,
+   "n_alive": 34960,
+   "trunc_mass": 0.9368,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.184
+}

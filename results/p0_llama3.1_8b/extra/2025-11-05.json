@@ -1,0 +1,49 @@
+{
+ "pid": "2025-11-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BAKER",
+    "BUTCHER",
+    "KNIFE",
+    "MAKER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLOW",
+    "BOTCH",
+    "FLACK",
+    "SPOIL"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOW",
+    "COAT",
+    "KNIGHT",
+    "ROPE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words BAKER, BUTCHER, KNIFE, and MAKER are all related to occupations or professions that involve cutting or preparing food, which is a common connection among these words.\",\n  \"group\": [\"BAKER\", \"BUTCHER\", \"KNIFE\", \"MAKER\"]\n}"
+  }
+ ]
+}

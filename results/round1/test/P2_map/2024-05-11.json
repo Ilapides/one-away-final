@@ -1,0 +1,72 @@
+{
+ "pid": "2024-05-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HEADLINER",
+    "LEAD",
+    "PRINCIPAL",
+    "STAR"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5743,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GARLIC",
+    "ONION",
+    "SANDWICH",
+    "SILVER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1457,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GARLIC",
+    "MED",
+    "MUSIC",
+    "SILVER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0629,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "MED",
+    "MUSIC",
+    "ONION",
+    "SODA"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0423,
+   "n_alive": 3665
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "MAD",
+    "MED",
+    "MUSIC",
+    "SODA"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0913,
+   "n_alive": 765
+  }
+ ],
+ "seconds": 0.208
+}

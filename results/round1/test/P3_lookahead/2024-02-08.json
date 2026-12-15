@@ -1,0 +1,97 @@
+{
+ "pid": "2024-02-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GIN",
+    "HEART",
+    "ROSE",
+    "SLUG"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0904,
+   "q": 0.2767,
+   "q_map": 0.2725,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6059,
+   "nodes": 21347
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARROW",
+    "BOW",
+    "DRAGON",
+    "QUIVER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2246,
+   "q": 0.1886,
+   "q_map": 0.1886,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.5344,
+   "nodes": 6970
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ARROW",
+    "BOW",
+    "QUIVER",
+    "TARGET"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4065,
+   "q": 0.1361,
+   "q_map": 0.1361,
+   "deviates_from_map": false,
+   "n_alive": 235200,
+   "trunc_mass": 0.7324,
+   "nodes": 1532
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BELT",
+    "BRIDGE",
+    "CLOCK",
+    "DECK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.211,
+   "q": 0.2372,
+   "q_map": 0.2307,
+   "deviates_from_map": true,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 612
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ANCHOR",
+    "BELT",
+    "BRIDGE",
+    "DECK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2391,
+   "q": 0.0652,
+   "q_map": 0.0652,
+   "deviates_from_map": false,
+   "n_alive": 768,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.974
+}

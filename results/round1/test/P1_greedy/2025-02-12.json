@@ -1,0 +1,73 @@
+{
+ "pid": "2025-02-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CERTIFICATE",
+    "DEED",
+    "RECEIPT",
+    "TITLE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DANCE",
+    "MONOLOGUE",
+    "SKETCH",
+    "SONG"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ANDROID",
+    "PACIFIER",
+    "ROLLERBLADE",
+    "SKATEBOARD"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "PACIFIER",
+    "ROLLERBLADE",
+    "SAXOPHONE",
+    "SKATEBOARD"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ANDROID",
+    "ROLLERBLADE",
+    "SAXOPHONE",
+    "SKATEBOARD"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "ANDROID",
+    "DONUT",
+    "ROLLERBLADE",
+    "SKATEBOARD"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

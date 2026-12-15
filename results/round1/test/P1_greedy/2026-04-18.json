@@ -1,0 +1,73 @@
+{
+ "pid": "2026-04-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DARK HORSE",
+    "LONG SHOT",
+    "SLEEPER",
+    "UNDERDOG"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AC",
+    "DC",
+    "POWER",
+    "VOLTAGE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CRUSHWORTHY",
+    "GOGGLE",
+    "STARE",
+    "WONDER"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CRUSHWORTHY",
+    "MARVEL",
+    "STARE",
+    "WONDER"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CRUSHWORTHY",
+    "GOGGLE",
+    "PEPSINOGEN",
+    "STARE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CRUSHWORTHY",
+    "FANTAGRAPHICS",
+    "MARVEL",
+    "WONDER"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,78 @@
+{
+ "pid": "2026-05-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ABLE",
+    "PEEK",
+    "SAW",
+    "WAS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1041,
+   "q": 0.0699,
+   "q_map": 0.0699,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.2562,
+   "nodes": 22411
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "PEEK",
+    "SAW",
+    "TRAVERSE",
+    "WAS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1189,
+   "q": 0.0354,
+   "q_map": 0.0354,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.4911,
+   "nodes": 7196
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ABLE",
+    "CIAO",
+    "PEEK",
+    "WAS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1071,
+   "q": 0.0124,
+   "q_map": 0.0124,
+   "deviates_from_map": false,
+   "n_alive": 190575,
+   "trunc_mass": 0.5373,
+   "nodes": 1615
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ABLE",
+    "PEEK",
+    "SAW",
+    "WADE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0715,
+   "q": 0.0018,
+   "q_map": 0.0017,
+   "deviates_from_map": true,
+   "n_alive": 115500,
+   "trunc_mass": 0.5807,
+   "nodes": 156
+  }
+ ],
+ "seconds": 2.861
+}

@@ -1,0 +1,78 @@
+{
+ "pid": "2025-06-30",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AIRPLANE",
+    "BRIDGE",
+    "DRIVE",
+    "HIGHWAY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1838,
+   "q": 0.0996,
+   "q_map": 0.0996,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4657,
+   "nodes": 21056
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DRIVE",
+    "HIGHWAY",
+    "PEAKS",
+    "WHIRLWIND"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0399,
+   "q": 0.0551,
+   "q_map": 0.0543,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.2341,
+   "nodes": 7185
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CIRCUS",
+    "NFL PLAYER",
+    "ROLLER COASTER",
+    "SOAP OPERA"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1016,
+   "q": 0.0251,
+   "q_map": 0.0221,
+   "deviates_from_map": true,
+   "n_alive": 247800,
+   "trunc_mass": 0.5671,
+   "nodes": 1604
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AIRPLANE",
+    "HIGHWAY",
+    "PEAKS",
+    "WHIRLWIND"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1485,
+   "q": 0.0066,
+   "q_map": 0.0066,
+   "deviates_from_map": false,
+   "n_alive": 34960,
+   "trunc_mass": 0.9112,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.59
+}

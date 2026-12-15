@@ -1,0 +1,66 @@
+{
+ "pid": "2023-12-07",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ALFA",
+    "BRAVO",
+    "ROMEO",
+    "TANGO"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BET",
+    "BOO",
+    "E",
+    "HI"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BET",
+    "BOO",
+    "OK",
+    "YO"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HALLMARK",
+    "LA",
+    "MA",
+    "TOM"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "OK",
+    "POM",
+    "USA",
+    "YO"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "pid": "2025-02-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "JERK",
+    "STRAP",
+    "TUG",
+    "YANK"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLOCK",
+    "BUD",
+    "HUB",
+    "KNEE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "JERK",
+    "MAD",
+    "STRAP",
+    "YANK"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUD",
+    "HUB",
+    "KNEE",
+    "MAT"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

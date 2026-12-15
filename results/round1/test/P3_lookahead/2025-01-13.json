@@ -1,0 +1,78 @@
+{
+ "pid": "2025-01-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRAKE",
+    "GLOW",
+    "SIGNAL",
+    "TURN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0509,
+   "q": 0.1105,
+   "q_map": 0.1088,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4452,
+   "nodes": 23083
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BRAKE",
+    "GUIDE",
+    "SIGNAL",
+    "TURN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1784,
+   "q": 0.0518,
+   "q_map": 0.0518,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.784,
+   "nodes": 7159
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRAKE",
+    "SIGNAL",
+    "TRAIN",
+    "TURN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3001,
+   "q": 0.0373,
+   "q_map": 0.0373,
+   "deviates_from_map": false,
+   "n_alive": 80850,
+   "trunc_mass": 0.9228,
+   "nodes": 1562
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BRAKE",
+    "COACH",
+    "SIGNAL",
+    "TURN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5631,
+   "q": 0.013,
+   "q_map": 0.013,
+   "deviates_from_map": false,
+   "n_alive": 57750,
+   "trunc_mass": 0.9592,
+   "nodes": 156
+  }
+ ],
+ "seconds": 2.817
+}

@@ -1,0 +1,49 @@
+{
+ "pid": "2023-08-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DODO",
+    "MASTODON",
+    "TRILOBITE",
+    "TURKEYS"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUSTS",
+    "FLOPS",
+    "MISSES",
+    "SMACK"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUSTS",
+    "DUDS",
+    "FLOPS",
+    "MISSES"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the words related to failed or unsuccessful attempts, I'll look for a group that fits this theme. The words 'BUSTS', 'FLOPS', 'MISSES', and 'SMACK' were previously close, so I'll try to find a new group that shares a similar connection.\",\n  \"group\": [\"BUSTS\", \"DUDS\", \"F"
+  }
+ ]
+}

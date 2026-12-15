@@ -1,0 +1,62 @@
+{
+ "pid": "2024-01-31",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BAND",
+    "CHOIR",
+    "GLEE",
+    "ORCHESTRA"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BAND",
+    "CHEER",
+    "CHOIR",
+    "ORCHESTRA"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BARBECUE",
+    "FIRE",
+    "FRYER",
+    "TAR"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHEER",
+    "FESTIVITY",
+    "GLEE",
+    "MIRTH"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BAND",
+    "CHOIR",
+    "LIAR",
+    "ORCHESTRA"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

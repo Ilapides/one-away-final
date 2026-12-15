@@ -1,0 +1,66 @@
+{
+ "pid": "2024-11-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CRACK",
+    "HOLE",
+    "NICK",
+    "PUNCTURE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CRACK",
+    "HOLE",
+    "LEAK",
+    "NICK"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "LETTER",
+    "SENTENCE",
+    "WHISTLE",
+    "WORD"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "LETTER",
+    "PHRASE",
+    "SENTENCE",
+    "WORD"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "PIPE",
+    "RECORDER",
+    "WASTE",
+    "WHISTLE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

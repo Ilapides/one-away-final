@@ -1,0 +1,78 @@
+{
+ "pid": "2025-01-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ASTEROIDS",
+    "CENTIPEDE",
+    "DEFENDER",
+    "SONIC THE HEDGEHOG"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2619,
+   "q": 0.3064,
+   "q_map": 0.3047,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8298,
+   "nodes": 17488
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ASTEROIDS",
+    "CENTIPEDE",
+    "COMETS",
+    "DEFENDER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1426,
+   "q": 0.2085,
+   "q_map": 0.2069,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.9405,
+   "nodes": 6366
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ASTEROIDS",
+    "COMETS",
+    "DEFENDER",
+    "SONIC THE HEDGEHOG"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3311,
+   "q": 0.1628,
+   "q_map": 0.1621,
+   "deviates_from_map": true,
+   "n_alive": 80850,
+   "trunc_mass": 0.9672,
+   "nodes": 1502
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FAIRY TALE",
+    "FANTASY",
+    "FICTION",
+    "ROMANCE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.7579,
+   "q": 0.0753,
+   "q_map": 0.0753,
+   "deviates_from_map": false,
+   "n_alive": 63525,
+   "trunc_mass": 0.9629,
+   "nodes": 156
+  }
+ ],
+ "seconds": 2.546
+}

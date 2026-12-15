@@ -1,0 +1,73 @@
+{
+ "pid": "2025-02-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHARGE",
+    "COST",
+    "PRICE",
+    "RATE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FORMER",
+    "LATE",
+    "PAST",
+    "PRIOR"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BARGE",
+    "DASH",
+    "HYPHEN",
+    "UNDERSCORE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BARGE",
+    "HYPHEN",
+    "PISA",
+    "UNDERSCORE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BAGGIE",
+    "BARGE",
+    "HYPHEN",
+    "UNDERSCORE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BAGGIE",
+    "COMER",
+    "MINUS",
+    "UNDERSCORE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

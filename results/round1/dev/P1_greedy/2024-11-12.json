@@ -1,0 +1,50 @@
+{
+ "pid": "2024-11-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CARP",
+    "CRAB",
+    "RAM",
+    "SCALES"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "RAM",
+    "SCALES",
+    "SPEAR",
+    "STORAGE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ROBE",
+    "SPEAR",
+    "STALK",
+    "SWORD"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CLOVE",
+    "SPEAR",
+    "STALK",
+    "SWORD"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

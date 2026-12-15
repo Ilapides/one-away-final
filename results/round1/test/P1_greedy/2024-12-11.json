@@ -1,0 +1,62 @@
+{
+ "pid": "2024-12-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "PARADISE",
+    "SEVENTH HEAVEN",
+    "SHANGRI-LA",
+    "XANADU"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "PARALYMPICS",
+    "PAYPAL",
+    "POK\u00c9MON",
+    "WIKIPEDIA"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "PARALYMPICS",
+    "PAYPAL",
+    "POK\u00c9MON",
+    "PRIMATE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "MAGIC 8 BALL",
+    "PAYPAL",
+    "ROSEBUD",
+    "SNOWGLOBE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "PARALYMPICS",
+    "POK\u00c9MON",
+    "PRIMATE",
+    "SNOWGLOBE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

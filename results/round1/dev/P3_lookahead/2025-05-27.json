@@ -1,0 +1,97 @@
+{
+ "pid": "2025-05-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BEND",
+    "PICK",
+    "RECORD",
+    "STRUM"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2261,
+   "q": 0.2087,
+   "q_map": 0.2087,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5248,
+   "nodes": 22550
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FRISBEE",
+    "PICK",
+    "RECORD",
+    "STRUM"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2429,
+   "q": 0.161,
+   "q_map": 0.161,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.83,
+   "nodes": 6903
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CANDELABRA",
+    "CLOCK",
+    "GATE",
+    "TEACUP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0806,
+   "q": 0.0515,
+   "q_map": 0.0485,
+   "deviates_from_map": true,
+   "n_alive": 190575,
+   "trunc_mass": 0.8521,
+   "nodes": 1581
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BEND",
+    "PICK",
+    "SLIDE",
+    "STRUM"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5882,
+   "q": 0.0273,
+   "q_map": 0.0273,
+   "deviates_from_map": false,
+   "n_alive": 27300,
+   "trunc_mass": 0.9911,
+   "nodes": 156
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CAROUSEL",
+    "COASTER",
+    "FRISBEE",
+    "LOUNGE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2382,
+   "q": 0.046,
+   "q_map": 0.046,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 3.39
+}

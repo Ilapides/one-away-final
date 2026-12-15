@@ -1,0 +1,50 @@
+{
+ "pid": "2025-06-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CUP",
+    "LITTLE SPOON",
+    "SCOOP",
+    "WATER BOTTLE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ANGLE",
+    "CONE",
+    "IRIS",
+    "LENS"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CUP",
+    "DOG",
+    "POTATO",
+    "WATER BOTTLE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CONE",
+    "DOG",
+    "IRIS",
+    "LENS"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,50 @@
+{
+ "pid": "2024-06-19",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AYE",
+    "SEE",
+    "WOO",
+    "YEA"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AYE",
+    "FOR",
+    "SEE",
+    "YEA"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AYE",
+    "PRO",
+    "SEE",
+    "YEA"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AYE",
+    "DATE",
+    "WOO",
+    "YEA"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

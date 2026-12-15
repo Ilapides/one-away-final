@@ -1,0 +1,50 @@
+{
+ "pid": "2026-03-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CUR",
+    "GALLOP",
+    "PING",
+    "SPIN"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CASH",
+    "CHARGE",
+    "CHECK",
+    "PING"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHARGE",
+    "PING",
+    "SPIN",
+    "WIRE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CASH",
+    "CHARGE",
+    "CHECK",
+    "FORTUNE"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

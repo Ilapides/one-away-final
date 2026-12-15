@@ -1,0 +1,72 @@
+{
+ "pid": "2025-12-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHERRY",
+    "FLOWER",
+    "FLOWERY",
+    "PURPLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0657,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHERRY",
+    "PURPLE",
+    "SOLTI",
+    "WINE GLASS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.05,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHERRY",
+    "FLOWER",
+    "MIRE",
+    "WINE GLASS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0339,
+   "n_alive": 2091075
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHERRY",
+    "FLOWER",
+    "MUSICAL NOTE",
+    "WINE GLASS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1397,
+   "n_alive": 225120
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "EXCESSIVE",
+    "FASHION",
+    "FLOWERY",
+    "PURPLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0515,
+   "n_alive": 5775
+  }
+ ],
+ "seconds": 0.592
+}

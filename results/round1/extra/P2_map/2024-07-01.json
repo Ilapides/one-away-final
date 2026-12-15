@@ -1,0 +1,72 @@
+{
+ "pid": "2024-07-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CON",
+    "DIRECT",
+    "GUIDE",
+    "LEAD"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1276,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DIRECT",
+    "GUIDE",
+    "LEAD",
+    "USHER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1486,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRITISH",
+    "PRINCE",
+    "SEAL",
+    "WASHINGTON"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1695,
+   "n_alive": 5775
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "NORTHWEST",
+    "NOVA",
+    "SEAL",
+    "WASHINGTON"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0814,
+   "n_alive": 4620
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "NOVA",
+    "PRINCE",
+    "RACKET",
+    "WASHINGTON"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0981,
+   "n_alive": 3665
+  }
+ ],
+ "seconds": 0.202
+}

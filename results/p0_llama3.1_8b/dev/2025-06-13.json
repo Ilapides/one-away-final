@@ -1,0 +1,49 @@
+{
+ "pid": "2025-06-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ANGLE",
+    "CONE",
+    "LENS",
+    "ROD"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CUP",
+    "LITTLE SPOON",
+    "SCOOP",
+    "WATER BOTTLE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ANGLE",
+    "CLOSING TIME",
+    "LENS",
+    "POINT OF VIEW"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words ANGLE, CLOSING TIME, LENS, and POINT OF VIEW are all related to perspective or viewpoint, and the one away was CLOSING TIME, which is a phrase that can be related to perspective, but not as directly.\",\n  \"group\": [\"ANGLE\", \"CLOSING TIME\", \"LENS\", \"POINT OF VIEW\"]\n}"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "pid": "2026-01-31",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRUSH",
+    "MIXER",
+    "PALETTE KNIFE",
+    "SPRAY CAN"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COMPUTER KEY",
+    "STETHOSCOPE",
+    "TUNING FORK",
+    "WISHBONE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRUSH",
+    "MIXER",
+    "PALETTE KNIFE",
+    "ROLLER"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BALL",
+    "DRESS",
+    "ROLLER",
+    "WISHBONE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

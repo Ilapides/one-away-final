@@ -1,0 +1,72 @@
+{
+ "pid": "2026-02-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOOT",
+    "IRON",
+    "SOCKET",
+    "THIMBLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1053,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOOT",
+    "SOCKET",
+    "THIMBLE",
+    "TOP HAT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1493,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "IRON",
+    "SOCKET",
+    "THIMBLE",
+    "TOP HAT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2807,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOOT",
+    "IRON",
+    "THIMBLE",
+    "TOP HAT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.826,
+   "n_alive": 11550
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHEESE",
+    "EASY ANSWER",
+    "GREEN CHEESE",
+    "PANACEA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.079,
+   "n_alive": 5775
+  }
+ ],
+ "seconds": 0.247
+}

@@ -1,0 +1,66 @@
+{
+ "pid": "2023-09-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLEAVER",
+    "GRATER",
+    "LADLE",
+    "PEELER"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BIRD",
+    "FISH",
+    "MAMMAL",
+    "REPTILE"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DINOSAUR",
+    "PARTRIDGE",
+    "PRINCESS",
+    "TANNER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CLEAVER",
+    "GRATER",
+    "PLUMBER",
+    "TANNER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "PARTRIDGE",
+    "PLUMBER",
+    "PRINCESS",
+    "TANNER"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

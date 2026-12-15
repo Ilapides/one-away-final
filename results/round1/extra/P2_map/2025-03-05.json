@@ -1,0 +1,72 @@
+{
+ "pid": "2025-03-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ALLERGY",
+    "ONION",
+    "PICKLE",
+    "SOFT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4519,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BORDER",
+    "EDGE",
+    "FRINGE",
+    "SKIRT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1914,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FILE",
+    "MELODRAMA",
+    "PAINT",
+    "RELIEF"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.081,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BITE",
+    "DODGE",
+    "FILE",
+    "KICK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0803,
+   "n_alive": 3834
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BITE",
+    "KICK",
+    "ONION",
+    "PICKLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0529,
+   "n_alive": 3132
+  }
+ ],
+ "seconds": 1.149
+}

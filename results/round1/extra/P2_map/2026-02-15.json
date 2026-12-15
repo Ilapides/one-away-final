@@ -1,0 +1,86 @@
+{
+ "pid": "2026-02-15",
+ "won": true,
+ "mistakes": 2,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  0,
+  2,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ECHO",
+    "REMINDER",
+    "TRACE",
+    "VESTIGE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3957,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ATLAS",
+    "DICTIONARY",
+    "ENCYCLOPEDIA",
+    "THESAURUS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3714,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CALLIOPE",
+    "INFERIORITY",
+    "OEDIPUS",
+    "SUPERIORITY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3434,
+   "n_alive": 35
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "INFERIORITY",
+    "OEDIPUS",
+    "RINGMASTER",
+    "SUPERIORITY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1749,
+   "n_alive": 16
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ELECTRA",
+    "INFERIORITY",
+    "OEDIPUS",
+    "SUPERIORITY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3053,
+   "n_alive": 6
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BUZZARD",
+    "CALLIOPE",
+    "DIALECT",
+    "RINGMASTER"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.201
+}

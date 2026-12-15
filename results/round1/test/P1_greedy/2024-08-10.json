@@ -1,0 +1,62 @@
+{
+ "pid": "2024-08-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FUNCTION",
+    "JOBS",
+    "OPERATE",
+    "WORK"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FUNCTION",
+    "OPERATE",
+    "RUN",
+    "WORK"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BLONDE",
+    "MILK",
+    "ROSE",
+    "STRAWBERRY"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLONDE",
+    "EDGE",
+    "MILK",
+    "ROSE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BLONDE",
+    "EDGE",
+    "MARS",
+    "ROSE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

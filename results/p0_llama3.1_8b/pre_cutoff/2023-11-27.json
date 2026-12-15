@@ -1,0 +1,69 @@
+{
+ "pid": "2023-11-27",
+ "won": true,
+ "mistakes": 1,
+ "groups_solved": 4,
+ "solved_levels": [
+  3,
+  2,
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GLUE",
+    "GUM",
+    "STICK",
+    "TAPE"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "LIME",
+    "MINT",
+    "RUM",
+    "SODA"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COUNT",
+    "SCAT",
+    "SING",
+    "WHISTLE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COUNT",
+    "GROSS",
+    "SUM",
+    "TOTAL"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HUM",
+    "SCAT",
+    "SING",
+    "WHISTLE"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ]
+}

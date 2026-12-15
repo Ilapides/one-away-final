@@ -1,0 +1,115 @@
+{
+ "pid": "2024-07-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ATTRACTION",
+    "CHEMISTRY",
+    "FIREWORKS",
+    "SPARKS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1097,
+   "q": 0.214,
+   "q_map": 0.2126,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5395,
+   "nodes": 21514
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BAR",
+    "CACHE",
+    "COOKIES",
+    "DINNER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4743,
+   "q": 0.4303,
+   "q_map": 0.4303,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7929
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DINNER",
+    "HISTORY",
+    "LIBERTY",
+    "REVOLUTION"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1516,
+   "q": 0.165,
+   "q_map": 0.165,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2883
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CYCLE",
+    "DINNER",
+    "LAP",
+    "TURN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0722,
+   "q": 0.0464,
+   "q_map": 0.0464,
+   "deviates_from_map": false,
+   "n_alive": 3645,
+   "trunc_mass": 1.0,
+   "nodes": 612
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CYCLE",
+    "LAP",
+    "REVOLUTION",
+    "TURN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1221,
+   "q": 0.0308,
+   "q_map": 0.0308,
+   "deviates_from_map": false,
+   "n_alive": 810,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CACHE",
+    "DINNER",
+    "HISTORY",
+    "TINKER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2526,
+   "q": 0.2526,
+   "q_map": 0.2526,
+   "deviates_from_map": false,
+   "n_alive": 15,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.397
+}

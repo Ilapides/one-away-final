@@ -1,0 +1,49 @@
+{
+ "pid": "2024-06-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HOOK",
+    "LINE",
+    "ROD",
+    "SINKER"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOLT",
+    "NUT",
+    "ROD",
+    "SCREW"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOLT",
+    "BUG",
+    "FLY",
+    "STRIKE"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words BOLT, BUG, FLY, and STRIKE are all related to insects or insect-related words, which is a connection that fits with the previous 'one away' guess.\",\n  \"group\": [\"BOLT\", \"BUG\", \"FLY\", \"STRIKE\"]\n}"
+  }
+ ]
+}

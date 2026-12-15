@@ -1,0 +1,78 @@
+{
+ "pid": "2024-01-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HELLO",
+    "LIST",
+    "SCOOP",
+    "WORD"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0317,
+   "q": 0.0649,
+   "q_map": 0.0609,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.3777,
+   "nodes": 22987
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CANT",
+    "DUPE",
+    "FOOL",
+    "TRICK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0642,
+   "q": 0.0209,
+   "q_map": 0.0209,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.3631,
+   "nodes": 7098
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "LEAN",
+    "SCOOP",
+    "SKINNY",
+    "SLOPE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0755,
+   "q": 0.0115,
+   "q_map": 0.0075,
+   "deviates_from_map": true,
+   "n_alive": 235200,
+   "trunc_mass": 0.6426,
+   "nodes": 1594
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOOB",
+    "CANT",
+    "DUPE",
+    "TRICK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1089,
+   "q": 0.0018,
+   "q_map": 0.0009,
+   "deviates_from_map": true,
+   "n_alive": 197640,
+   "trunc_mass": 0.6109,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.729
+}

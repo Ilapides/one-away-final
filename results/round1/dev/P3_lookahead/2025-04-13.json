@@ -1,0 +1,97 @@
+{
+ "pid": "2025-04-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ELDER",
+    "GOTHIC",
+    "ROMAN",
+    "SANS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1531,
+   "q": 0.535,
+   "q_map": 0.5316,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8239,
+   "nodes": 18447
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ELDER",
+    "GOTHIC",
+    "LOGAN",
+    "ROMAN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2298,
+   "q": 0.6105,
+   "q_map": 0.6062,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.955,
+   "nodes": 6274
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ABSENT",
+    "EXCUSED",
+    "LATE",
+    "PRESENT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8435,
+   "q": 0.6542,
+   "q_map": 0.6542,
+   "deviates_from_map": false,
+   "n_alive": 190575,
+   "trunc_mass": 0.9708,
+   "nodes": 1538
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CAPER",
+    "PINCH",
+    "POCKET",
+    "SWIPE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6621,
+   "q": 0.7456,
+   "q_map": 0.7346,
+   "deviates_from_map": true,
+   "n_alive": 735,
+   "trunc_mass": 1.0,
+   "nodes": 584
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ELDER",
+    "GOOSE",
+    "LOGAN",
+    "NICK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.526,
+   "q": 0.4456,
+   "q_map": 0.4456,
+   "deviates_from_map": false,
+   "n_alive": 204,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.872
+}

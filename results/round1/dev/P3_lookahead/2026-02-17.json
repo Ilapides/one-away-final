@@ -1,0 +1,78 @@
+{
+ "pid": "2026-02-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUSTLE",
+    "DART",
+    "FLIP",
+    "ZIP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.084,
+   "q": 0.1984,
+   "q_map": 0.1972,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6954,
+   "nodes": 16628
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUSTLE",
+    "MISSUS",
+    "OYSTER",
+    "SPEED"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0858,
+   "q": 0.134,
+   "q_map": 0.1303,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.6632,
+   "nodes": 6170
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOMBAY",
+    "HOISIN",
+    "PLUM",
+    "SOY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4947,
+   "q": 0.0515,
+   "q_map": 0.0515,
+   "deviates_from_map": false,
+   "n_alive": 2081835,
+   "trunc_mass": 0.5899,
+   "nodes": 1519
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOMBAY",
+    "HOISIN",
+    "OYSTER",
+    "SOY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1783,
+   "q": 0.0038,
+   "q_map": 0.0038,
+   "deviates_from_map": false,
+   "n_alive": 197640,
+   "trunc_mass": 0.6186,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.234
+}

@@ -1,0 +1,74 @@
+{
+ "pid": "2024-09-25",
+ "won": true,
+ "mistakes": 1,
+ "groups_solved": 4,
+ "solved_levels": [
+  2,
+  1,
+  0,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BROIL",
+    "CHEESESTEAK",
+    "SPROUTS",
+    "WINGS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7934,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DROP CLOTH",
+    "PAINT",
+    "ROLLER",
+    "TAPE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4821,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HAT TRICK",
+    "HOME RUN",
+    "TRIFECTA",
+    "TRIPLE CROWN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4364,
+   "n_alive": 35
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HAT TRICK",
+    "THREEPEAT",
+    "TRIFECTA",
+    "TRIPLE CROWN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7678,
+   "n_alive": 16
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DEMOLITION",
+    "HOME RUN",
+    "KENTUCKY",
+    "SOAP BOX"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.259
+}

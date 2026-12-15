@@ -1,0 +1,72 @@
+{
+ "pid": "2024-07-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "LAUNDROMAT",
+    "POST OFFICE",
+    "SCHOOL",
+    "SUPERMARKET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3191,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BANK",
+    "LAUNDROMAT",
+    "POST OFFICE",
+    "SUPERMARKET"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1828,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BIDE",
+    "HAMPER",
+    "INHIBIT",
+    "PRIDE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.076,
+   "n_alive": 5775
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BIDE",
+    "NIX",
+    "PACK",
+    "PRIDE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.051,
+   "n_alive": 4620
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHECK",
+    "CURB",
+    "NIX",
+    "PRIDE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0589,
+   "n_alive": 3665
+  }
+ ],
+ "seconds": 0.218
+}

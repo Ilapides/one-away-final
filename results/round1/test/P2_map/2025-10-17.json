@@ -1,0 +1,74 @@
+{
+ "pid": "2025-10-17",
+ "won": true,
+ "mistakes": 1,
+ "groups_solved": 4,
+ "solved_levels": [
+  3,
+  2,
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BEAUFORT SCALE",
+    "DEWPOINT",
+    "HEAT INDEX",
+    "WIND CHILL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.9439,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHICKEN LITTLE",
+    "JACK",
+    "THUMBELINA",
+    "TOM THUMB"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4786,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CLICKER",
+    "KEY RING",
+    "LASER POINTER",
+    "MAGNET"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3109,
+   "n_alive": 35
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CLICKER",
+    "LASER POINTER",
+    "PROJECTOR",
+    "SLIDES"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6676,
+   "n_alive": 18
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FIGURINE",
+    "KEY RING",
+    "MAGNET",
+    "POSTCARD"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.203
+}

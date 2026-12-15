@@ -1,0 +1,97 @@
+{
+ "pid": "2025-08-07",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLICK",
+    "POKE",
+    "PUNCH",
+    "SCROLL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2047,
+   "q": 0.1855,
+   "q_map": 0.1855,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5983,
+   "nodes": 22658
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLICK",
+    "DRAG",
+    "HOVER",
+    "SCROLL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0909,
+   "q": 0.0843,
+   "q_map": 0.0843,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.3964,
+   "nodes": 7165
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BORG",
+    "ELF",
+    "KING",
+    "VULCAN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0923,
+   "q": 0.2332,
+   "q_map": 0.2241,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 2890
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BATMAN",
+    "DEVIL",
+    "ELF",
+    "SINNER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0699,
+   "q": 0.0987,
+   "q_map": 0.0911,
+   "deviates_from_map": true,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 612
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DEVIL",
+    "ELF",
+    "SINNER",
+    "VULCAN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3451,
+   "q": 0.1682,
+   "q_map": 0.1682,
+   "deviates_from_map": false,
+   "n_alive": 945,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 3.386
+}

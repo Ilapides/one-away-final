@@ -1,0 +1,97 @@
+{
+ "pid": "2026-03-30",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ERSATZ",
+    "FAUX",
+    "FRITZ",
+    "FUTZ"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2852,
+   "q": 0.4062,
+   "q_map": 0.4052,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7229,
+   "nodes": 20372
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AVIS",
+    "BUDGET",
+    "DOLLAR",
+    "HERTZ"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2181,
+   "q": 0.119,
+   "q_map": 0.119,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.5017,
+   "nodes": 7021
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FRITZ",
+    "FUTZ",
+    "TINKER",
+    "TOY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0542,
+   "q": 0.2146,
+   "q_map": 0.196,
+   "deviates_from_map": true,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2879
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FRITZ",
+    "FUTZ",
+    "TOY",
+    "YUTZ"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2646,
+   "q": 0.2624,
+   "q_map": 0.2624,
+   "deviates_from_map": false,
+   "n_alive": 920,
+   "trunc_mass": 1.0,
+   "nodes": 517
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ERSATZ",
+    "FUTZ",
+    "TINKER",
+    "TOY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1871,
+   "q": 0.0449,
+   "q_map": 0.0449,
+   "deviates_from_map": false,
+   "n_alive": 615,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 3.105
+}

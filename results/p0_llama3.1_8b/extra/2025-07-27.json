@@ -1,0 +1,58 @@
+{
+ "pid": "2025-07-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "EASY",
+    "ELEMENTARY",
+    "NO SWEAT",
+    "PRIMARY"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLOCK PARTY",
+    "FESTIVAL",
+    "PICNIC",
+    "TAILGATE"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The solved groups are all related to outdoor events or celebrations, so I'll look for words that fit this theme. The word 'HALLOWEEN' seems like a strong candidate for this group.\",\n  \"group\": [\"HALLOWEEN\", \"BLOCK PARTY\", \"PICNIC\", \"TAILGATE\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The solved groups are all related to outdoor events or celebrations, so I'll look for words that fit this theme. The word 'HALLOWEEN' seems like a strong candidate for this group.\",\n  \"group\": [\"HALLOWEEN\", \"BLOCK PARTY\", \"PICNIC\", \"TAILGATE\"]\n}"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHILD\u2019S PLAY",
+    "CON GAME",
+    "MAGIC SHOW",
+    "PIECE OF CAKE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

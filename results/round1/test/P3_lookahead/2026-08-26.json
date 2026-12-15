@@ -1,0 +1,78 @@
+{
+ "pid": "2026-08-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GIFT",
+    "SIGNATURE",
+    "STRENGTH",
+    "TALENT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5042,
+   "q": 0.5689,
+   "q_map": 0.562,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8298,
+   "nodes": 18326
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FORTE",
+    "LARGO",
+    "PIANO",
+    "PRESTO"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.682,
+   "q": 0.4064,
+   "q_map": 0.4064,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.9139,
+   "nodes": 6307
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHAIN",
+    "LIME",
+    "PARK",
+    "PHOSPHORUS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0691,
+   "q": 0.0167,
+   "q_map": 0.0122,
+   "deviates_from_map": true,
+   "n_alive": 235200,
+   "trunc_mass": 0.6578,
+   "nodes": 1613
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHAIN",
+    "GIFT",
+    "STRENGTH",
+    "TALENT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.152,
+   "q": 0.0021,
+   "q_map": 0.0021,
+   "deviates_from_map": false,
+   "n_alive": 202464,
+   "trunc_mass": 0.6518,
+   "nodes": 156
+  }
+ ],
+ "seconds": 2.648
+}

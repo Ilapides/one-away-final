@@ -1,0 +1,50 @@
+{
+ "pid": "2026-08-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHOKED UP",
+    "EMOTIONAL",
+    "OVERCOME",
+    "SPUNK"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ASH",
+    "MISTY",
+    "SLATE",
+    "WRAP"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ASH",
+    "DOVE",
+    "ELECTRIC EEL",
+    "PIKACHU"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DOVE",
+    "ELECTRIC EEL",
+    "NEMO",
+    "PIKACHU"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

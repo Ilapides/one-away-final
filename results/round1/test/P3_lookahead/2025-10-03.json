@@ -1,0 +1,97 @@
+{
+ "pid": "2025-10-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "EDITOR",
+    "EDUCATION",
+    "MEMORY",
+    "PAST TENSE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1797,
+   "q": 0.3665,
+   "q_map": 0.3622,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7768,
+   "nodes": 17734
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CABARET",
+    "EDDY",
+    "EDELWEISS",
+    "MAMMA MIA"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1942,
+   "q": 0.2952,
+   "q_map": 0.2942,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.9015,
+   "nodes": 6523
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CABARET",
+    "EDDY",
+    "EDWARD",
+    "MAMMA MIA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.235,
+   "q": 0.1763,
+   "q_map": 0.1762,
+   "deviates_from_map": true,
+   "n_alive": 40880,
+   "trunc_mass": 0.9922,
+   "nodes": 1532
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BORDER",
+    "EDGE",
+    "EXTREMITY",
+    "LIMIT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7215,
+   "q": 0.1449,
+   "q_map": 0.1449,
+   "deviates_from_map": false,
+   "n_alive": 27300,
+   "trunc_mass": 0.9957,
+   "nodes": 156
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "EDITOR",
+    "EDUCATION",
+    "FOOTBALL",
+    "PAST TENSE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2683,
+   "q": 0.2,
+   "q_map": 0.2,
+   "deviates_from_map": false,
+   "n_alive": 204,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.439
+}

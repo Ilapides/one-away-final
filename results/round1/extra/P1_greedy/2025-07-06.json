@@ -1,0 +1,73 @@
+{
+ "pid": "2025-07-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CERAMICS",
+    "CHINA",
+    "POTTERY",
+    "WARE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CRUMB",
+    "GRAIN",
+    "MORSEL",
+    "SHRED"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DISNEY",
+    "DRE",
+    "PRUSSIAN",
+    "SEUSS"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DISNEY",
+    "DRE",
+    "EVIL",
+    "SEUSS"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CRYPTO",
+    "DECAF",
+    "EVIL",
+    "PRUSSIAN"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CRYPTO",
+    "DISNEY",
+    "PRUSSIAN",
+    "SEUSS"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

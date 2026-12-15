@@ -1,0 +1,115 @@
+{
+ "pid": "2024-12-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "APPLE OF DISCORD",
+    "GOLDEN FLEECE",
+    "HORNETS\u2019 NEST",
+    "PANDORA\u2019S BOX"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2446,
+   "q": 0.1612,
+   "q_map": 0.1612,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5602,
+   "nodes": 22032
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AEGIS",
+    "APPLE OF DISCORD",
+    "GOLDEN FLEECE",
+    "PANDORA\u2019S BOX"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3218,
+   "q": 0.1312,
+   "q_map": 0.1312,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.8219,
+   "nodes": 6665
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CAN",
+    "HORNETS\u2019 NEST",
+    "MINEFIELD",
+    "TIRES"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1609,
+   "q": 0.2665,
+   "q_map": 0.2618,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 2845
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "EASY",
+    "NO SWEAT",
+    "PIECE OF CAKE",
+    "SURE THING"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3194,
+   "q": 0.3589,
+   "q_map": 0.3589,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 556
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HABIT",
+    "HERSHEY",
+    "HISTAMINE",
+    "HORNETS\u2019 NEST"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3034,
+   "q": 0.8064,
+   "q_map": 0.8064,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "HABIT",
+    "HORNETS\u2019 NEST",
+    "MINEFIELD",
+    "TIRES"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6977,
+   "q": 0.6977,
+   "q_map": 0.6977,
+   "deviates_from_map": false,
+   "n_alive": 9,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.694
+}

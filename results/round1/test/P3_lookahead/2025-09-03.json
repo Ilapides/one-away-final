@@ -1,0 +1,128 @@
+{
+ "pid": "2025-09-03",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  2,
+  0,
+  3,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ALF",
+    "MTV",
+    "NES",
+    "VHS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4597,
+   "q": 0.2172,
+   "q_map": 0.2172,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6827,
+   "nodes": 19575
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BIRTH",
+    "DAWN",
+    "GENESIS",
+    "START"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0911,
+   "q": 0.2654,
+   "q_map": 0.2601,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8474
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOND",
+    "DAY",
+    "FUSE",
+    "WED"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0802,
+   "q": 0.8761,
+   "q_map": 0.8759,
+   "deviates_from_map": true,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 1740
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COMBINE",
+    "FLOWER",
+    "FUSE",
+    "POLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4058,
+   "q": 0.9268,
+   "q_map": 0.9268,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DAY",
+    "FLOWER",
+    "FUSE",
+    "WED"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4764,
+   "q": 0.8581,
+   "q_map": 0.8581,
+   "deviates_from_map": false,
+   "n_alive": 9,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "DAY",
+    "FLOWER",
+    "FLY",
+    "POLE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4288,
+   "q": 0.4288,
+   "q_map": 0.4288,
+   "deviates_from_map": false,
+   "n_alive": 4,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "BOND",
+    "COMBINE",
+    "FUSE",
+    "WED"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 2.31
+}

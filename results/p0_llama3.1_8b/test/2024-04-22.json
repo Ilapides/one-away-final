@@ -1,0 +1,70 @@
+{
+ "pid": "2024-04-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FUZZ",
+    "KITTY",
+    "SCRUFF",
+    "WHISKERS"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUD",
+    "CHUM",
+    "MATE",
+    "PAL"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COLD",
+    "DANK",
+    "DARK",
+    "MUSTY"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FUND",
+    "POOL",
+    "POT",
+    "SHADOW"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the remaining words, I'm looking for a connection related to darkness or shadows, as SHADOW and DARK are already in the solved groups, and FUND and POT can be related to darkness or shadows.\",\n  \"group\": [\"SHADOW\", \"DARK\", \"FUND\", \"POT\"]\n}"
+  },
+  {
+   "turn": 5,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words FUND, POOL, POT, and SHADOW all seem to be related to concepts that can be found in a yard or a garden, but a more specific connection is that they can all be found in a garden or yard in a specific location.\",\n  \"group\": [\"FUND\", \"POOL\", \"POT\", \"SHADOW\"]\n}"
+  }
+ ]
+}

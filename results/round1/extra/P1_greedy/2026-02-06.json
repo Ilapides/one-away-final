@@ -1,0 +1,62 @@
+{
+ "pid": "2026-02-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DRAGON",
+    "HORSE",
+    "TIGER",
+    "YEOH"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUTTER",
+    "CUP",
+    "LID",
+    "STIRRER"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DRAGON",
+    "HORSE",
+    "STIRRER",
+    "TIGER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CUP",
+    "LID",
+    "STIRRER",
+    "STRAW"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHOW",
+    "DRAGON",
+    "HORSE",
+    "TIGER"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,72 @@
+{
+ "pid": "2025-01-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CALM",
+    "MUTE",
+    "QUIET",
+    "SLEEPY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2024,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CALM",
+    "MUTE",
+    "QUIET",
+    "VOLUME"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2623,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CALM",
+    "MUTE",
+    "SLEEPY",
+    "SLOW"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.452,
+   "n_alive": 190575
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CALM",
+    "QUIET",
+    "SLEEPY",
+    "SLOW"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7867,
+   "n_alive": 69300
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GROSS",
+    "HOME",
+    "KETTLE",
+    "OIL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0895,
+   "n_alive": 5775
+  }
+ ],
+ "seconds": 0.2
+}

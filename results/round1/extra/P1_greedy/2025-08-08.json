@@ -1,0 +1,50 @@
+{
+ "pid": "2025-08-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DOODLE",
+    "DRAW",
+    "PAINT",
+    "PRESENT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CONFER",
+    "DEGREE",
+    "GRANT",
+    "PRESENT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CONFER",
+    "DOODLE",
+    "DRAW",
+    "PAINT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DOODLE",
+    "DRAW",
+    "PAINT",
+    "SQUARE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

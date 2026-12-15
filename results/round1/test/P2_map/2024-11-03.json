@@ -1,0 +1,58 @@
+{
+ "pid": "2024-11-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HEARING",
+    "LISTENING",
+    "SENSE",
+    "TOUCHING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1851,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HEARING",
+    "LISTENING",
+    "MOVING",
+    "PROCEEDING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0644,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "IMPRESSION",
+    "INQUIRY",
+    "PROCEEDING",
+    "TRIAL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.059,
+   "n_alive": 2091075
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHAIR",
+    "INQUIRY",
+    "PROCEEDING",
+    "TRIAL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2107,
+   "n_alive": 218645
+  }
+ ],
+ "seconds": 0.51
+}

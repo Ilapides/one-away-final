@@ -1,0 +1,49 @@
+{
+ "pid": "2024-11-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CARP",
+    "CRAB",
+    "SCALES",
+    "SPEAR"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BELLYACHE",
+    "CLOVE",
+    "GRUMBLE",
+    "STALK"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ROBE",
+    "SCALES",
+    "SPEED",
+    "STORAGE"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words ROBE, SCALES, SPEED, and STORAGE all relate to a wedding, with ROBE being a type of wedding attire, SCALES being a type of wedding cake decoration, SPEED being a type of wedding vehicle, and STORAGE being a type of wedding favor.\",\n  \"group\": [\"ROBE\", \"SCALES\", \"SPEED\", \""
+  }
+ ]
+}

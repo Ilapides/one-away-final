@@ -1,0 +1,72 @@
+{
+ "pid": "2024-03-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "EDGE",
+    "HAW",
+    "PLEAT",
+    "SEAM"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1339,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CURE",
+    "DRY",
+    "FREEZE",
+    "SPICE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0551,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CAN",
+    "CURE",
+    "DRY",
+    "FREEZE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1975,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BITE",
+    "DART",
+    "PUNCH",
+    "SPICE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0783,
+   "n_alive": 4620
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BITE",
+    "DART",
+    "HAW",
+    "PUNCH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1688,
+   "n_alive": 768
+  }
+ ],
+ "seconds": 0.308
+}

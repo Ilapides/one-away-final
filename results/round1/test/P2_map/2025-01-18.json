@@ -1,0 +1,72 @@
+{
+ "pid": "2025-01-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DRIVE",
+    "IMPULSE",
+    "SPUR",
+    "URGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4607,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DRIVE",
+    "IMPULSE",
+    "TIDE",
+    "URGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4311,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ALBUM",
+    "ARTIST",
+    "LABEL",
+    "TRACK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2492,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "IMPULSE",
+    "SPUR",
+    "TIDE",
+    "URGE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2133,
+   "n_alive": 350
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DRIVE",
+    "IMPULSE",
+    "PAGE",
+    "URGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.424,
+   "n_alive": 245
+  }
+ ],
+ "seconds": 0.202
+}

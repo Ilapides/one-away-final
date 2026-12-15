@@ -1,0 +1,50 @@
+{
+ "pid": "2024-03-30",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GASPS",
+    "HUFFS",
+    "PUFFS",
+    "SMOKES"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BINDS",
+    "MITTENS",
+    "PANTS",
+    "WHISKERS"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GASPS",
+    "RAINDROPS",
+    "SMOKES",
+    "SPOTS"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BINDS",
+    "MITTENS",
+    "PANTS",
+    "SPOTS"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

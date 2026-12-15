@@ -1,0 +1,53 @@
+{
+ "pid": "2025-09-07",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ARABESQUE",
+    "ARIAL",
+    "AURORA",
+    "VERDANA"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AERIAL",
+    "ARABESQUE",
+    "ARIAL",
+    "ARIEL"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ARIAL",
+    "AURORA",
+    "GEORGIA",
+    "VERDANA"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AERIAL",
+    "AREAL",
+    "ARIAL",
+    "ARIEL"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

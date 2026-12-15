@@ -1,0 +1,128 @@
+{
+ "pid": "2024-01-18",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  2,
+  0,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MAIN",
+    "PARAMOUNT",
+    "PRIME",
+    "SUPREME"
+   ],
+   "feedback": "correct",
+   "marginal": 0.661,
+   "q": 0.6577,
+   "q_map": 0.6509,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.969,
+   "nodes": 16467
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHAIN",
+    "COVER",
+    "POSTURE",
+    "STRUT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4182,
+   "q": 0.7894,
+   "q_map": 0.7881,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7275
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BLUE",
+    "GREEN",
+    "WHITE",
+    "YELLOW"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6931,
+   "q": 0.286,
+   "q_map": 0.286,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2838
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "LOVE",
+    "POSTURE",
+    "SCARLET",
+    "STRUT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0556,
+   "q": 0.3889,
+   "q_map": 0.3889,
+   "deviates_from_map": false,
+   "n_alive": 18,
+   "trunc_mass": 1.0,
+   "nodes": 582
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "COVER",
+    "PEACOCK",
+    "SCARLET",
+    "STRUT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1111,
+   "q": 0.3333,
+   "q_map": 0.2222,
+   "deviates_from_map": true,
+   "n_alive": 9,
+   "trunc_mass": 1.0,
+   "nodes": 23
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "GRANDSTAND",
+    "PEACOCK",
+    "POSTURE",
+    "STRUT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.25,
+   "q": 0.25,
+   "q_map": 0.25,
+   "deviates_from_map": false,
+   "n_alive": 4,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "CHAIN",
+    "COVER",
+    "LOVE",
+    "SCARLET"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 2.265
+}

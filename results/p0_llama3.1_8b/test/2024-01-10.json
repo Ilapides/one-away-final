@@ -1,0 +1,58 @@
+{
+ "pid": "2024-01-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHARM",
+    "CURSE",
+    "HEX",
+    "SPELL"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The connection between the words is related to magic or supernatural concepts, which is consistent with the solved groups.\",\n  \"group\": [\"HEX\", \"POKER\", \"CURSE\", \"CHARM\"]\n}"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CARDS",
+    "CHIPS",
+    "DICE",
+    "POKER"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GRATE",
+    "MELT",
+    "SHRED",
+    "SLICE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words LOG, FLUE, GRATE, and CHIMNEY are all related to parts of a fireplace or heating system.\",\n  \"group\": [\"LOG\", \"FLUE\", \"GRATE\", \"CHIMNEY\"]\n}"
+  }
+ ]
+}

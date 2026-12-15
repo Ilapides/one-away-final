@@ -1,0 +1,62 @@
+{
+ "pid": "2025-10-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "POT",
+    "ROCK",
+    "SEED",
+    "SOIL"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "POT",
+    "SEED",
+    "SOIL",
+    "WATER"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GETAWAY",
+    "HOLIDAY",
+    "MUSIC",
+    "SPORTS"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUMPER",
+    "FLOOR",
+    "ROCK",
+    "SHOCK"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHERISH",
+    "FROZEN",
+    "HOLIDAY",
+    "SHOCK"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

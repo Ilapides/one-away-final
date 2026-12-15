@@ -1,0 +1,45 @@
+{
+ "run": "A_swap_after_one_away",
+ "n_puzzles": 100,
+ "recall": {
+  "all": 0.75,
+  "purple": 0.55
+ },
+ "best-guess": {
+  "win": 0.34,
+  "groups_solved": 1.94,
+  "diff_vs_baseline": {
+   "diff": 0.01,
+   "lo": -0.02,
+   "hi": 0.05
+  }
+ },
+ "look-ahead": {
+  "win": 0.31,
+  "groups_solved": 1.9,
+  "diff_vs_baseline": {
+   "diff": -0.03,
+   "lo": -0.07,
+   "hi": 0.01
+  }
+ },
+ "passes_inclusion_rule": true,
+ "fallback_probability_eps": 0.000709675616775167,
+ "note": "Non-candidates normally get one flat probability eps; A replaces it with the scorer's own estimate for the 3-of-4 swaps of a one-away guess. Recall at the start of the game is unchanged.",
+ "one_away_feedbacks": {
+  "best-guess": 191,
+  "look-ahead": 197
+ },
+ "swap_stats": {
+  "best-guess": {
+   "swaps_added": 3290,
+   "true_swap_added": 25
+  },
+  "look-ahead": {
+   "swaps_added": 3681,
+   "true_swap_added": 31
+  }
+ },
+ "gpu_seconds": 0,
+ "model_calls": 0
+}

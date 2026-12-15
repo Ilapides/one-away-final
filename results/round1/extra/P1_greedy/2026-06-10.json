@@ -1,0 +1,50 @@
+{
+ "pid": "2026-06-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "LINE",
+    "MANNER",
+    "METHOD",
+    "WAY"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CRUST",
+    "LINE",
+    "SCUM",
+    "SKIN"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "LINE",
+    "PAGE",
+    "WAY",
+    "WINGS"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "LINE",
+    "PAGE",
+    "WAY",
+    "WORD"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,97 @@
+{
+ "pid": "2026-02-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRUCE",
+    "BUMP",
+    "KNOCK",
+    "SPIKE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1374,
+   "q": 0.1558,
+   "q_map": 0.1545,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5277,
+   "nodes": 21907
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AMERICAN FLAG",
+    "APPLE PIE",
+    "BALD EAGLE",
+    "BASEBALL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1214,
+   "q": 0.0468,
+   "q_map": 0.0468,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.3088,
+   "nodes": 7016
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRUCE",
+    "CHRISTOPHER",
+    "KNOCK",
+    "RAM"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0598,
+   "q": 0.1042,
+   "q_map": 0.1042,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2894
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ANG",
+    "OCEAN",
+    "RAM",
+    "SKY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.053,
+   "q": 0.0541,
+   "q_map": 0.0472,
+   "deviates_from_map": true,
+   "n_alive": 3665,
+   "trunc_mass": 1.0,
+   "nodes": 612
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ANG",
+    "BUMP",
+    "RAM",
+    "SPIKE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0594,
+   "q": 0.0121,
+   "q_map": 0.0116,
+   "deviates_from_map": true,
+   "n_alive": 3003,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.91
+}

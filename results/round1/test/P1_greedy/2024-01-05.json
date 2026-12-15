@@ -1,0 +1,62 @@
+{
+ "pid": "2024-01-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HEIGHT",
+    "MAX",
+    "PEAK",
+    "TOP"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DOZEN",
+    "PAIR",
+    "SCORE",
+    "TEN"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GROSS",
+    "KISS",
+    "SCORE",
+    "TEASE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "KID",
+    "KISS",
+    "PAIR",
+    "TEASE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ADULT",
+    "KID",
+    "KISS",
+    "RIB"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.001
+}

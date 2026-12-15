@@ -1,0 +1,53 @@
+{
+ "pid": "2024-01-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "EAR",
+    "HEAD",
+    "NOSE",
+    "STALK"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "EAR",
+    "HEAD",
+    "NOSE",
+    "SEAL"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BULB",
+    "CANDLE",
+    "CRAYON",
+    "HOSE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "EAR",
+    "HEAD",
+    "NOSE",
+    "ROB"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "pid": "2026-01-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRUTAL",
+    "EXTREME",
+    "REAL",
+    "VERY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1802,
+   "q": 0.0839,
+   "q_map": 0.0839,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.3682,
+   "nodes": 21276
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COMMENT",
+    "END",
+    "LURK",
+    "MANNER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0154,
+   "q": 0.0231,
+   "q_map": 0.0187,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.2309,
+   "nodes": 7177
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRUTAL",
+    "EXTREME",
+    "MANNER",
+    "OPPOSITE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0202,
+   "q": 0.0097,
+   "q_map": 0.006,
+   "deviates_from_map": true,
+   "n_alive": 2104830,
+   "trunc_mass": 0.2334,
+   "nodes": 1618
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "EXTREME",
+    "MANNER",
+    "POLE",
+    "VOLT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0192,
+   "q": 0.0044,
+   "q_map": 0.0003,
+   "deviates_from_map": true,
+   "n_alive": 1868055,
+   "trunc_mass": 0.2372,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.132
+}

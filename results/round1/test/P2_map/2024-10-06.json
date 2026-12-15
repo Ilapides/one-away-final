@@ -1,0 +1,85 @@
+{
+ "pid": "2024-10-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FLEE",
+    "LEAVE",
+    "RETREAT",
+    "WITHDRAW"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4284,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GOAT",
+    "PURR",
+    "SCRATCH",
+    "SHED"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1113,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "KNEAD",
+    "PURR",
+    "SCRATCH",
+    "SHED"
+   ],
+   "feedback": "correct",
+   "marginal": 0.208,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ABOUT",
+    "CONTACT",
+    "LOGIN",
+    "STRING"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1397,
+   "n_alive": 35
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CONTACT",
+    "COTTAGE",
+    "LOGIN",
+    "STRING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2668,
+   "n_alive": 16
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "ABOUT",
+    "CONTACT",
+    "GOAT",
+    "STRING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1111,
+   "n_alive": 9
+  }
+ ],
+ "seconds": 0.201
+}

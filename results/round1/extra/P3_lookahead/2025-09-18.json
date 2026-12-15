@@ -1,0 +1,78 @@
+{
+ "pid": "2025-09-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "N.F.L.",
+    "NASA",
+    "NOAA",
+    "SUBARU"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1383,
+   "q": 0.287,
+   "q_map": 0.2849,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8484,
+   "nodes": 18259
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "NASA",
+    "NOAA",
+    "PARAMOUNT",
+    "SUBARU"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4595,
+   "q": 0.3148,
+   "q_map": 0.3138,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.9597,
+   "nodes": 5744
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ABLE",
+    "EAGER",
+    "READY",
+    "WILLING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.748,
+   "q": 0.2598,
+   "q_map": 0.2598,
+   "deviates_from_map": false,
+   "n_alive": 80850,
+   "trunc_mass": 0.9844,
+   "nodes": 1326
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "N.F.L.",
+    "NASA",
+    "NOAA",
+    "PARAMOUNT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.7374,
+   "q": 0.0296,
+   "q_map": 0.0296,
+   "deviates_from_map": false,
+   "n_alive": 68040,
+   "trunc_mass": 0.935,
+   "nodes": 89
+  }
+ ],
+ "seconds": 2.413
+}

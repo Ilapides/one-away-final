@@ -1,0 +1,62 @@
+{
+ "pid": "2024-09-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AMBASSADOR",
+    "INFLUENCER",
+    "MODEL",
+    "STREAMER"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BALLOON",
+    "CHARTER",
+    "CONFETTI",
+    "GARLAND"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CREATIVE",
+    "NOVEL",
+    "ORIGINAL",
+    "RESERVE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CREATIVE",
+    "FRESH",
+    "ORIGINAL",
+    "RESERVE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the solved groups and the remaining words, I'm looking for a group that shares a connection with one of the solved groups, possibly related to online or social media concepts.\",\n  \"group\": [\"STREAMER\", \"MODEL\", \"AMBASSADOR\", \"INFLUENCER\"]\n}"
+  }
+ ]
+}

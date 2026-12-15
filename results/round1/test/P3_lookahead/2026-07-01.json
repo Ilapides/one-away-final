@@ -1,0 +1,97 @@
+{
+ "pid": "2026-07-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHICAGO",
+    "FARGO",
+    "INDIANAPOLIS",
+    "LONG ISLAND"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2676,
+   "q": 0.2469,
+   "q_map": 0.2469,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7042,
+   "nodes": 21298
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHICAGO",
+    "FARGO",
+    "LIMERICK",
+    "MUNICH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0571,
+   "q": 0.0571,
+   "q_map": 0.0506,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.6223,
+   "nodes": 7043
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CASABLANCA",
+    "CHICAGO",
+    "FARGO",
+    "MUNICH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2524,
+   "q": 0.0529,
+   "q_map": 0.0529,
+   "deviates_from_map": false,
+   "n_alive": 247800,
+   "trunc_mass": 0.874,
+   "nodes": 1591
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "INDIANAPOLIS",
+    "LIMERICK",
+    "LONG ISLAND",
+    "MOSCOW"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1081,
+   "q": 0.1324,
+   "q_map": 0.1078,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 612
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHINA",
+    "CUBA",
+    "GUINEA-BISSAU",
+    "NIGERIA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2478,
+   "q": 0.0598,
+   "q_map": 0.0598,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 4.268
+}

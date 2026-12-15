@@ -1,0 +1,97 @@
+{
+ "pid": "2025-04-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BROWSER",
+    "KEYBOARD",
+    "REGISTER",
+    "SCANNER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.415,
+   "q": 0.652,
+   "q_map": 0.6483,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9333,
+   "nodes": 16566
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BEACH",
+    "SCALE",
+    "SUNDAY",
+    "TREE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4158,
+   "q": 0.4676,
+   "q_map": 0.4641,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.7994,
+   "nodes": 6267
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ANNOUNCEMENT",
+    "BULLETIN",
+    "NOTICE",
+    "POSTER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6232,
+   "q": 0.1885,
+   "q_map": 0.1885,
+   "deviates_from_map": false,
+   "n_alive": 235200,
+   "trunc_mass": 0.9041,
+   "nodes": 1533
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BEACH",
+    "SCALE",
+    "SODA CAN",
+    "TREE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4062,
+   "q": 0.2641,
+   "q_map": 0.2641,
+   "deviates_from_map": false,
+   "n_alive": 768,
+   "trunc_mass": 1.0,
+   "nodes": 567
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BROWSER",
+    "SCALE",
+    "SUNDAY",
+    "TREE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2002,
+   "q": 0.0423,
+   "q_map": 0.0423,
+   "deviates_from_map": false,
+   "n_alive": 522,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.699
+}

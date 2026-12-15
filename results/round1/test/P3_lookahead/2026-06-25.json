@@ -1,0 +1,111 @@
+{
+ "pid": "2026-06-25",
+ "won": true,
+ "mistakes": 2,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  2,
+  3,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MICROPHONE",
+    "MONITOR",
+    "PRINTER",
+    "TRACKPAD"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8648,
+   "q": 0.8754,
+   "q_map": 0.868,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.99,
+   "nodes": 14366
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FRANCIUM",
+    "LEAD",
+    "MERCURY",
+    "POLONIUM"
+   ],
+   "feedback": "correct",
+   "marginal": 0.9501,
+   "q": 0.9414,
+   "q_map": 0.9414,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 6458
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CROQUETTE",
+    "DUCTILE",
+    "HOCKEY",
+    "SQUASHED"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0445,
+   "q": 0.9695,
+   "q_map": 0.968,
+   "deviates_from_map": true,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 1744
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COMPACT",
+    "COMPRESSED",
+    "DENSE",
+    "DUCTILE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5182,
+   "q": 0.9829,
+   "q_map": 0.9829,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CRANIUM",
+    "CROQUETTE",
+    "DUCTILE",
+    "HOCKEY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5447,
+   "q": 0.9769,
+   "q_map": 0.9769,
+   "deviates_from_map": false,
+   "n_alive": 6,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "COMPACT",
+    "COMPRESSED",
+    "DENSE",
+    "SQUASHED"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 1.857
+}

@@ -1,0 +1,78 @@
+{
+ "pid": "2023-10-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FUTURE",
+    "PAST",
+    "PERFECT",
+    "PRESENT"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CORN",
+    "COUGH",
+    "DRUMMER",
+    "HEAVENS"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CORN",
+    "COUGH",
+    "LADY",
+    "MAPLE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "LADY",
+    "MERCY",
+    "RING",
+    "SIMPLE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GOODNESS",
+    "HEAVENS",
+    "LORD",
+    "MERCY"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CORN",
+    "COUGH",
+    "MAPLE",
+    "SWAN"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

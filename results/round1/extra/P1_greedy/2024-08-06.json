@@ -1,0 +1,50 @@
+{
+ "pid": "2024-08-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "OBJECT",
+    "PARTICIPANT",
+    "SUBJECT",
+    "VOLUNTEER"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "MATTER",
+    "OBJECT",
+    "PARTICIPANT",
+    "SUBJECT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BULL",
+    "DANDELION",
+    "GUINEA PIG",
+    "SHEEP"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "MIND",
+    "OBJECT",
+    "PARTICIPANT",
+    "SUBJECT"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

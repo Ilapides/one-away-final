@@ -1,0 +1,58 @@
+{
+ "pid": "2024-09-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "EXTRA",
+    "POUND",
+    "WON",
+    "YEN"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 1,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words POUND, WON, and YEN are all units of currency, which suggests that the group is related to currency.\",\n  \"group\": [\"POUND\", \"WON\", \"YEN\", \"DOLLAR\"]\n}"
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words POUND, YEN, and WON are all units of currency, which suggests that the group is related to currency.\",\n  \"group\": [\"POUND\", \"YEN\", \"WON\", \"DOLLAR\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "EXCUSE",
+    "PARDON",
+    "SAVE",
+    "SPARE"
+   ],
+   "feedback": "correct",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BEYOND",
+    "FORE",
+    "OVER",
+    "TOO"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "pid": "2024-11-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CRAWL",
+    "CREEP",
+    "DRAFT",
+    "DRAG"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.7495,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CRAWL",
+    "CREEP",
+    "CURL",
+    "DRAG"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3024,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CREEP",
+    "CURL",
+    "DRAFT",
+    "DRAG"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3153,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUTTERFLY",
+    "CRAWL",
+    "CREEP",
+    "DRAG"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2356,
+   "n_alive": 63525
+  }
+ ],
+ "seconds": 0.216
+}

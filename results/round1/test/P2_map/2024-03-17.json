@@ -1,0 +1,85 @@
+{
+ "pid": "2024-03-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ABSURDITY",
+    "FOLLY",
+    "MADNESS",
+    "NONSENSE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.9127,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHEESE",
+    "FAKE",
+    "GARBAGE",
+    "SKUNK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5572,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHEESE",
+    "GARBAGE",
+    "SIX",
+    "SKUNK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.257,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHEESE",
+    "CUT",
+    "GARBAGE",
+    "SKUNK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4408,
+   "n_alive": 350
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHEESE",
+    "FEET",
+    "GARBAGE",
+    "SKUNK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4735,
+   "n_alive": 210
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "ADVANCE",
+    "FREEZE",
+    "MARCH",
+    "PUSH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2662,
+   "n_alive": 35
+  }
+ ],
+ "seconds": 0.192
+}

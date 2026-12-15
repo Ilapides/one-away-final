@@ -1,0 +1,62 @@
+{
+ "pid": "2026-06-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COLORFUL",
+    "GUMMY",
+    "STICKY",
+    "SUGARY"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GUMMY",
+    "STICKY",
+    "SUGARY",
+    "SUSHI"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "EMPANADA",
+    "FATAYER",
+    "PASTY",
+    "SAMOSA"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GUMMY",
+    "MOAN",
+    "STICKY",
+    "SUGARY"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ARIE",
+    "BELL",
+    "JASMINE",
+    "RAY"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

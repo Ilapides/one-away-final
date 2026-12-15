@@ -1,0 +1,58 @@
+{
+ "pid": "2025-08-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CONFER",
+    "DEGREE",
+    "GRANT",
+    "PRESENT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0951,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DEGREE",
+    "GRANT",
+    "PRESENT",
+    "SPACE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1949,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CONFER",
+    "GRANT",
+    "MARVEL",
+    "PRESENT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2774,
+   "n_alive": 190575
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CONFER",
+    "GRANT",
+    "PRESENT",
+    "TIE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3406,
+   "n_alive": 69300
+  }
+ ],
+ "seconds": 0.219
+}

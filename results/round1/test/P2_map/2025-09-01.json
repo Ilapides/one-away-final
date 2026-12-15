@@ -1,0 +1,85 @@
+{
+ "pid": "2025-09-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DEBUT",
+    "INTRODUCTION",
+    "LAUNCH",
+    "PREMIERE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.9397,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BISHOP",
+    "POPE",
+    "SAINT PATRICK",
+    "SAINT VALENTINE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1891,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "M.L.B. PLAYER",
+    "N.F.L. PLAYER",
+    "SAINT PATRICK",
+    "SAINT VALENTINE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3616,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BURNS",
+    "LORDE",
+    "SAINT PATRICK",
+    "SAINT VALENTINE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1972,
+   "n_alive": 3665
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "MOTHER",
+    "PRESIDENT",
+    "SAINT PATRICK",
+    "SAINT VALENTINE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2971,
+   "n_alive": 2910
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BISHOP",
+    "M.L.B. PLAYER",
+    "N.F.L. PLAYER",
+    "POPE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5449,
+   "n_alive": 35
+  }
+ ],
+ "seconds": 0.206
+}

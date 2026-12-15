@@ -1,0 +1,97 @@
+{
+ "pid": "2026-08-29",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHOPPED",
+    "SHIFT",
+    "TRITONE",
+    "WEDGE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0984,
+   "q": 0.2425,
+   "q_map": 0.2342,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9065,
+   "nodes": 15876
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ESCAPE",
+    "HOUSE",
+    "SPACE",
+    "WEDGE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.156,
+   "q": 0.0868,
+   "q_map": 0.0813,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.8806,
+   "nodes": 6052
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ALTERNATOR",
+    "BATTERY",
+    "ENGINE",
+    "RADIATOR"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7605,
+   "q": 0.0535,
+   "q_map": 0.0535,
+   "deviates_from_map": false,
+   "n_alive": 2081835,
+   "trunc_mass": 0.8475,
+   "nodes": 1531
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AT LAST",
+    "CHOPPED",
+    "SPACE",
+    "WEDGE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0715,
+   "q": 0.0581,
+   "q_map": 0.0431,
+   "deviates_from_map": true,
+   "n_alive": 3645,
+   "trunc_mass": 1.0,
+   "nodes": 612
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "AT LAST",
+    "ESCAPE",
+    "SHIFT",
+    "SPACE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1181,
+   "q": 0.017,
+   "q_map": 0.017,
+   "deviates_from_map": false,
+   "n_alive": 2870,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.999
+}

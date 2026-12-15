@@ -1,0 +1,62 @@
+{
+ "pid": "2024-02-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CACTUS",
+    "LIME",
+    "MINT",
+    "OLIVE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "LIME",
+    "MINT",
+    "NOBLE",
+    "OLIVE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CARAVAN",
+    "FLEET",
+    "PARADE",
+    "TRAIN"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "EROTIC",
+    "LIME",
+    "MINT",
+    "OLIVE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BOOK",
+    "LIME",
+    "MINT",
+    "OLIVE"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

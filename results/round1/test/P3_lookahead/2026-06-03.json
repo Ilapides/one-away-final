@@ -1,0 +1,115 @@
+{
+ "pid": "2026-06-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  3,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ARIE",
+    "BELL",
+    "JASMINE",
+    "RAY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2295,
+   "q": 0.4634,
+   "q_map": 0.458,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9233,
+   "nodes": 16947
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARIE",
+    "BELL",
+    "MOAN",
+    "RAY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2719,
+   "q": 0.4393,
+   "q_map": 0.419,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.9749,
+   "nodes": 6092
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COLORFUL",
+    "GUMMY",
+    "STICKY",
+    "SUGARY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.9138,
+   "q": 0.8104,
+   "q_map": 0.8104,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 2702
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "EMPANADA",
+    "FATAYER",
+    "PASTY",
+    "SAMOSA"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2886,
+   "q": 0.2793,
+   "q_map": 0.2793,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 582
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GUMMY",
+    "STICKY",
+    "SUGARY",
+    "SUSHI"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4158,
+   "q": 0.6967,
+   "q_map": 0.6967,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BROWN",
+    "STICKY",
+    "SUSHI",
+    "URSINE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6074,
+   "q": 0.6074,
+   "q_map": 0.6074,
+   "deviates_from_map": false,
+   "n_alive": 9,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.321
+}

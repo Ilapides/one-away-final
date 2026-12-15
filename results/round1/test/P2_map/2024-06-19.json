@@ -1,0 +1,72 @@
+{
+ "pid": "2024-06-19",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AYE",
+    "SEE",
+    "WOO",
+    "YEA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6996,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AYE",
+    "FOR",
+    "PRO",
+    "YEA"
+   ],
+   "feedback": "correct",
+   "marginal": 0.069,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AURA",
+    "PALM",
+    "SEE",
+    "TAROT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0831,
+   "n_alive": 5775
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "PALM",
+    "SEE",
+    "TAROT",
+    "TEA"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1651,
+   "n_alive": 1120
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DATE",
+    "PALM",
+    "SEE",
+    "TAROT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3413,
+   "n_alive": 350
+  }
+ ],
+ "seconds": 0.328
+}

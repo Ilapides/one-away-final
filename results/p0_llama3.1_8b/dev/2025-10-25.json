@@ -1,0 +1,53 @@
+{
+ "pid": "2025-10-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AWARD",
+    "CAPOTE",
+    "GRANT",
+    "LINCOLN"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ACCORD",
+    "DATE",
+    "HOSE",
+    "MILK"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AWARD",
+    "GRANT",
+    "LINCOLN",
+    "VEST"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ACCORD",
+    "FLEECE",
+    "HOSE",
+    "MILK"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "pid": "2024-05-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CRACKED",
+    "GARLIC",
+    "ONION",
+    "SANDWICH"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CRACKED",
+    "GARLIC",
+    "ONION",
+    "SODA"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HEADLINER",
+    "LEAD",
+    "PRINCIPAL",
+    "STAR"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The connection between the solved group is that they are all synonyms for the top person in a hierarchy, such as a movie or a company. Considering the remaining words, I'm looking for a similar connection.\",\n  \"group\": [\"STAR\", \"HEADLINER\", \"LEAD\", \"MAD\"]\n}"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "MAD",
+    "MED",
+    "MUSIC",
+    "SILVER"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

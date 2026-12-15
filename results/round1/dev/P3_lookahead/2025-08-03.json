@@ -1,0 +1,97 @@
+{
+ "pid": "2025-08-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BIRD",
+    "GORILLA",
+    "MONKEY",
+    "PARROT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6348,
+   "q": 0.4233,
+   "q_map": 0.4233,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7986,
+   "nodes": 19924
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COPY",
+    "CRAZE",
+    "FAD",
+    "FEVER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1161,
+   "q": 0.0853,
+   "q_map": 0.0853,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.7116,
+   "nodes": 7217
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CRICKET",
+    "GOLF",
+    "POLO",
+    "SQUASH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1148,
+   "q": 0.051,
+   "q_map": 0.0486,
+   "deviates_from_map": true,
+   "n_alive": 40880,
+   "trunc_mass": 0.963,
+   "nodes": 1584
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COPY",
+    "CRAZE",
+    "ECHO",
+    "FAD"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2294,
+   "q": 0.2498,
+   "q_map": 0.2178,
+   "deviates_from_map": true,
+   "n_alive": 336,
+   "trunc_mass": 1.0,
+   "nodes": 558
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BEETLE",
+    "CRAZE",
+    "FAD",
+    "FEVER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4622,
+   "q": 0.2196,
+   "q_map": 0.2196,
+   "deviates_from_map": false,
+   "n_alive": 204,
+   "trunc_mass": 1.0,
+   "nodes": 11
+  }
+ ],
+ "seconds": 3.407
+}

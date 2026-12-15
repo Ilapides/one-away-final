@@ -1,0 +1,97 @@
+{
+ "pid": "2025-07-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DATE",
+    "EVIDENCE",
+    "RECORD",
+    "TRACE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1238,
+   "q": 0.2471,
+   "q_map": 0.2422,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5279,
+   "nodes": 21260
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COMIC",
+    "CULT",
+    "DATE",
+    "SILENT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0418,
+   "q": 0.09,
+   "q_map": 0.0883,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.4176,
+   "nodes": 6875
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUDDY",
+    "COMIC",
+    "CULT",
+    "SILENT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1823,
+   "q": 0.1463,
+   "q_map": 0.139,
+   "deviates_from_map": true,
+   "n_alive": 257355,
+   "trunc_mass": 0.7584,
+   "nodes": 1542
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FIRST",
+    "INITIAL",
+    "ORIGINAL",
+    "PRIMARY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3683,
+   "q": 0.0781,
+   "q_map": 0.0781,
+   "deviates_from_map": false,
+   "n_alive": 69720,
+   "trunc_mass": 0.9147,
+   "nodes": 153
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "COMIC",
+    "CULT",
+    "RECORD",
+    "SILENT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3121,
+   "q": 0.1939,
+   "q_map": 0.1939,
+   "deviates_from_map": false,
+   "n_alive": 252,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 3.696
+}

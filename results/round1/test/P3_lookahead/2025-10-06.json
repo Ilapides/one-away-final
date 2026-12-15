@@ -1,0 +1,128 @@
+{
+ "pid": "2025-10-06",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  2,
+  3,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AMP",
+    "PREAMP",
+    "SPEAKER",
+    "TURNTABLE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1712,
+   "q": 0.1378,
+   "q_map": 0.1378,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5239,
+   "nodes": 22296
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "TAPE",
+    "THREAD",
+    "TRENCH",
+    "WIRE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0512,
+   "q": 0.2986,
+   "q_map": 0.2978,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8516
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FILM",
+    "TAPE",
+    "THREAD",
+    "WIRE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2202,
+   "q": 0.3835,
+   "q_map": 0.3749,
+   "deviates_from_map": true,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2722
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CAMEL",
+    "HAIKU",
+    "HAYSTACK",
+    "YEOMAN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0215,
+   "q": 0.8178,
+   "q_map": 0.8113,
+   "deviates_from_map": true,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CAMEL",
+    "DUFFLE",
+    "HELONIUM",
+    "PEA"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0976,
+   "q": 0.6937,
+   "q_map": 0.6876,
+   "deviates_from_map": true,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "HAIKU",
+    "HAYSTACK",
+    "HELONIUM",
+    "YEOMAN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.856,
+   "q": 0.856,
+   "q_map": 0.856,
+   "deviates_from_map": false,
+   "n_alive": 6,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "CAMEL",
+    "DUFFLE",
+    "PEA",
+    "TRENCH"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 2.537
+}

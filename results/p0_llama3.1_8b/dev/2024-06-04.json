@@ -1,0 +1,53 @@
+{
+ "pid": "2024-06-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLEF",
+    "KEEL",
+    "NET",
+    "STAFF"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BEARD",
+    "BRIDGE",
+    "DECK",
+    "SPAN"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CLEAR",
+    "CLEF",
+    "HAT",
+    "ROBE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CLEAR",
+    "HAT",
+    "ROBE",
+    "SUITE"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "pid": "2025-01-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BETTER",
+    "SMARTER",
+    "SURPASS",
+    "WIDEN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2086,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BETTER",
+    "COOLER",
+    "SMARTER",
+    "TOP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0596,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BASKET",
+    "BLANKET",
+    "SATCHEL",
+    "UTENSILS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0332,
+   "n_alive": 2091075
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BASKET",
+    "BLANKET",
+    "UTENSILS",
+    "WIDEN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0965,
+   "n_alive": 199120
+  }
+ ],
+ "seconds": 0.554
+}

@@ -1,0 +1,58 @@
+{
+ "pid": "2024-07-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "KINKY",
+    "SURLY",
+    "TESTY",
+    "TRIAL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2716,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "PAN",
+    "PARKER",
+    "PILOT",
+    "PIPER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1468,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CROSS",
+    "PAN",
+    "PARKER",
+    "PILOT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0964,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FIDDLER",
+    "PARKER",
+    "PILOT",
+    "PIPER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1338,
+   "n_alive": 162540
+  }
+ ],
+ "seconds": 0.471
+}

@@ -1,0 +1,62 @@
+{
+ "pid": "2026-08-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MINT",
+    "MYRRH",
+    "NAG CHAMPA",
+    "SAGE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ALLEY",
+    "BACKSTREET",
+    "BYWAY",
+    "LANE"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUG FIX",
+    "FLY BY",
+    "NEEDLESS",
+    "RHYTHM"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FOREST",
+    "HUNTER",
+    "SAGE",
+    "TEA SET"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words MINT, MYRRH, NAG CHAMPA, and SAGE are likely connected by being types of herbs or plants, with NAG CHAMPA being one away from the group.\",\n  \"group\": [\"MINT\", \"MYRRH\", \"NAG CHAMPA\", \"SAGE\"]\n}"
+  }
+ ]
+}

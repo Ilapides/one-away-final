@@ -1,0 +1,85 @@
+{
+ "pid": "2025-11-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "JIGSAW PUZZLE",
+    "LEGO SET",
+    "LITE-BRITE",
+    "PICK-UP STICKS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2035,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOUNCY CASTLE",
+    "CLOWN NOSE",
+    "FUNKY CHICKEN",
+    "WHOOPEE CUSHION"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0794,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FUNKY CHICKEN",
+    "JUMBO SHRIMP",
+    "MARASCHINO CHERRY",
+    "SEA MONKEY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0926,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DARK HORSE",
+    "FUNKY CHICKEN",
+    "JUMBO SHRIMP",
+    "SEA MONKEY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1565,
+   "n_alive": 945
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BALLOON ANIMAL",
+    "CLOWN NOSE",
+    "FIRE ENGINE",
+    "WHOOPEE CUSHION"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1514,
+   "n_alive": 30
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BOUNCY CASTLE",
+    "FIRE ENGINE",
+    "STOP SIGN",
+    "WHOOPEE CUSHION"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2944,
+   "n_alive": 15
+  }
+ ],
+ "seconds": 0.209
+}

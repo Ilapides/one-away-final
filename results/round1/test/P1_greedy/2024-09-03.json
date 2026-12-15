@@ -1,0 +1,73 @@
+{
+ "pid": "2024-09-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "EXCUSE",
+    "PARDON",
+    "SAVE",
+    "SPARE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BEYOND",
+    "EXTRA",
+    "FORE",
+    "OVER"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BEYOND",
+    "EXTRA",
+    "OVER",
+    "TOO"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARROW",
+    "BLOCK",
+    "KNUCKLE",
+    "POUND"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FORE",
+    "POUND",
+    "WON",
+    "YEN"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BLOCK",
+    "FORE",
+    "KNUCKLE",
+    "POUND"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

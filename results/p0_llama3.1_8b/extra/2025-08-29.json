@@ -1,0 +1,49 @@
+{
+ "pid": "2025-08-29",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words all relate to types of oil or gas stations, which are often marked by distinctive logos or signs.\",\n  \"group\": [\"CHEVRON\", \"GULF\", \"SHELL\", \"SEVEN-ELEVEN\"]\n}"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "7-ELEVEN",
+    "CHEVRON",
+    "SHELL",
+    "STAR"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BALLOON",
+    "MUSHROOM",
+    "SHELL",
+    "STAR"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHEVRON",
+    "GULF",
+    "SHELL",
+    "STAR"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  }
+ ]
+}

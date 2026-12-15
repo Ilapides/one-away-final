@@ -1,0 +1,78 @@
+{
+ "pid": "2025-05-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BASH",
+    "MARBLE",
+    "NEBULA",
+    "STONE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BASH",
+    "BLAST",
+    "BLOWOUT",
+    "RAVE"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DRAM",
+    "EYELINER",
+    "MAKEUP",
+    "OUNCE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHARACTER",
+    "EYELINER",
+    "GLASSES",
+    "MAKEUP"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DRAM",
+    "OUNCE",
+    "POUND",
+    "STONE"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "EYELINER",
+    "MAKEUP",
+    "MARBLE",
+    "NEBULA"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

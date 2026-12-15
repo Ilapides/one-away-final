@@ -1,0 +1,49 @@
+{
+ "pid": "2025-06-30",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AIRPLANE",
+    "BRIDGE",
+    "CIRCUS",
+    "ROLLER COASTER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AIRPLANE",
+    "BRIDGE",
+    "HIGHWAY",
+    "ROLLER COASTER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to types of vehicles or transportation, and 'AIRPLANE' and 'HIGHWAY' were previously submitted as part of a group.\",\n  \"group\": [\"AIRPLANE\", \"HIGHWAY\", \"ROLLER COASTER\", \"NOZZLE\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CROWN",
+    "SOAP OPERA",
+    "VELVET",
+    "VENEER"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "pid": "2024-07-29",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ARENA",
+    "BOWL",
+    "COLISEUM",
+    "COURT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2237,
+   "q": 0.2674,
+   "q_map": 0.2674,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.615,
+   "nodes": 22079
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ALLEY",
+    "DRIVE",
+    "GUTTER",
+    "LANE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1569,
+   "q": 0.2524,
+   "q_map": 0.2454,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.8605,
+   "nodes": 6656
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ALLEY",
+    "FOUNTAIN",
+    "GUTTER",
+    "LANE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4483,
+   "q": 0.2882,
+   "q_map": 0.2859,
+   "deviates_from_map": true,
+   "n_alive": 40880,
+   "trunc_mass": 0.9909,
+   "nodes": 1520
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARENA",
+    "BOWL",
+    "COLISEUM",
+    "DOME"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5169,
+   "q": 0.0394,
+   "q_map": 0.0394,
+   "deviates_from_map": false,
+   "n_alive": 27300,
+   "trunc_mass": 0.9955,
+   "nodes": 156
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ALLEY",
+    "COURT",
+    "DRIVE",
+    "LANE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1315,
+   "q": 0.0759,
+   "q_map": 0.0298,
+   "deviates_from_map": true,
+   "n_alive": 735,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "JUSTICE",
+    "LIBRA",
+    "SOLFEGE",
+    "TEAPOT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5772,
+   "q": 0.5772,
+   "q_map": 0.5772,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.687
+}

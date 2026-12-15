@@ -1,0 +1,78 @@
+{
+ "pid": "2026-03-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DUKE",
+    "MASS",
+    "PENN",
+    "UNC"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6534,
+   "q": 0.3705,
+   "q_map": 0.3705,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8736,
+   "nodes": 18750
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CUZ",
+    "DUKE",
+    "MISS",
+    "UNC"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0432,
+   "q": 0.0537,
+   "q_map": 0.0519,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.5307,
+   "nodes": 7119
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOX",
+    "CUZ",
+    "DUKE",
+    "PENN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0416,
+   "q": 0.0217,
+   "q_map": 0.0211,
+   "deviates_from_map": true,
+   "n_alive": 2091075,
+   "trunc_mass": 0.5051,
+   "nodes": 1618
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GRAM",
+    "ROAST",
+    "SEAR",
+    "TOAST"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0817,
+   "q": 0.002,
+   "q_map": 0.002,
+   "deviates_from_map": false,
+   "n_alive": 1860180,
+   "trunc_mass": 0.4912,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.269
+}

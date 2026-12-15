@@ -1,0 +1,85 @@
+{
+ "pid": "2025-11-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BITTER MELON",
+    "CHAYOTE",
+    "DURIAN",
+    "SOURSOP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7859,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DAB",
+    "DROP",
+    "SPLASH",
+    "SWAB"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6617,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DAB",
+    "DROP",
+    "SPLASH",
+    "TOUCH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2525,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BIG",
+    "SKIPPER",
+    "SWAB",
+    "TAR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6662,
+   "n_alive": 35
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "SKIPPER",
+    "SWAB",
+    "SWEETHEART",
+    "TAR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3272,
+   "n_alive": 16
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BIG",
+    "PLEA",
+    "SALTY DOG",
+    "SWEETHEART"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.485,
+   "n_alive": 6
+  }
+ ],
+ "seconds": 0.175
+}

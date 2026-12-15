@@ -1,0 +1,97 @@
+{
+ "pid": "2024-09-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BEACH",
+    "PET SHOP",
+    "POUND",
+    "RACE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1317,
+   "q": 0.1938,
+   "q_map": 0.1916,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9037,
+   "nodes": 15391
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BEAT",
+    "PUMP",
+    "RACE",
+    "THROB"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0784,
+   "q": 0.0628,
+   "q_map": 0.0622,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.8858,
+   "nodes": 5915
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BEAT",
+    "POUND",
+    "RACE",
+    "THROB"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3044,
+   "q": 0.0518,
+   "q_map": 0.0457,
+   "deviates_from_map": true,
+   "n_alive": 257355,
+   "trunc_mass": 0.9622,
+   "nodes": 1487
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BISHOP",
+    "PASTOR",
+    "POPE",
+    "PRIOR"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8667,
+   "q": 0.0378,
+   "q_map": 0.0378,
+   "deviates_from_map": false,
+   "n_alive": 77700,
+   "trunc_mass": 0.9888,
+   "nodes": 127
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BEAT",
+    "POUND",
+    "PUMP",
+    "RACE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2811,
+   "q": 0.0431,
+   "q_map": 0.0167,
+   "deviates_from_map": true,
+   "n_alive": 320,
+   "trunc_mass": 1.0,
+   "nodes": 11
+  }
+ ],
+ "seconds": 2.82
+}

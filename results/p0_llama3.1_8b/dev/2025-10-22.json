@@ -1,0 +1,53 @@
+{
+ "pid": "2025-10-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CARPENTER",
+    "PHARAOH",
+    "TAILOR",
+    "WRITER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CARPENTER",
+    "FASHION",
+    "TAILOR",
+    "WRITER"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ARMY",
+    "CARPENTER",
+    "TAILOR",
+    "WRITER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CAT",
+    "FASHION",
+    "SHAPE",
+    "TAILOR"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

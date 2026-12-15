@@ -1,0 +1,97 @@
+{
+ "pid": "2025-04-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BALL",
+    "GLOBE",
+    "ORB",
+    "SPHERE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7735,
+   "q": 0.5172,
+   "q_map": 0.5172,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9404,
+   "nodes": 17630
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DOG",
+    "HOUND",
+    "NEWT",
+    "SLUG"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3157,
+   "q": 0.5546,
+   "q_map": 0.5465,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7756
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BAT",
+    "GLOVE",
+    "HOLE",
+    "POUND"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0496,
+   "q": 0.1058,
+   "q_map": 0.1051,
+   "deviates_from_map": true,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2884
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BAT",
+    "GLOVE",
+    "SOCK",
+    "TROT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0354,
+   "q": 0.0577,
+   "q_map": 0.0567,
+   "deviates_from_map": true,
+   "n_alive": 3834,
+   "trunc_mass": 1.0,
+   "nodes": 612
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BAT",
+    "DOG",
+    "FROG",
+    "SLUG"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.198,
+   "q": 0.0467,
+   "q_map": 0.0467,
+   "deviates_from_map": false,
+   "n_alive": 3144,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.297
+}

@@ -1,0 +1,78 @@
+{
+ "pid": "2024-03-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "EDGE",
+    "HAW",
+    "PLEAT",
+    "SEAM"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1341,
+   "q": 0.1211,
+   "q_map": 0.1211,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4346,
+   "nodes": 22845
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CURE",
+    "DRY",
+    "FREEZE",
+    "SPICE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0558,
+   "q": 0.0398,
+   "q_map": 0.0398,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.2892,
+   "nodes": 7160
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CONDO",
+    "LOO",
+    "PLEAT",
+    "SEAM"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0399,
+   "q": 0.0185,
+   "q_map": 0.0167,
+   "deviates_from_map": true,
+   "n_alive": 235200,
+   "trunc_mass": 0.6894,
+   "nodes": 1596
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CONDO",
+    "CURE",
+    "DRY",
+    "FREEZE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1145,
+   "q": 0.0025,
+   "q_map": 0.0023,
+   "deviates_from_map": true,
+   "n_alive": 199120,
+   "trunc_mass": 0.6848,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.384
+}

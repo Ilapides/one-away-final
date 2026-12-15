@@ -1,0 +1,98 @@
+{
+ "pid": "2024-12-10",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  0,
+  2,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CALL",
+    "CRUISE",
+    "TAKEOFF",
+    "TAXI"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4375,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FUMBLE",
+    "RAN",
+    "ROOT",
+    "TOUCHDOWN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3079,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CRUISE",
+    "TAKEOFF",
+    "TAXI",
+    "TOUCHDOWN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1855,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "LABEL",
+    "NAME",
+    "OLIVIA",
+    "WANDA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.111,
+   "n_alive": 5460
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CALL",
+    "DUB",
+    "LABEL",
+    "NAME"
+   ],
+   "feedback": "correct",
+   "marginal": 0.087,
+   "n_alive": 4410
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "FISH",
+    "FUMBLE",
+    "ROOT",
+    "RUMMAGE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.291,
+   "n_alive": 30
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "INLAND",
+    "OLIVIA",
+    "RAN",
+    "WANDA"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.259
+}

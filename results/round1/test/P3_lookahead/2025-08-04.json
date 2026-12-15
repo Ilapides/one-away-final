@@ -1,0 +1,115 @@
+{
+ "pid": "2025-08-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "APHID",
+    "BEETLE",
+    "MITE",
+    "TICK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8146,
+   "q": 0.8087,
+   "q_map": 0.807,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9448,
+   "nodes": 14814
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DECAY",
+    "EASY",
+    "EFFORT",
+    "VENDETTA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0762,
+   "q": 0.9059,
+   "q_map": 0.9047,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 6512
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BEECH",
+    "CEDAR",
+    "PINE",
+    "YEW"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7629,
+   "q": 0.6023,
+   "q_map": 0.6023,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2783
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DECAY",
+    "GEO",
+    "VENDETTA",
+    "ZITI"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2489,
+   "q": 0.7536,
+   "q_map": 0.7536,
+   "deviates_from_map": false,
+   "n_alive": 18,
+   "trunc_mass": 1.0,
+   "nodes": 583
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DECAY",
+    "EFFORT",
+    "GEO",
+    "ZITI"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4007,
+   "q": 0.737,
+   "q_map": 0.737,
+   "deviates_from_map": false,
+   "n_alive": 8,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "EFFORT",
+    "GEO",
+    "VENDETTA",
+    "ZITI"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5,
+   "q": 0.5,
+   "q_map": 0.5,
+   "deviates_from_map": false,
+   "n_alive": 2,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 1.899
+}

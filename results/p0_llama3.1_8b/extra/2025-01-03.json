@@ -1,0 +1,49 @@
+{
+ "pid": "2025-01-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HEEL",
+    "SMACKER",
+    "SOLE",
+    "STICKER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUCK",
+    "BUTTON",
+    "SINGLE",
+    "SOLE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to types of footwear or parts of shoes, and the connection is likely to the type of shoe or its function.\",\n  \"group\": [\"ARCH\", \"BELL\", \"CLAM\", \"OYSTER\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BALL",
+    "HEEL",
+    "SOLE",
+    "STICKER"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

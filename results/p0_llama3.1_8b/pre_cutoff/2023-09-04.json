@@ -1,0 +1,53 @@
+{
+ "pid": "2023-09-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRUSH",
+    "CANVAS",
+    "COMB",
+    "EASEL"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DRIVE",
+    "FOLDING",
+    "GEAR",
+    "REVERSE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DRIVE",
+    "GEAR",
+    "NEUTRAL",
+    "REVERSE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FOLDING",
+    "HIGH",
+    "LAWN",
+    "ZIPPER"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  }
+ ]
+}

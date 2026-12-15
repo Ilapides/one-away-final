@@ -1,0 +1,97 @@
+{
+ "pid": "2024-12-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BROADCAST",
+    "DECLARE",
+    "HERALD",
+    "PAPER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1085,
+   "q": 0.1585,
+   "q_map": 0.1585,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4762,
+   "nodes": 22796
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BROADCAST",
+    "HERALD",
+    "PAPER",
+    "VIDEO"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2923,
+   "q": 0.1005,
+   "q_map": 0.1,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.832,
+   "nodes": 7010
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ALLIGATOR",
+    "CARPENTRY",
+    "CROCODILE",
+    "LAUREL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0688,
+   "q": 0.0297,
+   "q_map": 0.0288,
+   "deviates_from_map": true,
+   "n_alive": 190575,
+   "trunc_mass": 0.7597,
+   "nodes": 1608
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BROADCAST",
+    "DECLARE",
+    "HERALD",
+    "TRUMPET"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1297,
+   "q": 0.005,
+   "q_map": 0.005,
+   "deviates_from_map": false,
+   "n_alive": 162540,
+   "trunc_mass": 0.7452,
+   "nodes": 156
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ALLIGATOR",
+    "CROCODILE",
+    "HAIR",
+    "SWOOSH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0941,
+   "q": 0.0285,
+   "q_map": 0.0285,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.923
+}

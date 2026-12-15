@@ -1,0 +1,85 @@
+{
+ "pid": "2025-04-29",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BATTER",
+    "INFIELD",
+    "PITCHER",
+    "ROPE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3676,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "LADDER",
+    "MOUNTAIN",
+    "RHOMBUS",
+    "TREE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1295,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GEMSTONE",
+    "LADDER",
+    "MOUNTAIN",
+    "TREE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1957,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "LADDER",
+    "MOUNTAIN",
+    "ROPE",
+    "TREE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3372,
+   "n_alive": 68040
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BATTER",
+    "DOUGH",
+    "MIXTURE",
+    "PASTE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1389,
+   "n_alive": 5460
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CANDLESTICK",
+    "PLACEMAT",
+    "PLATE",
+    "RHOMBUS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2281,
+   "n_alive": 35
+  }
+ ],
+ "seconds": 0.351
+}

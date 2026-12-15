@@ -1,0 +1,72 @@
+{
+ "pid": "2024-01-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HEIGHT",
+    "MAX",
+    "PEAK",
+    "TOP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0762,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DOZEN",
+    "PAIR",
+    "SCORE",
+    "TEN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1347,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DOZEN",
+    "GROSS",
+    "SCORE",
+    "TEN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1983,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DOZEN",
+    "KID",
+    "SCORE",
+    "TEN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2251,
+   "n_alive": 350
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GROSS",
+    "PAIR",
+    "SCORE",
+    "TEN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3455,
+   "n_alive": 105
+  }
+ ],
+ "seconds": 0.435
+}

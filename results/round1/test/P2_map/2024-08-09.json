@@ -1,0 +1,85 @@
+{
+ "pid": "2024-08-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ABSENT",
+    "ELSEWHERE",
+    "GONE",
+    "MIA"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8544,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GOTH",
+    "HORROR",
+    "METAL",
+    "PUNK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5321,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GLAM",
+    "GOTH",
+    "METAL",
+    "PUNK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6819,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHAMPION",
+    "CHEERLEADER",
+    "JOCK",
+    "WAVE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5496,
+   "n_alive": 35
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHAMPION",
+    "EXPONENT",
+    "JOCK",
+    "VALUE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1428,
+   "n_alive": 18
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "ADVOCATE",
+    "CHAMPION",
+    "EXPONENT",
+    "WAVE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1111,
+   "n_alive": 9
+  }
+ ],
+ "seconds": 0.237
+}

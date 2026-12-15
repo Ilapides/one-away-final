@@ -1,0 +1,53 @@
+{
+ "pid": "2025-05-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRACE",
+    "PROP",
+    "RIB",
+    "TORSO"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BRACE",
+    "RIB",
+    "SUPPORT",
+    "TORSO"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUST",
+    "PROP",
+    "RIB",
+    "TORSO"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUST",
+    "RIB",
+    "STATUE",
+    "TORSO"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

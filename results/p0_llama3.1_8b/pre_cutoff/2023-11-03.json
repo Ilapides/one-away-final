@@ -1,0 +1,66 @@
+{
+ "pid": "2023-11-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ARE",
+    "HEAR",
+    "KNOCK",
+    "SEE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HOWEVER",
+    "STILL",
+    "THOUGH",
+    "YET"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ARE",
+    "HEAR",
+    "SEE",
+    "THERE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FAMILY",
+    "JELLY",
+    "WE",
+    "YOU"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ARE",
+    "SEE",
+    "THERE",
+    "WHY"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

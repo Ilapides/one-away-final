@@ -1,0 +1,115 @@
+{
+ "pid": "2025-04-29",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BATTER",
+    "INFIELD",
+    "PITCHER",
+    "ROPE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.37,
+   "q": 0.4786,
+   "q_map": 0.4786,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6928,
+   "nodes": 21677
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CANDLESTICK",
+    "PLACEMAT",
+    "PLATE",
+    "ROPE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0696,
+   "q": 0.0877,
+   "q_map": 0.0856,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.4567,
+   "nodes": 7108
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BATTER",
+    "DOUGH",
+    "MIXTURE",
+    "PASTE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1649,
+   "q": 0.0499,
+   "q_map": 0.0495,
+   "deviates_from_map": true,
+   "n_alive": 257355,
+   "trunc_mass": 0.764,
+   "nodes": 1591
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "LADDER",
+    "MOUNTAIN",
+    "RHOMBUS",
+    "TREE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2107,
+   "q": 0.1944,
+   "q_map": 0.1944,
+   "deviates_from_map": false,
+   "n_alive": 1090,
+   "trunc_mass": 1.0,
+   "nodes": 580
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "LADDER",
+    "MOUNTAIN",
+    "ROPE",
+    "TREE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2041,
+   "q": 0.0985,
+   "q_map": 0.0614,
+   "deviates_from_map": true,
+   "n_alive": 320,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CANDLESTICK",
+    "PLACEMAT",
+    "PLATE",
+    "RHOMBUS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4827,
+   "q": 0.4827,
+   "q_map": 0.4827,
+   "deviates_from_map": false,
+   "n_alive": 5,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 3.265
+}

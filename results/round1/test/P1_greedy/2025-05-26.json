@@ -1,0 +1,73 @@
+{
+ "pid": "2025-05-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "PILLOWCASE",
+    "SHEET",
+    "TOWEL",
+    "WASHCLOTH"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COUNTER",
+    "HOSE",
+    "OPPOSITE",
+    "REVERSE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COUNTER",
+    "OPPOSITE",
+    "POLAR",
+    "REVERSE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GARTER",
+    "GUMMY",
+    "SLIP",
+    "TEDDY"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GARTER",
+    "GUMMY",
+    "HOSE",
+    "JOKER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "FRIDGE",
+    "GARTER",
+    "GUMMY",
+    "HOSE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

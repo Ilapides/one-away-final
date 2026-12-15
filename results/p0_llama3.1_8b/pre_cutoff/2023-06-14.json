@@ -1,0 +1,66 @@
+{
+ "pid": "2023-06-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHOW",
+    "PEKE",
+    "PIT",
+    "POM"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AMIGO",
+    "KING",
+    "STOOGE",
+    "TENOR"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHEEK",
+    "EYE",
+    "GOBBLE",
+    "NOSE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHEEK",
+    "PEKE",
+    "PIT",
+    "POM"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "LAB",
+    "PEKE",
+    "POM",
+    "WOLF"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

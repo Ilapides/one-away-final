@@ -1,0 +1,62 @@
+{
+ "pid": "2025-01-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ARRAY",
+    "GRID",
+    "MATRIX",
+    "NETWORK"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARRAY",
+    "GRID",
+    "MATRIX",
+    "TABLE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "KANGAROO",
+    "SURFING",
+    "TAEKWONDO",
+    "TENNIS"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "KANGAROO",
+    "SURFING",
+    "TENNIS",
+    "TRAMPOLINE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BREAKING",
+    "SURFING",
+    "TAEKWONDO",
+    "TENNIS"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

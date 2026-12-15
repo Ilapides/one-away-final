@@ -1,0 +1,72 @@
+{
+ "pid": "2025-09-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AREA",
+    "LENGTH",
+    "PERIMETER",
+    "VOLUME"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2328,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CROSSWORD",
+    "DOMINO",
+    "ENCORE",
+    "EXCALIBUR"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1189,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ARIA",
+    "DOMINO",
+    "ENCORE",
+    "OREO"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0676,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARIA",
+    "EXCALIBUR",
+    "LUXOR",
+    "OREO"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0659,
+   "n_alive": 3665
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "EXCALIBUR",
+    "LUXOR",
+    "ORCA",
+    "OREO"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1638,
+   "n_alive": 765
+  }
+ ],
+ "seconds": 0.234
+}

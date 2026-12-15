@@ -1,0 +1,66 @@
+{
+ "pid": "2026-04-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BALM",
+    "PASTE",
+    "RUB",
+    "SHRED"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARCHER",
+    "GOAT",
+    "JACK",
+    "RAM"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BLUE",
+    "DARK",
+    "DOWN",
+    "LOW"
+   ],
+   "feedback": "correct",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BALM",
+    "CREAM",
+    "PASTE",
+    "SHRED"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FISH",
+    "GOAT",
+    "RAM",
+    "YOKE"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  }
+ ]
+}

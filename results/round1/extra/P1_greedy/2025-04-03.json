@@ -1,0 +1,62 @@
+{
+ "pid": "2025-04-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ANNOUNCEMENT",
+    "BULLETIN",
+    "NOTICE",
+    "POSTER"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BROWSER",
+    "KEYBOARD",
+    "REGISTER",
+    "SCANNER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BROWSER",
+    "READER",
+    "REGISTER",
+    "SCANNER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BROWSER",
+    "FOLDER",
+    "REGISTER",
+    "SCANNER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BROWSER",
+    "KEYBOARD",
+    "READER",
+    "SCANNER"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

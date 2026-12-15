@@ -1,0 +1,97 @@
+{
+ "pid": "2026-03-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BLUR",
+    "CLOUD",
+    "MUDDY",
+    "OBSCURE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.375,
+   "q": 0.4446,
+   "q_map": 0.4443,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6763,
+   "nodes": 20692
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CASH",
+    "CHARGE",
+    "CHECK",
+    "FORTUNE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.552,
+   "q": 0.7251,
+   "q_map": 0.7236,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7958
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CUR",
+    "GALLOP",
+    "PING",
+    "SPIN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5328,
+   "q": 0.5358,
+   "q_map": 0.5358,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2557
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CUR",
+    "PING",
+    "SPIN",
+    "WIRE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3135,
+   "q": 0.3546,
+   "q_map": 0.3546,
+   "deviates_from_map": false,
+   "n_alive": 336,
+   "trunc_mass": 1.0,
+   "nodes": 490
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "PEOPLE",
+    "QUARK",
+    "TIME",
+    "WIRE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4316,
+   "q": 0.3162,
+   "q_map": 0.3162,
+   "deviates_from_map": false,
+   "n_alive": 204,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.488
+}

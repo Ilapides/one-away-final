@@ -1,0 +1,53 @@
+{
+ "pid": "2026-01-30",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BAND-AID",
+    "PATCH",
+    "STICKER",
+    "TAPE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BAND-AID",
+    "NAIL FILE",
+    "PATCH",
+    "STICKER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COMB",
+    "NAIL FILE",
+    "POCKET",
+    "TWEEZERS"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COMB",
+    "LINT ROLLER",
+    "NAIL FILE",
+    "TWEEZERS"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

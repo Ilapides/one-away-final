@@ -1,0 +1,50 @@
+{
+ "pid": "2025-04-07",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CAPE",
+    "GORGE",
+    "HILLS",
+    "RIDGE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BEAT",
+    "HAMMER",
+    "NAIL",
+    "POUND"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BEAT",
+    "HAMMER",
+    "POUND",
+    "THUMP"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CRATER",
+    "GORGE",
+    "HILLS",
+    "RIDGE"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

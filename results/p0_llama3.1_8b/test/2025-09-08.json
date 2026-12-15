@@ -1,0 +1,66 @@
+{
+ "pid": "2025-09-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FISH",
+    "HIKE",
+    "HUNT",
+    "TAIL"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HIKE",
+    "HUNT",
+    "RAISE",
+    "WALK"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BALONEY",
+    "BULL",
+    "BUNK",
+    "RUBBISH"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CRANK",
+    "NAP",
+    "PEEL",
+    "RAISE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ARCHER",
+    "HIKE",
+    "HUNT",
+    "RAISE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

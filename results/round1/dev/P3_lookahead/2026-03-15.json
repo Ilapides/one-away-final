@@ -1,0 +1,97 @@
+{
+ "pid": "2026-03-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COG",
+    "GEAR",
+    "PINION",
+    "SPROCKET"
+   ],
+   "feedback": "correct",
+   "marginal": 0.571,
+   "q": 0.2602,
+   "q_map": 0.2602,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7293,
+   "nodes": 17592
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLOG",
+    "DOG",
+    "FROG",
+    "HOG"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3859,
+   "q": 0.3104,
+   "q_map": 0.3104,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8253
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DOG",
+    "FROG",
+    "HORN",
+    "SPORK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0531,
+   "q": 0.0676,
+   "q_map": 0.0676,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2898
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLOG",
+    "BOGART",
+    "HOG",
+    "SMOG"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0665,
+   "q": 0.0615,
+   "q_map": 0.0539,
+   "deviates_from_map": true,
+   "n_alive": 920,
+   "trunc_mass": 1.0,
+   "nodes": 610
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DOG",
+    "HOG",
+    "HORN",
+    "SPORK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1274,
+   "q": 0.0213,
+   "q_map": 0.0213,
+   "deviates_from_map": false,
+   "n_alive": 608,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.488
+}

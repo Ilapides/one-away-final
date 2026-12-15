@@ -1,0 +1,115 @@
+{
+ "pid": "2025-01-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DISCUSSION",
+    "LECTURE",
+    "MONK",
+    "SEMINAR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2833,
+   "q": 0.7422,
+   "q_map": 0.7317,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9763,
+   "nodes": 15165
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DISCUSSION",
+    "LAB",
+    "LECTURE",
+    "SEMINAR"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8156,
+   "q": 0.8059,
+   "q_map": 0.8001,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.9959,
+   "nodes": 5340
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DITCH",
+    "HOLE",
+    "PIT",
+    "TRENCH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.9651,
+   "q": 0.9266,
+   "q_map": 0.9266,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 2608
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BATTER",
+    "BOTTOMS",
+    "BOXER",
+    "CHIN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.7447,
+   "q": 0.9499,
+   "q_map": 0.9499,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BOXER",
+    "JUDGE",
+    "LAWYER",
+    "WIZARD"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.161,
+   "q": 0.8314,
+   "q_map": 0.8179,
+   "deviates_from_map": true,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BATTER",
+    "BOTTOMS",
+    "CHIN",
+    "WIZARD"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.8714,
+   "q": 0.8714,
+   "q_map": 0.8714,
+   "deviates_from_map": false,
+   "n_alive": 6,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.15
+}

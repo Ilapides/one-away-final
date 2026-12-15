@@ -1,0 +1,73 @@
+{
+ "pid": "2026-05-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUFF",
+    "POLISH",
+    "SHINE",
+    "WAX"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BEAK",
+    "COMB",
+    "CREST",
+    "WATTLE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HIVE",
+    "HONEY",
+    "MIX",
+    "POUR"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ALE",
+    "AMBER",
+    "CITRINE",
+    "WIGHT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ALE",
+    "HONEY",
+    "MIX",
+    "WIGHT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "AMBER",
+    "CITRINE",
+    "MIX",
+    "WIGHT"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

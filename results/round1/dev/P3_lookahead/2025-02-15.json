@@ -1,0 +1,78 @@
+{
+ "pid": "2025-02-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHEESE",
+    "CUP",
+    "DISH",
+    "PAN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2529,
+   "q": 0.2329,
+   "q_map": 0.2329,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6381,
+   "nodes": 22213
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLAB",
+    "COMMAND",
+    "RETURN",
+    "TELL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0881,
+   "q": 0.1146,
+   "q_map": 0.1145,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.8773,
+   "nodes": 7042
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CUP",
+    "DISH",
+    "PAN",
+    "SPILL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3955,
+   "q": 0.0444,
+   "q_map": 0.0444,
+   "deviates_from_map": false,
+   "n_alive": 235200,
+   "trunc_mass": 0.887,
+   "nodes": 1598
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ALTERNATIVE",
+    "COMMAND",
+    "OPTION",
+    "RETURN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.228,
+   "q": 0.011,
+   "q_map": 0.011,
+   "deviates_from_map": false,
+   "n_alive": 162540,
+   "trunc_mass": 0.863,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.511
+}

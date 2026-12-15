@@ -1,0 +1,72 @@
+{
+ "pid": "2025-06-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRANDY",
+    "CIDER",
+    "PORT",
+    "STOUT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2952,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FIRM",
+    "SOLID",
+    "STOUT",
+    "THICK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1222,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "SOLID",
+    "SQUAT",
+    "STOUT",
+    "THICK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1067,
+   "n_alive": 257355
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUTTER",
+    "GERM",
+    "MALT",
+    "SAUCE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0996,
+   "n_alive": 5460
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BUTTER",
+    "CIDER",
+    "LUXE",
+    "MALT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0547,
+   "n_alive": 4410
+  }
+ ],
+ "seconds": 0.388
+}

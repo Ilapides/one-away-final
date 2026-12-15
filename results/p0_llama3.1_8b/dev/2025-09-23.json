@@ -1,0 +1,53 @@
+{
+ "pid": "2025-09-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUGGY",
+    "FERRIS",
+    "PEE-WEE",
+    "ROLLER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUMPER",
+    "CARRY-ON",
+    "DUFFEL",
+    "HARD-SHELL"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUGGY",
+    "CARRY-ON",
+    "DUFFEL",
+    "HEATHER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUGGY",
+    "CARRY-ON",
+    "DUFFEL",
+    "HARD-SHELL"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

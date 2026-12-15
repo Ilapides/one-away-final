@@ -1,0 +1,50 @@
+{
+ "pid": "2026-03-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BEAKER",
+    "FISHBOWL",
+    "MICROSCOPE",
+    "WAREHOUSE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ANIMAL",
+    "COMPANY",
+    "MAFIA",
+    "WEREWOLF"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "E STREET BAND",
+    "FOZZIE",
+    "GONZO",
+    "WEREWOLF"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ANIMAL",
+    "GONZO",
+    "SPOTLIGHT",
+    "WEREWOLF"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

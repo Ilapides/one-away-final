@@ -1,0 +1,58 @@
+{
+ "pid": "2026-08-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DONE",
+    "ONCE",
+    "THROUGH",
+    "TWICE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1036,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BRAVO",
+    "DONE",
+    "SOLD",
+    "TOAST"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0832,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DONE",
+    "SOLD",
+    "SUNK",
+    "TWICE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0519,
+   "n_alive": 2081835
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AYE",
+    "BET",
+    "DONE",
+    "SOLD"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.058,
+   "n_alive": 1856400
+  }
+ ],
+ "seconds": 0.683
+}

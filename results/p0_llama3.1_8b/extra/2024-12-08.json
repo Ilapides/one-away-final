@@ -1,0 +1,45 @@
+{
+ "pid": "2024-12-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BELT",
+    "GREYHOUND",
+    "INDY",
+    "PUMA"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words all relate to types of racing or speed, and the words are all names of specific events or breeds.\",\n  \"group\": [\"GREYHOUND\", \"INDY\", \"PUMA\", \"BELT\"]\n}"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BELT",
+    "SANDWICH",
+    "SHOEHORN",
+    "WRAP"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words all relate to types of racing or speed, and the words are all names of breeds or types of animals.\",\n  \"group\": [\"GREYHOUND\", \"INDY\", \"PUMA\", \"BELT\"]\n}"
+  }
+ ]
+}

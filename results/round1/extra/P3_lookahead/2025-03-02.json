@@ -1,0 +1,78 @@
+{
+ "pid": "2025-03-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HAM",
+    "HEART",
+    "RING",
+    "SHOE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1377,
+   "q": 0.1745,
+   "q_map": 0.174,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5339,
+   "nodes": 22112
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DRAW",
+    "LOSE",
+    "SHAKE",
+    "WIN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2424,
+   "q": 0.1341,
+   "q_map": 0.1341,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.8399,
+   "nodes": 6949
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DRAW",
+    "HEART",
+    "RING",
+    "SHOE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1659,
+   "q": 0.124,
+   "q_map": 0.1237,
+   "deviates_from_map": true,
+   "n_alive": 235200,
+   "trunc_mass": 0.8148,
+   "nodes": 1580
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AIRPLANE",
+    "HEART",
+    "RING",
+    "SHOE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4088,
+   "q": 0.1404,
+   "q_map": 0.1404,
+   "deviates_from_map": false,
+   "n_alive": 69720,
+   "trunc_mass": 0.9343,
+   "nodes": 155
+  }
+ ],
+ "seconds": 3.819
+}

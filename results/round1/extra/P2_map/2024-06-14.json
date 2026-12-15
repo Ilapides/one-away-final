@@ -1,0 +1,72 @@
+{
+ "pid": "2024-06-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ARTICLE",
+    "ESSAY",
+    "PAPER",
+    "REPORT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6947,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DEREK JETER",
+    "SILVER MEDAL",
+    "VICTOR",
+    "YANKEE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.091,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DEREK JETER",
+    "FLAMINGO",
+    "FOXTROT",
+    "YANKEE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0556,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DEPUTY",
+    "HOTEL",
+    "VICTOR",
+    "YANKEE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.064,
+   "n_alive": 3665
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DEPUTY",
+    "FLAMINGO",
+    "VICTOR",
+    "YANKEE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2352,
+   "n_alive": 765
+  }
+ ],
+ "seconds": 0.196
+}

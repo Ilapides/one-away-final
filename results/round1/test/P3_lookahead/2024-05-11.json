@@ -1,0 +1,97 @@
+{
+ "pid": "2024-05-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HEADLINER",
+    "LEAD",
+    "PRINCIPAL",
+    "STAR"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5743,
+   "q": 0.2039,
+   "q_map": 0.2039,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7571,
+   "nodes": 19895
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CRACKED",
+    "LAMPOON",
+    "MAD",
+    "MED"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0675,
+   "q": 0.2412,
+   "q_map": 0.232,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8412
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CRACKED",
+    "MAD",
+    "MED",
+    "SUN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2072,
+   "q": 0.296,
+   "q_map": 0.296,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2652
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CRACKED",
+    "CROSS",
+    "LAMPOON",
+    "MED"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1751,
+   "q": 0.1608,
+   "q_map": 0.1606,
+   "deviates_from_map": true,
+   "n_alive": 735,
+   "trunc_mass": 1.0,
+   "nodes": 580
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GARLIC",
+    "ONION",
+    "SANDWICH",
+    "SILVER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1434,
+   "q": 0.0359,
+   "q_map": 0.0359,
+   "deviates_from_map": false,
+   "n_alive": 420,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.229
+}

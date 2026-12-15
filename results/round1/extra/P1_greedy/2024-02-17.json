@@ -1,0 +1,62 @@
+{
+ "pid": "2024-02-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COVERAGE",
+    "MEDIA",
+    "PRESS",
+    "PUBLICITY"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COVERAGE",
+    "EXPOSURE",
+    "PRESS",
+    "PUBLICITY"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DOM",
+    "FLYING",
+    "ION",
+    "SHIP"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DOM",
+    "FAMILY",
+    "NESS",
+    "SHIP"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DOM",
+    "FLYING",
+    "LOCK",
+    "SHIP"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

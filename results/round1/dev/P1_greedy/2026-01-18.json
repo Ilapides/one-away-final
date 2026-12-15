@@ -1,0 +1,73 @@
+{
+ "pid": "2026-01-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FEATHERS",
+    "PECK",
+    "WEBBING",
+    "WINGS"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AUTHOR",
+    "QUOTE",
+    "SYNOPSIS",
+    "TITLE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BREAK",
+    "DAMAGE",
+    "TOTAL",
+    "WRECK"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BILL",
+    "COOPER",
+    "GRANT",
+    "WEBBING"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BILL",
+    "FEATHERS",
+    "PECK",
+    "WINGS"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "COOPER",
+    "FEATHERS",
+    "WEBBING",
+    "WINGS"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

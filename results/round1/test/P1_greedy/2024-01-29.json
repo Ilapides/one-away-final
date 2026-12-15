@@ -1,0 +1,73 @@
+{
+ "pid": "2024-01-29",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "PITCH",
+    "PLUG",
+    "PROMOTE",
+    "PUSH"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COUPLE",
+    "LOVE",
+    "PAIR",
+    "PASSION"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COUPLE",
+    "DEUCE",
+    "JACK",
+    "PAIR"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COUPLE",
+    "LOVE",
+    "PAIR",
+    "THING"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "COUPLE",
+    "ITEM",
+    "PAIR",
+    "THING"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "AD",
+    "ALL",
+    "DEUCE",
+    "JACK"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

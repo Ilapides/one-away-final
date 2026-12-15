@@ -1,0 +1,53 @@
+{
+ "pid": "2023-08-31",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHIP",
+    "CRACKER",
+    "NACHO",
+    "POPPER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "APPLE",
+    "CORRECT",
+    "RIGHT",
+    "YES"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHIP",
+    "CORRECT",
+    "RIGHT",
+    "YES"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BINGO",
+    "CHIP",
+    "DING",
+    "FLAP"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "pid": "2025-02-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DUCK",
+    "GRIFFIN",
+    "MART",
+    "PARTRIDGE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DUCK",
+    "GROUSE",
+    "HAWK",
+    "SWALLOW"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GRIFFIN",
+    "MART",
+    "PARTRIDGE",
+    "SORRY"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLUE",
+    "DOWN",
+    "HANGDOG",
+    "PICKLES"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BLUE",
+    "DOWN",
+    "HANGDOG",
+    "SORRY"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "GRIFFIN",
+    "MART",
+    "MUNSTER",
+    "PARTRIDGE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

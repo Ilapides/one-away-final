@@ -1,0 +1,53 @@
+{
+ "pid": "2026-02-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MAGIC WAND",
+    "PLAYING CARD",
+    "THIMBLE",
+    "TOP HAT"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOOT",
+    "CHEESE",
+    "GREEN CHEESE",
+    "IRON"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOOT",
+    "SOCKET",
+    "THIMBLE",
+    "TOP HAT"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOOT",
+    "CHEESE",
+    "EASY ANSWER",
+    "GREEN CHEESE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

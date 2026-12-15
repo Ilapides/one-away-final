@@ -1,0 +1,53 @@
+{
+ "pid": "2026-02-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ABSENT",
+    "PAST",
+    "PERFECT",
+    "PRESENT"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AUDITS",
+    "BACKGROUND",
+    "HISTORY",
+    "SOLID"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ABSENT",
+    "EXCUSED",
+    "PAST",
+    "PRESENT"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "LATE",
+    "LIFE",
+    "MINION",
+    "SOLID"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

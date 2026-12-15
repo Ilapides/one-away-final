@@ -1,0 +1,50 @@
+{
+ "pid": "2024-09-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FRESH",
+    "ORIGINAL",
+    "RESERVE",
+    "SECURE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BANNER",
+    "CONFETTI",
+    "GARLAND",
+    "STREAMER"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CREATIVE",
+    "FRESH",
+    "ORIGINAL",
+    "SECURE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BALLOON",
+    "BANNER",
+    "GARLAND",
+    "STREAMER"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

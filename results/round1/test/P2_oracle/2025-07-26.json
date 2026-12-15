@@ -1,0 +1,85 @@
+{
+ "pid": "2025-07-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ANISE",
+    "DILL",
+    "PEA",
+    "SAGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4708,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COPE",
+    "HIKE",
+    "TRAMP",
+    "TREK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5527,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HIKE",
+    "MARCH",
+    "TRAMP",
+    "TREK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6388,
+   "n_alive": 40880
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ANISE",
+    "DILL",
+    "LUXE",
+    "SAGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4239,
+   "n_alive": 1120
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ANISE",
+    "DILL",
+    "MACE",
+    "SAGE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6826,
+   "n_alive": 350
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "HUNTER",
+    "KELLY",
+    "PEA",
+    "SARA"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2609,
+   "n_alive": 35
+  }
+ ],
+ "seconds": 0.228
+}

@@ -1,0 +1,157 @@
+[
+ {
+  "stage": "suggest:dev",
+  "seconds": 1123.9,
+  "time": "2026-10-01 20:17:35",
+  "key": "llama3.1_8b__suggest_v3bx3+suggest_v3cx3__parse2",
+  "n": 100
+ },
+ {
+  "stage": "suggest:test",
+  "seconds": 2259.7,
+  "time": "2026-10-01 20:55:15",
+  "key": "llama3.1_8b__suggest_v3bx3+suggest_v3cx3__parse2",
+  "n": 200
+ },
+ {
+  "stage": "p0:dev",
+  "seconds": 822.2,
+  "time": "2026-10-01 21:09:18",
+  "model": "llama3.1:8b",
+  "n": 100
+ },
+ {
+  "stage": "suggest:train",
+  "seconds": 1235.7,
+  "time": "2026-10-01 21:16:11",
+  "key": "llama3.1_8b__suggest_v3bx3+suggest_v3cx3__parse2",
+  "n": 120
+ },
+ {
+  "stage": "round1:fit_scorer",
+  "seconds": 1.0,
+  "time": "2026-10-01 21:16:24"
+ },
+ {
+  "stage": "p0:pre_cutoff",
+  "seconds": 429.2,
+  "time": "2026-10-01 21:16:28",
+  "model": "llama3.1:8b",
+  "n": 60
+ },
+ {
+  "stage": "round1:dev:P1_greedy",
+  "seconds": 0.0,
+  "time": "2026-10-01 21:17:36",
+  "n": 100,
+  "sec_per_puzzle": 2e-05
+ },
+ {
+  "stage": "round1:dev:P2_map",
+  "seconds": 35.9,
+  "time": "2026-10-01 21:17:36",
+  "n": 100,
+  "sec_per_puzzle": 0.3585500000000001
+ },
+ {
+  "stage": "round1:dev:P3_lookahead",
+  "seconds": 308.5,
+  "time": "2026-10-01 21:17:36",
+  "n": 100,
+  "sec_per_puzzle": 3.0845300000000004
+ },
+ {
+  "stage": "round1:dev:P2_oracle",
+  "seconds": 33.5,
+  "time": "2026-10-01 21:17:36",
+  "n": 100,
+  "sec_per_puzzle": 0.3349900000000002
+ },
+ {
+  "stage": "p0:test",
+  "seconds": 342.5,
+  "time": "2026-10-01 21:22:10",
+  "model": "llama3.1:8b",
+  "n": 200
+ },
+ {
+  "stage": "round1:fit_scorer",
+  "seconds": 0.7,
+  "time": "2026-10-01 21:22:19"
+ },
+ {
+  "stage": "round1:test:P1_greedy",
+  "seconds": 0.0,
+  "time": "2026-10-01 21:24:23",
+  "n": 200,
+  "sec_per_puzzle": 2.5e-05
+ },
+ {
+  "stage": "round1:test:P2_map",
+  "seconds": 60.6,
+  "time": "2026-10-01 21:24:23",
+  "n": 200,
+  "sec_per_puzzle": 0.3028300000000001
+ },
+ {
+  "stage": "round1:test:P3_lookahead",
+  "seconds": 540.6,
+  "time": "2026-10-01 21:24:23",
+  "n": 200,
+  "sec_per_puzzle": 2.7030599999999994
+ },
+ {
+  "stage": "round1:test:P2_oracle",
+  "seconds": 54.1,
+  "time": "2026-10-01 21:24:23",
+  "n": 200,
+  "sec_per_puzzle": 0.27049500000000004
+ },
+ {
+  "stage": "p0:extra",
+  "seconds": 1287.3,
+  "time": "2026-10-01 21:46:12",
+  "model": "llama3.1:8b",
+  "n": 150
+ },
+ {
+  "stage": "suggest:extra",
+  "seconds": 1890.0,
+  "time": "2026-10-01 21:56:15",
+  "key": "llama3.1_8b__suggest_v3bx3+suggest_v3cx3__parse2",
+  "n": 150
+ },
+ {
+  "stage": "round1:fit_scorer",
+  "seconds": 0.7,
+  "time": "2026-10-01 21:56:22"
+ },
+ {
+  "stage": "round1:extra:P1_greedy",
+  "seconds": 0.0,
+  "time": "2026-10-01 21:57:58",
+  "n": 150,
+  "sec_per_puzzle": 6.000000000000001e-05
+ },
+ {
+  "stage": "round1:extra:P2_map",
+  "seconds": 48.3,
+  "time": "2026-10-01 21:57:58",
+  "n": 150,
+  "sec_per_puzzle": 0.32182
+ },
+ {
+  "stage": "round1:extra:P3_lookahead",
+  "seconds": 417.7,
+  "time": "2026-10-01 21:57:58",
+  "n": 150,
+  "sec_per_puzzle": 2.784760000000001
+ },
+ {
+  "stage": "round1:extra:P2_oracle",
+  "seconds": 44.0,
+  "time": "2026-10-01 21:57:58",
+  "n": 150,
+  "sec_per_puzzle": 0.29353999999999997
+ }
+]

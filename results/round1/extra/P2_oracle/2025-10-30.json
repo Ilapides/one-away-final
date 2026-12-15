@@ -1,0 +1,72 @@
+{
+ "pid": "2025-10-30",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FANTASY",
+    "HORROR",
+    "MURDER",
+    "MYSTERY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.9497,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUTLER",
+    "GUTHRIE",
+    "LEVY",
+    "PARLIAMENT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3947,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ANGEL",
+    "CHARM",
+    "LOVE",
+    "ROMANCE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2264,
+   "n_alive": 40880
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FANTASY",
+    "HORROR",
+    "MYSTERY",
+    "ROMANCE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2381,
+   "n_alive": 31968
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BUTLER",
+    "GAGGLE",
+    "GUTHRIE",
+    "LEVY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1385,
+   "n_alive": 1020
+  }
+ ],
+ "seconds": 0.208
+}

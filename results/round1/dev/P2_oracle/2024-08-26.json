@@ -1,0 +1,72 @@
+{
+ "pid": "2024-08-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "APPROVAL",
+    "BLESSING",
+    "CONSENT",
+    "SUPPORT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4806,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HOOK",
+    "SHANK",
+    "SLIP",
+    "TIRE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1006,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HOOK",
+    "LIFESAVER",
+    "TIRE",
+    "WADE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1284,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "SLIP",
+    "SNEAK",
+    "WADE",
+    "WHIFF"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1182,
+   "n_alive": 3665
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HOOK",
+    "SLIP",
+    "SNEAK",
+    "WHIFF"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3575,
+   "n_alive": 796
+  }
+ ],
+ "seconds": 0.309
+}

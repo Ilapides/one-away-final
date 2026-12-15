@@ -1,0 +1,53 @@
+{
+ "pid": "2023-11-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FORD",
+    "GM",
+    "JAGUAR",
+    "LINCOLN"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COACH",
+    "GRANT",
+    "PLAYER",
+    "WILSON"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BMW",
+    "JAGUAR",
+    "LINCOLN",
+    "SUBARU"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FORD",
+    "GM",
+    "HONDA",
+    "SUBARU"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

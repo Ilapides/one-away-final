@@ -1,0 +1,72 @@
+{
+ "pid": "2024-01-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CARDS",
+    "DICE",
+    "POKER",
+    "SLOTS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.9735,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHARM",
+    "CURSE",
+    "HEX",
+    "SPELL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7757,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GRATE",
+    "MELT",
+    "SHRED",
+    "SLICE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5866,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CRUMBLE",
+    "GRATE",
+    "SHRED",
+    "SLICE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3371,
+   "n_alive": 336
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CARDS",
+    "CHIPS",
+    "DICE",
+    "POKER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2932,
+   "n_alive": 116
+  }
+ ],
+ "seconds": 0.479
+}

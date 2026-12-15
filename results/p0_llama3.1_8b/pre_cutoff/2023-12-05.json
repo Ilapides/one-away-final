@@ -1,0 +1,74 @@
+{
+ "pid": "2023-12-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHEERS",
+    "EUPHORIA",
+    "FELICITY",
+    "GLEE"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BIG",
+    "GIANT",
+    "GREAT",
+    "HUGE"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CONSTRUCTION",
+    "PAPER",
+    "POETRY",
+    "TRAVEL"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FICTION",
+    "FRASIER",
+    "HUMOR",
+    "POETRY"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the solved groups related to size and the remaining words, I'm trying to connect words related to size or magnitude.\",\n  \"group\": [\"BIG\", \"GIANT\", \"HUGE\", \"CONSTRUCTION\"]\n}"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CONSTRUCTION",
+    "FICTION",
+    "FRASIER",
+    "POETRY"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

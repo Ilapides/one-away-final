@@ -1,0 +1,53 @@
+{
+ "pid": "2026-01-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOW",
+    "BOWTIE",
+    "CARD",
+    "TOP HAT"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOW",
+    "BOWTIE",
+    "RIBBON",
+    "TOP HAT"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOW",
+    "CANE",
+    "ELBOW",
+    "SHOULDER"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CANE",
+    "ELBOW",
+    "RANKLE",
+    "SHOULDER"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

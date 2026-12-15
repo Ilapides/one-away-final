@@ -1,0 +1,97 @@
+{
+ "pid": "2024-07-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "APPLAUSE",
+    "EXIT",
+    "PASS",
+    "SEND"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1829,
+   "q": 0.2285,
+   "q_map": 0.2227,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7663,
+   "nodes": 20265
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "PEN",
+    "SCISSORS",
+    "STAPLE",
+    "TAPE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3332,
+   "q": 0.0586,
+   "q_map": 0.0586,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.6573,
+   "nodes": 6685
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "RULER",
+    "SCISSORS",
+    "STAPLE",
+    "TAPE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5145,
+   "q": 0.0298,
+   "q_map": 0.0298,
+   "deviates_from_map": false,
+   "n_alive": 235200,
+   "trunc_mass": 0.8655,
+   "nodes": 1571
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "PEN",
+    "RULER",
+    "SCISSORS",
+    "TAPE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4197,
+   "q": 0.0082,
+   "q_map": 0.0082,
+   "deviates_from_map": false,
+   "n_alive": 68040,
+   "trunc_mass": 0.9066,
+   "nodes": 128
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ESSENTIAL",
+    "PRINCIPAL",
+    "RECORDING",
+    "STAPLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1,
+   "q": 0.0178,
+   "q_map": 0.0178,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.941
+}

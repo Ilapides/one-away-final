@@ -1,0 +1,78 @@
+{
+ "pid": "2024-11-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOARD",
+    "BOAT",
+    "HOOP",
+    "PLANK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1949,
+   "q": 0.1633,
+   "q_map": 0.162,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.543,
+   "nodes": 21433
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOARD",
+    "PANEL",
+    "PLANK",
+    "STUD"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0973,
+   "q": 0.1362,
+   "q_map": 0.1357,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.4686,
+   "nodes": 6853
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CRUNCH",
+    "DROP",
+    "HOOP",
+    "STUD"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0806,
+   "q": 0.0337,
+   "q_map": 0.0319,
+   "deviates_from_map": true,
+   "n_alive": 2091075,
+   "trunc_mass": 0.3947,
+   "nodes": 1604
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CRUNCH",
+    "DROP",
+    "HOOP",
+    "MOUNTAIN CLIMBER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1848,
+   "q": 0.0149,
+   "q_map": 0.0149,
+   "deviates_from_map": false,
+   "n_alive": 239260,
+   "trunc_mass": 0.7335,
+   "nodes": 155
+  }
+ ],
+ "seconds": 3.08
+}

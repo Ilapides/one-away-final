@@ -1,0 +1,53 @@
+{
+ "pid": "2025-03-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MICE",
+    "OXEN",
+    "SHRIMP",
+    "SQUID"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DEER",
+    "OXEN",
+    "SHEEP",
+    "WURST"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "LICE",
+    "MICE",
+    "OXEN",
+    "SHRIMP"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "KINDER",
+    "REMARKABLE",
+    "SINGULAR",
+    "WURST"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "pid": "2025-06-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DIESEL",
+    "HOST",
+    "LOAD",
+    "WATT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0856,
+   "q": 0.1192,
+   "q_map": 0.1047,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4409,
+   "nodes": 23117
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DROVE",
+    "HOST",
+    "LOAD",
+    "TOW"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1362,
+   "q": 0.0729,
+   "q_map": 0.0729,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.4013,
+   "nodes": 7113
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DROVE",
+    "HOST",
+    "LOAD",
+    "TICKET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1265,
+   "q": 0.0302,
+   "q_map": 0.0283,
+   "deviates_from_map": true,
+   "n_alive": 247800,
+   "trunc_mass": 0.7042,
+   "nodes": 1588
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DROVE",
+    "LOAD",
+    "TICKET",
+    "TOW"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2837,
+   "q": 0.0103,
+   "q_map": 0.0046,
+   "deviates_from_map": true,
+   "n_alive": 68670,
+   "trunc_mass": 0.9065,
+   "nodes": 140
+  }
+ ],
+ "seconds": 3.339
+}

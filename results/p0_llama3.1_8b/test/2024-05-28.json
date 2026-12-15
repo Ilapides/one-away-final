@@ -1,0 +1,62 @@
+{
+ "pid": "2024-05-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "LIT",
+    "SCENTED",
+    "WAXY",
+    "WICKED"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to the concept of 'candle' or 'candle-related', given the solved groups and the presence of 'WAXY' and 'WICKED'.\",\n  \"group\": [\"WAXY\", \"WICKED\", \"SOLID\", \"EASY\"]\n}"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AMAZING",
+    "FLEXIBLE",
+    "GENIUS",
+    "SOLID"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "EASY",
+    "LIVE",
+    "OPEN",
+    "RECEPTIVE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "AMAZING",
+    "EASY",
+    "LIVE",
+    "OPEN"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

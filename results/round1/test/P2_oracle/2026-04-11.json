@@ -1,0 +1,86 @@
+{
+ "pid": "2026-04-11",
+ "won": true,
+ "mistakes": 2,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  2,
+  0,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ANGEL",
+    "CHAMPION",
+    "PATRON",
+    "SPONSOR"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1906,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BEAM",
+    "BRACE",
+    "COLUMN",
+    "STRUT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2815,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "JACK",
+    "JUMPER CABLES",
+    "SCREWDRIVER",
+    "SPARE TIRE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2957,
+   "n_alive": 35
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ICE SCRAPER",
+    "JUMPER CABLES",
+    "SCREWDRIVER",
+    "SPARE TIRE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4717,
+   "n_alive": 16
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ICE SCRAPER",
+    "JACK",
+    "JUMPER CABLES",
+    "SPARE TIRE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4235,
+   "n_alive": 6
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BOMBAY",
+    "CHELSEA",
+    "SCREWDRIVER",
+    "SNOWFLAKE"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.182
+}

@@ -1,0 +1,62 @@
+{
+ "pid": "2026-02-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DART",
+    "FLASH",
+    "FLIP",
+    "ZIP"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOMBAY",
+    "HOISIN",
+    "PLUM",
+    "SOY"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOMBAY",
+    "HOISIN",
+    "OYSTER",
+    "SOY"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HOISIN",
+    "OYSTER",
+    "PLUM",
+    "SOY"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the previous correct guess and the remaining words, I'm looking for a group related to types of sauce or condiments, which are often associated with Asian cuisine.\",\n  \"group\": [\"HOISIN\", \"PLUM\", \"SOY\", \"BOMBAY\"]\n}"
+  }
+ ]
+}

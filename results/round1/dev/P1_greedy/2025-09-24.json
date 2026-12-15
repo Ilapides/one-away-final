@@ -1,0 +1,73 @@
+{
+ "pid": "2025-09-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FEATURE",
+    "FILM",
+    "FLICK",
+    "PICTURE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BRAIN",
+    "PEPPER",
+    "POTATO",
+    "PRUNE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "LITTER",
+    "PRUNE",
+    "SCATTER",
+    "SPRINKLE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "LITTER",
+    "PEPPER",
+    "SCATTER",
+    "SPRINKLE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BRAIN",
+    "POTATO",
+    "PRUNE",
+    "TOOTH"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CREPE PAPER",
+    "POTATO",
+    "PRUNE",
+    "SIXTEEN"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

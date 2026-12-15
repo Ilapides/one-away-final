@@ -1,0 +1,85 @@
+{
+ "pid": "2025-06-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COLD",
+    "GRAY",
+    "WET",
+    "WINDY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.786,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ASTRONAUT",
+    "PEA",
+    "SHIP",
+    "WHALE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.252,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ASTRONAUT",
+    "LEAR",
+    "SHIP",
+    "WHALE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.256,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ASTRONAUT",
+    "COFFEE",
+    "PEA",
+    "SHIP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.499,
+   "n_alive": 735
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ASTRONAUT",
+    "COFFEE",
+    "PEA",
+    "WHALE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4742,
+   "n_alive": 280
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "DEAD",
+    "LEAR",
+    "RANKLE",
+    "SMACK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2582,
+   "n_alive": 35
+  }
+ ],
+ "seconds": 0.222
+}

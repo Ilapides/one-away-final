@@ -1,0 +1,115 @@
+{
+ "pid": "2026-01-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DEEP",
+    "FULL",
+    "RICH",
+    "STRAIGHT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0536,
+   "q": 0.0949,
+   "q_map": 0.0949,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.3338,
+   "nodes": 22624
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLEAR",
+    "DEEP",
+    "FULL",
+    "RICH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1503,
+   "q": 0.059,
+   "q_map": 0.059,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.671,
+   "nodes": 7248
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BALLOON",
+    "PACK",
+    "PARTY",
+    "STUFFED"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0656,
+   "q": 0.189,
+   "q_map": 0.1862,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 2895
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FLAT",
+    "FLUSH",
+    "QUADS",
+    "QUARTERS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2338,
+   "q": 0.6649,
+   "q_map": 0.6649,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DIGS",
+    "FLUSH",
+    "QUADS",
+    "STRAIGHT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.258,
+   "q": 0.3453,
+   "q_map": 0.3453,
+   "deviates_from_map": false,
+   "n_alive": 18,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "FLUSH",
+    "PAD",
+    "QUADS",
+    "STRAIGHT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.125,
+   "q": 0.125,
+   "q_map": 0.125,
+   "deviates_from_map": false,
+   "n_alive": 8,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.98
+}

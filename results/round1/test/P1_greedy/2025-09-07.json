@@ -1,0 +1,73 @@
+{
+ "pid": "2025-09-07",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ARIEL",
+    "AURORA",
+    "MERIDA",
+    "TIANA"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ANGULAR",
+    "AREAL",
+    "LINEAR",
+    "VOLUMETRIC"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AERIAL",
+    "ARABESQUE",
+    "ARIAL",
+    "VERDANA"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARABESQUE",
+    "ARIAL",
+    "GEORGIA",
+    "VERDANA"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "AERIAL",
+    "ARABESQUE",
+    "IMPACT",
+    "VERDANA"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "ARABESQUE",
+    "GEORGIA",
+    "ROUNDOFF",
+    "VERDANA"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

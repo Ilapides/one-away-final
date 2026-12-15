@@ -1,0 +1,78 @@
+{
+ "pid": "2024-01-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ADULT",
+    "HEIGHT",
+    "KID",
+    "RIB"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0395,
+   "q": 0.0845,
+   "q_map": 0.0811,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.3088,
+   "nodes": 22579
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DOZEN",
+    "PAIR",
+    "SCORE",
+    "TEN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0429,
+   "q": 0.0443,
+   "q_map": 0.0441,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.3025,
+   "nodes": 7091
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DOZEN",
+    "MAX",
+    "PAIR",
+    "TEN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2391,
+   "q": 0.0267,
+   "q_map": 0.0267,
+   "deviates_from_map": false,
+   "n_alive": 235200,
+   "trunc_mass": 0.7143,
+   "nodes": 1575
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DOZEN",
+    "GROSS",
+    "SCORE",
+    "TEN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.197,
+   "q": 0.0172,
+   "q_map": 0.0172,
+   "deviates_from_map": false,
+   "n_alive": 162540,
+   "trunc_mass": 0.7153,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.242
+}

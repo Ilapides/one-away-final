@@ -1,0 +1,50 @@
+{
+ "pid": "2024-10-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ANVIL",
+    "CLAW",
+    "HAMMER",
+    "NAIL"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLAW",
+    "HONOR",
+    "HOOF",
+    "HORN"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ANVIL",
+    "HAMMER",
+    "HORN",
+    "NAIL"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ANVIL",
+    "HAMMER",
+    "HONOR",
+    "NAIL"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

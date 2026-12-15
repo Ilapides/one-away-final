@@ -1,0 +1,78 @@
+{
+ "pid": "2024-05-31",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BODY",
+    "HOOD",
+    "JACKET",
+    "SLEEVE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3696,
+   "q": 0.3037,
+   "q_map": 0.3037,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7698,
+   "nodes": 20427
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CANON",
+    "OLYMPUS",
+    "POLAROID",
+    "WHITNEY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2837,
+   "q": 0.0939,
+   "q_map": 0.0939,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.6065,
+   "nodes": 6921
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CANON",
+    "INSERT",
+    "OEUVRE",
+    "WORKS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1126,
+   "q": 0.0499,
+   "q_map": 0.0495,
+   "deviates_from_map": true,
+   "n_alive": 2104830,
+   "trunc_mass": 0.3501,
+   "nodes": 1603
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FUJI",
+    "OLYMPUS",
+    "POLAROID",
+    "SNOWGLOBE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1502,
+   "q": 0.0109,
+   "q_map": 0.0033,
+   "deviates_from_map": true,
+   "n_alive": 219870,
+   "trunc_mass": 0.6545,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.429
+}

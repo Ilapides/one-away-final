@@ -1,0 +1,115 @@
+{
+ "pid": "2024-10-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FLEE",
+    "LEAVE",
+    "RETREAT",
+    "WITHDRAW"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4284,
+   "q": 0.1608,
+   "q_map": 0.1608,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6415,
+   "nodes": 20420
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "KNEAD",
+    "PURR",
+    "SCRATCH",
+    "SHED"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0752,
+   "q": 0.1935,
+   "q_map": 0.1793,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8391
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COTTAGE",
+    "CREAM",
+    "GOAT",
+    "HOME"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1397,
+   "q": 0.7061,
+   "q_map": 0.7061,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 1724
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CONTACT",
+    "COTTAGE",
+    "LOGIN",
+    "STRING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2668,
+   "q": 0.7459,
+   "q_map": 0.7459,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ABOUT",
+    "CONTACT",
+    "CREAM",
+    "LOGIN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1111,
+   "q": 0.3333,
+   "q_map": 0.3333,
+   "deviates_from_map": false,
+   "n_alive": 9,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "ABOUT",
+    "CONTACT",
+    "CREAM",
+    "STRING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.25,
+   "q": 0.25,
+   "q_map": 0.25,
+   "deviates_from_map": false,
+   "n_alive": 4,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.323
+}

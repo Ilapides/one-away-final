@@ -1,0 +1,97 @@
+{
+ "pid": "2026-08-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MINT",
+    "MYRRH",
+    "NAG CHAMPA",
+    "SAGE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6732,
+   "q": 0.5129,
+   "q_map": 0.5123,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.934,
+   "nodes": 15394
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FOREST",
+    "HUNTER",
+    "MINT",
+    "MYRRH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0357,
+   "q": 0.0584,
+   "q_map": 0.0562,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.7505,
+   "nodes": 5923
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUG FIX",
+    "FOREST",
+    "HUNTER",
+    "MINT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1635,
+   "q": 0.0743,
+   "q_map": 0.0708,
+   "deviates_from_map": true,
+   "n_alive": 247800,
+   "trunc_mass": 0.9085,
+   "nodes": 1555
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ALLEY",
+    "BACKSTREET",
+    "BYWAY",
+    "LANE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8237,
+   "q": 0.037,
+   "q_map": 0.037,
+   "deviates_from_map": false,
+   "n_alive": 77700,
+   "trunc_mass": 0.9541,
+   "nodes": 148
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FOREST",
+    "HUNTER",
+    "MINT",
+    "NEEDLESS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2747,
+   "q": 0.0429,
+   "q_map": 0.0336,
+   "deviates_from_map": true,
+   "n_alive": 320,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.504
+}

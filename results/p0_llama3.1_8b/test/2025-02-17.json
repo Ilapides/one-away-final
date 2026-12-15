@@ -1,0 +1,53 @@
+{
+ "pid": "2025-02-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BREAK",
+    "CAT",
+    "SPARE",
+    "STRIKE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BREAK",
+    "CURVE",
+    "SPARE",
+    "STRIKE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BREAK",
+    "LEAVE",
+    "SPARE",
+    "STRIKE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLOW",
+    "CURVE",
+    "SPARE",
+    "STRIKE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

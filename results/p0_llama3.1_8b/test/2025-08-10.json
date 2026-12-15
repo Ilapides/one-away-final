@@ -1,0 +1,62 @@
+{
+ "pid": "2025-08-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLUSTER",
+    "COLLECT",
+    "CONCENTRATE",
+    "GROUP"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FAN",
+    "PULL",
+    "PULP",
+    "SCIENCE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CALCIUM",
+    "CHEMISE",
+    "TRIGLYCERIDE",
+    "WEIGHT"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BIOPIC",
+    "HISTORICAL",
+    "JUICE",
+    "TRIGLYCERIDE"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words BIOPIC, HISTORICAL, JUICE, and TRIGLYCERIDE are all related to the concept of film or movie genres, with biopic being a biographical film, historical being a historical drama, juice being a type of film genre, and triglyceride being a red herring.\",\n  \"group\": [\"BIOPIC\", "
+  }
+ ]
+}

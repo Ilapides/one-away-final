@@ -1,0 +1,53 @@
+{
+ "pid": "2024-12-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CALL",
+    "FUMBLE",
+    "RAN",
+    "TOUCHDOWN"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CALL",
+    "LABEL",
+    "NAME",
+    "TOUCHDOWN"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CALL",
+    "NAME",
+    "TAKEOFF",
+    "TAXI"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CALL",
+    "TAKEOFF",
+    "TAXI",
+    "TOUCHDOWN"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

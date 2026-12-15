@@ -1,0 +1,115 @@
+{
+ "pid": "2025-03-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "THEREMIN",
+    "TIMPANI",
+    "TRIANGLE",
+    "TROMBONE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1326,
+   "q": 0.2171,
+   "q_map": 0.2145,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.574,
+   "nodes": 21012
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "TCHOTCHKE",
+    "THINGAMAJIG",
+    "TRIFLE",
+    "TRINKET"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4495,
+   "q": 0.138,
+   "q_map": 0.138,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.8125,
+   "nodes": 6787
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "TAMBOURINE",
+    "THEREMIN",
+    "TIMPANI",
+    "TROMBONE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.174,
+   "q": 0.2263,
+   "q_map": 0.2263,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2754
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "TOUCHDOWN",
+    "TRIDENT",
+    "TRILOBITE",
+    "TUBERCULOSIS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1359,
+   "q": 0.605,
+   "q_map": 0.605,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "TOUCHDOWN",
+    "TRIANGLE",
+    "TRILLION",
+    "TUBERCULOSIS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1807,
+   "q": 0.4462,
+   "q_map": 0.4462,
+   "deviates_from_map": false,
+   "n_alive": 18,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "TRADEMARK",
+    "TRILLION",
+    "TRILOBITE",
+    "TUBERCULOSIS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3565,
+   "q": 0.3565,
+   "q_map": 0.3565,
+   "deviates_from_map": false,
+   "n_alive": 9,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 3.342
+}

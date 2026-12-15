@@ -1,0 +1,50 @@
+{
+ "pid": "2025-01-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FAIRY TALE",
+    "FANTASY",
+    "FICTION",
+    "ROMANCE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ASTEROIDS",
+    "CENTIPEDE",
+    "DEFENDER",
+    "SONIC THE HEDGEHOG"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ASTEROIDS",
+    "BREAKOUT",
+    "DEFENDER",
+    "SONIC THE HEDGEHOG"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHARM",
+    "FAIRY TALE",
+    "FICTION",
+    "ROMANCE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,62 @@
+{
+ "pid": "2024-11-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GROOVE",
+    "JAM",
+    "ROCK",
+    "SHRED"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to music, specifically genres or styles, and the solved groups suggest a connection to rock music. The words CUBE and TAX don't fit the music theme, but the other words do.\",\n  \"group\": [\"ROCK\", \"SHRED\", \"SAP\", \"SYRUP\"]\n}"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "SAP",
+    "SYRUP",
+    "TAX",
+    "TIP"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CUBE",
+    "DRAIN",
+    "EMPTY",
+    "EXHAUST"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GRAIN",
+    "POWDER",
+    "SAP",
+    "SYRUP"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

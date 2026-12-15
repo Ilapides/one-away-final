@@ -1,0 +1,53 @@
+{
+ "pid": "2025-04-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHEF",
+    "GOLDFISH",
+    "MEATBALL",
+    "TAKI"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COMBO",
+    "MASSAGE",
+    "RUFFLE",
+    "TUFT"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COMBO",
+    "GOLDFISH",
+    "MEATBALL",
+    "TAKI"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "EQUALS",
+    "LOCK",
+    "MINUS",
+    "TIMES"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

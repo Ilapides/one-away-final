@@ -1,0 +1,50 @@
+{
+ "pid": "2024-10-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CASCADE",
+    "LATHER",
+    "RINSE",
+    "SANITIZE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CURRENT",
+    "NORMAL",
+    "QUICK",
+    "RAPID"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CASCADE",
+    "CURRENT",
+    "QUICK",
+    "RAPID"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CURRENT",
+    "QUICK",
+    "RAPID",
+    "WAVE"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

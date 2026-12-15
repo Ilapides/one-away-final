@@ -1,0 +1,76 @@
+{
+ "pid": "2026-08-17",
+ "won": true,
+ "mistakes": 2,
+ "groups_solved": 4,
+ "solved_levels": [
+  2,
+  1,
+  0,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DOLLY",
+    "JOHNNY",
+    "PATSY",
+    "WILLIE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FORMULA",
+    "FUNCTION",
+    "MACRO",
+    "SCRIPT"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CATTLE",
+    "HUDDLE",
+    "MEET",
+    "TEAMS"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BIRDIE",
+    "HUDDLE",
+    "MEET",
+    "TEAMS"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HUDDLE",
+    "MEET",
+    "TEAMS",
+    "ZOOM"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BIRDIE",
+    "CATTLE",
+    "DOGIE",
+    "FISHEYE"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.0
+}

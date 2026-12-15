@@ -1,0 +1,62 @@
+{
+ "pid": "2024-01-19",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CURSES",
+    "DARN",
+    "DITCH",
+    "SHOOT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHERRY",
+    "FUDGE",
+    "NUTS",
+    "SPRINKLES"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CURSES",
+    "DARN",
+    "DITCH",
+    "MAROON"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CURSES",
+    "DARN",
+    "DITCH",
+    "FUZZY"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DESERT",
+    "DITCH",
+    "SEASHELLS",
+    "STRAND"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

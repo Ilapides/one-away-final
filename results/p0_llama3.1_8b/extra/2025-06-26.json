@@ -1,0 +1,66 @@
+{
+ "pid": "2025-06-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HAWKING",
+    "LOVELACE",
+    "MATLOCK",
+    "MCQUEEN"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "LOVELACE",
+    "MATLOCK",
+    "MCQUEEN",
+    "SUITS"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ENIGMA",
+    "GOLIATH",
+    "PROTEIN",
+    "SUITS"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHEESE",
+    "DRESSING",
+    "LETTUCE",
+    "PROTEIN"
+   ],
+   "feedback": "correct",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ENIGMA",
+    "GOLIATH",
+    "HAWKING",
+    "LOVELACE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

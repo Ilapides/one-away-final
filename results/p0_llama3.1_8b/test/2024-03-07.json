@@ -1,0 +1,62 @@
+{
+ "pid": "2024-03-07",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COLLECTIVE",
+    "COMMON",
+    "JOINT",
+    "MUTUAL"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLEAR",
+    "EMPTY",
+    "FLUSH",
+    "LUCID"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "PENCIL",
+    "PIPE",
+    "TICKET",
+    "TOE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AMERICAN",
+    "CIGARETTE",
+    "PIPE",
+    "TICKET"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words AMERICAN, CIGARETTE, PIPE, and TICKET all relate to items that can be smoked or used for smoking.\",\n  \"group\": [\"AMERICAN\", \"CIGARETTE\", \"PIPE\", \"TICKET\"]\n}"
+  }
+ ]
+}

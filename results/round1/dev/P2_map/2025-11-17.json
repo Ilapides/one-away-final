@@ -1,0 +1,62 @@
+{
+ "pid": "2025-11-17",
+ "won": true,
+ "mistakes": 0,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  2,
+  0,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "OFF-LIMITS",
+    "PROSCRIBED",
+    "TABOO",
+    "VERBOTEN"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7342,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ALLEY-OOP",
+    "FADEAWAY",
+    "FINGER ROLL",
+    "SLAM DUNK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1767,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ABSOLUTELY",
+    "OF COURSE",
+    "OKEY-DOKE",
+    "SURE THING"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3699,
+   "n_alive": 35
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GO-GETTER",
+    "LEAVENING",
+    "SCATTERGORIES",
+    "SHOO-IN"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.256
+}

@@ -1,0 +1,85 @@
+{
+ "pid": "2025-10-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ETERNAL",
+    "EVERLASTING",
+    "FOREVER",
+    "PERMANENT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8892,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "KITE",
+    "ROBIN",
+    "SWALLOW",
+    "SWIFT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4913,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "INSTITUTES",
+    "LAUNCHES",
+    "PIONEERS",
+    "RETURNS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3803,
+   "n_alive": 35
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BEGINS",
+    "DAYS",
+    "LAUNCHES",
+    "TRAILS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4033,
+   "n_alive": 16
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "LAUNCHES",
+    "PIONEERS",
+    "RETURNS",
+    "TRAILS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3449,
+   "n_alive": 9
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BEGINS",
+    "INSTITUTES",
+    "LAUNCHES",
+    "RETURNS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.25,
+   "n_alive": 4
+  }
+ ],
+ "seconds": 0.227
+}

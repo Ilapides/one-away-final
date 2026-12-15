@@ -1,0 +1,97 @@
+{
+ "pid": "2026-07-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "PAR",
+    "PINS",
+    "SCORE",
+    "STROKES"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0799,
+   "q": 0.2393,
+   "q_map": 0.2258,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7727,
+   "nodes": 18389
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HIVES",
+    "ITCHING",
+    "RASH",
+    "REDNESS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7519,
+   "q": 0.2642,
+   "q_map": 0.2642,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.9272,
+   "nodes": 6495
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HOOVES",
+    "MANE",
+    "TAIL",
+    "VINES"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1032,
+   "q": 0.3158,
+   "q_map": 0.3116,
+   "deviates_from_map": true,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2712
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "PINS",
+    "SCORE",
+    "SNAPS",
+    "STROKES"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2397,
+   "q": 0.3145,
+   "q_map": 0.3145,
+   "deviates_from_map": false,
+   "n_alive": 336,
+   "trunc_mass": 1.0,
+   "nodes": 497
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "PAR",
+    "PINS",
+    "SCORE",
+    "TWEETS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4042,
+   "q": 0.2192,
+   "q_map": 0.2192,
+   "deviates_from_map": false,
+   "n_alive": 204,
+   "trunc_mass": 1.0,
+   "nodes": 11
+  }
+ ],
+ "seconds": 2.363
+}

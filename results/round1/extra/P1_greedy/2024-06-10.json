@@ -1,0 +1,50 @@
+{
+ "pid": "2024-06-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BAROQUE",
+    "COMPLEX",
+    "ELABORATE",
+    "SUBSTANCE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ELABORATE",
+    "ESSENCE",
+    "HEART",
+    "SUBSTANCE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COMPLEX",
+    "ELABORATE",
+    "HYBRID",
+    "INVOLVED"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARROW",
+    "BULLET",
+    "CRUX",
+    "HYPHEN"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

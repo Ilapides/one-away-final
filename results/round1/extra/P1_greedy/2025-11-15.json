@@ -1,0 +1,73 @@
+{
+ "pid": "2025-11-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FLAVOR",
+    "SALT",
+    "SEASON",
+    "SPICE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COLON",
+    "DASH",
+    "PERIOD",
+    "SLASH"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHARACTER",
+    "METHOD",
+    "STAGE",
+    "TIME"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COMFORT",
+    "FILM",
+    "METHOD",
+    "STAGE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FILM",
+    "METHOD",
+    "STAGE",
+    "TIME"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BUFFER",
+    "CHARACTER",
+    "FILM",
+    "STAGE"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

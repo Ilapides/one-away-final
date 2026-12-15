@@ -1,0 +1,97 @@
+{
+ "pid": "2024-07-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLAY",
+    "PAPYRUS",
+    "PARCHMENT",
+    "WAX"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2566,
+   "q": 0.1824,
+   "q_map": 0.1824,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5638,
+   "nodes": 21800
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FLAIR",
+    "GIFT",
+    "PRESENT",
+    "TALENT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1491,
+   "q": 0.266,
+   "q_map": 0.266,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8317
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FLAIR",
+    "INSTINCT",
+    "MODERATE",
+    "TALENT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1432,
+   "q": 0.1676,
+   "q_map": 0.1662,
+   "deviates_from_map": true,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2869
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ANCHOR",
+    "GIFT",
+    "MUMMY",
+    "PRESENT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2363,
+   "q": 0.1346,
+   "q_map": 0.1346,
+   "deviates_from_map": false,
+   "n_alive": 920,
+   "trunc_mass": 1.0,
+   "nodes": 574
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ANCHOR",
+    "FLAIR",
+    "INSTINCT",
+    "TALENT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1601,
+   "q": 0.0371,
+   "q_map": 0.0371,
+   "deviates_from_map": false,
+   "n_alive": 608,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.684
+}

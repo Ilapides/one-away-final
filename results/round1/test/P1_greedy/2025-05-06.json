@@ -1,0 +1,73 @@
+{
+ "pid": "2025-05-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GAME",
+    "MATCH",
+    "SET",
+    "TOURNAMENT"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CALM",
+    "HUSH",
+    "PEACE",
+    "STILL"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BABY",
+    "KIDNEY",
+    "RIBBON",
+    "TOY"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COMPACT",
+    "MINUTE",
+    "RIBBON",
+    "TOY"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BABY",
+    "MINUTE",
+    "RAZZMATAZZ",
+    "TOY"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BABY",
+    "KIDNEY",
+    "RAZZMATAZZ",
+    "TOY"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,72 @@
+{
+ "pid": "2026-03-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOLT",
+    "NUT",
+    "SCREW",
+    "WASHER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.549,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ALTERNATE",
+    "REPLACEMENT",
+    "SWITCH",
+    "TOGGLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2942,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ALTERNATE",
+    "HERO",
+    "REPLACEMENT",
+    "TOGGLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3437,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ALTERNATE",
+    "REPLACEMENT",
+    "SUBMARINE",
+    "SWITCH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3183,
+   "n_alive": 735
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BELOW",
+    "REPLACEMENT",
+    "SWITCH",
+    "TOGGLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2936,
+   "n_alive": 420
+  }
+ ],
+ "seconds": 0.248
+}

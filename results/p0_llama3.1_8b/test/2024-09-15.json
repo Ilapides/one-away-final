@@ -1,0 +1,74 @@
+{
+ "pid": "2024-09-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DECLINE",
+    "DWELL",
+    "DWINDLE",
+    "EBB"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DECLINE",
+    "DROP",
+    "DWINDLE",
+    "EBB"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The previous correct guess and the fact that DWELL was one away from the correct group suggest that the connection is related to words that mean to decrease or become smaller in size or amount.\",\n  \"group\": [\"DWELL\", \"DWINDLE\", \"DWEEB\", \"DECREASE\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DWARF",
+    "DWEEB",
+    "DWELL",
+    "SAP"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DWELL",
+    "INHABIT",
+    "LIVE",
+    "STAY"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CLOWN",
+    "DWARF",
+    "DWEEB",
+    "TURKEY"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

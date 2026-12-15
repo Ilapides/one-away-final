@@ -1,0 +1,115 @@
+{
+ "pid": "2026-06-29",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CABINET",
+    "EMBARK",
+    "NUDIBRANCH",
+    "STRUNK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1292,
+   "q": 0.5685,
+   "q_map": 0.5659,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.95,
+   "nodes": 16102
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CABINET",
+    "MAGNET",
+    "NUDIBRANCH",
+    "STRUNK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6016,
+   "q": 0.7223,
+   "q_map": 0.7166,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.9927,
+   "nodes": 5482
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MISCREANT",
+    "ROGUE",
+    "RUFFIAN",
+    "SCOUNDREL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8729,
+   "q": 0.2241,
+   "q_map": 0.2241,
+   "deviates_from_map": false,
+   "n_alive": 190575,
+   "trunc_mass": 0.9804,
+   "nodes": 1547
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CABINET",
+    "CRUSH",
+    "EMBARK",
+    "NUDIBRANCH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2535,
+   "q": 0.2478,
+   "q_map": 0.2295,
+   "deviates_from_map": true,
+   "n_alive": 735,
+   "trunc_mass": 1.0,
+   "nodes": 581
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CRUSH",
+    "GUZZLE",
+    "INHALE",
+    "SNARF"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4315,
+   "q": 0.228,
+   "q_map": 0.228,
+   "deviates_from_map": false,
+   "n_alive": 420,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CABINET",
+    "CONE",
+    "EMBARK",
+    "STRUNK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5284,
+   "q": 0.5284,
+   "q_map": 0.5284,
+   "deviates_from_map": false,
+   "n_alive": 6,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.346
+}

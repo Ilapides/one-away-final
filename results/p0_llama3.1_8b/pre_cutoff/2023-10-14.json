@@ -1,0 +1,49 @@
+{
+ "pid": "2023-10-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DIAL",
+    "HANDSET",
+    "PAD",
+    "SEAT"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CRADLE",
+    "CRIB",
+    "LOOT",
+    "SPOILS"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOOTY",
+    "BOTTOM",
+    "BUNS",
+    "SWAG"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words all relate to parts of the body, specifically areas where fat is often stored.\",\n  \"group\": [\"BOTTOM\", \"BUNS\", \"BOOTY\", \"SWAG\"]\n}"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "pid": "2026-08-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ARCH",
+    "EYELET",
+    "HEEL",
+    "SOLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1661,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "MULLET",
+    "PIKE",
+    "SOLE",
+    "TANG"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1405,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHIEF",
+    "EX-LOVE",
+    "JOBBER",
+    "KAYFABE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1833,
+   "n_alive": 5460
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHIEF",
+    "DESERVE",
+    "MAIN",
+    "PRIME"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0897,
+   "n_alive": 4410
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHIEF",
+    "EX-LOVE",
+    "MAIN",
+    "PRIME"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2089,
+   "n_alive": 873
+  }
+ ],
+ "seconds": 0.28
+}

@@ -1,0 +1,58 @@
+{
+ "pid": "2026-05-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ABLE",
+    "PEEK",
+    "SAW",
+    "WAS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1041,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "PEEK",
+    "SAW",
+    "TRAVERSE",
+    "WAS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1189,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ABLE",
+    "CIAO",
+    "PEEK",
+    "WAS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1071,
+   "n_alive": 190575
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ABLE",
+    "CURRY",
+    "SAW",
+    "WAS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1161,
+   "n_alive": 115500
+  }
+ ],
+ "seconds": 0.266
+}

@@ -1,0 +1,78 @@
+{
+ "pid": "2025-12-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CASTLE",
+    "LP",
+    "PEA SOUP",
+    "PIZZA PIE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0531,
+   "q": 0.1121,
+   "q_map": 0.112,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.3303,
+   "nodes": 22963
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FULL MOON",
+    "METAMORPHOSIS",
+    "REVOLUTION",
+    "SEA CHANGE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0834,
+   "q": 0.0403,
+   "q_map": 0.0403,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.2982,
+   "nodes": 7147
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CIRCUIT",
+    "LAP",
+    "LP",
+    "PUPIL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0498,
+   "q": 0.0101,
+   "q_map": 0.0101,
+   "deviates_from_map": false,
+   "n_alive": 2104830,
+   "trunc_mass": 0.2104,
+   "nodes": 1616
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "LAP",
+    "LP",
+    "PEA SOUP",
+    "TEA LEAVES"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0396,
+   "q": 0.0023,
+   "q_map": 0.0008,
+   "deviates_from_map": true,
+   "n_alive": 1880550,
+   "trunc_mass": 0.1989,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.456
+}

@@ -1,0 +1,62 @@
+{
+ "pid": "2025-06-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DIVA",
+    "ICON",
+    "LEGEND",
+    "QUEEN"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ASTRO",
+    "BOSTON",
+    "HEART",
+    "RIBBON"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BULL",
+    "HOOCH",
+    "RAT",
+    "TOTO"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARROW",
+    "BLUE",
+    "MOM",
+    "RIBBON"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The word ASTRO is related to space, and I'll look for other words that fit this category.\",\n  \"group\": [\"ASTRO\", \"BOSTON\", \"HEART\", \"RIBBON\"]\n}"
+  }
+ ]
+}

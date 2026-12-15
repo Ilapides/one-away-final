@@ -1,0 +1,66 @@
+{
+ "pid": "2026-02-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AMERICAN FLAG",
+    "APPLE PIE",
+    "BALD EAGLE",
+    "BASEBALL"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ANG",
+    "BUTT",
+    "OCEAN",
+    "SKY"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRUCE",
+    "KNOCK",
+    "RAM",
+    "SPIKE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ANG",
+    "BRUCE",
+    "JEANS",
+    "RAM"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ANG",
+    "BUMP",
+    "RAM",
+    "SPIKE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "pid": "2025-11-07",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ANIMAL PRINT",
+    "HERRINGBONE",
+    "HOUNDSTOOTH",
+    "POLKA DOT"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BAGEL",
+    "EGGPLANT",
+    "PEOPLE EATER",
+    "SALSA VERDE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHIMICHURRI",
+    "PEOPLE EATER",
+    "PESTO",
+    "RELISH"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHIMICHURRI",
+    "PESTO",
+    "RELISH",
+    "SALSA VERDE"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The connection between the groups is likely related to food or condiments, given the solved groups and the remaining words.\",\n  \"group\": [\"CHIMICHURRI\", \"PESTO\", \"RELISH\", \"WASHER\"]\n}"
+  },
+  {
+   "turn": 5,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The connection between the groups is likely related to food or condiments, given the solved groups and the remaining words. I'll try to find a new group with 'CHIMICHURRI', 'PESTO', 'RELISH', and 'WASHER' is not a condiment, so I'll choose 'EGGPLANT' instead.\",\n  \"group\": [\"CHIMICH"
+  }
+ ]
+}

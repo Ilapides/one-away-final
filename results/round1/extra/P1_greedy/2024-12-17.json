@@ -1,0 +1,50 @@
+{
+ "pid": "2024-12-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ARTERY",
+    "HEART",
+    "NERVE",
+    "TISSUE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CARPET",
+    "CLAY",
+    "GRIT",
+    "WAX"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DRAG",
+    "DRIVE",
+    "GRIT",
+    "PLUCK"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AVENUE",
+    "CARPET",
+    "DRIVE",
+    "GRASS"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

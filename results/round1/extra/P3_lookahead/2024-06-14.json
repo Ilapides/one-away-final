@@ -1,0 +1,97 @@
+{
+ "pid": "2024-06-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DEREK JETER",
+    "FOXTROT",
+    "VICTOR",
+    "YANKEE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0706,
+   "q": 0.1416,
+   "q_map": 0.1405,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7764,
+   "nodes": 17063
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARTICLE",
+    "ESSAY",
+    "PAPER",
+    "REPORT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7661,
+   "q": 0.1758,
+   "q_map": 0.1758,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.9301,
+   "nodes": 6297
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DEREK JETER",
+    "FLAMINGO",
+    "VICTOR",
+    "YANKEE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1619,
+   "q": 0.2085,
+   "q_map": 0.2067,
+   "deviates_from_map": true,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2702
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DEREK JETER",
+    "ERASER",
+    "FOXTROT",
+    "YANKEE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1656,
+   "q": 0.1031,
+   "q_map": 0.0831,
+   "deviates_from_map": true,
+   "n_alive": 735,
+   "trunc_mass": 1.0,
+   "nodes": 566
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FOXTROT",
+    "SILVER MEDAL",
+    "VICTOR",
+    "YANKEE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3787,
+   "q": 0.0439,
+   "q_map": 0.0439,
+   "deviates_from_map": false,
+   "n_alive": 420,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.469
+}

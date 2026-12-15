@@ -1,0 +1,97 @@
+{
+ "pid": "2025-07-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOOTLEG",
+    "COPY",
+    "FAKE",
+    "REPLICA"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4466,
+   "q": 0.4118,
+   "q_map": 0.4112,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9123,
+   "nodes": 16598
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ID",
+    "MOBILE",
+    "SHIRT",
+    "SLIP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1744,
+   "q": 0.6827,
+   "q_map": 0.6812,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7118
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "JUNIPER",
+    "MOBILE",
+    "PAIN",
+    "SLIP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.405,
+   "q": 0.575,
+   "q_map": 0.5727,
+   "deviates_from_map": true,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2761
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "OEDIPUS",
+    "REX",
+    "SENECA",
+    "SOPHOCLES"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.606,
+   "q": 0.3036,
+   "q_map": 0.3036,
+   "deviates_from_map": false,
+   "n_alive": 3665,
+   "trunc_mass": 1.0,
+   "nodes": 611
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FRESHWATER",
+    "JUNIPER",
+    "REX",
+    "SENECA"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0657,
+   "q": 0.0127,
+   "q_map": 0.0127,
+   "deviates_from_map": false,
+   "n_alive": 3144,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.28
+}

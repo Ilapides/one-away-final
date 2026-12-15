@@ -1,0 +1,73 @@
+{
+ "pid": "2025-01-19",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ACTION",
+    "CASE",
+    "CLAIM",
+    "SUIT"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AQUARIUM",
+    "BASIN",
+    "POOL",
+    "POT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BASIN",
+    "BLUFF",
+    "CAPE",
+    "PLAIN"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AQUARIUM",
+    "POOL",
+    "POT",
+    "SUN"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "AQUARIUM",
+    "POOL",
+    "POT",
+    "PURSE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "AQUARIUM",
+    "KITTY",
+    "POOL",
+    "POT"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,73 @@
+{
+ "pid": "2026-03-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  3,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "PALM",
+    "PINE",
+    "SPRUCE",
+    "YEW"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DRESS",
+    "LIFT",
+    "PINCH",
+    "SPIFF"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HEE",
+    "MI",
+    "OUI",
+    "YEW"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "PALM",
+    "PINE",
+    "SPIFF",
+    "SPRUCE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "LIFT",
+    "PALM",
+    "PINCH",
+    "POCKET"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "ICE CREAM",
+    "PINE",
+    "SNOW",
+    "SPRUCE"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

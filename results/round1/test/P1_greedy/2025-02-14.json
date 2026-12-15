@@ -1,0 +1,50 @@
+{
+ "pid": "2025-02-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BABY",
+    "BAE",
+    "BOO",
+    "SEE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BAE",
+    "GOTCHA",
+    "HUMOR",
+    "SEE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HUMOR",
+    "INDULGE",
+    "PAMPER",
+    "SURPRISE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GOTCHA",
+    "GUESS WHO",
+    "HUMOR",
+    "SURPRISE"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

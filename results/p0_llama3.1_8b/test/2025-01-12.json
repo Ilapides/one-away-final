@@ -1,0 +1,62 @@
+{
+ "pid": "2025-01-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ASTEROIDS",
+    "BREAKOUT",
+    "CENTIPEDE",
+    "FICTION"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ASTEROIDS",
+    "BREAKOUT",
+    "CENTIPEDE",
+    "DEFENDER"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the previous correct guess included DEFENDER, I'll look for a connection related to classic video games. The words DEFENDER, SONIC THE HEDGEHOG, FANTASY, and FICTION are all related to video games or have a gaming theme.\",\n  \"group\": [\"DEFENDER\", \"SONIC THE HEDGEHOG\", \""
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COIN TOSS",
+    "COURT",
+    "PURSUE",
+    "ROMANCE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHARM",
+    "FANTASY",
+    "FICTION",
+    "ROMANCE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "pid": "2025-09-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HIKE",
+    "HUNT",
+    "RAISE",
+    "WALK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3079,
+   "q": 0.3046,
+   "q_map": 0.3029,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6416,
+   "nodes": 20125
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BALONEY",
+    "BUNK",
+    "CRANK",
+    "RUBBISH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2667,
+   "q": 0.0643,
+   "q_map": 0.0643,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.4126,
+   "nodes": 6770
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BALONEY",
+    "BULL",
+    "BUNK",
+    "RUBBISH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.119,
+   "q": 0.0166,
+   "q_map": 0.0166,
+   "deviates_from_map": false,
+   "n_alive": 235200,
+   "trunc_mass": 0.6083,
+   "nodes": 1614
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARCHER",
+    "HUNT",
+    "RAISE",
+    "TAIL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0944,
+   "q": 0.0671,
+   "q_map": 0.0671,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 612
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HIKE",
+    "HUNT",
+    "JACK",
+    "NAP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0403,
+   "q": 0.0058,
+   "q_map": 0.0042,
+   "deviates_from_map": true,
+   "n_alive": 3665,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.892
+}

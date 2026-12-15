@@ -1,0 +1,66 @@
+{
+ "pid": "2025-05-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BEAKER",
+    "FUNGUS",
+    "PLANT",
+    "SYRINGE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BEAKER",
+    "PROTRACTOR",
+    "SCOOTER",
+    "SYRINGE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BEAKER",
+    "CHINSTRAP",
+    "SCOOTER",
+    "SYRINGE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ANIMAL",
+    "BACTERIA",
+    "FUNGUS",
+    "PLANT"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BEAKER",
+    "MAIL",
+    "SCOOTER",
+    "SIGNATURE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

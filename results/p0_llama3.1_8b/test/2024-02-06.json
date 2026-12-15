@@ -1,0 +1,66 @@
+{
+ "pid": "2024-02-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DIRTY",
+    "GAS",
+    "STINKER",
+    "TOOT"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BRIGHT",
+    "FLASHY",
+    "GARISH",
+    "LOUD"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HONEY",
+    "HUG",
+    "STRAWBERRY",
+    "ZERO"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HUG",
+    "OF",
+    "OXYGEN",
+    "WIND"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HONEY",
+    "PLATINUM",
+    "STRAWBERRY",
+    "ZERO"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "pid": "2024-02-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GAS",
+    "OXYGEN",
+    "WIND",
+    "ZERO"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2093,
+   "q": 0.1892,
+   "q_map": 0.1892,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6035,
+   "nodes": 21841
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BRIGHT",
+    "DIRTY",
+    "FLASHY",
+    "GARISH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1236,
+   "q": 0.0525,
+   "q_map": 0.0525,
+   "deviates_from_map": false,
+   "n_alive": 2344650,
+   "trunc_mass": 0.4039,
+   "nodes": 7108
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRIGHT",
+    "FLASHY",
+    "GARISH",
+    "LOUD"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1463,
+   "q": 0.0337,
+   "q_map": 0.0184,
+   "deviates_from_map": true,
+   "n_alive": 235200,
+   "trunc_mass": 0.7565,
+   "nodes": 1610
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HONEY",
+    "OXYGEN",
+    "PLATINUM",
+    "ZERO"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2134,
+   "q": 0.132,
+   "q_map": 0.132,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 612
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DIRTY",
+    "STRAWBERRY",
+    "WIND",
+    "ZERO"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0687,
+   "q": 0.0221,
+   "q_map": 0.0215,
+   "deviates_from_map": true,
+   "n_alive": 3665,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.887
+}

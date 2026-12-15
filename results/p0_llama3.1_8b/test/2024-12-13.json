@@ -1,0 +1,53 @@
+{
+ "pid": "2024-12-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CRUSH",
+    "PHISH",
+    "SPAM",
+    "TROLL"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DRAGON",
+    "PHISH",
+    "SPAM",
+    "SPRITE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GIANT",
+    "PHISH",
+    "SPAM",
+    "SPRITE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CRUSH",
+    "LINKS",
+    "PHISH",
+    "SPAM"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "pid": "2026-01-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BADGE",
+    "FOSTER",
+    "RABBI",
+    "WEAVER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1447,
+   "q": 0.1677,
+   "q_map": 0.1677,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.3981,
+   "nodes": 22422
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLOSE",
+    "FOSTER",
+    "GOA",
+    "RABBI"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0257,
+   "q": 0.0386,
+   "q_map": 0.0385,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.326,
+   "nodes": 7107
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BADGE",
+    "FLEECE",
+    "RUFFLE",
+    "WEAVER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0831,
+   "q": 0.0171,
+   "q_map": 0.0171,
+   "deviates_from_map": false,
+   "n_alive": 2091075,
+   "trunc_mass": 0.3156,
+   "nodes": 1614
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CLOSE",
+    "RATTLE",
+    "RUFFLE",
+    "SQUEEZE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0879,
+   "q": 0.0029,
+   "q_map": 0.0029,
+   "deviates_from_map": false,
+   "n_alive": 1878135,
+   "trunc_mass": 0.2721,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.27
+}

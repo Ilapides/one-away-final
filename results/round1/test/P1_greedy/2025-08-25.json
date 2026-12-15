@@ -1,0 +1,50 @@
+{
+ "pid": "2025-08-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FILTER",
+    "GUZZLE",
+    "LIGHTER",
+    "PIPE CLEANER"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FILTER",
+    "PICKLE",
+    "PIPE CLEANER",
+    "POM-POM"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FIX",
+    "GUZZLE",
+    "JAM",
+    "TAMPER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "PEARL",
+    "PICKLE",
+    "PIPE CLEANER",
+    "POM-POM"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

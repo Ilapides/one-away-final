@@ -1,0 +1,62 @@
+{
+ "pid": "2026-07-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HIVES",
+    "ITCHING",
+    "RASH",
+    "REDNESS"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HOOVES",
+    "MANE",
+    "TAIL",
+    "VINES"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HOLE",
+    "PAR",
+    "PINS",
+    "STROKES"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HOLE",
+    "TWEETS",
+    "VINES",
+    "WHITE STRIPES"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 4,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the previous groups and the remaining words, I notice that WHITE STRIPES is a band, and TWEETS is related to music, and VINES is also related to music, and HOLE is a common theme in music, such as a hole in the ground where a musician might perform.\",\n  \"group\": [\"WHITE"
+  }
+ ]
+}

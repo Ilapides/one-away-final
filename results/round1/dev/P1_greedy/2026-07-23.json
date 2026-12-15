@@ -1,0 +1,76 @@
+{
+ "pid": "2026-07-23",
+ "won": true,
+ "mistakes": 2,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  2,
+  1,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DEPLANE",
+    "HANGAR",
+    "RUNWAY",
+    "TERMINAL"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BASEBALL",
+    "GLOBE",
+    "MARBLE",
+    "ORANGE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "APRON",
+    "HANGAR",
+    "RUNWAY",
+    "TERMINAL"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "EXCITED",
+    "FRENETIC",
+    "INTENSE",
+    "JANGLE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "EXCITED",
+    "FEBRILE",
+    "FRENETIC",
+    "INTENSE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "APPOINT",
+    "DEPLANE",
+    "FELINE",
+    "JANGLE"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.0
+}

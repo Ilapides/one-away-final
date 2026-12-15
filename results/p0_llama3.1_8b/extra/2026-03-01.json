@@ -1,0 +1,53 @@
+{
+ "pid": "2026-03-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FINGER FOOD",
+    "HORS D'OEUVRE",
+    "JOHANNESBURGER",
+    "TAPA"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HARD HAT",
+    "LADDER",
+    "PALM TREE",
+    "TOOL BELT"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HARD HAT",
+    "LUGGAGE",
+    "PALM TREE",
+    "TOOL BELT"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AIRPLANE",
+    "COPYPASTA",
+    "LUGGAGE",
+    "SMILING FACE WITH SUNGLASSES"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  }
+ ]
+}

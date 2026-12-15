@@ -1,0 +1,115 @@
+{
+ "pid": "2025-04-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ENGINE",
+    "SCORE",
+    "SCRAPE",
+    "SCRATCH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.448,
+   "q": 0.6789,
+   "q_map": 0.6537,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9584,
+   "nodes": 18407
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOA",
+    "CORSET",
+    "GARTER",
+    "STOCKINGS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5325,
+   "q": 0.6001,
+   "q_map": 0.6001,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.9869,
+   "nodes": 6399
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ENGINE",
+    "KATY PERRY",
+    "MERINGUE",
+    "TANGY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2521,
+   "q": 0.7209,
+   "q_map": 0.7136,
+   "deviates_from_map": true,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2550
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ENGINE",
+    "SCAR",
+    "SCRAPE",
+    "SCRATCH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4203,
+   "q": 0.5051,
+   "q_map": 0.5051,
+   "deviates_from_map": false,
+   "n_alive": 945,
+   "trunc_mass": 1.0,
+   "nodes": 548
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "SCAR",
+    "SCORE",
+    "SCRAPE",
+    "SCRATCH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5076,
+   "q": 0.13,
+   "q_map": 0.13,
+   "deviates_from_map": false,
+   "n_alive": 303,
+   "trunc_mass": 1.0,
+   "nodes": 10
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "KATY PERRY",
+    "LION",
+    "MAMBA",
+    "TANGY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2561,
+   "q": 0.2561,
+   "q_map": 0.2561,
+   "deviates_from_map": false,
+   "n_alive": 18,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.39
+}

@@ -1,0 +1,53 @@
+{
+ "pid": "2025-04-29",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BATTER",
+    "INFIELD",
+    "PITCHER",
+    "PLATE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CANDLESTICK",
+    "PLACEMAT",
+    "PLATE",
+    "ROPE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GEMSTONE",
+    "MOUNTAIN",
+    "SUIT",
+    "TREE"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GEMSTONE",
+    "MOUNTAIN",
+    "ROPE",
+    "TREE"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  }
+ ]
+}

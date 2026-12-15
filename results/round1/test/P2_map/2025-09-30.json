@@ -1,0 +1,58 @@
+{
+ "pid": "2025-09-30",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "WOOD",
+    "WOODCHUCK",
+    "WOODEN",
+    "WOODY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3115,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AWKWARD",
+    "STIFF",
+    "STILTED",
+    "WOODY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2795,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AWKWARD",
+    "CLASSICS",
+    "STIFF",
+    "STILTED"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2046,
+   "n_alive": 257355
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AWKWARD",
+    "GUTHRIE",
+    "STIFF",
+    "STILTED"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2626,
+   "n_alive": 69720
+  }
+ ],
+ "seconds": 0.35
+}

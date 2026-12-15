@@ -1,0 +1,72 @@
+{
+ "pid": "2025-05-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOUNCE",
+    "HIT",
+    "RICOCHET",
+    "SMACK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3344,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOUNCE",
+    "CAROM",
+    "PUCKER",
+    "RICOCHET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3626,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOUNCE",
+    "CAROM",
+    "CLICK",
+    "RICOCHET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4089,
+   "n_alive": 247800
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BANK",
+    "BOUNCE",
+    "CAROM",
+    "RICOCHET"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3121,
+   "n_alive": 68670
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CURL",
+    "HIT",
+    "PUCKER",
+    "SMACK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3426,
+   "n_alive": 5775
+  }
+ ],
+ "seconds": 0.434
+}

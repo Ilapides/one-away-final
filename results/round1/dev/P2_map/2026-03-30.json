@@ -1,0 +1,85 @@
+{
+ "pid": "2026-03-30",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AVIS",
+    "BUDGET",
+    "DOLLAR",
+    "HERTZ"
+   ],
+   "feedback": "correct",
+   "marginal": 0.398,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ERSATZ",
+    "FAUX",
+    "FRITZ",
+    "FUTZ"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4039,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DUMMY",
+    "FAUX",
+    "FUTZ",
+    "MOCK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1785,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DUMMY",
+    "FAUX",
+    "MOCK",
+    "TINKER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.197,
+   "n_alive": 920
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DUMMY",
+    "ERSATZ",
+    "FAUX",
+    "MOCK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2653,
+   "n_alive": 320
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "FRITZ",
+    "FUTZ",
+    "TOY",
+    "YUTZ"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3204,
+   "n_alive": 35
+  }
+ ],
+ "seconds": 0.243
+}

@@ -1,0 +1,115 @@
+{
+ "pid": "2026-03-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CAPTURE",
+    "GOAL",
+    "OBJECT",
+    "POINT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0577,
+   "q": 0.1153,
+   "q_map": 0.1094,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.484,
+   "nodes": 22988
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CAPTURE",
+    "GOAL",
+    "JUMP",
+    "POINT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1597,
+   "q": 0.0945,
+   "q_map": 0.0945,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.7992,
+   "nodes": 7167
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BLUNT",
+    "FRANK",
+    "PLAIN",
+    "STRAIGHT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1206,
+   "q": 0.0468,
+   "q_map": 0.0436,
+   "deviates_from_map": true,
+   "n_alive": 190575,
+   "trunc_mass": 0.8176,
+   "nodes": 1569
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GOAL",
+    "MARK",
+    "OBJECT",
+    "POINT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2352,
+   "q": 0.2369,
+   "q_map": 0.2099,
+   "deviates_from_map": true,
+   "n_alive": 735,
+   "trunc_mass": 1.0,
+   "nodes": 548
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FROST",
+    "JUMP",
+    "POUND",
+    "RICH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2848,
+   "q": 0.5401,
+   "q_map": 0.5401,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CAPTURE",
+    "FROST",
+    "JUMP",
+    "POUND"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4096,
+   "q": 0.4096,
+   "q_map": 0.4096,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.798
+}

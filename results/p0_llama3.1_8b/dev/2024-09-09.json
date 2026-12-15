@@ -1,0 +1,62 @@
+{
+ "pid": "2024-09-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BLOSSOM",
+    "FLUSH",
+    "FULL HOUSE",
+    "STRAIGHT"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLUSH",
+    "BURN",
+    "FLUSH",
+    "GLOW"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The previous correct guess was BLUSH, BURN, FLUSH, GLOW, which all relate to changes in color or appearance. I'll look for words that also describe changes or transformations.\",\n  \"group\": [\"BLOSSOM\", \"FLUSH\", \"FULL HOUSE\", \"SOLID\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLOSSOM",
+    "CONSECUTIVE",
+    "SAMPLER",
+    "SOLID"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BLOSSOM",
+    "FLIGHT",
+    "NONSTOP",
+    "SOLID"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "pid": "2024-04-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BEAKER",
+    "CELL",
+    "HEART",
+    "NUCLEUS"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BEAKER",
+    "DROPPER",
+    "GOGGLES",
+    "MICROSCOPE"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BODY",
+    "HEART",
+    "LOVE",
+    "ROMANCE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CENTER",
+    "HUB",
+    "SHEET",
+    "SIGN"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CENTER",
+    "HEART",
+    "HUB",
+    "NUCLEUS"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 5,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words BODY, HEART, LOVE, and ROMANCE are all related to emotions or relationships, which is a connection that fits with the solved group CENTER, HEART, HUB, NUCLEUS.\",\n  \"group\": [\"BODY\", \"HEART\", \"LOVE\", \"ROMANCE\"]\n}"
+  }
+ ]
+}

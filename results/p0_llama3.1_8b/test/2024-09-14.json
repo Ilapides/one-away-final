@@ -1,0 +1,53 @@
+{
+ "pid": "2024-09-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BURGER",
+    "BUTTON",
+    "KNOB",
+    "SWITCH"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BURGER",
+    "PROM",
+    "SLIDER",
+    "SUB"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CALIFORNIA",
+    "REGION",
+    "VINTAGE",
+    "WINERY"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUTTON",
+    "KNOB",
+    "PRO",
+    "SWITCH"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  }
+ ]
+}

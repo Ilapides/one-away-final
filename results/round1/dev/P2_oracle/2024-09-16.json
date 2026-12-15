@@ -1,0 +1,85 @@
+{
+ "pid": "2024-09-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHIEF",
+    "PREMIER",
+    "PRINCIPAL",
+    "SUPREME"
+   ],
+   "feedback": "correct",
+   "marginal": 0.9448,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOTTLE",
+    "CACTUS",
+    "MUSH",
+    "MUSHROOM"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1687,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CACTUS",
+    "CORN",
+    "MUSHROOM",
+    "PINEAPPLE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1105,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CACTUS",
+    "GRADUATE",
+    "HEDGEHOG",
+    "MUSHROOM"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1797,
+   "n_alive": 3665
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CACTUS",
+    "HEDGEHOG",
+    "MACE",
+    "PINEAPPLE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0781,
+   "n_alive": 2910
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "CHEESE",
+    "CORN",
+    "MUSH",
+    "MUSHROOM"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1565,
+   "n_alive": 30
+  }
+ ],
+ "seconds": 0.22
+}

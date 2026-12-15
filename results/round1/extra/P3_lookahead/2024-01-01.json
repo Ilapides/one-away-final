@@ -1,0 +1,78 @@
+{
+ "pid": "2024-01-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CAESAR",
+    "GREEK",
+    "PYRAMID",
+    "WATER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.114,
+   "q": 0.2526,
+   "q_map": 0.2493,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.7825,
+   "nodes": 18814
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CAESAR",
+    "FEUD",
+    "GREEK",
+    "WHY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0881,
+   "q": 0.0946,
+   "q_map": 0.0921,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.713,
+   "nodes": 6481
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "WAY",
+    "WEDGE",
+    "WEE",
+    "WHOA"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0533,
+   "q": 0.0198,
+   "q_map": 0.019,
+   "deviates_from_map": true,
+   "n_alive": 2091075,
+   "trunc_mass": 0.665,
+   "nodes": 1579
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GREEN",
+    "PLANT",
+    "SEED",
+    "WEED"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5372,
+   "q": 0.0073,
+   "q_map": 0.0073,
+   "deviates_from_map": false,
+   "n_alive": 199120,
+   "trunc_mass": 0.8467,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.159
+}

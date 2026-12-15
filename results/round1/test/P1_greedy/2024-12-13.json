@@ -1,0 +1,50 @@
+{
+ "pid": "2024-12-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DRAGON",
+    "GIANT",
+    "PIXIE",
+    "SPRITE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BORE",
+    "DRAFTS",
+    "SPRITE",
+    "SQUIRT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DRAGON",
+    "GIANT",
+    "PIXIE",
+    "STARRY"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DRAGON",
+    "PIXIE",
+    "SPRITE",
+    "TROLL"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

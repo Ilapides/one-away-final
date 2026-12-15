@@ -1,0 +1,49 @@
+{
+ "pid": "2025-01-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRAKE",
+    "COACH",
+    "PARK",
+    "TRAIN"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BRAKE",
+    "COACH",
+    "TRAIN",
+    "TURN"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to modes of transportation, and 'COACH' is a type of vehicle.\",\n  \"group\": [\"COACH\", \"TRAIN\", \"PARK\", \"STATION\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BANK",
+    "COACH",
+    "GUIDE",
+    "RESERVE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

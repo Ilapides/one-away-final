@@ -1,0 +1,50 @@
+{
+ "pid": "2024-06-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COOL",
+    "KIND",
+    "NICE",
+    "SWEET"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COOL",
+    "KIND",
+    "SICK",
+    "SWEET"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COOL",
+    "KIND",
+    "NICE",
+    "TENDER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COOL",
+    "NICE",
+    "SWEET",
+    "TENDER"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

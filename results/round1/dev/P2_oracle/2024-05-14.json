@@ -1,0 +1,74 @@
+{
+ "pid": "2024-05-14",
+ "won": true,
+ "mistakes": 1,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  0,
+  2,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DINE",
+    "FEAST",
+    "FEED",
+    "SUP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6294,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DRAFT",
+    "OUTLINE",
+    "PLAN",
+    "SKETCH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3677,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ELLA",
+    "JIM",
+    "ME",
+    "YO"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5941,
+   "n_alive": 35
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ELLA",
+    "ME",
+    "SUS",
+    "YO"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3959,
+   "n_alive": 16
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FIT",
+    "JIM",
+    "PICKINGS",
+    "SHADY"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.193
+}

@@ -1,0 +1,97 @@
+{
+ "pid": "2025-06-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COLD",
+    "GRAY",
+    "WET",
+    "WINDY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.707,
+   "q": 0.4118,
+   "q_map": 0.4118,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8093,
+   "nodes": 18494
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ASTRONAUT",
+    "LEAR",
+    "SHIP",
+    "WHALE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0971,
+   "q": 0.4618,
+   "q_map": 0.4545,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8280
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ASTRONAUT",
+    "COFFEE",
+    "PEA",
+    "SHIP"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1588,
+   "q": 0.2477,
+   "q_map": 0.2477,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2875
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COFFEE",
+    "LEAR",
+    "PEA",
+    "SHIP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3421,
+   "q": 0.263,
+   "q_map": 0.263,
+   "deviates_from_map": false,
+   "n_alive": 920,
+   "trunc_mass": 1.0,
+   "nodes": 551
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ASTRONAUT",
+    "COFFEE",
+    "PEA",
+    "RANKLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2379,
+   "q": 0.084,
+   "q_map": 0.084,
+   "deviates_from_map": false,
+   "n_alive": 635,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 3.079
+}

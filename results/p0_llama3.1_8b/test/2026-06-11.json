@@ -1,0 +1,66 @@
+{
+ "pid": "2026-06-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BALANCE",
+    "CARDIO",
+    "STRETCHING",
+    "WEIGHTS"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BRASS BAND",
+    "PAPAL",
+    "TROUPER",
+    "VIKING HELMET"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRASS BAND",
+    "TROUPER",
+    "UCONN",
+    "VIKING HELMET"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BRASS BAND",
+    "BRONCHO",
+    "RHINO",
+    "TROUPER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ELLE",
+    "PAPAL",
+    "UCONN",
+    "VENO"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

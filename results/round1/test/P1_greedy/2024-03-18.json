@@ -1,0 +1,62 @@
+{
+ "pid": "2024-03-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CYGNUS",
+    "GALAXY",
+    "ORION",
+    "PEGASUS"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CYCLOPS",
+    "CYGNUS",
+    "ORION",
+    "PEGASUS"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CYCLE",
+    "CYCLONE",
+    "CYCLOPS",
+    "CYGNUS"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CYGNUS",
+    "GEMINI",
+    "ORION",
+    "PEGASUS"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CYCLE",
+    "MONOLOGUE",
+    "PHASE",
+    "ROUND"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,78 @@
+{
+ "pid": "2026-01-30",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COMB",
+    "LINT ROLLER",
+    "NAIL FILE",
+    "TWEEZERS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1645,
+   "q": 0.2775,
+   "q_map": 0.2733,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5526,
+   "nodes": 20265
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BAND-AID",
+    "PATCH",
+    "STICKER",
+    "TAPE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3813,
+   "q": 0.0961,
+   "q_map": 0.0961,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.7878,
+   "nodes": 6988
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CLUSTER",
+    "COMB",
+    "NAIL FILE",
+    "TWEEZERS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1296,
+   "q": 0.0333,
+   "q_map": 0.0333,
+   "deviates_from_map": false,
+   "n_alive": 40880,
+   "trunc_mass": 0.9691,
+   "nodes": 1574
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COMB",
+    "HELPING",
+    "NAIL FILE",
+    "TWEEZERS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2029,
+   "q": 0.0102,
+   "q_map": 0.0102,
+   "deviates_from_map": false,
+   "n_alive": 12460,
+   "trunc_mass": 1.0,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.376
+}

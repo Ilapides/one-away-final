@@ -1,0 +1,49 @@
+{
+ "pid": "2025-12-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHERRY",
+    "FLOWER",
+    "PURPLE",
+    "WINE GLASS"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FASHION",
+    "FLOWERY",
+    "MELODRAMATIC",
+    "MUSICAL NOTE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COIN",
+    "HATCH",
+    "MIRE",
+    "RETIRE"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words FASHION, FLOWERY, MELODRAMATIC, and MUSICAL NOTE all have a strong association with drama or flair.\",\n  \"group\": [\"FASHION\", \"FLOWERY\", \"MELODRAMATIC\", \"MUSICAL NOTE\"]\n}"
+  }
+ ]
+}

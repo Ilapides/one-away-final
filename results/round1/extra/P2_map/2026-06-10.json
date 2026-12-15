@@ -1,0 +1,58 @@
+{
+ "pid": "2026-06-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CRUST",
+    "PIT",
+    "SCUM",
+    "SKIN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.43,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CRUST",
+    "LINE",
+    "SCUM",
+    "SKIN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3599,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CRUST",
+    "SCUM",
+    "SKIN",
+    "WINGS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.7061,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CRUST",
+    "SCUM",
+    "SKIN",
+    "STAGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4499,
+   "n_alive": 57750
+  }
+ ],
+ "seconds": 0.252
+}

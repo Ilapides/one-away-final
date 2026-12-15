@@ -1,0 +1,72 @@
+{
+ "pid": "2024-03-30",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GASPS",
+    "HUFFS",
+    "PUFFS",
+    "SMOKES"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5399,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GASPS",
+    "HUFFS",
+    "PANTS",
+    "PUFFS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1747,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BINDS",
+    "MITTENS",
+    "SPOTS",
+    "WHISKERS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5452,
+   "n_alive": 5775
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BINDS",
+    "CANS",
+    "KETTLES",
+    "MITTENS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1066,
+   "n_alive": 4620
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CANS",
+    "JAMS",
+    "KETTLES",
+    "RAINDROPS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0975,
+   "n_alive": 3665
+  }
+ ],
+ "seconds": 0.205
+}

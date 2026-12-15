@@ -1,0 +1,62 @@
+{
+ "pid": "2024-01-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BASKETBALL",
+    "CARROT",
+    "GOLDFISH",
+    "PUMPKIN"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CIRCLE",
+    "HOLE",
+    "TEE",
+    "TRIANGLE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CART",
+    "PITCHFORK",
+    "POLE",
+    "STAFF"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CART",
+    "CLUB",
+    "POLE",
+    "ROD"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CIRCLE",
+    "HOLE",
+    "ROD",
+    "TRIANGLE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

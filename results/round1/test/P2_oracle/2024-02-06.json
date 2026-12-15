@@ -1,0 +1,72 @@
+{
+ "pid": "2024-02-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GAS",
+    "OXYGEN",
+    "WIND",
+    "ZERO"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2087,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BRIGHT",
+    "DIRTY",
+    "FLASHY",
+    "GARISH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1256,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRIGHT",
+    "FLASHY",
+    "GARISH",
+    "STINKER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1766,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BRIGHT",
+    "FLASHY",
+    "GARISH",
+    "LOUD"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3229,
+   "n_alive": 68040
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HONEY",
+    "OXYGEN",
+    "PLATINUM",
+    "ZERO"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2131,
+   "n_alive": 4620
+  }
+ ],
+ "seconds": 0.337
+}

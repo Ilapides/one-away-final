@@ -1,0 +1,58 @@
+{
+ "pid": "2024-02-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GOAD",
+    "SPUR",
+    "STEADY",
+    "URGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.8468,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GOAD",
+    "JAWBREAKER",
+    "SPUR",
+    "URGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4236,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FIGURE",
+    "GOAD",
+    "SPUR",
+    "URGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2383,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FROZEN",
+    "GOAD",
+    "SPUR",
+    "URGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4231,
+   "n_alive": 57750
+  }
+ ],
+ "seconds": 0.236
+}

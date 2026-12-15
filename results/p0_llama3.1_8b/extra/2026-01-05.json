@@ -1,0 +1,53 @@
+{
+ "pid": "2026-01-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRUTAL",
+    "EXTREME",
+    "OPPOSITE",
+    "POLE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BRUTAL",
+    "EXTREME",
+    "POLE",
+    "VERSUS"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COMMENT",
+    "IMPRESSION",
+    "LIKE",
+    "VERSUS"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "END",
+    "POLE",
+    "POST",
+    "VOLT"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

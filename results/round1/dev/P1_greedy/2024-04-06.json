@@ -1,0 +1,50 @@
+{
+ "pid": "2024-04-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ARRAY",
+    "BATTERY",
+    "DRIVE",
+    "POWER"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "SHOE",
+    "SHORTS",
+    "SUNGLASSES",
+    "TEE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HAT",
+    "SHOE",
+    "SUNGLASSES",
+    "TEE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARRAY",
+    "BATTERY",
+    "POWER",
+    "SERIES"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

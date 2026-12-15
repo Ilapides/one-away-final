@@ -1,0 +1,128 @@
+{
+ "pid": "2026-07-28",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  2,
+  1,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CAPTAIN",
+    "DIRECT",
+    "HEAD",
+    "LEAD"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5943,
+   "q": 0.4388,
+   "q_map": 0.4388,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8586,
+   "nodes": 19147
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CAMPER",
+    "CLARKS",
+    "CONVERSE",
+    "CROCS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2376,
+   "q": 0.5476,
+   "q_map": 0.545,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7962
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ANNAPOLIS",
+    "EMPIRE",
+    "FUJI",
+    "GALA"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0251,
+   "q": 0.9502,
+   "q_map": 0.9336,
+   "deviates_from_map": true,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 1722
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOBSLED",
+    "GALA",
+    "HONEYCRISP",
+    "OTTOMAN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.8678,
+   "q": 0.9687,
+   "q_map": 0.9687,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BOBSLED",
+    "EVEREST",
+    "FUJI",
+    "OTTOMAN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3264,
+   "q": 0.6063,
+   "q_map": 0.6063,
+   "deviates_from_map": false,
+   "n_alive": 9,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "EMPIRE",
+    "FUJI",
+    "GALA",
+    "HONEYCRISP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.25,
+   "q": 0.25,
+   "q_map": 0.25,
+   "deviates_from_map": false,
+   "n_alive": 4,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "ANNAPOLIS",
+    "BOBSLED",
+    "EVEREST",
+    "OTTOMAN"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 2.07
+}

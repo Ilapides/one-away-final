@@ -1,0 +1,53 @@
+{
+ "pid": "2025-02-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ANDROID",
+    "PACIFIER",
+    "ROLLERBLADE",
+    "SKATEBOARD"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "MONOLOGUE",
+    "SAXOPHONE",
+    "SHAKESPEARE",
+    "SKETCH"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MONOLOGUE",
+    "SAXOPHONE",
+    "SKETCH",
+    "SONG"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CERTIFICATE",
+    "DONUT",
+    "PACIFIER",
+    "RECEIPT"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

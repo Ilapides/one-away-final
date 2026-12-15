@@ -1,0 +1,85 @@
+{
+ "pid": "2026-05-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MONICA",
+    "PAULO",
+    "PETERSBURG",
+    "SALVADOR"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1829,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DISTANCE",
+    "OPUS",
+    "TOME",
+    "VOLUME"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1491,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "OPUS",
+    "TOME",
+    "VOLUME",
+    "WONK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2154,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "OPUS",
+    "TOME",
+    "VOLUME",
+    "WORK"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4824,
+   "n_alive": 350
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DISTANCE",
+    "DIVISION",
+    "REALM",
+    "WEEKEND"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5024,
+   "n_alive": 35
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "DIVISION",
+    "RANDO",
+    "REALM",
+    "WEEKEND"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3362,
+   "n_alive": 16
+  }
+ ],
+ "seconds": 0.187
+}

@@ -1,0 +1,78 @@
+{
+ "pid": "2025-03-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FOUL",
+    "ONION",
+    "RIPE",
+    "SOUR"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1122,
+   "q": 0.1338,
+   "q_map": 0.1338,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.3503,
+   "nodes": 22635
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CONSTANT",
+    "PHOTOSHOP",
+    "RANK",
+    "UNIFORM"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0768,
+   "q": 0.0654,
+   "q_map": 0.0581,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.6236,
+   "nodes": 7133
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ADULTS ONLY",
+    "MATURE",
+    "TEEN",
+    "UNIFORM"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1097,
+   "q": 0.014,
+   "q_map": 0.0106,
+   "deviates_from_map": true,
+   "n_alive": 235200,
+   "trunc_mass": 0.6196,
+   "nodes": 1618
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ADULTS ONLY",
+    "EVERYONE",
+    "TEEN",
+    "UNIFORM"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1976,
+   "q": 0.0046,
+   "q_map": 0.0046,
+   "deviates_from_map": false,
+   "n_alive": 36540,
+   "trunc_mass": 0.9589,
+   "nodes": 156
+  }
+ ],
+ "seconds": 2.959
+}

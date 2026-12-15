@@ -1,0 +1,74 @@
+{
+ "pid": "2024-02-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CURL",
+    "LOCK",
+    "RINGLET",
+    "TRESS"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COVERAGE",
+    "EXPOSURE",
+    "PRESS",
+    "PUBLICITY"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DOM",
+    "FLEA",
+    "ION",
+    "NESS"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FAMILY",
+    "FLEA",
+    "FLYING",
+    "SHIP"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DOM",
+    "FAMILY",
+    "FLYING",
+    "SHIP"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 5,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Considering the solved groups and the remaining words, I'm looking for a connection that involves words related to a type of coverage or exposure.\",\n  \"group\": [\"MEDIA\", \"PRESS\", \"COVERAGE\", \"EXPOSURE\"]\n}"
+  }
+ ]
+}

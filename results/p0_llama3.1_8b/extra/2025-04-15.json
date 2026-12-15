@@ -1,0 +1,66 @@
+{
+ "pid": "2025-04-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ABSTAIN",
+    "AVOID",
+    "CEASE",
+    "REFRAIN"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHORUS",
+    "HEARTS",
+    "HOOK",
+    "SPOONS"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BELL",
+    "HERO",
+    "HOOK",
+    "HUBRIS"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BRIDGE",
+    "HOOK",
+    "PAN",
+    "SPOONS"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BRIDGE",
+    "HOOK",
+    "HUBRIS",
+    "PAN"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

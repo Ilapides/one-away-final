@@ -1,0 +1,65 @@
+{
+ "pid": "2024-03-26",
+ "won": true,
+ "mistakes": 1,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words all relate to musical instruments, with 'BASS', 'BASSOON', 'HARP', and 'RECORD'ER being types of instruments.\",\n  \"group\": [\"BASS\", \"BASSOON\", \"HARP\", \"RECORD\"]\n}"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BASS",
+    "BASSOON",
+    "HARP",
+    "RECORDER"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BLOOM",
+    "BUD",
+    "SHOOT",
+    "SPROUT"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FOSTER",
+    "NURSE",
+    "RAISE",
+    "REAR"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CORONA",
+    "FLARE",
+    "LIGHT",
+    "RADIATION"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ]
+}

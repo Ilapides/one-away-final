@@ -1,0 +1,50 @@
+{
+ "pid": "2026-07-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOMBSHELL",
+    "SHOCKER",
+    "THUNDERBOLT",
+    "TNT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "EARTHQUAKE PILLS",
+    "THUNDERBOLT",
+    "TNT",
+    "VOLCANO"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ATOM",
+    "BOMBSHELL",
+    "THUNDERBOLT",
+    "TNT"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ATOM",
+    "THUNDERBOLT",
+    "TNT",
+    "VOLCANO"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

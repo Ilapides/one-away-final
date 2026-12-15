@@ -1,0 +1,66 @@
+{
+ "pid": "2023-08-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLOUD NINE",
+    "HEAVEN",
+    "HIGH FIVE",
+    "TOP TEN"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLISS",
+    "CLOUD NINE",
+    "HIGH FIVE",
+    "TOP TEN"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CON",
+    "FAST ONE",
+    "HUSTLE",
+    "RACKET"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BLISS",
+    "CLOUD NINE",
+    "HIGH FIVE",
+    "WAVE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BLISS",
+    "HUG",
+    "SHAKE",
+    "WAVE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

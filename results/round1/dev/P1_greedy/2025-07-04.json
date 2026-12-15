@@ -1,0 +1,50 @@
+{
+ "pid": "2025-07-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "IDAHO",
+    "INDIANA",
+    "LOUISIANA",
+    "OKLAHOMA"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "INDIANA",
+    "LOS ANGELES",
+    "LOUISIANA",
+    "OKLAHOMA"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "IDAHO",
+    "INDIANA",
+    "LOS ANGELES",
+    "LOUISIANA"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GREENLIGHT",
+    "LOS ANGELES",
+    "LOUISIANA",
+    "OKLAHOMA"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

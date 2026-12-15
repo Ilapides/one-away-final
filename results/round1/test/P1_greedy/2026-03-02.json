@@ -1,0 +1,62 @@
+{
+ "pid": "2026-03-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "POSITION",
+    "RANK",
+    "STANDING",
+    "STATION"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BALL",
+    "FOUL",
+    "FUNKY",
+    "STRIKE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BALL",
+    "BEAM",
+    "FOUL",
+    "STRIKE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BALL",
+    "HORSE",
+    "POPCORN",
+    "SPRING"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BALL",
+    "FOUL",
+    "HORSE",
+    "STRIKE"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

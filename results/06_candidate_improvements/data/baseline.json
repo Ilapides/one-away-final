@@ -1,0 +1,18 @@
+{
+ "run": "baseline",
+ "n_puzzles": 100,
+ "recall": {
+  "all": 0.75,
+  "purple": 0.55
+ },
+ "best-guess": {
+  "win": 0.33,
+  "groups_solved": 1.92
+ },
+ "look-ahead": {
+  "win": 0.34,
+  "groups_solved": 1.98
+ },
+ "setting": "8B 9+9 + 14B 9+9 suggestions + code wordplay, no checker; scorer fit on 120 train-fit puzzles",
+ "fallback_probability_eps": 0.000709675616775167
+}

@@ -1,0 +1,50 @@
+{
+ "pid": "2024-12-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HANDLE",
+    "HOLD",
+    "MANAGE",
+    "TACKLE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BITTER",
+    "BOCK",
+    "CHROME",
+    "STOUT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HANDLE",
+    "HEDGE",
+    "HOLD",
+    "MANAGE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BITTER",
+    "SHORT",
+    "SOUR",
+    "STOUT"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

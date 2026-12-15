@@ -1,0 +1,85 @@
+{
+ "pid": "2024-04-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AD-LIB",
+    "BABBLE",
+    "FREESTYLE",
+    "IMPROV"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3882,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AD-LIB",
+    "EXTERNAL",
+    "FREESTYLE",
+    "IMPROV"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1243,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AD-LIB",
+    "FREESTYLE",
+    "IMPROV",
+    "MAKE UP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2721,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COSMETIC",
+    "EXTERNAL",
+    "SHALLOW",
+    "SURFACE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1794,
+   "n_alive": 5775
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BABBLE",
+    "COO",
+    "CRAWL",
+    "PLACEBO"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.207,
+   "n_alive": 35
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BUTTERFLY",
+    "CRAWL",
+    "DOMINO",
+    "SIDE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2632,
+   "n_alive": 16
+  }
+ ],
+ "seconds": 0.224
+}

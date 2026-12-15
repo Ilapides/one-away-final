@@ -1,0 +1,72 @@
+{
+ "pid": "2024-07-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "PEN",
+    "SCISSORS",
+    "STAPLE",
+    "TAPE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3783,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "RULER",
+    "SCISSORS",
+    "STAPLE",
+    "TAPE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4859,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "PEN",
+    "RULER",
+    "SCISSORS",
+    "TAPE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5046,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "APPLAUSE",
+    "EXIT",
+    "PASS",
+    "SEND"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2473,
+   "n_alive": 5775
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ESSENTIAL",
+    "PRINCIPAL",
+    "RECORDING",
+    "STAPLE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1,
+   "n_alive": 4620
+  }
+ ],
+ "seconds": 0.212
+}

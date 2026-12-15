@@ -1,0 +1,74 @@
+{
+ "pid": "2026-06-02",
+ "won": true,
+ "mistakes": 1,
+ "groups_solved": 4,
+ "solved_levels": [
+  2,
+  0,
+  1,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COAT OF ARMS",
+    "CREST",
+    "HELMET",
+    "SHIELD"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7524,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COVERT",
+    "FREE WILL",
+    "HUSH-HUSH",
+    "TOP SECRET"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.774,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CLOAK-AND-DAGGER",
+    "COVERT",
+    "HUSH-HUSH",
+    "TOP SECRET"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7675,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUBBLE AND SQUEAK",
+    "CHIPS",
+    "JACKET POTATO",
+    "MASH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.481,
+   "n_alive": 35
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CAPE MAY",
+    "FREE WILL",
+    "GRAPE MUST",
+    "TIN CAN"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.182
+}

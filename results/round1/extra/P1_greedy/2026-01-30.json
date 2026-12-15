@@ -1,0 +1,50 @@
+{
+ "pid": "2026-01-30",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BAND-AID",
+    "PATCH",
+    "STICKER",
+    "TAPE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AREA",
+    "HELPING",
+    "MINUTE",
+    "POCKET"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BAND-AID",
+    "PATCH",
+    "POCKET",
+    "TAPE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "PATCH",
+    "POCKET",
+    "STICKER",
+    "TAPE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

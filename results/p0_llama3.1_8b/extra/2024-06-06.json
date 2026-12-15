@@ -1,0 +1,49 @@
+{
+ "pid": "2024-06-06",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DRAW",
+    "PROMPT",
+    "PROPEL",
+    "PUSH"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DRAW",
+    "DRIVE",
+    "DUGOUT",
+    "PUSH"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COURTROOM",
+    "DRAW",
+    "MARBLE",
+    "PARK"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words DRAW, COURTROOM, MARBLE, and PARK are all related to games or activities that involve a ball or a throwing motion, with DRAW being a term used in some games, COURTROOM being a place where games are often played, MARBLE being a game played with small balls, and PARK being "
+  }
+ ]
+}

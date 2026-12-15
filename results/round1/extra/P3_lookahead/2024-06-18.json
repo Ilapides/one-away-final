@@ -1,0 +1,78 @@
+{
+ "pid": "2024-06-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHANNEL",
+    "POWER",
+    "QUANTUM",
+    "VOLUME"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0624,
+   "q": 0.119,
+   "q_map": 0.1166,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.3486,
+   "nodes": 23236
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "POWER",
+    "QUANTUM",
+    "TOMORROW",
+    "VOLUME"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2212,
+   "q": 0.0961,
+   "q_map": 0.0961,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.7277,
+   "nodes": 7166
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BLOCK",
+    "CASINO",
+    "DIAMONDS",
+    "MENU"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0757,
+   "q": 0.0393,
+   "q_map": 0.0392,
+   "deviates_from_map": true,
+   "n_alive": 190575,
+   "trunc_mass": 0.6984,
+   "nodes": 1601
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CASINO",
+    "CHERRY",
+    "OLIVE",
+    "TOMORROW"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.06,
+   "q": 0.0042,
+   "q_map": 0.0041,
+   "deviates_from_map": true,
+   "n_alive": 162540,
+   "trunc_mass": 0.6637,
+   "nodes": 156
+  }
+ ],
+ "seconds": 2.987
+}

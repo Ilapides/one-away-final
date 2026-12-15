@@ -1,0 +1,58 @@
+{
+ "pid": "2024-06-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHAIN",
+    "LINK",
+    "RING",
+    "STRING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4356,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHAIN",
+    "IRON",
+    "RING",
+    "WEDGE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.158,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BIRDS",
+    "FOG",
+    "OMEN",
+    "WEDGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0347,
+   "n_alive": 2091075
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FOG",
+    "OMEN",
+    "RING",
+    "WEDGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0443,
+   "n_alive": 218645
+  }
+ ],
+ "seconds": 0.478
+}

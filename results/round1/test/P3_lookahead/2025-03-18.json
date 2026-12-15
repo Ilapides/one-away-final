@@ -1,0 +1,115 @@
+{
+ "pid": "2025-03-18",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "REMARKABLE",
+    "SINGULAR",
+    "SPECIAL",
+    "UNIQUE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8066,
+   "q": 0.4286,
+   "q_map": 0.4286,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9265,
+   "nodes": 15378
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DEER",
+    "MICE",
+    "OXEN",
+    "SHEEP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.5599,
+   "q": 0.4821,
+   "q_map": 0.4821,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7866
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DEER",
+    "OXEN",
+    "SHRIMP",
+    "SQUID"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2314,
+   "q": 0.2859,
+   "q_map": 0.2859,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2870
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DEER",
+    "SHEEP",
+    "SHRIMP",
+    "SQUID"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4227,
+   "q": 0.3112,
+   "q_map": 0.3112,
+   "deviates_from_map": false,
+   "n_alive": 920,
+   "trunc_mass": 1.0,
+   "nodes": 556
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ANGST",
+    "KINDER",
+    "OXEN",
+    "WURST"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4676,
+   "q": 0.6449,
+   "q_map": 0.6449,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "DIE",
+    "KINDER",
+    "OXEN",
+    "WURST"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3519,
+   "q": 0.3519,
+   "q_map": 0.3519,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.103
+}

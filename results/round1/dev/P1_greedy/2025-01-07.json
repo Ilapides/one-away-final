@@ -1,0 +1,50 @@
+{
+ "pid": "2025-01-07",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CERTAIN",
+    "ENOUGH",
+    "SOME",
+    "VARIOUS"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "A FEW",
+    "ENOUGH",
+    "SOME",
+    "VARIOUS"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "A FEW",
+    "CERTAIN",
+    "ENOUGH",
+    "SOME"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "A ROSE",
+    "CERTAIN",
+    "SOME",
+    "VARIOUS"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

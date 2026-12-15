@@ -1,0 +1,50 @@
+{
+ "pid": "2025-06-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHEER",
+    "CLAP",
+    "REFRAIN",
+    "WHISTLE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHEER",
+    "CHORUS",
+    "REFRAIN",
+    "WHISTLE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHEER",
+    "CHORUS",
+    "CLAP",
+    "REFRAIN"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BRIDGE",
+    "CHEER",
+    "CLAP",
+    "WHISTLE"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

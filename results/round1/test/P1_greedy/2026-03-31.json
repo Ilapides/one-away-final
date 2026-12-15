@@ -1,0 +1,50 @@
+{
+ "pid": "2026-03-31",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CRUNCH",
+    "PINCH",
+    "PLANK",
+    "PUSH-UP"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CRUNCH",
+    "PINCH",
+    "PLUNGE",
+    "PUSH-UP"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "PINCH",
+    "PLANK",
+    "PLUNGE",
+    "PUSH-UP"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CRUNCH",
+    "PLUNGE",
+    "PUSH-UP",
+    "SPORTS"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

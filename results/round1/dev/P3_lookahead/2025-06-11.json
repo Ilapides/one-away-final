@@ -1,0 +1,97 @@
+{
+ "pid": "2025-06-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ASTERISK",
+    "COUNT",
+    "NUMBER",
+    "PARENS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1262,
+   "q": 0.2031,
+   "q_map": 0.1996,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4506,
+   "nodes": 21075
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CROW",
+    "DAGGER",
+    "ELVES",
+    "LEPRECHAUN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1926,
+   "q": 0.1603,
+   "q_map": 0.1603,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.7046,
+   "nodes": 6840
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ASTERISK",
+    "COUNT",
+    "ELVES",
+    "NUMBER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0788,
+   "q": 0.031,
+   "q_map": 0.0162,
+   "deviates_from_map": true,
+   "n_alive": 235200,
+   "trunc_mass": 0.551,
+   "nodes": 1588
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ASTERISK",
+    "DAGGER",
+    "NUMBER",
+    "PARENS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.164,
+   "q": 0.0075,
+   "q_map": 0.0075,
+   "deviates_from_map": false,
+   "n_alive": 160020,
+   "trunc_mass": 0.5748,
+   "nodes": 156
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BLUSTER",
+    "COUNT",
+    "SHOW OFF",
+    "STRUT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1157,
+   "q": 0.0263,
+   "q_map": 0.0263,
+   "deviates_from_map": false,
+   "n_alive": 5460,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 3.258
+}

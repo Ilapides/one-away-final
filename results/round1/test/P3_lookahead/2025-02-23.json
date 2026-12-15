@@ -1,0 +1,77 @@
+{
+ "pid": "2025-02-23",
+ "won": true,
+ "mistakes": 0,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GNASH",
+    "GRATE",
+    "GRIND",
+    "SCRAPE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5053,
+   "q": 0.3135,
+   "q_map": 0.3135,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6783,
+   "nodes": 19492
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CAN",
+    "FERMENT",
+    "FREEZE",
+    "PICKLE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3319,
+   "q": 0.3936,
+   "q_map": 0.3936,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8461
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUTTER",
+    "HOT SAUCE",
+    "JAM",
+    "SYRUP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5609,
+   "q": 0.9077,
+   "q_map": 0.9077,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 1748
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BEANS",
+    "GUTS",
+    "MILK",
+    "TEA"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 2.236
+}

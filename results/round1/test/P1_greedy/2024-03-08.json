@@ -1,0 +1,50 @@
+{
+ "pid": "2024-03-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "EDGE",
+    "HAW",
+    "PLEAT",
+    "SEAM"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CAN",
+    "EDGE",
+    "PLEAT",
+    "SEAM"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "EDGE",
+    "LOO",
+    "PLEAT",
+    "SEAM"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HAW",
+    "LOO",
+    "PLEAT",
+    "SEAM"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

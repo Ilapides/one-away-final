@@ -1,0 +1,53 @@
+{
+ "pid": "2026-04-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COIN",
+    "DEERSTALKER",
+    "MAGNIFYING GLASS",
+    "PIPE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COIN",
+    "ORBIT",
+    "PIPE",
+    "SHELL"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DEERSTALKER",
+    "MAGNIFYING GLASS",
+    "PULPIT",
+    "VIOLIN"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DEERSTALKER",
+    "PULPIT",
+    "SHELL",
+    "VIOLIN"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "pid": "2025-08-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BIRD",
+    "GORILLA",
+    "MONKEY",
+    "PARROT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BIRD",
+    "CRICKET",
+    "GORILLA",
+    "MONKEY"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUG",
+    "CRICKET",
+    "GOLF",
+    "POLO"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CRICKET",
+    "GORILLA",
+    "MONKEY",
+    "PARROT"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

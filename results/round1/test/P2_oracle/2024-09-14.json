@@ -1,0 +1,72 @@
+{
+ "pid": "2024-09-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "PROM",
+    "RETRO",
+    "SUPER",
+    "VINTAGE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2946,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUTTON",
+    "KNOB",
+    "PRO",
+    "SWITCH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1676,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUTTON",
+    "KNOB",
+    "SLIDER",
+    "SWITCH"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2078,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GRAPE",
+    "RETRO",
+    "VINTAGE",
+    "WINERY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0894,
+   "n_alive": 4620
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CALIFORNIA",
+    "GRAPE",
+    "VINTAGE",
+    "WINERY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2655,
+   "n_alive": 920
+  }
+ ],
+ "seconds": 0.317
+}

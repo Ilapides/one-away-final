@@ -1,0 +1,53 @@
+{
+ "pid": "2024-10-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HONOR",
+    "HOOF",
+    "HORN",
+    "STIRRUP"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLAW",
+    "HOOF",
+    "HORN",
+    "STIRRUP"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ANVIL",
+    "HAMMER",
+    "NAIL",
+    "TNT"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOULDER",
+    "CALIFORNIA",
+    "CAPRI",
+    "COYOTE"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

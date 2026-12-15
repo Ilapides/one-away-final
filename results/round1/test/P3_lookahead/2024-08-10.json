@@ -1,0 +1,78 @@
+{
+ "pid": "2024-08-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BLONDE",
+    "MILK",
+    "ROSE",
+    "STRAWBERRY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1416,
+   "q": 0.1207,
+   "q_map": 0.1196,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6611,
+   "nodes": 22522
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLONDE",
+    "EDGE",
+    "MARS",
+    "ROSE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.112,
+   "q": 0.0492,
+   "q_map": 0.0454,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.5792,
+   "nodes": 7144
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "EDGE",
+    "MILK",
+    "TEAMS",
+    "VICE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0577,
+   "q": 0.0106,
+   "q_map": 0.0105,
+   "deviates_from_map": true,
+   "n_alive": 2091075,
+   "trunc_mass": 0.5336,
+   "nodes": 1620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DEVIL",
+    "EDGE",
+    "MILK",
+    "ROSE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0548,
+   "q": 0.002,
+   "q_map": 0.0017,
+   "deviates_from_map": true,
+   "n_alive": 1846635,
+   "trunc_mass": 0.5023,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.284
+}

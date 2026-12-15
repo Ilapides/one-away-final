@@ -1,0 +1,72 @@
+{
+ "pid": "2024-02-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DROP",
+    "FREEZE",
+    "LAG",
+    "PRISONER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5293,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DROP",
+    "FANTASTIC",
+    "FREEZE",
+    "LAG"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3635,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CANDLES",
+    "DROP",
+    "FREEZE",
+    "LAG"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3026,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DROP",
+    "ECHO",
+    "FREEZE",
+    "LAG"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3531,
+   "n_alive": 57750
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "PRISONER",
+    "REFEREE",
+    "SAILOR",
+    "SAMURAI"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2114,
+   "n_alive": 5775
+  }
+ ],
+ "seconds": 0.205
+}

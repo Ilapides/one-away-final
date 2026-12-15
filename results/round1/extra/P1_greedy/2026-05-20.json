@@ -1,0 +1,50 @@
+{
+ "pid": "2026-05-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HIGH",
+    "MEDIUM",
+    "MODE",
+    "SIMMER"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HIGH",
+    "KEY",
+    "MEDIUM",
+    "MODE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HIGH",
+    "MEDIUM",
+    "MODE",
+    "OFF"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "INTERVAL",
+    "KEY",
+    "MEDIUM",
+    "MODE"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

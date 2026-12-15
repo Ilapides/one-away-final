@@ -1,0 +1,78 @@
+{
+ "pid": "2025-10-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CAPOTE",
+    "GRANT",
+    "LINCOLN",
+    "RAY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4489,
+   "q": 0.1748,
+   "q_map": 0.1748,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6245,
+   "nodes": 19849
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ACCORD",
+    "CAPOTE",
+    "GRANT",
+    "LINCOLN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2066,
+   "q": 0.0578,
+   "q_map": 0.0578,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.6679,
+   "nodes": 6944
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GRANT",
+    "LINCOLN",
+    "RAY",
+    "STOPWATCH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1747,
+   "q": 0.017,
+   "q_map": 0.017,
+   "deviates_from_map": false,
+   "n_alive": 190575,
+   "trunc_mass": 0.6863,
+   "nodes": 1599
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CAPOTE",
+    "LINCOLN",
+    "RAY",
+    "SHAFT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1553,
+   "q": 0.0053,
+   "q_map": 0.005,
+   "deviates_from_map": true,
+   "n_alive": 115500,
+   "trunc_mass": 0.7324,
+   "nodes": 156
+  }
+ ],
+ "seconds": 3.023
+}

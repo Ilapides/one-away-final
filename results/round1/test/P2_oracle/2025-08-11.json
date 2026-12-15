@@ -1,0 +1,72 @@
+{
+ "pid": "2025-08-11",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COUNT",
+    "MEASURE",
+    "VOLUME",
+    "WEIGHT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6859,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AGES",
+    "CHOCOLATE",
+    "MAROON",
+    "VANILLA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3757,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AGES",
+    "NORMAL",
+    "PLAIN",
+    "STANDARD"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1363,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "MAROON",
+    "NORMAL",
+    "PLAIN",
+    "STANDARD"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2355,
+   "n_alive": 945
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "MATTER",
+    "NORMAL",
+    "PLAIN",
+    "STANDARD"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2824,
+   "n_alive": 255
+  }
+ ],
+ "seconds": 0.289
+}

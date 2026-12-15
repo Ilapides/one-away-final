@@ -1,0 +1,58 @@
+{
+ "pid": "2025-12-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "SMALL",
+    "SORRY",
+    "STICKY",
+    "TOUGH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1854,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "MASTERMIND",
+    "MOUSE TRAP",
+    "OPERATION",
+    "STORY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0593,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MOUSE TRAP",
+    "OPERATION",
+    "PILLOW",
+    "STORY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1494,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COMPLEX",
+    "MASTERMIND",
+    "MOUSE TRAP",
+    "OPERATION"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1936,
+   "n_alive": 162540
+  }
+ ],
+ "seconds": 0.368
+}

@@ -1,0 +1,50 @@
+{
+ "pid": "2026-03-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BAR",
+    "BENCH",
+    "CHAIR",
+    "COUCH"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHANNEL",
+    "FRAME",
+    "IMAGE",
+    "SHOT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BENCH",
+    "CHAIR",
+    "COUCH",
+    "STILL"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BAR",
+    "FRAME",
+    "LEAD",
+    "RACK"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

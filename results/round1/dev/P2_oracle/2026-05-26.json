@@ -1,0 +1,72 @@
+{
+ "pid": "2026-05-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CUP",
+    "MEDAL",
+    "PENNANT",
+    "RING"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3859,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLUE",
+    "FOCUS",
+    "LISTEN",
+    "SILENT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1942,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AIRPLANE",
+    "BIG",
+    "CLUE",
+    "CONCERN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1204,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FOCUS",
+    "LISTEN",
+    "SUBJECT",
+    "TWINS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1907,
+   "n_alive": 945
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "SILENT",
+    "SUBJECT",
+    "TINSEL",
+    "TWINS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1848,
+   "n_alive": 647
+  }
+ ],
+ "seconds": 0.218
+}

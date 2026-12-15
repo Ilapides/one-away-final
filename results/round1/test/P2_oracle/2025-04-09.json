@@ -1,0 +1,72 @@
+{
+ "pid": "2025-04-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BALL",
+    "GLOBE",
+    "ORB",
+    "SPHERE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7744,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DOG",
+    "FROG",
+    "NEWT",
+    "SLUG"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3217,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DOG",
+    "HOUND",
+    "NEWT",
+    "SLUG"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6057,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BAT",
+    "DOG",
+    "FROG",
+    "SLUG"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3446,
+   "n_alive": 735
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DOG",
+    "FROG",
+    "HOLE",
+    "SLUG"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2047,
+   "n_alive": 280
+  }
+ ],
+ "seconds": 0.208
+}

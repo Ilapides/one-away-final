@@ -1,0 +1,72 @@
+{
+ "pid": "2024-09-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DELIVER",
+    "GIVE",
+    "HAND",
+    "PASS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2783,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "KINDS",
+    "PERCENTAGE",
+    "SORTS",
+    "TYPES"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3893,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHECKERS",
+    "KINDS",
+    "SORTS",
+    "TYPES"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.237,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "KINDS",
+    "SORTS",
+    "THUMBS",
+    "TYPES"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3347,
+   "n_alive": 350
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHECKERS",
+    "STARS",
+    "STRIPES",
+    "THUMBS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3855,
+   "n_alive": 210
+  }
+ ],
+ "seconds": 0.193
+}

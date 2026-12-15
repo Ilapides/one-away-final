@@ -1,0 +1,97 @@
+{
+ "pid": "2026-05-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHAIN",
+    "LANYARD",
+    "SHOELACES",
+    "TIE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2941,
+   "q": 0.2583,
+   "q_map": 0.2579,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8872,
+   "nodes": 17797
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "EPISODE",
+    "FRANCHISE",
+    "SEASON",
+    "SERIES"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6193,
+   "q": 0.2452,
+   "q_map": 0.2452,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.9656,
+   "nodes": 6176
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CONVERSATION",
+    "PERIOD",
+    "QUIPU",
+    "THINK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2313,
+   "q": 0.346,
+   "q_map": 0.3375,
+   "deviates_from_map": true,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2584
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CONVERSATION",
+    "FRIENDSHIP BRACELET",
+    "PERIOD",
+    "THINK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1734,
+   "q": 0.205,
+   "q_map": 0.2021,
+   "deviates_from_map": true,
+   "n_alive": 336,
+   "trunc_mass": 1.0,
+   "nodes": 550
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FRIENDSHIP BRACELET",
+    "PERIOD",
+    "QUIPU",
+    "THINK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2293,
+   "q": 0.0732,
+   "q_map": 0.0588,
+   "deviates_from_map": true,
+   "n_alive": 116,
+   "trunc_mass": 1.0,
+   "nodes": 11
+  }
+ ],
+ "seconds": 2.361
+}

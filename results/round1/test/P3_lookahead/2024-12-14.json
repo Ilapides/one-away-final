@@ -1,0 +1,97 @@
+{
+ "pid": "2024-12-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "MULLET",
+    "SOLE",
+    "TANG",
+    "YUAN"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.066,
+   "q": 0.0762,
+   "q_map": 0.0762,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4489,
+   "nodes": 23095
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "MULLET",
+    "SOLE",
+    "SOLO",
+    "TANG"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.172,
+   "q": 0.0583,
+   "q_map": 0.0524,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.7429,
+   "nodes": 7129
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "SOLE",
+    "SOLO",
+    "TANG",
+    "YUAN"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3707,
+   "q": 0.0364,
+   "q_map": 0.0364,
+   "deviates_from_map": false,
+   "n_alive": 80850,
+   "trunc_mass": 0.8846,
+   "nodes": 1568
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FLUKE",
+    "MULLET",
+    "SOLE",
+    "TANG"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2272,
+   "q": 0.0111,
+   "q_map": 0.0062,
+   "deviates_from_map": true,
+   "n_alive": 63525,
+   "trunc_mass": 0.9152,
+   "nodes": 156
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DIVA",
+    "GOING",
+    "SOLD",
+    "SOLO"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.117,
+   "q": 0.0448,
+   "q_map": 0.0448,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 3.472
+}

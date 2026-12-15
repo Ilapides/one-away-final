@@ -1,0 +1,115 @@
+{
+ "pid": "2026-09-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CORVETTE",
+    "FIREBIRD",
+    "MUSTANG",
+    "VIPER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5394,
+   "q": 0.2726,
+   "q_map": 0.2726,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8089,
+   "nodes": 16947
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BERET",
+    "GLOVES",
+    "SKORT",
+    "SUSPENDERS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.431,
+   "q": 0.2934,
+   "q_map": 0.2934,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8147
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BERET",
+    "GLOVES",
+    "STRIPES",
+    "SUSPENDERS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3647,
+   "q": 0.1845,
+   "q_map": 0.1845,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2699
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARTICHOKE",
+    "SACRED",
+    "TAKE TO",
+    "TWIXT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1266,
+   "q": 0.3473,
+   "q_map": 0.3473,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "PURPLE",
+    "SACRED",
+    "TAKE TO",
+    "TWIXT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0625,
+   "q": 0.1875,
+   "q_map": 0.1875,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "MARSH",
+    "SACRED",
+    "TAKE TO",
+    "TWIXT"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1667,
+   "q": 0.1667,
+   "q_map": 0.1667,
+   "deviates_from_map": false,
+   "n_alive": 6,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.064
+}

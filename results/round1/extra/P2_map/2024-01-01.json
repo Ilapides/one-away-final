@@ -1,0 +1,72 @@
+{
+ "pid": "2024-01-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GREEN",
+    "PLANT",
+    "SEED",
+    "WEED"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6419,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GREEN",
+    "PLANT",
+    "SEED",
+    "WATER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1679,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "GREEN",
+    "PLANT",
+    "SEED",
+    "WHOA"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2098,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "PLANT",
+    "SEED",
+    "WATER",
+    "WEED"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4662,
+   "n_alive": 17325
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "WAY",
+    "WEDGE",
+    "WEE",
+    "WHOA"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1519,
+   "n_alive": 5775
+  }
+ ],
+ "seconds": 0.499
+}

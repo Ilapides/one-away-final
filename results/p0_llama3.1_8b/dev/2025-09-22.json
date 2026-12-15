@@ -1,0 +1,66 @@
+{
+ "pid": "2025-09-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AREA",
+    "LENGTH",
+    "PERIMETER",
+    "VOLUME"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARIA",
+    "ARS",
+    "EASE",
+    "ENCORE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ARS",
+    "CROSSWORD",
+    "EXCALIBUR",
+    "LUXOR"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARS",
+    "CROSSWORD",
+    "ORCA",
+    "OREO"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ARIA",
+    "AYES",
+    "EASE",
+    "ENCORE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

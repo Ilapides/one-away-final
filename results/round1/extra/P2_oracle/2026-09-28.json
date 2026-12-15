@@ -1,0 +1,62 @@
+{
+ "pid": "2026-09-28",
+ "won": true,
+ "mistakes": 0,
+ "groups_solved": 4,
+ "solved_levels": [
+  2,
+  1,
+  0,
+  3
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHALLENGER",
+    "CHARGER",
+    "DURANGO",
+    "VIPER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.496,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HORSERADISH",
+    "LEMON",
+    "MIGNONETTE",
+    "TABASCO"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1948,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BAMBOO",
+    "CELERY",
+    "CORN",
+    "WHEAT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3622,
+   "n_alive": 35
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARKANSANS",
+    "CHIHUAHUA",
+    "POSSESSES",
+    "SPRINGING"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.206
+}

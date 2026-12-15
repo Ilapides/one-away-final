@@ -1,0 +1,78 @@
+{
+ "pid": "2023-09-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DIP",
+    "DROP",
+    "FALL",
+    "SINK"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FIT",
+    "KEYS",
+    "NICKS",
+    "STRONG"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FIT",
+    "HEALTHY",
+    "STRONG",
+    "SWIFT"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FOUNTAIN",
+    "SPRING",
+    "TAP",
+    "WELL"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FIT",
+    "KEYS",
+    "NICKS",
+    "SOUND"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "HEALTHY",
+    "SOUND",
+    "STRONG",
+    "SUMMER"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  }
+ ]
+}

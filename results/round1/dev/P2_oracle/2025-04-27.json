@@ -1,0 +1,72 @@
+{
+ "pid": "2025-04-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "EQUALS",
+    "MINUS",
+    "PERCENT",
+    "TIMES"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7301,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHEF",
+    "FISH",
+    "GOLDFISH",
+    "MEATBALL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2912,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FISH",
+    "GOLDFISH",
+    "MEATBALL",
+    "TAKI"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2957,
+   "n_alive": 1120
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COMBO",
+    "MASSAGE",
+    "MEATBALL",
+    "TAKI"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2926,
+   "n_alive": 735
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHEF",
+    "COMBO",
+    "GOLDFISH",
+    "MEATBALL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.523,
+   "n_alive": 590
+  }
+ ],
+ "seconds": 0.205
+}

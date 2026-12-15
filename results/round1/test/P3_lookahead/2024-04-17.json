@@ -1,0 +1,97 @@
+{
+ "pid": "2024-04-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FOLLOW",
+    "OBSERVE",
+    "REGARD",
+    "SHARE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6705,
+   "q": 0.5334,
+   "q_map": 0.5327,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9563,
+   "nodes": 16236
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "INFORMATION",
+    "INTELLIGENCE",
+    "PERCENTAGE",
+    "SECRETS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1451,
+   "q": 0.2858,
+   "q_map": 0.2786,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.9617,
+   "nodes": 6378
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "INFORMATION",
+    "INTELLIGENCE",
+    "INTEREST",
+    "SECRETS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.328,
+   "q": 0.2535,
+   "q_map": 0.253,
+   "deviates_from_map": true,
+   "n_alive": 40880,
+   "trunc_mass": 0.9984,
+   "nodes": 1482
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COLUMN",
+    "PILLAR",
+    "POLE",
+    "POST"
+   ],
+   "feedback": "correct",
+   "marginal": 0.7078,
+   "q": 0.1094,
+   "q_map": 0.1094,
+   "deviates_from_map": false,
+   "n_alive": 12460,
+   "trunc_mass": 1.0,
+   "nodes": 153
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "INFORMATION",
+    "INTELLIGENCE",
+    "REGARD",
+    "SECRETS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2371,
+   "q": 0.1545,
+   "q_map": 0.1545,
+   "deviates_from_map": false,
+   "n_alive": 116,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 2.405
+}

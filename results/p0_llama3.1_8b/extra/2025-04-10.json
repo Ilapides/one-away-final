@@ -1,0 +1,53 @@
+{
+ "pid": "2025-04-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "LEMON",
+    "MAYO",
+    "MUSTARD",
+    "SOY"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BAH",
+    "COAL",
+    "GOLD",
+    "MINE"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COAL",
+    "GOLD",
+    "GRINCH",
+    "NAUGHTY"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BAH",
+    "CANARY",
+    "COAL",
+    "MINE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

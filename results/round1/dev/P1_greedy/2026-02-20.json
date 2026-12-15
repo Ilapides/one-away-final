@@ -1,0 +1,50 @@
+{
+ "pid": "2026-02-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOOT",
+    "IRON",
+    "SOCKET",
+    "THIMBLE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOOT",
+    "SILVER BULLET",
+    "THIMBLE",
+    "TOP HAT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOOT",
+    "CHEESE",
+    "EASY ANSWER",
+    "GREEN CHEESE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOOT",
+    "PLAYING CARD",
+    "THIMBLE",
+    "TOP HAT"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

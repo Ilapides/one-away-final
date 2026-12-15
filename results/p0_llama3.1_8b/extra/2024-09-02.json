@@ -1,0 +1,49 @@
+{
+ "pid": "2024-09-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COIN",
+    "MAIL",
+    "POST",
+    "STAMP"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COMIC",
+    "CURIOUS",
+    "FUNNY",
+    "WEIRD"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "JOB",
+    "POSITION",
+    "RECORD",
+    "STATION"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words JOB, POSITION, RECORD, and STATION are all related to employment or career roles.\",\n  \"group\": [\"JOB\", \"POSITION\", \"RECORD\", \"STATION\"]\n}"
+  }
+ ]
+}

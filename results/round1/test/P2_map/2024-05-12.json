@@ -1,0 +1,58 @@
+{
+ "pid": "2024-05-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHUCK",
+    "FLANK",
+    "LOIN",
+    "RIB"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2568,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "KID",
+    "MAMA",
+    "MIA",
+    "MULE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1913,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "KID",
+    "MULE",
+    "RAM",
+    "SLING"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1668,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHUCK",
+    "LOIN",
+    "RAM",
+    "RIB"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1126,
+   "n_alive": 199120
+  }
+ ],
+ "seconds": 0.238
+}

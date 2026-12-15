@@ -1,0 +1,50 @@
+{
+ "pid": "2025-11-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DELIVER",
+    "GIVE",
+    "PRESENT",
+    "SPOKEN"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DELIVER",
+    "GIVE",
+    "PLUG",
+    "PRESENT"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DELIVER",
+    "GIVE",
+    "SEAL",
+    "SIGN"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DELIVER",
+    "GIVE",
+    "PRESENT",
+    "SIGN"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

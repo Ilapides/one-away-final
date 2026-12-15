@@ -1,0 +1,53 @@
+{
+ "pid": "2025-03-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BONE",
+    "LOAF",
+    "NUGGET",
+    "SCROLL"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BAR",
+    "BOLT",
+    "CLUB",
+    "REST"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BAR",
+    "LOAF",
+    "NUGGET",
+    "SCROLL"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BAR",
+    "BOLT",
+    "COIN",
+    "REEL"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

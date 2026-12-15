@@ -1,0 +1,53 @@
+{
+ "pid": "2025-03-29",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BERMUDA",
+    "BRAZIL",
+    "CHINA",
+    "PANAMA"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BIKE",
+    "BOXER",
+    "MAN",
+    "PLAN"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BOXER",
+    "COMMANDO",
+    "MAN",
+    "PLAN"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CLUE",
+    "CRYSTAL",
+    "LINEN",
+    "SILVER"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  }
+ ]
+}

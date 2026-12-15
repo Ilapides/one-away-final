@@ -1,0 +1,45 @@
+{
+ "pid": "2023-11-19",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to the months of the year, with each word being the name of a month.\",\n  \"group\": [\"AUGUST\", \"MARCH\", \"MAY\", \"MARCH\" ]\n}"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AUGUST",
+    "DAWN",
+    "MARCH",
+    "MAY"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to months of the year, and the connection is likely to the month's name or a characteristic associated with it.\",\n  \"group\": [\"AUGUST\", \"MARCH\", \"MAY\", \"MARCH\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BIRTH",
+    "CREATION",
+    "START",
+    "STEP"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  }
+ ]
+}

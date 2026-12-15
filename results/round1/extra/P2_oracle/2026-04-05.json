@@ -1,0 +1,58 @@
+{
+ "pid": "2026-04-05",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COIN",
+    "ELECTRON",
+    "NUCLEUS",
+    "ORBIT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0882,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ELECTRON",
+    "NUCLEUS",
+    "ORBIT",
+    "PIPE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2014,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COIN",
+    "NUCLEUS",
+    "ORBIT",
+    "PIPE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2789,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ELECTRON",
+    "GOOGOL",
+    "NUCLEUS",
+    "ORBIT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3032,
+   "n_alive": 63525
+  }
+ ],
+ "seconds": 0.219
+}

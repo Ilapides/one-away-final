@@ -1,0 +1,62 @@
+{
+ "pid": "2024-12-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "EASY",
+    "NO SWEAT",
+    "PIECE OF CAKE",
+    "SURE THING"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "APPLE OF DISCORD",
+    "GOLDEN FLEECE",
+    "HORNETS\u2019 NEST",
+    "PANDORA\u2019S BOX"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "APPLE OF DISCORD",
+    "HORNETS\u2019 NEST",
+    "MINEFIELD",
+    "PANDORA\u2019S BOX"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words all relate to mythological objects or symbols, and are also known as 'traps' or 'snare' in some contexts, but this time I'll try a different combination.\",\n  \"group\": [\"APPLE OF DISCORD\", \"HORNETS' NEST\", \"MINEFIELD\", \"PANDORA'S BOX\"]\n}"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HABIT",
+    "HERSHEY",
+    "HORNETS\u2019 NEST",
+    "ITSY"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

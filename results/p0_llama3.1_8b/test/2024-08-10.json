@@ -1,0 +1,53 @@
+{
+ "pid": "2024-08-10",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FUNCTION",
+    "JOBS",
+    "TEAMS",
+    "VICE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FUNCTION",
+    "OFFICE",
+    "OPERATE",
+    "VICE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FUNCTION",
+    "JOBS",
+    "OFFICE",
+    "VICE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FUNCTION",
+    "JOBS",
+    "OPERATE",
+    "VICE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

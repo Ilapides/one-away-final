@@ -1,0 +1,78 @@
+{
+ "pid": "2026-05-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HIGH",
+    "MEDIUM",
+    "MODE",
+    "SIMMER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0682,
+   "q": 0.0911,
+   "q_map": 0.0885,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.3966,
+   "nodes": 22971
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HIGH",
+    "KEY",
+    "MEDIUM",
+    "MODE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1964,
+   "q": 0.0493,
+   "q_map": 0.0493,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.7114,
+   "nodes": 7167
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MEDIUM",
+    "MODE",
+    "OFF",
+    "SIMMER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1786,
+   "q": 0.034,
+   "q_map": 0.034,
+   "deviates_from_map": false,
+   "n_alive": 190575,
+   "trunc_mass": 0.7283,
+   "nodes": 1590
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "MEDIUM",
+    "MODE",
+    "SCALE",
+    "SIMMER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4046,
+   "q": 0.0472,
+   "q_map": 0.0472,
+   "deviates_from_map": false,
+   "n_alive": 69300,
+   "trunc_mass": 0.8729,
+   "nodes": 154
+  }
+ ],
+ "seconds": 2.851
+}

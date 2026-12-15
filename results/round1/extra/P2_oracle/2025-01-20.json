@@ -1,0 +1,58 @@
+{
+ "pid": "2025-01-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ELBOW",
+    "FOREARM",
+    "HANDLE",
+    "SHOULDER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6209,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COOKIE",
+    "CROOK",
+    "PIPE",
+    "SPINACH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1417,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ASSUME",
+    "BEAR",
+    "CHEAT",
+    "CROOK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.098,
+   "n_alive": 2104830
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ANGLE",
+    "BEND",
+    "ELBOW",
+    "SHOULDER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0542,
+   "n_alive": 1880550
+  }
+ ],
+ "seconds": 0.63
+}

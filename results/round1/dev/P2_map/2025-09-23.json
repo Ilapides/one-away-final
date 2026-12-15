@@ -1,0 +1,72 @@
+{
+ "pid": "2025-09-23",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRIGHT",
+    "HEATHER",
+    "MERRY",
+    "SUNNY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.683,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BABY",
+    "BRIGHT",
+    "MERRY",
+    "SUNNY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3442,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BABY",
+    "HEATHER",
+    "MERRY",
+    "SUNNY"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3417,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOUNCY",
+    "BRIGHT",
+    "MERRY",
+    "SUNNY"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1775,
+   "n_alive": 63525
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BUMPER",
+    "CARRY-ON",
+    "DUFFEL",
+    "HARD-SHELL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1189,
+   "n_alive": 5775
+  }
+ ],
+ "seconds": 0.332
+}

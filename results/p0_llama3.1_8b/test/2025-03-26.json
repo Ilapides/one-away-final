@@ -1,0 +1,66 @@
+{
+ "pid": "2025-03-26",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "FORK",
+    "GLASS",
+    "NAPKIN",
+    "PLATE"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BOUNCE",
+    "FLEW",
+    "SHOT",
+    "THRUST"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CARD",
+    "DISK",
+    "GALLEON",
+    "ROSE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CARD",
+    "DISK",
+    "PINOT",
+    "ROSE"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CLOUD",
+    "DISK",
+    "QUARTZ",
+    "ROSE"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

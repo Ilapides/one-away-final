@@ -1,0 +1,62 @@
+{
+ "pid": "2025-07-30",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COACH",
+    "MONORAIL",
+    "TRAIN",
+    "VEHICLE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "COACH",
+    "DIRECT",
+    "GUIDE",
+    "ORGAN"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "COACH",
+    "DIRECT",
+    "GUIDE",
+    "TRAIN"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"Since the previous correct guess was COACH, DIRECT, GUIDE, TRAIN, and ORGAN was one away, I'll try to find a connection with ORGAN. Given the solved groups are related to transportation, I'll look for a connection with ORGAN.\",\n  \"group\": [\"COACH\", \"DIRECT\", \"GUIDE\", \"INSTRUMENT\"]\n"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ABUT",
+    "INSTRUMENT",
+    "MEDIUM",
+    "ORGAN"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

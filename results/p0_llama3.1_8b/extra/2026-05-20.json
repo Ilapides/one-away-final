@@ -1,0 +1,66 @@
+{
+ "pid": "2026-05-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "KEY",
+    "MODE",
+    "SCALE",
+    "SIMMER"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "KEY",
+    "MEDIUM",
+    "MODE",
+    "SCALE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CONCENTRATION",
+    "FORCE",
+    "INTENSITY",
+    "MIGHT"
+   ],
+   "feedback": "correct",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "GROUNDHOG",
+    "INDEPENDENCE",
+    "INTERVAL",
+    "THE LONGEST"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HIGH",
+    "MEDIUM",
+    "MODE",
+    "OFF"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  }
+ ]
+}

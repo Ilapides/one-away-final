@@ -1,0 +1,62 @@
+{
+ "pid": "2024-04-17",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COLUMN",
+    "PILLAR",
+    "POLE",
+    "POST"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FOLLOW",
+    "OBSERVE",
+    "REGARD",
+    "SHARE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "INTEREST",
+    "REGARD",
+    "SHARE",
+    "STAKE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "OBSERVE",
+    "REGARD",
+    "SHARE",
+    "STAKE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "MIND",
+    "OBSERVE",
+    "REGARD",
+    "SHARE"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

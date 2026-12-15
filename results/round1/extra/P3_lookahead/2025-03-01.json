@@ -1,0 +1,97 @@
+{
+ "pid": "2025-03-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "TOLLBOOTH",
+    "TOMBOY",
+    "TOOLBOX",
+    "TOWBOAT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0519,
+   "q": 0.1199,
+   "q_map": 0.1199,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.2755,
+   "nodes": 23020
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FIDDLER",
+    "LADYBUG",
+    "PHANTOM",
+    "RHINESTONE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1606,
+   "q": 0.2594,
+   "q_map": 0.2594,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8477
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "MIDNIGHT",
+    "PENNY",
+    "SPACE",
+    "SUNSET"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0661,
+   "q": 0.1279,
+   "q_map": 0.1279,
+   "deviates_from_map": false,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2885
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "MIDNIGHT",
+    "PHANTOM",
+    "RHINESTONE",
+    "SHAMROCK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0887,
+   "q": 0.036,
+   "q_map": 0.036,
+   "deviates_from_map": false,
+   "n_alive": 3834,
+   "trunc_mass": 1.0,
+   "nodes": 612
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FIDDLER",
+    "HORSESHOE",
+    "SHAMROCK",
+    "SUNSET"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0608,
+   "q": 0.0077,
+   "q_map": 0.0077,
+   "deviates_from_map": false,
+   "n_alive": 3003,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  }
+ ],
+ "seconds": 3.591
+}

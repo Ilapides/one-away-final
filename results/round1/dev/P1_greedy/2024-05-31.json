@@ -1,0 +1,50 @@
+{
+ "pid": "2024-05-31",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CANON",
+    "OLYMPUS",
+    "POLAROID",
+    "WHITNEY"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BODY",
+    "HOOD",
+    "JACKET",
+    "SLEEVE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CANON",
+    "OLYMPUS",
+    "POLAROID",
+    "RECORD"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FUJI",
+    "OLYMPUS",
+    "POLAROID",
+    "SNOWGLOBE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

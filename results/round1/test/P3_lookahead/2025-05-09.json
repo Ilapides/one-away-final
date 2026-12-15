@@ -1,0 +1,115 @@
+{
+ "pid": "2025-05-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DIFFERENCE",
+    "PRODUCT",
+    "QUOTIENT",
+    "SUM"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6929,
+   "q": 0.66,
+   "q_map": 0.66,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9028,
+   "nodes": 18447
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLIND",
+    "DIM",
+    "FAINT",
+    "VAGUE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.27,
+   "q": 0.7953,
+   "q_map": 0.788,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7699
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BRIGHTNESS",
+    "DIM",
+    "FAINT",
+    "VAGUE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.724,
+   "q": 0.8717,
+   "q_map": 0.8717,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2515
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DIM",
+    "FAINT",
+    "REMOTE",
+    "VAGUE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6769,
+   "q": 0.7143,
+   "q_map": 0.7143,
+   "deviates_from_map": false,
+   "n_alive": 350,
+   "trunc_mass": 1.0,
+   "nodes": 417
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BLIND",
+    "DRAPE",
+    "SHUTTER",
+    "TINT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2438,
+   "q": 0.8222,
+   "q_map": 0.821,
+   "deviates_from_map": true,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BRIGHTNESS",
+    "COLOR",
+    "SHADE",
+    "TINT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.7924,
+   "q": 0.7924,
+   "q_map": 0.7924,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 3.153
+}

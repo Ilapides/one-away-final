@@ -1,0 +1,115 @@
+{
+ "pid": "2024-09-21",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  1,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COLLECTIBLE",
+    "EXCLUSIVE",
+    "LIMITED",
+    "RARE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.187,
+   "q": 0.1848,
+   "q_map": 0.1848,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.484,
+   "nodes": 22422
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "MEDIUM",
+    "NICE",
+    "WAY",
+    "WELL DONE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0366,
+   "q": 0.2927,
+   "q_map": 0.2923,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 8509
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AWFUL",
+    "IMPRESSIVE",
+    "NICE",
+    "WELL DONE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0614,
+   "q": 0.1858,
+   "q_map": 0.185,
+   "deviates_from_map": true,
+   "n_alive": 4620,
+   "trunc_mass": 1.0,
+   "nodes": 2885
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AWFUL",
+    "BLOODY",
+    "IMPRESSIVE",
+    "WELL DONE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1625,
+   "q": 0.1842,
+   "q_map": 0.1823,
+   "deviates_from_map": true,
+   "n_alive": 920,
+   "trunc_mass": 1.0,
+   "nodes": 577
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "IMPRESSIVE",
+    "NICE",
+    "PROPS",
+    "WELL DONE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.341,
+   "q": 0.0754,
+   "q_map": 0.0754,
+   "deviates_from_map": false,
+   "n_alive": 570,
+   "trunc_mass": 1.0,
+   "nodes": 12
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "MEDIUM",
+    "MYSTIC",
+    "PSYCHIC",
+    "REAL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2211,
+   "q": 0.2211,
+   "q_map": 0.2211,
+   "deviates_from_map": false,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.474
+}

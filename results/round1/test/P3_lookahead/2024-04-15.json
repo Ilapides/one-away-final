@@ -1,0 +1,115 @@
+{
+ "pid": "2024-04-15",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COSMETIC",
+    "EXTERNAL",
+    "SHALLOW",
+    "SURFACE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1202,
+   "q": 0.2227,
+   "q_map": 0.2189,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.5705,
+   "nodes": 20531
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AD-LIB",
+    "BABBLE",
+    "FREESTYLE",
+    "IMPROV"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4883,
+   "q": 0.4253,
+   "q_map": 0.4253,
+   "deviates_from_map": false,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7994
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AD-LIB",
+    "FREESTYLE",
+    "IMPROV",
+    "MAKE UP"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1767,
+   "q": 0.2197,
+   "q_map": 0.2197,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2776
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUTTERFLY",
+    "COO",
+    "CRAWL",
+    "PLACEBO"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0517,
+   "q": 0.6826,
+   "q_map": 0.621,
+   "deviates_from_map": true,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "COO",
+    "CRAWL",
+    "DOMINO",
+    "SIDE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2658,
+   "q": 0.5898,
+   "q_map": 0.5898,
+   "deviates_from_map": false,
+   "n_alive": 18,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BUTTERFLY",
+    "CRAWL",
+    "DOMINO",
+    "NURSE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3393,
+   "q": 0.3393,
+   "q_map": 0.3393,
+   "deviates_from_map": false,
+   "n_alive": 9,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  }
+ ],
+ "seconds": 2.213
+}

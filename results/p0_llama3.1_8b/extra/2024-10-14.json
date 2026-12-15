@@ -1,0 +1,53 @@
+{
+ "pid": "2024-10-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BRAID",
+    "BUN",
+    "COMB",
+    "TWIST"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CLAP",
+    "DIG",
+    "PEAL",
+    "RUMBLE"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUN",
+    "ROOT",
+    "SALAD",
+    "TABLE"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOOK",
+    "ROOT",
+    "TABLE",
+    "TREE"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  }
+ ]
+}

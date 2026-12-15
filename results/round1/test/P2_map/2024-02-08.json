@@ -1,0 +1,72 @@
+{
+ "pid": "2024-02-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ARROW",
+    "BOW",
+    "DRAGON",
+    "QUIVER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2585,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARROW",
+    "BOW",
+    "QUIVER",
+    "TARGET"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4758,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BELT",
+    "BRIDGE",
+    "CLOCK",
+    "DECK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2137,
+   "n_alive": 5775
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ANCHOR",
+    "BELT",
+    "BRIDGE",
+    "DECK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2799,
+   "n_alive": 1120
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BRIDGE",
+    "CLOCK",
+    "DECK",
+    "WAR"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.3356,
+   "n_alive": 735
+  }
+ ],
+ "seconds": 0.208
+}

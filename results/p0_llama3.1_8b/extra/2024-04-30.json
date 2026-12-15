@@ -1,0 +1,53 @@
+{
+ "pid": "2024-04-30",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AIOLI",
+    "BARBECUE",
+    "GRILL",
+    "MARINARA"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AIOLI",
+    "BARBECUE",
+    "BROTH",
+    "MARINARA"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "EXAMINE",
+    "PROBE",
+    "QUESTION",
+    "STATEMENT"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ANCESTRY",
+    "CATTLE",
+    "MERCHANDISE",
+    "RANCH"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

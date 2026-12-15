@@ -1,0 +1,74 @@
+{
+ "pid": "2023-07-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOOBY",
+    "GULL",
+    "PELICAN",
+    "PUFFIN"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words all relate to birds, and the solved groups are all seabirds, so I'm looking for a group of birds that are not seabirds.\",\n  \"group\": [\"CANARY\", \"BANANA\", \"SUNFLOWER\", \"CANARY\"]\n}"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FURIOUS",
+    "INCENSED",
+    "IRATE",
+    "LIVID"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BANANA",
+    "BEACH",
+    "BEASTIE",
+    "CANARY"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HARDY",
+    "LOST",
+    "SCHOOL BUS",
+    "SUNFLOWER"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BANANA",
+    "BEACH",
+    "CANARY",
+    "SCHOOL BUS"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

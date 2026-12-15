@@ -1,0 +1,50 @@
+{
+ "pid": "2024-05-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BUTTON",
+    "DOOR",
+    "PLANE",
+    "WINDOW"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BUTTON",
+    "DOOR",
+    "POCKET",
+    "WINDOW"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BUTTON",
+    "KINK",
+    "LINE",
+    "RIVET"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BUTTON",
+    "PLANE",
+    "VIEW",
+    "WINDOW"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

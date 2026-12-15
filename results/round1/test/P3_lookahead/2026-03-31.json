@@ -1,0 +1,78 @@
+{
+ "pid": "2026-03-31",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CRUNCH",
+    "PINCH",
+    "PLANK",
+    "PUSH-UP"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1518,
+   "q": 0.0814,
+   "q_map": 0.0814,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.4316,
+   "nodes": 20444
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ABSENCE",
+    "DEFICIT",
+    "PINCH",
+    "PLANK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0724,
+   "q": 0.0601,
+   "q_map": 0.0593,
+   "deviates_from_map": true,
+   "n_alive": 2344650,
+   "trunc_mass": 0.2858,
+   "nodes": 6973
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CRUNCH",
+    "PLUNGE",
+    "PUSH-UP",
+    "SPORTS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.159,
+   "q": 0.0182,
+   "q_map": 0.0098,
+   "deviates_from_map": true,
+   "n_alive": 247800,
+   "trunc_mass": 0.658,
+   "nodes": 1562
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CALF RAISE",
+    "CRUNCH",
+    "PUSH-UP",
+    "SPORTS"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1025,
+   "q": 0.0094,
+   "q_map": 0.0067,
+   "deviates_from_map": true,
+   "n_alive": 38360,
+   "trunc_mass": 0.8926,
+   "nodes": 156
+  }
+ ],
+ "seconds": 2.824
+}

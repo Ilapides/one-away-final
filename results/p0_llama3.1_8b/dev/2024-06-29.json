@@ -1,0 +1,53 @@
+{
+ "pid": "2024-06-29",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "SAT",
+    "SUN",
+    "TUE",
+    "WED"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "TIE",
+    "TO",
+    "TOO",
+    "TWO"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "SAT",
+    "TIE",
+    "TO",
+    "TWO"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "COUPLE",
+    "PLACED",
+    "SAT",
+    "WED"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  }
+ ]
+}

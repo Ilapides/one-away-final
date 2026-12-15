@@ -1,0 +1,58 @@
+{
+ "pid": "2025-03-03",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHILL",
+    "CLUB",
+    "LOUNGE",
+    "REST"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0775,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHILL",
+    "DINOSAUR",
+    "LOUNGE",
+    "REST"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1205,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BAR",
+    "CHILL",
+    "LOUNGE",
+    "REST"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.213,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHILL",
+    "LOUNGE",
+    "REST",
+    "ROLL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2232,
+   "n_alive": 57750
+  }
+ ],
+ "seconds": 0.223
+}

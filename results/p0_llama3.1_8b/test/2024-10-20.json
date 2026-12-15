@@ -1,0 +1,66 @@
+{
+ "pid": "2024-10-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BALL",
+    "NET",
+    "PADDLE",
+    "ROW"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARTICLE",
+    "COLUMN",
+    "FEATURE",
+    "STORY"
+   ],
+   "feedback": "correct",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BALL",
+    "NET",
+    "PADDLE",
+    "RACKET"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "OAR",
+    "PADDLE",
+    "ROW",
+    "SEW"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CLATTER",
+    "ROW",
+    "RUCKUS",
+    "SEW"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  }
+ ]
+}

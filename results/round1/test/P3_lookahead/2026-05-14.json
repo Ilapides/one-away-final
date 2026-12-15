@@ -1,0 +1,128 @@
+{
+ "pid": "2026-05-14",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  3,
+  0,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "DO NOT DISTURB",
+    "RING",
+    "SILENT",
+    "VIBRATE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0932,
+   "q": 0.1625,
+   "q_map": 0.1613,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.6652,
+   "nodes": 18891
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AIR CAIRO",
+    "ALL HALLOWS",
+    "CATFISH",
+    "THE OTHERS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0737,
+   "q": 0.4338,
+   "q_map": 0.433,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7625
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AIR CAIRO",
+    "ALL HALLOWS",
+    "BREADCRUMB",
+    "CATFISH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1825,
+   "q": 0.428,
+   "q_map": 0.4262,
+   "deviates_from_map": true,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2738
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AIR CAIRO",
+    "ALL HALLOWS",
+    "ARM WARMER",
+    "THE OTHERS"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1018,
+   "q": 0.2603,
+   "q_map": 0.2586,
+   "deviates_from_map": true,
+   "n_alive": 735,
+   "trunc_mass": 1.0,
+   "nodes": 566
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BREADCRUMB",
+    "GHOST",
+    "LOVE BOMB",
+    "SIXTH SENSE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0349,
+   "q": 0.8936,
+   "q_map": 0.8718,
+   "deviates_from_map": true,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "GUT FEELING",
+    "HUNCH",
+    "INTUITION",
+    "SIXTH SENSE"
+   ],
+   "feedback": "correct",
+   "marginal": 0.9311,
+   "q": 0.9311,
+   "q_map": 0.9311,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "BREADCRUMB",
+    "CATFISH",
+    "GHOST",
+    "LOVE BOMB"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 2.198
+}

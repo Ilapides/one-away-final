@@ -1,0 +1,53 @@
+{
+ "pid": "2024-05-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BREEZE",
+    "COAST",
+    "PICNIC",
+    "SAIL"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "LOCK",
+    "SECURE",
+    "SECURITY",
+    "SNAP"
+   ],
+   "feedback": "wrong",
+   "retries": 1
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BREEZE",
+    "GLIDE",
+    "PICNIC",
+    "SAIL"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ICE",
+    "LOCK",
+    "SNAP",
+    "STILL"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

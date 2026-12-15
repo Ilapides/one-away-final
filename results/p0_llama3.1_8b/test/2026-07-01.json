@@ -1,0 +1,66 @@
+{
+ "pid": "2026-07-01",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CASABLANCA",
+    "CHICAGO",
+    "FARGO",
+    "MUNICH"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHINA",
+    "INDIANAPOLIS",
+    "MOSCOW",
+    "SINGAPORE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHAMPAGNE",
+    "CUBA",
+    "DOMINICAN REPUBLIC",
+    "GUINEA-BISSAU"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHAMPAGNE",
+    "CUBA",
+    "LIMERICK",
+    "MOSCOW"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHAMPAGNE",
+    "CUBA",
+    "LIMERICK",
+    "SINGAPORE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

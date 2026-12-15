@@ -1,0 +1,50 @@
+{
+ "pid": "2026-03-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AWL",
+    "IRRATIONAL",
+    "PERFECT",
+    "PRIME"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "LATER",
+    "NAH",
+    "NEXT TIME",
+    "PHEW"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AWL",
+    "LATER",
+    "NAH",
+    "PHEW"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AWL",
+    "NAH",
+    "NUN",
+    "PHEW"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

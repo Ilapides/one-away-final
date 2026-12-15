@@ -1,0 +1,62 @@
+{
+ "pid": "2026-04-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CHEESE",
+    "DOUGH",
+    "PEPPERONI",
+    "TOMATO SAUCE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CABIN",
+    "HELICOPTER",
+    "LAWN MOWER",
+    "TAXI"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ARMS",
+    "CABIN",
+    "HELICOPTER",
+    "TAXI"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ARMS",
+    "GRASS",
+    "ICE SKATES",
+    "LAWN MOWER"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CABIN",
+    "HELICOPTER",
+    "SUCTION CUPS",
+    "TAXI"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

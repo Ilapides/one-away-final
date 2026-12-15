@@ -1,0 +1,37 @@
+{
+ "pid": "2026-01-14",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to business and finance, with some words describing roles or relationships within a company.\",\n  \"group\": [\"CLIENT\", \"PARTNER\", \"RAINFALLER\", \"ACCOUNT\"]\n}"
+  },
+  {
+   "turn": 1,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to business or finance, with some words describing roles or relationships within a company.\",\n  \"group\": [\"CLIENT\", \"PARTNER\", \"RAINFALLER\", \"ACCOUNT\"]\n}"
+  },
+  {
+   "turn": 2,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to business or finance, with some words describing roles or relationships within a company.\",\n  \"group\": [\"CLIENT\", \"PARTNER\", \"RAINFALLER\", \"ACCOUNT\"]\n}"
+  },
+  {
+   "turn": 3,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to business or finance, with some words describing roles or relationships within a company.\",\n  \"group\": [\"CLIENT\", \"PARTNER\", \"RAINFALLER\", \"ACCOUNT\"]\n}"
+  }
+ ]
+}

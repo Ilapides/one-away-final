@@ -1,0 +1,74 @@
+{
+ "pid": "2025-10-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  2,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "KITE",
+    "ROBIN",
+    "SWALLOW",
+    "SWIFT"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": null,
+   "feedback": "invalid",
+   "retries": 3,
+   "raw": "{\n  \"reasoning\": \"The words seem to be related to birds, specifically those that migrate. The solved group KITE, ROBIN, SWALLOW, SWIFT are all birds that migrate.\",\n  \"group\": [\"SWIFT\", \"SWALLOW\", \"ROBIN\", \"PIONEERS\"]\n}"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "INSTITUTES",
+    "LAUNCHES",
+    "PIONEERS",
+    "TRAILS"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ETERNAL",
+    "EVERLASTING",
+    "FOREVER",
+    "PERMANENT"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BEGINS",
+    "DAYS",
+    "ENDING",
+    "RETURNS"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "BEGINS",
+    "LAUNCHES",
+    "PIONEERS",
+    "TRAILS"
+   ],
+   "feedback": "one_away",
+   "retries": 2
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "pid": "2023-06-30",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BEEF",
+    "PORK",
+    "POULTRY",
+    "VENISON"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CREAM",
+    "EGGSHELL",
+    "GARLIC",
+    "IVORY"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CREAM",
+    "EGGSHELL",
+    "GARLIC",
+    "VANILLA"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CRUCIFIX",
+    "MIRROR",
+    "ROW",
+    "STAKE"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CREAM",
+    "GARLIC",
+    "IVORY",
+    "VANILLA"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  }
+ ]
+}

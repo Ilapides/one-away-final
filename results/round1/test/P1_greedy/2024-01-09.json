@@ -1,0 +1,62 @@
+{
+ "pid": "2024-01-09",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BROOM",
+    "MOP",
+    "RAG",
+    "SPONGE"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DUST",
+    "HEAT",
+    "POLLEN",
+    "SMOKE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "ACID",
+    "FAT",
+    "HEAT",
+    "SMOKE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DUST",
+    "POLLEN",
+    "SALT",
+    "SMOKE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "ACID",
+    "DUST",
+    "HEAT",
+    "SMOKE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.001
+}

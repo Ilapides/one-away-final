@@ -1,0 +1,50 @@
+{
+ "pid": "2025-10-28",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AWARE",
+    "SAVVY",
+    "SELECT",
+    "WISE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "AWARE",
+    "BACK",
+    "HIP",
+    "HOME"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CLICH\u00c9",
+    "PLATITUDE",
+    "SELECT",
+    "TROPE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BACK",
+    "HIP",
+    "HOME",
+    "PELVIS"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

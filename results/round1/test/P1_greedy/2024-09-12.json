@@ -1,0 +1,50 @@
+{
+ "pid": "2024-09-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BIOTA",
+    "FETA",
+    "MOCHI",
+    "SAKE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ADVANTAGE",
+    "BENEFIT",
+    "INTEREST",
+    "LIKE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CURRY",
+    "FETA",
+    "MOCHI",
+    "SAKE"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "ADVANTAGE",
+    "BENEFIT",
+    "INTEREST",
+    "SAVE"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

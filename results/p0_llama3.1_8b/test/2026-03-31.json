@@ -1,0 +1,53 @@
+{
+ "pid": "2026-03-31",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CALF RAISE",
+    "CRUNCH",
+    "PLANK",
+    "PUSH-UP"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CANNON",
+    "KIT KAT",
+    "PINCH",
+    "PLUNGE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CHICK FLICK",
+    "FRY COOK",
+    "KIT KAT",
+    "SPORTS"
+   ],
+   "feedback": "one_away",
+   "retries": 1
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CHICK FLICK",
+    "CROW'S NEST",
+    "JOLLY ROGER",
+    "KIT KAT"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

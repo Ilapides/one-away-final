@@ -1,0 +1,69 @@
+{
+ "n": 300,
+ "recall_by_level": [
+  0.03333333333333333,
+  0.04,
+  0.023333333333333334,
+  0.04666666666666667
+ ],
+ "cands_median": 6,
+ "cands_mean": 15.503333333333334,
+ "purple_recovered_examples": [
+  [
+   "___ YEAR",
+   "ing-"
+  ],
+  [
+   "___CAST",
+   "cast-"
+  ],
+  [
+   "WEIGHTS IN BOXING",
+   "weight-"
+  ],
+  [
+   "___BALL PITCHES",
+   "ball-"
+  ],
+  [
+   "___STONE",
+   "stone-"
+  ],
+  [
+   "SYNONYMS FOR REAR END MINUS LAST LETTER",
+   "re+"
+  ],
+  [
+   "WORDS AFTER THE PREFIX \u201cTRI-\u201d",
+   "tri+"
+  ],
+  [
+   "OBJECTS WITH THE PREFIX \u201cMICRO-\u201d",
+   "micro+"
+  ],
+  [
+   "STAR___",
+   "star+"
+  ],
+  [
+   "___STICKS",
+   "sticks-"
+  ],
+  [
+   "BUTTER___",
+   "butter+"
+  ],
+  [
+   "FREE___",
+   "free+"
+  ],
+  [
+   "EYE___",
+   "er-"
+  ],
+  [
+   "TELE___",
+   "tele+"
+  ]
+ ]
+}

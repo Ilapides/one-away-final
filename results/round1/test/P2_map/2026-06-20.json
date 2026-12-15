@@ -1,0 +1,58 @@
+{
+ "pid": "2026-06-20",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOLSTER",
+    "RECLINER",
+    "ROCKER",
+    "STOOL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.5064,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BEANBAG",
+    "BOLSTER",
+    "RECLINER",
+    "ROCKER"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3272,
+   "n_alive": 277200
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BACK",
+    "BOLSTER",
+    "RECLINER",
+    "ROCKER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4615,
+   "n_alive": 80850
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BEANBAG",
+    "BOLSTER",
+    "RECLINER",
+    "STOOL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.8565,
+   "n_alive": 17325
+  }
+ ],
+ "seconds": 0.213
+}

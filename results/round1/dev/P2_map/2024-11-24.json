@@ -1,0 +1,72 @@
+{
+ "pid": "2024-11-24",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "HOUSE",
+    "JUNGLE",
+    "PLACE",
+    "TREE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.1197,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HEAVE",
+    "IDEA",
+    "LURCH",
+    "TRANCE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0551,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "IDEA",
+    "REEL",
+    "THING",
+    "TREE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.0603,
+   "n_alive": 2104830
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HEAVE",
+    "LURCH",
+    "PITCH",
+    "REEL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.0649,
+   "n_alive": 1860345
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "HOUSE",
+    "TRAY",
+    "TREE",
+    "WEDNESDAY"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0987,
+   "n_alive": 4335
+  }
+ ],
+ "seconds": 0.685
+}

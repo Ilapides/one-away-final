@@ -1,0 +1,74 @@
+{
+ "pid": "2025-09-15",
+ "won": true,
+ "mistakes": 1,
+ "groups_solved": 4,
+ "solved_levels": [
+  0,
+  1,
+  3,
+  2
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CARPET",
+    "LAMINATE",
+    "TILE",
+    "WOOD"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5638,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BANK",
+    "COAST",
+    "SHORE",
+    "STRAND"
+   ],
+   "feedback": "correct",
+   "marginal": 0.6247,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FIREWORKS",
+    "PIP",
+    "SPARK",
+    "WAILER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.4152,
+   "n_alive": 35
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BANSHEE",
+    "HEARTBREAKER",
+    "PIP",
+    "WAILER"
+   ],
+   "feedback": "correct",
+   "marginal": 0.3747,
+   "n_alive": 18
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CHEMISTRY",
+    "CONNECTION",
+    "FIREWORKS",
+    "SPARK"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 0.212
+}

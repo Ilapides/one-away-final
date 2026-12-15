@@ -1,0 +1,62 @@
+{
+ "pid": "2024-07-02",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CAVEAT",
+    "STASH",
+    "STORE",
+    "STOW"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ARCADE",
+    "STASH",
+    "STORE",
+    "STOW"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "SQUIRREL",
+    "STASH",
+    "STORE",
+    "STOW"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CAVEAT",
+    "ERGO",
+    "FROZEN",
+    "TOXIC"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FROZEN",
+    "LIQUID",
+    "QUID",
+    "TOXIC"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}

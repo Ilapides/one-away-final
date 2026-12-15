@@ -1,0 +1,78 @@
+{
+ "pid": "2024-04-27",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "OUTAGE",
+    "SPIKE",
+    "SURGE",
+    "WANE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4111,
+   "q": 0.4455,
+   "q_map": 0.4455,
+   "deviates_from_map": false,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8478,
+   "nodes": 21879
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ACCEPT",
+    "BELIEVE",
+    "BUY",
+    "KNEEL"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4233,
+   "q": 0.2671,
+   "q_map": 0.2671,
+   "deviates_from_map": false,
+   "n_alive": 277200,
+   "trunc_mass": 0.9498,
+   "nodes": 6871
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DIGEST",
+    "OUTAGE",
+    "SPIKE",
+    "SURGE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3882,
+   "q": 0.1073,
+   "q_map": 0.1073,
+   "deviates_from_map": false,
+   "n_alive": 40880,
+   "trunc_mass": 0.9937,
+   "nodes": 1570
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "OUTAGE",
+    "SPIKE",
+    "SURGE",
+    "SWALLOW"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.6356,
+   "q": 0.0532,
+   "q_map": 0.0532,
+   "deviates_from_map": false,
+   "n_alive": 12460,
+   "trunc_mass": 1.0,
+   "nodes": 147
+  }
+ ],
+ "seconds": 3.049
+}

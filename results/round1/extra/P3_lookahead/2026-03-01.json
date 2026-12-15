@@ -1,0 +1,128 @@
+{
+ "pid": "2026-03-01",
+ "won": true,
+ "mistakes": 3,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  2,
+  3,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "COPYPASTA",
+    "LUGGAGE",
+    "PALM TREE",
+    "SMILING FACE WITH SUNGLASSES"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.8314,
+   "q": 0.9548,
+   "q_map": 0.9536,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.9863,
+   "nodes": 11330
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "HARD HAT",
+    "LADDER",
+    "NAIL GUN",
+    "TOOL BELT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8939,
+   "q": 0.8627,
+   "q_map": 0.8627,
+   "deviates_from_map": true,
+   "n_alive": 277200,
+   "trunc_mass": 0.9909,
+   "nodes": 5275
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "AIRPLANE",
+    "LUGGAGE",
+    "PALM TREE",
+    "SMILING FACE WITH SUNGLASSES"
+   ],
+   "feedback": "correct",
+   "marginal": 0.5424,
+   "q": 0.9062,
+   "q_map": 0.9052,
+   "deviates_from_map": true,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2536
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "CANAP\u00c9",
+    "COPYPASTA",
+    "JOHANNESBURGER",
+    "KNUCKLE SANDWICH"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0037,
+   "q": 0.9732,
+   "q_map": 0.9715,
+   "deviates_from_map": true,
+   "n_alive": 35,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "CANAP\u00c9",
+    "HORS D'OEUVRE",
+    "LICORICE PIZZA",
+    "TAPA"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0033,
+   "q": 0.988,
+   "q_map": 0.9875,
+   "deviates_from_map": true,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 24
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "COPYPASTA",
+    "JOHANNESBURGER",
+    "KNUCKLE SANDWICH",
+    "LICORICE PIZZA"
+   ],
+   "feedback": "correct",
+   "marginal": 0.9949,
+   "q": 0.9949,
+   "q_map": 0.9949,
+   "deviates_from_map": false,
+   "n_alive": 6,
+   "trunc_mass": 1.0,
+   "nodes": 0
+  },
+  {
+   "turn": 6,
+   "guess": [
+    "CANAP\u00c9",
+    "FINGER FOOD",
+    "HORS D'OEUVRE",
+    "TAPA"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 2.285
+}

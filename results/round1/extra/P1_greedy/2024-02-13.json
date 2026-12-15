@@ -1,0 +1,50 @@
+{
+ "pid": "2024-02-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "GOAD",
+    "SPUR",
+    "STEADY",
+    "URGE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BANANAS",
+    "MEATBALL",
+    "MOZZARELLA",
+    "ORANGE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BANANAS",
+    "DAIRY",
+    "MEATBALL",
+    "MOZZARELLA"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DAIRY",
+    "MEATBALL",
+    "MOZZARELLA",
+    "PRODUCE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

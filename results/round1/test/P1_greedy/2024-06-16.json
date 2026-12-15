@@ -1,0 +1,50 @@
+{
+ "pid": "2024-06-16",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CONDITION",
+    "COUNTRY",
+    "FORM",
+    "STATE"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "FAIRY",
+    "FLAMINGO",
+    "FOLK",
+    "GNOME"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FORM",
+    "PINWHEEL",
+    "SHAPE",
+    "STICKS"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "FORM",
+    "FOUNTAIN",
+    "PINWHEEL",
+    "SHAPE"
+   ],
+   "feedback": "wrong"
+  }
+ ],
+ "seconds": 0.0
+}

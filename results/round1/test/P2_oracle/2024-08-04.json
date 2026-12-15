@@ -1,0 +1,58 @@
+{
+ "pid": "2024-08-04",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "AARDVARK",
+    "BUDDY",
+    "LLAMA",
+    "TIGER"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.6268,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BLUE",
+    "BRINY",
+    "DEEP",
+    "OOZE"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.185,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BLUE",
+    "BRINY",
+    "DOWN",
+    "OOZE"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2863,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "AMENABLE",
+    "BUDDY",
+    "DOWN",
+    "WILLING"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2567,
+   "n_alive": 162540
+  }
+ ],
+ "seconds": 0.337
+}

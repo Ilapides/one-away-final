@@ -1,0 +1,85 @@
+{
+ "pid": "2024-04-12",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 2,
+ "solved_levels": [
+  0,
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLEAN",
+    "NEAT",
+    "TIDY",
+    "TRIM"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8899,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "BALLOON",
+    "DOMINO",
+    "MARBLE",
+    "SNOWBALL"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.712,
+   "n_alive": 5775
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "HYPER",
+    "SUPER",
+    "SWELL",
+    "ULTRA"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4844,
+   "n_alive": 4620
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "HYPER",
+    "SUPER",
+    "UBER",
+    "ULTRA"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2207,
+   "n_alive": 768
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "DOMINO",
+    "MARBLE",
+    "MUSHROOM",
+    "STICK"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.3541,
+   "n_alive": 18
+  },
+  {
+   "turn": 5,
+   "guess": [
+    "DOMINO",
+    "JACK",
+    "MARBLE",
+    "MUSHROOM"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.2924,
+   "n_alive": 8
+  }
+ ],
+ "seconds": 0.216
+}

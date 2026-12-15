@@ -1,0 +1,72 @@
+{
+ "pid": "2026-03-22",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BAR",
+    "BENCH",
+    "CHAIR",
+    "COUCH"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.7383,
+   "n_alive": 2627625
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "CHANNEL",
+    "FRAME",
+    "IMAGE",
+    "SHOT"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.0935,
+   "n_alive": 2344650
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "FRAME",
+    "IMAGE",
+    "SHOT",
+    "STILL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.1758,
+   "n_alive": 235200
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BAR",
+    "LEAD",
+    "RACK",
+    "WEIGHTS"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.1159,
+   "n_alive": 4620
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BAR",
+    "HEAD",
+    "LEAD",
+    "RACK"
+   ],
+   "feedback": "wrong",
+   "marginal": 0.2108,
+   "n_alive": 945
+  }
+ ],
+ "seconds": 0.346
+}

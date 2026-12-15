@@ -1,0 +1,66 @@
+{
+ "pid": "2024-03-13",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "ANISE",
+    "FENNEL",
+    "LICORICE",
+    "TARRAGON"
+   ],
+   "feedback": "correct",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "EMERALD",
+    "MELON",
+    "NUT",
+    "PUMPKIN"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BAGUETTE",
+    "CANDY",
+    "DECORATIONS",
+    "NOODLE"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BAGUETTE",
+    "CANDY",
+    "DECORATIONS",
+    "RADIANT"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "BAGUETTE",
+    "CANDY",
+    "NOODLE",
+    "NUT"
+   ],
+   "feedback": "wrong",
+   "retries": 0
+  }
+ ]
+}

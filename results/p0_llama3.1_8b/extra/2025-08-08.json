@@ -1,0 +1,53 @@
+{
+ "pid": "2025-08-08",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 0,
+ "solved_levels": [],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CONFER",
+    "DEGREE",
+    "GRANT",
+    "PRESENT"
+   ],
+   "feedback": "one_away",
+   "retries": 0
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "DOODLE",
+    "DRAW",
+    "PAINT",
+    "SPACE"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "DOZE",
+    "MARVEL",
+    "TIE",
+    "VEST"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "DOZE",
+    "EVEN",
+    "MARVEL",
+    "TIE"
+   ],
+   "feedback": "wrong",
+   "retries": 2
+  }
+ ]
+}

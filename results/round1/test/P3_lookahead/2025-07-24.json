@@ -1,0 +1,94 @@
+{
+ "pid": "2025-07-24",
+ "won": true,
+ "mistakes": 1,
+ "groups_solved": 4,
+ "solved_levels": [
+  1,
+  2,
+  3,
+  0
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "BOUNCE",
+    "DIP",
+    "JET",
+    "SPLIT"
+   ],
+   "feedback": "correct",
+   "marginal": 0.2194,
+   "q": 0.49,
+   "q_map": 0.4822,
+   "deviates_from_map": true,
+   "n_alive": 2627625,
+   "trunc_mass": 0.8481,
+   "nodes": 18460
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "GIANT",
+    "MAMMOTH",
+    "STEEL",
+    "TITANIC"
+   ],
+   "feedback": "one_away",
+   "marginal": 0.4439,
+   "q": 0.8768,
+   "q_map": 0.8746,
+   "deviates_from_map": true,
+   "n_alive": 5775,
+   "trunc_mass": 1.0,
+   "nodes": 7182
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "BACKBOARD",
+    "NET",
+    "POLE",
+    "RIM"
+   ],
+   "feedback": "correct",
+   "marginal": 0.8112,
+   "q": 0.8704,
+   "q_map": 0.8704,
+   "deviates_from_map": false,
+   "n_alive": 1120,
+   "trunc_mass": 1.0,
+   "nodes": 2463
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "KNICK",
+    "LUTE",
+    "RABE",
+    "STEEL"
+   ],
+   "feedback": "correct",
+   "marginal": 0.4925,
+   "q": 0.9664,
+   "q_map": 0.9664,
+   "deviates_from_map": false,
+   "n_alive": 16,
+   "trunc_mass": 1.0,
+   "nodes": 600
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "GIANT",
+    "GREAT",
+    "MAMMOTH",
+    "TITANIC"
+   ],
+   "feedback": "correct",
+   "auto": true
+  }
+ ],
+ "seconds": 2.107
+}

@@ -1,0 +1,62 @@
+{
+ "pid": "2026-09-25",
+ "won": false,
+ "mistakes": 4,
+ "groups_solved": 1,
+ "solved_levels": [
+  1
+ ],
+ "history": [
+  {
+   "turn": 0,
+   "guess": [
+    "CLASSY",
+    "FANCY",
+    "POSH",
+    "SWANK"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 1,
+   "guess": [
+    "ESCAPEMENT",
+    "PENDULUM",
+    "RATCHET",
+    "SPRING"
+   ],
+   "feedback": "correct"
+  },
+  {
+   "turn": 2,
+   "guess": [
+    "CLASSY",
+    "POSH",
+    "RATHER",
+    "SWANK"
+   ],
+   "feedback": "wrong"
+  },
+  {
+   "turn": 3,
+   "guess": [
+    "BOUGIE",
+    "CLASSY",
+    "POSH",
+    "SWANK"
+   ],
+   "feedback": "one_away"
+  },
+  {
+   "turn": 4,
+   "guess": [
+    "FANCY",
+    "POSH",
+    "SAVAGE",
+    "SWANK"
+   ],
+   "feedback": "one_away"
+  }
+ ],
+ "seconds": 0.0
+}
