@@ -41,8 +41,12 @@ def tex(s):
 
 def styled(s, bold=False, italic=False, sans=False):
     s = tex(s)
-    if sans and bold:                  # tiles: Latin Modern Sans, semibold condensed (fits long words)
+    # Text inside a coloured shape (tiles, bars, key): Latin Modern Sans. Semibold condensed for tile words and
+    # group names, regular for the words listed in a bar. Text outside the shapes is in the report's serif.
+    if sans and bold:
         return r"{\sffamily\fontseries{sbc}\selectfont " + s + "}"
+    if sans:
+        return r"{\sffamily " + s + "}"
     # puzzle words in labels: small capitals, as in the report's text
     s = re.sub(r"(?<![\\A-Za-z])([A-Z]{2,})(?![a-z])", lambda m: r"\textsc{" + m.group(1).lower() + "}", s)
     if bold:
@@ -191,15 +195,28 @@ def guess_row(ax, x, y, left, answer, words, lv):
         tile(ax, x + j * (TW + TG), y + LAB, w, lv[w])
 
 
+def caps(name):
+    """Group names inside boxes are in capitals, like the words; decades keep a lowercase s ('70s)."""
+    return name.upper().replace("0S", "0s")
+
+
+def in_box(s, maxw, bold):
+    if text_w(s, FS_TILE, bold=bold, sans=True) > maxw:
+        OVERFLOW.append(f"{s!r} too wide for its box")
+    return s
+
+
 def group_bar(ax, x, y, name, words, level):
-    """A real group: one bar in its colour, name centred on top, words in the four tile columns."""
+    """A real group: one bar in its colour; the name (semibold) over its words (regular), same size, as one centred
+    two-line block. The words sit in the four tile columns, so they line up with any guess drawn above."""
     ax.add_patch(FancyBboxPatch((x, y + 0.01), PW, LAB + TH - 0.01, boxstyle="round,pad=0,rounding_size=0.035",
                                 fc=GROUP_COLS[level], ec="none"))
-    check(name, FS_LAB, PW - 0.2)
-    put(ax, x + PW / 2, y + 0.125, name, FS_LAB, INK, ha="center", va="center")
+    put(ax, x + PW / 2, y + 0.175, in_box(caps(name), PW - 0.2, True), FS_TILE, INK, bold=True, sans=True,
+        ha="center", va="center")
     for j, w in enumerate(words):
-        put(ax, x + j * (TW + TG) + TW / 2, y + LAB + TH / 2, word_on_tile(w), FS_TILE, INK, bold=True, sans=True,
-            ha="center", va="center")
+        half = text_w(w, FS_TILE, sans=True) / 2
+        cx = min(max(x + j * (TW + TG) + TW / 2, x + 0.06 + half), x + PW - 0.06 - half)   # keep off the bar's edge
+        put(ax, cx, y + 0.325, in_box(w, TW + TG - 0.06, False), FS_TILE, INK, sans=True, ha="center", va="center")
 
 
 def guess_rows(ax, x, y, hist, lv, notes=None):
@@ -212,14 +229,21 @@ def colour_key(ax, x, y, W, names):
     """The colour key: the four real groups as bars with names only, across the full width."""
     g = 0.06; bw = (W - 3 * g) / 4
     for i, nm in enumerate(names):
-        ax.add_patch(FancyBboxPatch((x + i * (bw + g), y), bw, 0.40, boxstyle="round,pad=0,rounding_size=0.035",
+        ax.add_patch(FancyBboxPatch((x + i * (bw + g), y), bw, 0.38, boxstyle="round,pad=0,rounding_size=0.035",
                                     fc=GROUP_COLS[i], ec="none"))
-        lines = wrap(nm, FS_LAB, bw - 0.12)
+        lines, cur = [], ""
+        for word in caps(nm).split():
+            nxt = f"{cur} {word}".strip()
+            if cur and text_w(nxt, FS_TILE, bold=True, sans=True) > bw - 0.12:
+                lines.append(cur); cur = word
+            else:
+                cur = nxt
+        lines.append(cur)
         if len(lines) > 2:
             OVERFLOW.append(f"key name {nm!r} needs {len(lines)} lines")
         for k, l in enumerate(lines):
-            put(ax, x + i * (bw + g) + bw / 2, y + 0.20 + (k - (len(lines) - 1) / 2) * 0.15, l, FS_LAB, INK,
-                ha="center", va="center")
+            put(ax, x + i * (bw + g) + bw / 2, y + 0.19 + (k - (len(lines) - 1) / 2) * 0.13, l, FS_TILE, INK,
+                bold=True, sans=True, ha="center", va="center")
 
 
 def fig_board_spin():
@@ -227,15 +251,15 @@ def fig_board_spin():
     names = ["Chutzpah", "Accessories for dog walking", "Things that spin", "Lead singers of ’70s rock bands"]
     W = 2 * PW + PGAP
     n = max(len(game(pid, "P1_greedy")), len(game(pid, "P2_map")))
-    H = 0.66 + 0.17 + n * ROW
+    H = 0.64 + 0.17 + n * ROW
     fig, ax = canvas(W, H)
     colour_key(ax, 0, 0, W, names)
     for c, (pol, head, res, notes) in enumerate((
             ("P1_greedy", "Greedy player", "lost", {2: ", ruled out by guess 1"}),
             ("P2_map", "Best-guess player", "won", {5: ", PLANT swapped for TOP"}))):
         x = c * (PW + PGAP)
-        title(ax, x, 0.66, head, res)
-        guess_rows(ax, x, 0.83, game(pid, pol), lv, notes)
+        title(ax, x, 0.64, head, res)
+        guess_rows(ax, x, 0.81, game(pid, pol), lv, notes)
     save_exact(fig, "fig_board_spin")
 
 
@@ -307,7 +331,7 @@ def fig_control_boys():
     ctrl = [("Granola ingredients", ["HONEY", "NUTS", "OATS", "SEEDS"]),
             ("Be adjacent to", ["ABUT", "FLANK", "NEIGHBOR", "TOUCH"]),
             ("N.F.L. team member", ["COWBOY", "JET", "RAM", "RAVEN"]),
-            ("___ Boys (unchanged)", ["BAD", "BEACH", "HARDY", "PET SHOP"])]
+            ("___ Boys", ["BAD", "BEACH", "HARDY", "PET SHOP"])]
     W, H = 2 * PW + PGAP, 0.27 + 4 * ROW + 0.2
     fig, ax = canvas(W, H)
     for c, (head, rows, n) in enumerate((("Real board", real, 0), ("Control board (groups swapped)", ctrl, 1))):
@@ -328,7 +352,7 @@ def fig_aha():
     after = [("Intrinsic motivators", ["DESIRE", "DRIVE", "RESOLVE", "WILL"]),
              ("Summer gear", ["HAT", "SHORTS", "SUNGLASSES", "TEE"]),
              ("Collection", ["ARRAY", "BATTERY", "SERIES", "SET"]),
-             ("Horse___, the new label", ["FLY", "POWER", "RADISH", "SHOE"])]
+             ("Horse___", ["FLY", "POWER", "RADISH", "SHOE"])]
     gap = 0.7
     W, H = 2 * PW + gap, 0.27 + 4 * ROW
     fig, ax = canvas(W, H)
