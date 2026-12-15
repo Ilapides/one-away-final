@@ -84,7 +84,7 @@ def game(pid, pol):
 # ---------- shared style for board figures ----------
 # All sizes are in inches and the figures are placed in the report at natural size, so text is the same size in
 # every board figure. Tile colour is always the word's real group (yellow easiest, purple hardest); nothing else
-# is encoded by colour except the small status dots (green correct, amber one away, red wrong).
+# is encoded by colour: the game's answer to a guess is written in bold next to it.
 TW, TH, TG = 0.64, 0.29, 0.05          # tile width, tile height, gap between tiles
 PW = 4 * TW + 3 * TG                   # panel width
 LAB = 0.20                             # label line above each row of tiles
@@ -165,10 +165,12 @@ def tile(ax, x, y, word, level):
         ha="center", va="center")
 
 
+def outcome(st):
+    """The game's answer, in bold ink. Colour is kept for real groups only, so answers get no colour."""
+    return r"\textbf{" + STATUS_WORD[st] + "}"
+
+
 def label(ax, x, y, text, status=None, color=LAB_INK, size=FS_LAB, maxw=PW, italic=False):
-    if status:
-        ax.add_patch(Circle((x + 0.04, y), 0.033, color=STATUS[status], lw=0))
-        x += 0.11; maxw -= 0.11
     check(text, size, maxw, italic=italic)
     put(ax, x, y, text, size, color, italic=italic, va="center")
 
@@ -188,7 +190,7 @@ def title(ax, x, y, text, size=FS_TITLE, maxw=PW):
 def guess_rows(ax, x, y, hist, lv, notes=None):
     for k, h in enumerate(hist):
         note = (notes or {}).get(k + 1, "")
-        row(ax, x, y + k * ROW, f"Guess {k + 1} · {STATUS_WORD[h['feedback']]}{note}", h["guess"], lv, h["feedback"])
+        row(ax, x, y + k * ROW, f"Guess {k + 1} · {outcome(h['feedback'])}{note}", h["guess"], lv, h["feedback"])
 
 
 def fig_board_spin():
@@ -264,7 +266,7 @@ def fig_taxonomy():
             OVERFLOW.append(f"definition longer than two lines: {defn!r}")
         for k, line in enumerate(wrap(defn, FS_DEF, PW)):
             label(ax, x, y + 0.33 + k * 0.155, line, color=INK, size=FS_DEF)
-        row(ax, x, y + 0.62, f"{glab} · {STATUS_WORD[gst]}", gw, lv, gst)
+        row(ax, x, y + 0.62, f"{glab} · {outcome(gst)}", gw, lv, gst)
         for k, (nm, ws) in enumerate(real):
             row(ax, x, y + 0.62 + (k + 1) * ROW, nm, ws, lv)
         label(ax, x, y + 0.62 + 3 * ROW + 0.08, foot, color=LAB_INK, size=FS_NOTE, italic=True)

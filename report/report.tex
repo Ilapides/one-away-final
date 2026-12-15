@@ -20,6 +20,12 @@
 \widowpenalty=10000
 \clubpenalty=10000
 \newcolumntype{L}{>{\raggedright\arraybackslash}X}
+% a page holding only figures starts them at the top, not centred
+\makeatletter\setlength{\@fptop}{0pt}\makeatother
+% let a tall figure share its page with text
+\renewcommand{\topfraction}{0.85}\renewcommand{\textfraction}{0.1}\renewcommand{\floatpagefraction}{0.8}
+% a real group in a table cell: name and colon, then its words on the next line, every line indented
+\newcommand{\grp}[2]{\par\noindent #1:\par\hangindent=1em\hangafter=0\noindent #2\par}
 \renewcommand{\arraystretch}{1.25}
 % fill-in-the-blank marker, e.g. \blank PIT
 \newcommand{\blank}{\underline{\hspace{1.4em}}}
@@ -326,27 +332,38 @@ left out a different summer word each time, losing on the third one away.}
 \end{figure}
 
 {\small
-\noindent\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{1.5cm} L L L}
+\begin{xltabular}{\textwidth}{>{\raggedright\arraybackslash}p{1.3cm} >{\hsize=1.3\hsize}L >{\hsize=0.8\hsize}L >{\hsize=0.9\hsize}L}
 \toprule
 Puzzle & The board's real groups & What the system did & Why it failed (our reading) \\
 \midrule
-6 Apr 2024 & Summer gear: \pw{hat}, \pw{shorts}, \pw{sunglasses}, \pw{tee}. Horse\blank: \pw{fly}, \pw{power}, \pw{radish}, \pw{shoe}. Collection:
-\pw{array}, \pw{battery}, \pw{set}, \pw{series}. Intrinsic motivators: \pw{desire}, \pw{drive}, \pw{resolve}, \pw{will}. & Guessed \pw{shoe} with three
+\endfirsthead
+\toprule
+Puzzle & The board's real groups & What the system did & Why it failed (our reading) \\
+\midrule
+\endhead
+6 Apr 2024 & \grp{Summer gear}{\pw{hat}, \pw{shorts}, \pw{sunglasses}, \pw{tee}}
+\grp{Horse\blank}{\pw{fly}, \pw{power}, \pw{radish}, \pw{shoe}}
+\grp{Collection}{\pw{array}, \pw{battery}, \pw{set}, \pw{series}}
+\grp{Intrinsic motivators}{\pw{desire}, \pw{drive}, \pw{resolve}, \pw{will}} & Guessed \pw{shoe} with three
 summer-gear words three times, dropping a different real word each time, and lost. & \pw{shoe} plausibly fits
 summer gear, and its real home (\pw{horse}\blank) was never suggested, so no candidate offered \pw{shoe} a better place.
 The right fix (\pw{shoe} out, the fourth summer word in) was never tried. \\
 \addlinespace
-1 Feb 2024 & Make shorter: \pw{clip}, \pw{cut}, \pw{pare}, \pw{trim}. Wrinkly things: \pw{brain}, \pw{prune}, \pw{pug}, \pw{walnut}. Enthusiast: \pw{buff},
-\pw{fan}, \pw{lover}, \pw{nut}. Muscular: \pw{built}, \pw{jacked}, \pw{ripped}, \pw{swole}. & Guessed \pw{prune} with make-shorter words three times and lost. &
+1 Feb 2024 & \grp{Make shorter}{\pw{clip}, \pw{cut}, \pw{pare}, \pw{trim}}
+\grp{Wrinkly things}{\pw{brain}, \pw{prune}, \pw{pug}, \pw{walnut}}
+\grp{Enthusiast}{\pw{buff}, \pw{fan}, \pw{lover}, \pw{nut}}
+\grp{Muscular}{\pw{built}, \pw{jacked}, \pw{ripped}, \pw{swole}} & Guessed \pw{prune} with make-shorter words three times and lost. &
 \pw{prune} also means ``cut back'', but here it is a wrinkly thing. The board also hides \pw{nut} inside \pw{walnut}
 and offers \pw{buff} beside the muscle words (the greedy player fell for that one). \\
 \addlinespace
-4 Jun 2024 & Wizard costume: \pw{beard}, \pw{hat}, \pw{robe}, \pw{staff}. \pw{c}-\blank: \pw{clef}, \pw{section}, \pw{span}, \pw{suite}. On a ship: \pw{bridge},
-\pw{deck}, \pw{hatch}, \pw{keel}. Take home, as income: \pw{clear}, \pw{earn}, \pw{make}, \pw{net}. & Put \pw{span} with ship parts, \pw{staff} with
+4 Jun 2024 & \grp{Wizard costume}{\pw{beard}, \pw{hat}, \pw{robe}, \pw{staff}}
+\grp{\pw{c}-\blank}{\pw{clef}, \pw{section}, \pw{span}, \pw{suite}}
+\grp{On a ship}{\pw{bridge}, \pw{deck}, \pw{hatch}, \pw{keel}}
+\grp{Take home, as income}{\pw{clear}, \pw{earn}, \pw{make}, \pw{net}} & Put \pw{span} with ship parts, \pw{staff} with
 \pw{c}-\blank\ words and \pw{net} with the wizard costume. & Words with two senses were used in the wrong one.
 \pw{span} can mean a bridge span, and \pw{staff} a musical staff beside \pw{clef}. \\
 \bottomrule
-\end{tabularx}
+\end{xltabular}
 }
 
 \subsection{What Misdirection Looks Like: Four Kinds}\label{sec:misdirection}
@@ -355,12 +372,12 @@ Reading the best-guess player's mistakes on the development puzzles, we sort the
 (Figure~\ref{fig:taxonomy}). The sorting is our reading of the boards; the counts below come straight from the
 game logs.
 
-\begin{figure}[H]
+\begin{figure}[tp]
 \centering
 \includegraphics{fig_taxonomy}
 \caption{Four kinds of misdirection, one real example of each from the best-guess player's development games.
-Each panel shows one guess and the two real groups its words came from. Tile colour is a word's real group; the
-dot is the game's answer (amber: one away; red: wrong).}
+Each panel shows one guess, with the game's answer in bold, and the two real groups its words came from. Tile
+colour is a word's real group.}
 \label{fig:taxonomy}
 \end{figure}
 
@@ -700,7 +717,7 @@ $P(\lambda, \pi \mid B, L \cup \{\ell^\star\})$ is far below that of $P(\lambda,
 \includegraphics{fig_aha}
 \caption{The ``aha'' on the 6 Apr 2024 board (an illustration of Equation~\eqref{eq:aha}, not output of our
 system). Without the label \pw{horse}\blank, any complete explanation leaves four words with no shared label. Adding
-that one label explains them and moves \pw{hat} back to summer gear. Green dots mark rows that one label explains.}
+that one label explains them and moves \pw{hat} back to summer gear.}
 \label{fig:aha}
 \end{figure}
 
