@@ -23,6 +23,8 @@
 \renewcommand{\arraystretch}{1.25}
 % fill-in-the-blank marker, e.g. \blank PIT
 \newcommand{\blank}{\underline{\hspace{1.4em}}}
+% puzzle words in small capitals, e.g. \pw{shoe}
+\newcommand{\pw}[1]{\textsc{#1}}
 \newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
 \newcommand{\rng}[2]{[#1,\,#2]}
 
@@ -155,9 +157,10 @@ the game's answers (deduction).
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=\textwidth]{fig_pipeline}
+\includegraphics{fig_pipeline}
 \caption{The system. Statistical components propose about 145 candidate groups per puzzle, a learned scorer
-gives each a probability, and an exact belief tracker chooses guesses and updates on every answer.}
+gives each a probability, and an exact belief tracker chooses each guess. The game's answer goes back to the
+tracker, which rules out every way of splitting the board that disagrees with it.}
 \label{fig:pipeline}
 \end{figure}
 
@@ -275,28 +278,26 @@ a first look at these puzzles, so the top two bars are slightly optimistic.}
 The model cannot use ``one away'' on its own: asked to repair a one-away guess, it names the exact fix 6\% of the
 time \todo{source file for the 6\% repair rate; not found in the evidence folders}.
 
-\paragraph{Example: using feedback exactly (10 May 2024).} The board's groups were chutzpah (BRASS, CHEEK, GALL,
-NERVE), dog-walking gear (COLLAR, HALTER, HARNESS, LEAD), things that spin (CAROUSEL, GLOBE, RECORD, TOP) and lead
-singers of '70s rock bands (FERRY, MERCURY, NICKS, PLANT). Both players opened with BRASS, GALL, LEAD, MERCURY and
-heard \emph{wrong}.
+\paragraph{Example: using feedback exactly (10 May 2024).} The board's four groups were:
 \begin{itemize}
-\item \textbf{Greedy} next guessed BRASS, GLOBE, LEAD, MERCURY. The first answer had already ruled this out:
-\emph{wrong} means no three of the four words share a group, so BRASS, LEAD and MERCURY cannot all be in one
-group and the guess could not be correct. It ended
-the game one away on CAROUSEL, GLOBE, PLANT, RECORD, with no mistakes left.
-\item \textbf{Best-guess}, with belief tracking, never spent a guess that the feedback had ruled out. After the
-same one-away on CAROUSEL, GLOBE, PLANT, RECORD, it swapped PLANT for TOP, solved that group, then placed PLANT
-with the singers and won.
+\item Chutzpah: \pw{brass}, \pw{cheek}, \pw{gall}, \pw{nerve}
+\item Accessories for dog walking: \pw{collar}, \pw{halter}, \pw{harness}, \pw{lead}
+\item Things that spin: \pw{carousel}, \pw{globe}, \pw{record}, \pw{top}
+\item Lead singers of '70s rock bands: \pw{ferry}, \pw{mercury}, \pw{nicks}, \pw{plant}
 \end{itemize}
+Both players opened with \pw{brass}, \pw{gall}, \pw{lead} and \pw{mercury} and heard \emph{wrong} (Figure~\ref{fig:spin}). That answer
+means no three of the four words share a group. The greedy player keeps no record of answers, and next guessed
+\pw{brass}, \pw{globe}, \pw{lead} and \pw{mercury}: three of the same words, so the guess could not be correct. It ended the game one
+away on \pw{carousel}, \pw{globe}, \pw{plant} and \pw{record}, with no mistakes left. The best-guess player never spent a guess that an
+earlier answer had ruled out. After the same one away on \pw{carousel}, \pw{globe}, \pw{plant} and \pw{record}, it swapped \pw{plant} for
+\pw{top}, solved that group, then placed \pw{plant} with the singers and won.
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=\textwidth]{fig_board_spin_greedy}\\[6pt]
-\includegraphics[width=\textwidth]{fig_board_spin}
-\caption{The same board, greedy player (top) and best-guess player (bottom). Tiles are coloured by the real
-group each word belongs to. The greedy player's second guess keeps three words that the first answer had shown
-cannot all be in one group;
-the best-guess player wastes no guess and fixes the one-away by swapping PLANT for TOP.}
+\includegraphics{fig_board_spin}
+\caption{The same board played by the greedy player (left) and the best-guess player (right). Each tile is
+coloured by the real group its word belongs to, so a guess with mixed colours is wrong or one away. The greedy
+player's second guess repeats three words that the first answer had already ruled out as a group.}
 \label{fig:spin}
 \end{figure}
 
@@ -307,7 +308,7 @@ costs on the 100 development puzzles: adding every missing real group to the can
 44\% ($+23$ points); giving every suggested real group the top score lifts them to 57\% ($+36$).
 \begin{enumerate}
 \item \textbf{Never suggested.} 35\% of real groups (62\% of purple groups) never appear among the candidates,
-even with 18 model attempts plus the similarity search. Of 36 fill-in-the-blank purple groups (such as \blank BALL), 30 were never suggested.
+even with 18 model attempts plus the similarity search. Of 36 fill-in-the-blank purple groups (such as \blank \pw{ball}), 30 were never suggested.
 \item \textbf{Outscored by a decoy.} When a real group is among the candidates, a wrong group sharing three of
 its words scores higher 60\% of the time.
 \end{enumerate}
@@ -317,10 +318,10 @@ work. Figure~\ref{fig:shoe} shows the first; the table describes all three.
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=\textwidth]{fig_board_shoe}
-\caption{Both hurdles on one board (6 Apr 2024). SHOE belongs to the purple fill-in-the-blank group HORSE\blank,
-which was never suggested; the player guessed SHOE with three summer-gear words three times and lost on the
-third one-away.}
+\includegraphics{fig_board_shoe}
+\caption{Both hurdles on one board (6 Apr 2024). Tiles are coloured by real group. \pw{shoe} belongs to the purple
+fill-in-the-blank group \pw{horse}\blank, which was never suggested, so the player kept \pw{shoe} with the summer gear and
+left out a different summer word each time, losing on the third one away.}
 \label{fig:shoe}
 \end{figure}
 
@@ -329,21 +330,21 @@ third one-away.}
 \toprule
 Puzzle & The board's real groups & What the system did & Why it failed (our reading) \\
 \midrule
-6 Apr 2024 & Summer gear: HAT, SHORTS, SUNGLASSES, TEE. Horse\blank: FLY, POWER, RADISH, SHOE. Collection:
-ARRAY, BATTERY, SET, SERIES. Intrinsic motivators: DESIRE, DRIVE, RESOLVE, WILL. & Guessed SHOE with three
-summer-gear words three times, dropping a different real word each time, and lost. & SHOE plausibly fits
-summer gear, and its real home (HORSE\blank) was never suggested, so no candidate offered SHOE a better place.
-The right fix (SHOE out, the fourth summer word in) was never tried. \\
+6 Apr 2024 & Summer gear: \pw{hat}, \pw{shorts}, \pw{sunglasses}, \pw{tee}. Horse\blank: \pw{fly}, \pw{power}, \pw{radish}, \pw{shoe}. Collection:
+\pw{array}, \pw{battery}, \pw{set}, \pw{series}. Intrinsic motivators: \pw{desire}, \pw{drive}, \pw{resolve}, \pw{will}. & Guessed \pw{shoe} with three
+summer-gear words three times, dropping a different real word each time, and lost. & \pw{shoe} plausibly fits
+summer gear, and its real home (\pw{horse}\blank) was never suggested, so no candidate offered \pw{shoe} a better place.
+The right fix (\pw{shoe} out, the fourth summer word in) was never tried. \\
 \addlinespace
-1 Feb 2024 & Make shorter: CLIP, CUT, PARE, TRIM. Wrinkly things: BRAIN, PRUNE, PUG, WALNUT. Enthusiast: BUFF,
-FAN, LOVER, NUT. Muscular: BUILT, JACKED, RIPPED, SWOLE. & Guessed PRUNE with make-shorter words three times and lost. &
-PRUNE also means ``cut back'', but here it is a wrinkly thing. The board also hides NUT inside WALNUT
-and offers BUFF beside the muscle words (the greedy player fell for that one). \\
+1 Feb 2024 & Make shorter: \pw{clip}, \pw{cut}, \pw{pare}, \pw{trim}. Wrinkly things: \pw{brain}, \pw{prune}, \pw{pug}, \pw{walnut}. Enthusiast: \pw{buff},
+\pw{fan}, \pw{lover}, \pw{nut}. Muscular: \pw{built}, \pw{jacked}, \pw{ripped}, \pw{swole}. & Guessed \pw{prune} with make-shorter words three times and lost. &
+\pw{prune} also means ``cut back'', but here it is a wrinkly thing. The board also hides \pw{nut} inside \pw{walnut}
+and offers \pw{buff} beside the muscle words (the greedy player fell for that one). \\
 \addlinespace
-4 Jun 2024 & Wizard costume: BEARD, HAT, ROBE, STAFF. C-\blank: CLEF, SECTION, SPAN, SUITE. On a ship: BRIDGE,
-DECK, HATCH, KEEL. Take home, as income: CLEAR, EARN, MAKE, NET. & Put SPAN with ship parts, STAFF with
-C-\blank\ words and NET with the wizard costume. & Words with two senses were used in the wrong one.
-SPAN can mean a bridge span, and STAFF a musical staff beside CLEF. \\
+4 Jun 2024 & Wizard costume: \pw{beard}, \pw{hat}, \pw{robe}, \pw{staff}. \pw{c}-\blank: \pw{clef}, \pw{section}, \pw{span}, \pw{suite}. On a ship: \pw{bridge},
+\pw{deck}, \pw{hatch}, \pw{keel}. Take home, as income: \pw{clear}, \pw{earn}, \pw{make}, \pw{net}. & Put \pw{span} with ship parts, \pw{staff} with
+\pw{c}-\blank\ words and \pw{net} with the wizard costume. & Words with two senses were used in the wrong one.
+\pw{span} can mean a bridge span, and \pw{staff} a musical staff beside \pw{clef}. \\
 \bottomrule
 \end{tabularx}
 }
@@ -356,26 +357,28 @@ game logs.
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=\textwidth]{fig_taxonomy}
-\caption{Four kinds of misdirection, one real example of each from the best-guess player's development games.}
+\includegraphics{fig_taxonomy}
+\caption{Four kinds of misdirection, one real example of each from the best-guess player's development games.
+Each panel shows one guess and the two real groups its words came from. Tile colour is a word's real group; the
+dot is the game's answer (amber: one away; red: wrong).}
 \label{fig:taxonomy}
 \end{figure}
 
 \begin{enumerate}
 \item \textbf{Double meaning.} A word has two senses: its everyday sense fits one group and the puzzle uses the
-other. PRUNE fits ``make shorter'' but belongs with the wrinkly things. SPAN and STAFF on the 4 Jun 2024 board are the
+other. \pw{prune} fits ``make shorter'' but belongs with the wrinkly things. \pw{span} and \pw{staff} on the 4 Jun 2024 board are the
 same kind.
 \item \textbf{Wordplay in disguise.} The word's real group depends on its letters, its sound or a missing word,
-so its meaning points somewhere else. LEGEND sits naturally beside GLYPH, ICON and SYMBOL, but its real group is
-words that begin with a body part (HANDSOME, HIPPO, LIPID, LEGEND). SHOE and HORSE\blank\ (Figure~\ref{fig:shoe})
+so its meaning points somewhere else. \pw{legend} sits naturally beside \pw{glyph}, \pw{icon} and \pw{symbol}, but its real group is
+words that begin with a body part (\pw{handsome}, \pw{hippo}, \pw{lipid}, \pw{legend}). \pw{shoe} and \pw{horse}\blank\ (Figure~\ref{fig:shoe})
 are another case.
-\item \textbf{Phantom group.} Four words that look like a group but come from two or more real groups. BACK,
-BREAST, CHEST and TRUNK look like upper-body words, but they are two swimming-stroke starts and two storage
-containers. The editor builds these on purpose. She once dropped a real group (COOK, KNIGHT, MILLER, SUMMONER, all
-Canterbury Tales pilgrims) and replaced it with CORONA, FLARE, LIGHT and RADIATION, ``to preserve the `Beer
+\item \textbf{Phantom group.} Four words that look like a group but come from two or more real groups. \pw{back},
+\pw{breast}, \pw{chest} and \pw{trunk} look like upper-body words, but they are two swimming-stroke starts and two storage
+containers. The editor builds these on purpose. She once dropped a real group (\pw{cook}, \pw{knight}, \pw{miller}, \pw{summoner}, all
+Canterbury Tales pilgrims) and replaced it with \pw{corona}, \pw{flare}, \pw{light} and \pw{radiation}, ``to preserve the `Beer
 Brands' fake category'' \cite{parade}.
-\item \textbf{Weak link.} A real group whose last member fits only in an unusual sense. FLIGHT completes ``flavor
-assortment'' only as a flight of beers; the player tried three other words in its place and never FLIGHT.
+\item \textbf{Weak link.} A real group whose last member fits only in an unusual sense. \pw{flight} completes ``flavor
+assortment'' only as a flight of beers; the player tried three other words in its place and never \pw{flight}.
 \end{enumerate}
 
 \paragraph{How often.} Of the player's 350 wrong guesses, 186 were one away. That is the shape of kinds 1, 2
@@ -386,10 +389,10 @@ more likely than not to be real. In the one-away guesses, the out-of-place word 
 out of 186 (42\%); an even spread over the four groups would give 25\%.
 
 \paragraph{How the kinds meet the two hurdles.} On all four decoy boards in Figures~\ref{fig:shoe}
-and~\ref{fig:taxonomy} (SHOE, PRUNE, LEGEND, BACK and BREAST), the misplaced word's real group was purple and was
+and~\ref{fig:taxonomy} (\pw{shoe}, \pw{prune}, \pw{legend}, \pw{back} and \pw{breast}), the misplaced word's real group was purple and was
 never suggested. Nothing offered the word a better home, so a decoy was easy to believe: the first hurdle feeds
 the second. The weak link is the reverse case. ``Flavor assortment'' was suggested but scored below decoys, and
-two of the three words tried in FLIGHT's place came from the sitcom group, which was never suggested.
+two of the three words tried in \pw{flight}'s place came from the sitcom group, which was never suggested.
 
 \subsection{The Decoys Are Deliberate: Control Boards}
 
@@ -407,8 +410,8 @@ The deliberate decoys cost about 16 points of wins (Figure~\ref{fig:control}); o
 solved per game rose from 1.55 to 2.18. They hurt suggesting as well as ranking. This repeats,
 inside our system, the Only Connect finding of Naeini et al.\ \cite{naeini}.
 
-\paragraph{Example: the same group, with and without decoys.} The purple group \blank\ BOYS (BAD, BEACH, HARDY,
-PET SHOP) comes from the 8 Sep 2024 puzzle. On its real board, beside cake-recipe verbs, heartbeat verbs and
+\paragraph{Example: the same group, with and without decoys.} The purple group \blank\ \pw{boys} (\pw{bad}, \pw{beach}, \pw{hardy},
+\pw{pet shop}) comes from the 8 Sep 2024 puzzle. On its real board, beside cake-recipe verbs, heartbeat verbs and
 church titles, the 8B model never suggested it in 6 attempts. On a control board beside granola ingredients, ``be
 adjacent to'' and NFL team members, the same model and attempts suggested it once
 (Figure~\ref{fig:boys}). In all, 22 purple groups were suggested on a control board but never on their real
@@ -416,9 +419,9 @@ board.
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=\textwidth]{fig_control_boys}
+\includegraphics{fig_control_boys}
 \caption{The same purple group on its real board and on a control board. The 8B model's 6 attempts never
-suggested \blank\ BOYS on the real board and suggested it once on the control board.}
+suggested \blank\ \pw{boys} on the real board and suggested it once on the control board.}
 \label{fig:boys}
 \end{figure}
 
@@ -450,11 +453,11 @@ Re-asking on remaining words & During play & Held-out: $+4.6$ \rng{+0.6}{+8.6} f
 \end{xltabular}
 }
 
-\paragraph{Example: a group only code found (31 Jan 2024).} \blank\ PIT (BARBECUE, ORCHESTRA, SNAKE, TAR) was
+\paragraph{Example: a group only code found (31 Jan 2024).} \blank\ \pw{pit} (\pw{barbecue}, \pw{orchestra}, \pw{snake}, \pw{tar}) was
 never suggested in 36 attempts by the 8B model, but the compound-word code found it by checking which words form
-a known phrase with PIT. The board also offers a decoy for it: BAND (booked for a wedding) can be read as fitting beside ORCHESTRA, and both players guessed them
+a known phrase with \pw{pit}. The board also offers a decoy for it: \pw{band} (booked for a wedding) can be read as fitting beside \pw{orchestra}, and both players guessed them
 together. Code found 9 real development groups that the model never suggested in 36 attempts: eight compound-word
-groups such as \blank\ TABLE, \blank STICK and COPY\blank, and one anagram group.
+groups such as \blank\ \pw{table}, \blank \pw{stick} and \pw{copy}\blank, and one anagram group.
 
 \subsection{Candidate Improvements Screened on Development Puzzles}
 
@@ -567,7 +570,7 @@ could clear the hurdles that stop ours, each tied to our own evidence. None is t
 
 \paragraph{Knowledge: more real groups get suggested.} Many purple groups can only be found by someone who already
 knows the link. Sorting the purple-group titles of our 300 training puzzles with simple rules, 33\% are
-fill-in-the-blank groups (such as HORSE\blank\ or \blank\ BOYS), 13\% hidden words, 12\% letter edits, 8\% double
+fill-in-the-blank groups (such as \pw{horse}\blank\ or \blank\ \pw{boys}), 13\% hidden words, 12\% letter edits, 8\% double
 meanings and 7\% sound-alikes. The remaining 28\% match none of these rules, and most of them need specific
 knowledge, such as Tom Hanks movies, Britpop bands or things seen in \emph{The Shining}. A fill-in-the-blank group
 is a set phrase that the solver must recall from four of its completions, and our 8B model mostly could not: 30 of
@@ -606,7 +609,7 @@ Nothing in this subsection has been built or run. It states what solving a board
 not do, in the terms of Equations~\eqref{eq:prior} and~\eqref{eq:posterior}, and how we would test it.
 
 \paragraph{The puzzle as the editor builds it.} The editor chooses four category labels
-$\lambda = (\ell_1, \dots, \ell_4)$, such as ``summer gear'' or ``HORSE\blank'', picks four members of each, and
+$\lambda = (\ell_1, \dots, \ell_4)$, such as ``summer gear'' or ``\pw{horse}\blank'', picks four members of each, and
 checks that the board has only one solution. For a label $\ell$, let $F(\ell) \subseteq B$ be the board words it
 could describe and $P(w \mid \ell)$ how typical a member $w$ is. An \emph{explanation} of the board is a choice of
 four labels together with a partition $\pi = (g_1, \dots, g_4)$ such that $g_i \subseteq F(\ell_i)$: every word is
@@ -626,13 +629,13 @@ solution is the explanation under which the board is least surprising:
 structures.
 \begin{itemize}
 \item \textbf{An over-full label}, $|F(\ell')| \ge 5$. One of its words belongs to a different true label. Double
-meaning (PRUNE) and wordplay in disguise (LEGEND, SHOE) are the two ways this happens: the true label uses
+meaning (\pw{prune}) and wordplay in disguise (\pw{legend}, \pw{shoe}) are the two ways this happens: the true label uses
 another sense of the word, or its spelling or sound.
 \item \textbf{A phantom label}, $|F(\ell')| = 4$. Its four words fit it well, but the other twelve,
-$B \setminus F(\ell')$, cannot be explained by three labels. Size does not give it away: BACK, BREAST, CHEST and
-TRUNK fit ``upper body'' as well as a real group fits its label, and the editor's ``Beer Brands'' was built the
+$B \setminus F(\ell')$, cannot be explained by three labels. Size does not give it away: \pw{back}, \pw{breast}, \pw{chest} and
+\pw{trunk} fit ``upper body'' as well as a real group fits its label, and the editor's ``Beer Brands'' was built the
 same way. Only the rest of the board rules it out.
-\item \textbf{A weak link:} a true label with a member $w$ for which $P(w \mid \ell)$ is small (FLIGHT in ``flavor
+\item \textbf{A weak link:} a true label with a member $w$ for which $P(w \mid \ell)$ is small (\pw{flight} in ``flavor
 assortment''), so the true explanation looks worse locally than a decoy.
 \end{itemize}
 In every case, the evidence that separates the solution from the decoy lies outside the decoy group: it is whether
@@ -658,8 +661,8 @@ a label that barely fits it. The ``aha'' is the moment a single new label raises
 \label{eq:aha}
 \end{equation}
 The jump is large because the gain is not local. On the 6 Apr 2024 board (Figure~\ref{fig:shoe}), without
-HORSE\blank\ every complete explanation must either keep SHOE in summer gear, leaving one summer word with no home,
-or leave FLY, POWER, RADISH and SHOE without a common label. Adding HORSE\blank\ explains those four words at once
+\pw{horse}\blank\ every complete explanation must either keep \pw{shoe} in summer gear, leaving one summer word with no home,
+or leave \pw{fly}, \pw{power}, \pw{radish} and \pw{shoe} without a common label. Adding \pw{horse}\blank\ explains those four words at once
 and returns the displaced summer word to its group: five words are better explained after one step
 (Figure~\ref{fig:aha}). Because the
 editor makes the solution unique, the same step collapses the uncertainty. Before it, the probability is spread
@@ -668,10 +671,10 @@ $P(\lambda, \pi \mid B, L \cup \{\ell^\star\})$ is far below that of $P(\lambda,
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=\textwidth]{fig_aha}
+\includegraphics{fig_aha}
 \caption{The ``aha'' on the 6 Apr 2024 board (an illustration of Equation~\eqref{eq:aha}, not output of our
-system). Without the label HORSE\blank, any complete explanation leaves four words with no shared label. Adding
-that one label explains them and moves HAT back to summer gear.}
+system). Without the label \pw{horse}\blank, any complete explanation leaves four words with no shared label. Adding
+that one label explains them and moves \pw{hat} back to summer gear. Green dots mark rows that one label explains.}
 \label{fig:aha}
 \end{figure}
 
@@ -682,7 +685,7 @@ label. Every group that was not suggested gets the same floor $\varepsilon$, so 
 guess and $\Delta$ can never be realised. In Peirce's terms, our system selects among hypotheses but generates
 them only once, before any evidence arrives. The surprising fact that should prompt a new hypothesis, a ``one
 away'' that no candidate group explains, never reaches the suggesters. The 6 Apr 2024 game shows this. After three ``one away'' answers, the
-player had swapped out a different summer word each time, but HORSE\blank\ was never among its candidates, so the
+player had swapped out a different summer word each time, but \pw{horse}\blank\ was never among its candidates, so the
 explanation that resolves the conflict was never available. The perfect-suggesting test of
 Section~\ref{sec:hurdles} supplies the missing labels for free, and is worth $+23$ points.
 
@@ -696,7 +699,7 @@ that feedback has shown are misplaced: after a ``one away'', exactly one of the 
 elsewhere.
 \item \textbf{Generate targeted labels.} Ask the model what links the conflict words, and run string operations
 on them (compounds, hidden words, sound-alikes). This is a much narrower question than ``find four groups in
-these 16 words''. For the board above it is ``what links SHOE, FLY, POWER and RADISH?''.
+these 16 words''. For the board above it is ``what links \pw{shoe}, \pw{fly}, \pw{power} and \pw{radish}?''.
 \item \textbf{Accept or reject.} Keep a new label if $\Delta$ exceeds a threshold, then update the beliefs and
 continue.
 \end{enumerate}
