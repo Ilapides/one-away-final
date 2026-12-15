@@ -1,7 +1,7 @@
 # One Away
 
 **Where the difficulty lies in NYT Connections, and which kind of AI handles each part.**
-Isaac Lapides and Riya. CSCI 49394, Foundations and Practice of Modern AI Systems (Prof. Anita Raja), Hunter
+Isaac Lapides and Riya Ahmed. CSCI 49394, Foundations and Practice of Modern AI Systems (Prof. Anita Raja), Hunter
 College, Fall 2026.
 
 Connections shows 16 words that form four hidden groups of four; a player may make four mistakes. We split the
