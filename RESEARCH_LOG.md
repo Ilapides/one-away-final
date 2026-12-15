@@ -145,9 +145,20 @@ out-of-place word came from the purple group 79 times out of 186 (42%; an even s
 these we describe four kinds of misdirection: double meaning, wordplay in disguise, phantom group and weak
 link (report section 5.4).
 
+## 15 December 2026: held-out test of the reasoning check
+
+**Method.** We wrote down and froze the analysis plan before any model call on the held-out puzzles
+(`experiments/07_heldout_reasoning_check/`): same baseline and settings as the development screen, best-guess
+wins as the primary measure, and a confirmed gain only if the lower end of the 95% interval is above zero.
+
+**Result.** No confirmed gain: best-guess −1.1 points [−3.4, +1.1], look-ahead −0.6 [−2.9, +1.7] on the 350
+held-out puzzles. The baseline replayed for this test matched the earlier held-out result exactly.
+
+**Decision.** C is not added to the system. It is the third development gain that did not hold up on held-out
+puzzles, after the second model and the 14B checker for the best-guess player.
+
 ## Next steps
 
-- **Held-out test of candidate C** (`experiments/07_heldout_reasoning_check/`): pending.
 - **Final test on 150 untouched puzzles** drawn from the unused 248: analysis plan drafted 7 December, not
   frozen; not run.
 - **Comparison with large API models,** promised in the proposal: not done.

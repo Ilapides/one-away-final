@@ -37,9 +37,10 @@ decoys raise best-guess wins from 21% to 37%.
 `RESEARCH_LOG.md` records what we ran, in order, what each result was and what we decided after it.
 The report (`report/report.pdf`) gives the full account.
 
-**Status.** Final: everything in the table above and in report sections 5.1 to 5.7. Pending: the held-out
-test of the reasoning check (section 5.8, `experiments/07_heldout_reasoning_check/`). Not run: the
-pre-registered final test on 150 untouched puzzles.
+**Status.** Final: everything in the table above and in report sections 5.1 to 5.8. The one candidate
+improvement that qualified on development puzzles (a reasoning-model check) gave no confirmed gain on the
+held-out puzzles (section 5.8, `experiments/07_heldout_reasoning_check/`). Not run: a final test on 150
+untouched puzzles.
 
 ## Layout
 

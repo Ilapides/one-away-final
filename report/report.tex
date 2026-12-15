@@ -215,7 +215,7 @@ Puzzle set & Size & Use \\
 Training & 120 & Fitting the scorer \\
 Development & 100 & Building and tuning; results here can flatter us \\
 Held-out (test + extra) & 350 & Checking changes on puzzles not used for tuning \\
-Final test & 150 & Never seen; reserved for a pre-registered test \\
+Final test & 150 & Never seen; held back for a final test that was not run \\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -243,8 +243,10 @@ Control boards & Rebuilds boards from groups of four different puzzles, so no wo
 \end{tabularx}
 \end{center}
 
-\paragraph{Pre-registration.} Before the final test, the hypotheses, conditions and decision rules are written
-down and frozen, so that the result cannot be chosen after looking.
+\paragraph{Pre-registration.} For the held-out test of the one candidate that qualified
+(Section~\ref{sec:heldoutC}), the hypothesis, conditions and decision rule were written down and frozen before
+any model call on those puzzles, so that the result could not be chosen after looking. A final test on the 150
+untouched puzzles was planned the same way but not run.
 
 \subsection{Model versus System}
 
@@ -467,12 +469,30 @@ E. Assume one group, split the other 12 words & $-3$ \rng{-7}{0} & $-1$ \rng{-5}
 }
 
 C is the only candidate whose range does not fall below zero. Its range touches zero and the set has 100
-puzzles, so it is a candidate for the held-out test, not evidence of a gain.
+puzzles, so it is a candidate for the held-out test (Section~\ref{sec:heldoutC}), not evidence of a gain.
 
-\subsection{Held-out Test of the Reasoning Check}
+\subsection{Held-out Test of the Reasoning Check}\label{sec:heldoutC}
 
-\todo{Candidate C and the baseline are to be run on the 350 held-out puzzles. Results go here, labelled with the
-conditions fixed in advance.}
+Before any model call on the 350 held-out puzzles, we wrote down and froze the plan: the same baseline (two
+models plus code wordplay), C's settings from the screen (two checks per puzzle, same prompt and model), best-guess
+wins as the primary measure, and the decision rule that C counts as a gain only if the lower end of its 95\%
+range is above zero. The reasoning model answered 699 of the 700 checks, in about 1 hour 50 minutes on the
+desktop GPU; 178 of the checked groups were real. The baseline replayed for this test matched the earlier
+held-out result exactly.
+
+\begin{center}
+\begin{tabular}{lrrl}
+\toprule
+Player & Baseline & With C & Change \\
+\midrule
+Best-guess (primary) & 32.3\% & 31.1\% & $-1.1$ \rng{-3.4}{+1.1} \\
+Look-ahead & 34.3\% & 33.7\% & $-0.6$ \rng{-2.9}{+1.7} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+C gave no confirmed gain. The $+3$ points on development puzzles did not hold up, and we do not add C to the
+system.
 
 % ---------------- Discussion ----------------
 \section{Discussion of Results: Strengths and Limitations}
@@ -509,8 +529,9 @@ for deliberate decoys (development puzzles).
 \item Suggesting and ranking limit everything downstream; the bookkeeping cannot recover a group that was never
 proposed.
 \item Small models cannot check their own groups; the reasoning model that can is slow.
-\item Some development gains did not replicate (the second model; the 14B checker gave $+5$ on development
-puzzles but $+0.3$ on the held-out set for the best-guess player, though $+3.7$ \rng{+1.1}{+6.6} for look-ahead).
+\item Three development gains did not replicate: the second model; the 14B checker, which gave $+5$ on
+development puzzles but $+0.3$ on the held-out set for the best-guess player (though $+3.7$ \rng{+1.1}{+6.6} for
+look-ahead); and the reasoning check, $+3$ on development puzzles and $-1.1$ on the held-out set.
 \item The checker's training coverage was widened after a first look at the 350 puzzles, so those puzzles are not
 fully clean for that component.
 \item We did not compare against large API models.
@@ -637,10 +658,10 @@ worked 6\% of the time.
 \item \textbf{A component's score is not the system's score (LO5, LO6).} Gradient-boosted trees ranked candidates better but
 won fewer games. More model attempts (6 to 18) raised the model's own recall from 40.5\% to 56\% but wins by only 4 points, because the new groups
 got few votes and were ranked low.
-\item \textbf{Results must be checked on puzzles not used for tuning (LO2, LO6).} Two development gains shrank on the
-held-out set: a second model ($+10$ to $+2.0$, within chance) and a 14B checker for the best-guess player ($+5$ to
-$+0.3$); the checker still helped the look-ahead player ($+3.7$ \rng{+1.1}{+6.6}). This is why the final test is
-pre-registered.
+\item \textbf{Results must be checked on puzzles not used for tuning (LO2, LO6).} Three development gains
+shrank or vanished on the held-out set: a second model ($+10$ to $+2.0$, within chance), a 14B checker for the
+best-guess player ($+5$ to $+0.3$) and the reasoning check ($+3$ to $-1.1$). The checker still helped the
+look-ahead player ($+3.7$ \rng{+1.1}{+6.6}). This is why we fixed the last held-out test in advance.
 \item \textbf{Robustness under adversarial inputs (LO7).} Connections boards are designed to mislead, and the control
 boards measured the cost at 16 points. People are misled by the same design \cite{merino}.
 \item \textbf{Bigger is not uniformly better (LO3).} Model size improved format-following and checking, but not
@@ -665,7 +686,7 @@ outside the repository, which is why the final repository was rebuilt cleanly.
 \begin{itemize}
 \item The comparison with large API models promised in the proposal.
 \item A live demo.
-\item The pre-registered test on the 150 final puzzles \todo{update status before submission}.
+\item A final test on the 150 untouched puzzles (planned, not run).
 \end{itemize}
 
 % ---------------- Tools ----------------

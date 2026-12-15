@@ -1,0 +1,48 @@
+{
+ "plan": "PLAN_C_heldout.md",
+ "n_puzzles": 350,
+ "checks": {
+  "jobs": 700,
+  "answered": 699,
+  "errors": 1,
+  "checked_groups_that_are_real": 178,
+  "gpu_seconds_sum_of_call_latencies": 26773.31454539299
+ },
+ "best-guess": {
+  "baseline": {
+   "win": 0.32285714285714284,
+   "groups_solved": 1.9885714285714287
+  },
+  "C": {
+   "win": 0.31142857142857144,
+   "groups_solved": 1.9828571428571429
+  },
+  "diff_C_minus_baseline": {
+   "diff": -0.011428571428571429,
+   "lo": -0.03428571428571429,
+   "hi": 0.011428571428571429
+  }
+ },
+ "look-ahead": {
+  "baseline": {
+   "win": 0.34285714285714286,
+   "groups_solved": 2.0
+  },
+  "C": {
+   "win": 0.33714285714285713,
+   "groups_solved": 1.9714285714285715
+  },
+  "diff_C_minus_baseline": {
+   "diff": -0.005714285714285714,
+   "lo": -0.02857142857142857,
+   "hi": 0.017142857142857144
+  }
+ },
+ "baseline_sanity": {
+  "mix_eval_best_guess": 0.32285714285714284,
+  "mix_eval_look_ahead": 0.34285714285714286,
+  "here_best_guess": 0.32285714285714284,
+  "here_look_ahead": 0.34285714285714286
+ },
+ "decision": "no confirmed gain"
+}
