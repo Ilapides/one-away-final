@@ -150,7 +150,7 @@ the puzzle, using small open models on one desktop GPU.
 \section{Approach}
 
 The system splits the work three ways: statistical components propose candidate groups, a learned scorer weighs
-them, and exact symbolic bookkeeping plays the game (Figure~\ref{fig:pipeline}). The three stages correspond to
+them, and exact probabilistic inference plays the game (Figure~\ref{fig:pipeline}). The three stages correspond to
 three kinds of inference: the suggesters generate hypotheses (abduction), the scorer learns from solved puzzles
 how often each kind of hypothesis turns out to be right (induction), and the tracker draws exact conclusions from
 the game's answers (deduction).
@@ -175,7 +175,7 @@ suggested it, word similarity, overlap with other candidates) into the probabili
 chose it over gradient-boosted trees because it won more games, and because the next stage needs calibrated
 probabilities (a predicted 70\% should be right about 70\% of the time).
 
-\paragraph{Play (symbolic, exact).} A belief tracker keeps probabilities over all 2,627,625 ways to split the 16
+\paragraph{Play (exact inference).} A belief tracker keeps probabilities over all 2,627,625 ways to split the 16
 words into four groups. Each answer from the game rules out every split that disagrees with it, and the rest are
 renormalised. Formally, let $\Pi$ be the set of partitions of the board $B$ into four groups of four, and let $p_g$
 be the scorer's probability for a candidate group $g$ (a small floor $\varepsilon$ for groups never suggested).
@@ -268,7 +268,7 @@ greedy player by $+9.4$ points \rng{+6.6}{+12.6}. A full rerun with fresh model 
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.9\textwidth]{fig_ladder}
+\includegraphics{fig_ladder}
 \caption{Wins on the 350 held-out puzzles. ``Model alone'' reads the game's feedback as text; the best
 combination uses two models, code wordplay and a 14B checker. The checker's training coverage was widened after
 a first look at these puzzles, so the top two bars are slightly optimistic.}
@@ -401,7 +401,7 @@ groups taken from four different puzzles: every group is real, but no word was p
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.72\textwidth]{fig_control}
+\includegraphics{fig_control}
 \caption{Real development puzzles against control boards built from the same groups (best-guess player).}
 \label{fig:control}
 \end{figure}
@@ -506,7 +506,7 @@ C gave no confirmed gain. The $+3$ points on development puzzles did not hold up
 system.
 
 % ---------------- Discussion ----------------
-\section{Discussion of Results: Strengths and Limitations}
+\section{Discussion of Results: Strengths and Limitations}\label{sec:discussion}
 
 \paragraph{Answers to the four questions.}
 \begin{enumerate}
@@ -537,6 +537,18 @@ Exact bookkeeping & Using feedback without error & Can only choose among groups 
 \end{tabularx}
 \end{center}
 
+\paragraph{How symbolic is the system?} Our proposal called the system an ``LLM--symbolic agent''. That is
+accurate only in a narrow sense. The play stage represents and updates beliefs symbolically: it lists every
+possible solution explicitly, treats each answer as a hard logical rule (a split that contradicts an answer is
+removed, not just made less likely), and the look-ahead player searches over possible answers as Mastermind
+solvers do \cite{knuth}. But the weights on those solutions are the scorer's learned probabilities, so the stage
+as a whole does exact probabilistic inference. It also reasons only about the rules of the game, never about what
+the words mean: it cannot propose a category such as \pw{horse}\blank\ or judge that a decoy's link is weaker
+than a real group's. That work stays with the statistical components. We expected the symbolic part to carry more
+of the puzzle's reasoning than it did: it is worth about 9 points of bookkeeping and lowers neither hurdle.
+Section~\ref{sec:future} describes where an explicit representation could do real puzzle reasoning: as a set of
+category labels that the solver adds to when the evidence calls for it.
+
 \paragraph{Strengths.}
 \begin{itemize}
 \item Reasoning about feedback is exact and inspectable.
@@ -557,7 +569,21 @@ proposed.
 development puzzles but $+0.3$ on the held-out set for the best-guess player (though $+3.7$ \rng{+1.1}{+6.6} for
 look-ahead); and the reasoning check, $+3$ on development puzzles and $-1.1$ on the held-out set.
 \item The checker's training coverage was widened after a first look at the 350 puzzles, so those puzzles are not
-fully clean for that component.
+fully clean for that component (Section~\ref{sec:differently}).
+\item The 14B models may have seen some held-out answers. Every puzzle postdates the 8B model's training data, but
+Qwen 2.5 was released in September 2024 and Qwen3 in April 2025, and 98 and 188 of the 350 held-out puzzles are
+older than those releases. Answers to every puzzle are posted online. We did not test the 14B models for
+memorisation, so gains that involve them (the second model and the checker) could partly be recall of published
+answers.
+\item Many settings were compared on the same 100 development puzzles, each with its own 95\% range and no
+correction for the number of comparisons. Some ranges will exclude zero by chance; the three development gains
+that did not replicate fit that pattern. Of the later improvements, only the held-out test of the reasoning
+check was fixed in advance.
+\item The four kinds of misdirection were assigned by us reading the boards, with no second reader and no measure
+of agreement. The counts of one-away and wrong guesses come straight from the logs; which kind a mistake belongs
+to is our judgement.
+\item We did not study the human side: we have no human players of our own (only published figures), and no test of
+a person and the system playing together, for example a person supplying a category the system missed.
 \item We did not compare against large API models.
 \end{itemize}
 
@@ -718,9 +744,11 @@ paired bootstrap, before any held-out test.
 Each lesson names the course learning outcome (LO) from the syllabus that it bears on.
 
 \begin{itemize}
-\item \textbf{Symbolic and statistical AI each have a place (LO4).} Let the model associate; do inference and
-letter-level wordplay in code. Exact bookkeeping added 9.4 points (12.9 in a fresh rerun); asking the model to repair a one-away guess
-worked 6\% of the time.
+\item \textbf{Symbolic and statistical AI each have a place, but the boundary decides what each can fix (LO4).}
+Let the model associate; do inference and letter-level wordplay in code. Exact bookkeeping added 9.4 points (12.9
+in a fresh rerun); asking the model to repair a one-away guess worked 6\% of the time. But our symbolic part
+reasons only about the game, so the puzzle's hard step, thinking of the right category, stayed statistical
+(Section~\ref{sec:discussion}).
 \item \textbf{A component's score is not the system's score (LO5, LO6).} Gradient-boosted trees ranked candidates better but
 won fewer games. More model attempts (6 to 18) raised the model's own recall from 40.5\% to 56\% but wins by only 4 points, because the new groups
 got few votes and were ranked low.
@@ -744,10 +772,36 @@ our tests could show which hurdle they lower.
 per word) and invalid groups.
 \item One desktop GPU limited how many configurations could run; a scheduling bug once stalled it for about 15
 minutes.
-\item Keeping development and held-out puzzles separate took discipline; one slip is noted under limitations.
-\item Working with several AI coding agents on one development server led to scattered branches and results
-outside the repository, which is why the final repository was rebuilt cleanly.
+\item Keeping development and held-out puzzles separate took discipline; the one leak is described below.
 \end{itemize}
+
+\paragraph{What we would do differently.}\label{sec:differently}
+\begin{enumerate}
+\item \textbf{We trusted development gains too early.} A second model gained 10 points on the 100 development
+puzzles and 2 on the held-out set; the 14B checker gained 5 and 0.3; the reasoning check 3 and $-1.1$. On 100
+puzzles our 95\% ranges were 7 to 16 points wide, so gains of this size need a held-out check before anything is
+built on them. Only from 7 December did we fix an inclusion rule before each screen. Relative gains also
+flattered us: belief tracking nearly doubled the win rate, yet the system still lost about four games in five.
+\item \textbf{One leak from the held-out puzzles.} The first version of the 14B checker gave the best-guess player
+$+0.3$ points on the 350 held-out puzzles. After seeing that, we widened the set of training-puzzle candidates the
+checker's scores were fitted on, and the widened version gave $+4.0$ on the same 350 puzzles. Nothing from those
+puzzles was used in fitting, but the decision to change the checker was made after looking at them, so the
+checker's gain and the best-combination wins that include it (34.6\% and 36.3\%) are somewhat optimistic. A
+final test on the 150 untouched puzzles, planned under rules fixed in advance, would settle it; we did not run it.
+\item \textbf{We reached for bigger models before fixing the front end.} The first held-out round (29 October)
+already showed that only 53\% of real groups, and 21\% of purple groups, were ever suggested. Our plan gave
+that two weeks and then moved on to larger models and an API comparison. The size sweep later showed that a 14B model suggests no
+more real groups than the 8B model (recall 38\% against 40.5\%), and the analysis that located and priced the
+two hurdles came only in December.
+\item \textbf{We built infrastructure for a project we did not have.} We self-hosted a development server where
+AI coding agents worked alongside us, including an unattended bot account. Its setup and repairs fill seven logs
+between 29 October and 3 November (setup scripts written for a different operating system, a broken agent
+installation, an unattended agent that could not run until its permissions were fixed), and agents working in
+parallel left branches and results outside the main repository. The final repository had to be rebuilt from
+those pieces, and the main results reproduced from a clean checkout. About a thousand puzzles and models that
+fit on one desktop GPU did not need the tooling of a production data pipeline: one repository, one results
+folder and one agent at a time would have cost less than the automation saved.
+\end{enumerate}
 
 \paragraph{Goals not achieved.}
 \begin{itemize}

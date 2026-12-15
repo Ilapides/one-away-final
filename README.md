@@ -12,7 +12,7 @@ job of solving it into three parts, so that each part can be measured on its own
    second model (Qwen 2.5 14B). About 145 candidate groups per puzzle.
 2. **Score** (learned): a calibrated logistic regression gives each candidate the probability that it is a
    real group.
-3. **Play** (symbolic, exact): a belief tracker over all 2,627,625 ways to split 16 words into four groups.
+3. **Play** (exact inference): a belief tracker over all 2,627,625 ways to split 16 words into four groups.
    Each answer from the game (correct, one away, wrong) rules out every split it contradicts. Three players
    choose guesses from these beliefs: greedy, best-guess and look-ahead.
 

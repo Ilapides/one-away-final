@@ -6,6 +6,9 @@ fig_board_*    example boards: 4x4 grid coloured by real group, guesses traced u
 fig_control    real vs control boards (results/04_control_boards/result.json)
 """
 import json
+import os
+import re
+import subprocess
 from pathlib import Path
 
 import matplotlib
@@ -15,18 +18,54 @@ from matplotlib.patches import Circle, FancyBboxPatch, FancyArrowPatch, Rectangl
 from matplotlib.font_manager import FontProperties
 from matplotlib.textpath import TextPath
 
+from matplotlib.texmanager import TexManager
+
 REPO = Path(__file__).resolve().parent.parent
 OUT = Path(__file__).with_name("figures")
 OUT.mkdir(exist_ok=True)
-plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 10})
+# All figure text is typeset by LaTeX in the report's own font (Latin Modern), so figures match the body text.
+# texstub/ holds an empty type1ec.sty: matplotlib asks for it, but lmodern makes it unnecessary.
+os.environ["TEXINPUTS"] = f"{Path(__file__).with_name('texstub')}:" + os.environ.get("TEXINPUTS", "")
+plt.rcParams.update({
+    "text.usetex": True, "font.family": "serif", "font.size": 9,
+    "text.latex.preamble": r"\usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage{textcomp}"
+                           r"\newcommand{\blank}{\rule[-0.2ex]{1.5em}{0.4pt}}",
+})
+
+
+def tex(s):
+    """Plain figure text to LaTeX: escape specials, draw blanks as a rule."""
+    s = s.replace("%", r"\%").replace("&", r"\&").replace("≈", r"$\approx$").replace("·", r"$\cdot$")
+    return s.replace("___", r"\blank{}").replace("  ", r"\quad ")
+
+
+def styled(s, bold=False, italic=False, sans=False):
+    s = tex(s)
+    if sans and bold:                  # tiles: Latin Modern Sans, semibold condensed (fits long words)
+        return r"{\sffamily\fontseries{sbc}\selectfont " + s + "}"
+    # puzzle words in labels: small capitals, as in the report's text
+    s = re.sub(r"(?<![\\A-Za-z])([A-Z]{2,})(?![a-z])", lambda m: r"\textsc{" + m.group(1).lower() + "}", s)
+    if bold:
+        s = r"\textbf{" + s + "}"
+    if italic:
+        s = r"\textit{" + s + "}"
+    if sans:
+        s = r"\textsf{" + s + "}"
+    return s
 GROUP_COLS = ["#F2D46B", "#9CC47A", "#8DB4E0", "#B88BD0"]  # easiest -> hardest
 INK, QUIET, ACCENT = "#222222", "#666666", "#C0392B"
 
 
+def _png(name):
+    """PNG preview from the PDF (matplotlib's own PNG output with LaTeX text needs dvipng, not installed)."""
+    subprocess.run(["pdftoppm", "-r", "220", "-png", "-singlefile", str(OUT / f"{name}.pdf"), str(OUT / name)],
+                   check=True)
+
+
 def save(fig, name):
-    for ext in ("pdf", "png"):
-        fig.savefig(OUT / f"{name}.{ext}", bbox_inches="tight", dpi=200)
+    fig.savefig(OUT / f"{name}.pdf", bbox_inches="tight")
     plt.close(fig)
+    _png(name)
 
 
 # ---------- puzzles ----------
@@ -46,20 +85,19 @@ def game(pid, pol):
 # All sizes are in inches and the figures are placed in the report at natural size, so text is the same size in
 # every board figure. Tile colour is always the word's real group (yellow easiest, purple hardest); nothing else
 # is encoded by colour except the small status dots (green correct, amber one away, red wrong).
-TW, TH, TG = 0.60, 0.29, 0.05          # tile width, tile height, gap between tiles
+TW, TH, TG = 0.64, 0.29, 0.05          # tile width, tile height, gap between tiles
 PW = 4 * TW + 3 * TG                   # panel width
 LAB = 0.20                             # label line above each row of tiles
 ROW = LAB + TH + 0.09                  # row pitch
 PGAP = 0.45                            # gap between side-by-side panels
-FS_TILE, FS_LAB, FS_TITLE, FS_NOTE = 7.4, 8.0, 9.5, 8.0
-LAB_INK = "#3D3D3D"
+FS_TILE, FS_LAB, FS_TITLE, FS_NOTE = 7.6, 8.5, 10.0, 8.5
+FS_DEF = 8.5                           # taxonomy definitions
+LAB_INK = "#333333"
 STATUS = {"correct": "#2E7D32", "one_away": "#E09B00", "wrong": "#C62828"}
 STATUS_WORD = {"correct": "correct", "one_away": "one away", "wrong": "wrong"}
-_BOLD = FontProperties(family="DejaVu Sans", weight="bold")
 
 
 M = 0.06                               # margin around every figure
-_REG = FontProperties(family="DejaVu Sans")
 OVERFLOW = []
 
 
@@ -69,13 +107,24 @@ def canvas(w, h):
     return fig, ax
 
 
-def text_w(s, size, bold=False):
-    return TextPath((0, 0), s, size=size, prop=_BOLD if bold else _REG).get_extents().width / 72
+_W = {}
 
 
-def check(s, size, maxw, bold=False):
-    if maxw and text_w(s, size, bold) > maxw + 1e-6:
-        OVERFLOW.append(f"{s!r} is {text_w(s, size, bold):.2f} in, limit {maxw:.2f}")
+def text_w(s, size, bold=False, italic=False, sans=False):
+    """Width in inches, measured by LaTeX itself on the same string the figure draws."""
+    key = (s, size, bold, italic, sans)
+    if key not in _W:
+        _W[key] = TexManager.get_text_width_height_descent(styled(s, bold, italic, sans), size)[0] / 72
+    return _W[key]
+
+
+def check(s, size, maxw, bold=False, italic=False):
+    if maxw and text_w(s, size, bold, italic) > maxw + 1e-6:
+        OVERFLOW.append(f"{s!r} is {text_w(s, size, bold, italic):.2f} in, limit {maxw:.2f}")
+
+
+def put(ax, x, y, s, size, color="#222222", bold=False, italic=False, sans=False, **kw):
+    ax.text(x, y, styled(s, bold, italic, sans), fontsize=size, color=color, **kw)
 
 
 def wrap(s, size, maxw):
@@ -91,14 +140,17 @@ def wrap(s, size, maxw):
 
 def save_exact(fig, name):
     """No tight bounding box: the figure size is the layout size, so fonts keep their point sizes."""
-    for ext in ("pdf", "png"):
-        fig.savefig(OUT / f"{name}.{ext}", dpi=220)
+    fig.savefig(OUT / f"{name}.pdf")
     plt.close(fig)
+    _png(name)
 
 
 def _fit(word, size, maxw):
-    while size > 5.6 and TextPath((0, 0), word, size=size, prop=_BOLD).get_extents().width / 72 > maxw:
-        size -= 0.2
+    w = text_w(word, size, bold=True, sans=True)
+    if w > maxw:
+        size = max(5.6, size * maxw / w * 0.98)
+        if text_w(word, size, bold=True, sans=True) > maxw:
+            OVERFLOW.append(f"tile {word!r} too wide at {size:.1f} pt")
     return size
 
 
@@ -109,16 +161,16 @@ def levels(pid):
 def tile(ax, x, y, word, level):
     ax.add_patch(FancyBboxPatch((x, y), TW, TH, boxstyle="round,pad=0,rounding_size=0.035", fc=GROUP_COLS[level],
                                 ec="none"))
-    ax.text(x + TW / 2, y + TH / 2, word, ha="center", va="center", fontsize=_fit(word, FS_TILE, TW - 0.08),
-            weight="bold", color=INK)
+    put(ax, x + TW / 2, y + TH / 2, word, _fit(word, FS_TILE, TW - 0.08), INK, bold=True, sans=True,
+        ha="center", va="center")
 
 
-def label(ax, x, y, text, status=None, color=LAB_INK, size=FS_LAB, maxw=PW, **kw):
+def label(ax, x, y, text, status=None, color=LAB_INK, size=FS_LAB, maxw=PW, italic=False):
     if status:
         ax.add_patch(Circle((x + 0.04, y), 0.033, color=STATUS[status], lw=0))
         x += 0.11; maxw -= 0.11
-    check(text, size, maxw)
-    ax.text(x, y, text, fontsize=size, color=color, va="center", **kw)
+    check(text, size, maxw, italic=italic)
+    put(ax, x, y, text, size, color, italic=italic, va="center")
 
 
 def row(ax, x, y, text, words, lv, status=None):
@@ -130,7 +182,7 @@ def row(ax, x, y, text, words, lv, status=None):
 
 def title(ax, x, y, text, size=FS_TITLE, maxw=PW):
     check(text, size, maxw, bold=True)
-    ax.text(x, y, text, fontsize=size, weight="bold", color=INK, va="center")
+    put(ax, x, y, text, size, INK, bold=True, va="center")
 
 
 def guess_rows(ax, x, y, hist, lv, notes=None):
@@ -208,14 +260,14 @@ def fig_taxonomy():
         lv = levels(pid)
         x, y = (i % 2) * (PW + PGAP), (i // 2) * (PH + 0.3)
         title(ax, x, y + 0.12, head)
-        if len(wrap(defn, 7.8, PW)) > 2:
+        if len(wrap(defn, FS_DEF, PW)) > 2:
             OVERFLOW.append(f"definition longer than two lines: {defn!r}")
-        for k, line in enumerate(wrap(defn, 7.8, PW)):
-            label(ax, x, y + 0.33 + k * 0.15, line, color=INK, size=7.8)
+        for k, line in enumerate(wrap(defn, FS_DEF, PW)):
+            label(ax, x, y + 0.33 + k * 0.155, line, color=INK, size=FS_DEF)
         row(ax, x, y + 0.62, f"{glab} · {STATUS_WORD[gst]}", gw, lv, gst)
         for k, (nm, ws) in enumerate(real):
             row(ax, x, y + 0.62 + (k + 1) * ROW, nm, ws, lv)
-        label(ax, x, y + 0.62 + 3 * ROW + 0.08, foot, color=LAB_INK, size=7.6, style="italic")
+        label(ax, x, y + 0.62 + 3 * ROW + 0.08, foot, color=LAB_INK, size=FS_NOTE, italic=True)
     save_exact(fig, "fig_taxonomy")
 
 
@@ -264,7 +316,7 @@ def fig_aha():
     ym = 0.31 + 1.5 * ROW + LAB
     ax.add_patch(FancyArrowPatch((PW + 0.14, ym + 0.12), (PW + gap - 0.14, ym + 0.12), arrowstyle="-|>",
                                  mutation_scale=16, lw=1.8, color=INK))
-    ax.text(PW + gap / 2, ym - 0.08, "Aha!", ha="center", va="center", fontsize=10.5, weight="bold", color=INK)
+    put(ax, PW + gap / 2, ym - 0.08, "Aha!", 11, INK, bold=True, ha="center", va="center")
     save_exact(fig, "fig_aha")
 
 
@@ -278,7 +330,7 @@ def fig_pipeline():
     stages = [
         ("Suggest", "statistical", "#2E7D73", ["Language models,", "word similarity,", "wordplay code"], "≈145 candidates"),
         ("Score", "learned", "#3F5AA8", ["Logistic regression", "on each candidate’s", "features"], "P(real) per group"),
-        ("Play", "symbolic, exact", "#37474F", ["Rules out every split", "that contradicts", "an answer"], "Picks the next guess"),
+        ("Play", "exact inference", "#37474F", ["Rules out every split", "that contradicts", "an answer"], "Picks the next guess"),
         ("Game", "the puzzle", "#8A6A3F", ["Answers each guess:", "correct, one away", "or wrong"], "Four mistakes max"),
     ]
     top, hh, bh = 0.0, 0.32, 2.12
@@ -287,14 +339,14 @@ def fig_pipeline():
                                     ec="#C3C8CF", lw=1.0))
         ax.add_patch(FancyBboxPatch((x, top), w, hh, boxstyle="round,pad=0,rounding_size=0.06", fc=col, ec="none"))
         ax.add_patch(Rectangle((x, top + hh - 0.08), w, 0.08, fc=col, ec="none"))
-        check(name, 9.5, w - 0.2, bold=True)
-        ax.text(x + w / 2, top + hh / 2, name, color="white", fontsize=9.5, weight="bold", va="center", ha="center")
-        ax.text(x + w / 2, top + hh + 0.15, kind, color=LAB_INK, fontsize=7.4, style="italic", va="center", ha="center")
+        check(name, 10, w - 0.2, bold=True)
+        put(ax, x + w / 2, top + hh / 2, name, 10, "white", bold=True, va="center", ha="center")
+        put(ax, x + w / 2, top + hh + 0.15, kind, 8.5, LAB_INK, italic=True, va="center", ha="center")
         for k, l in enumerate(lines):
-            check(l, 7.3, w - 0.14)
-            ax.text(x + w / 2, top + 1.36 + k * 0.155, l, ha="center", va="center", fontsize=7.3, color=INK)
-        check(out, 7.6, w - 0.1, bold=True)
-        ax.text(x + w / 2, top + 1.93, out, ha="center", va="center", fontsize=7.6, weight="bold", color=INK)
+            check(l, 8.5, w - 0.14)
+            put(ax, x + w / 2, top + 1.36 + k * 0.16, l, 8.5, INK, ha="center", va="center")
+        check(out, 8.5, w - 0.1, bold=True)
+        put(ax, x + w / 2, top + 1.93, out, 8.5, INK, bold=True, ha="center", va="center")
     cy = top + 0.93                                            # centre of the illustration band
     x0 = xs[0] + (w - (4 * 0.15 + 3 * 0.03)) / 2
     for r, cols in enumerate(([1, 1, 1, 3], [2, 2, 2, 2], [0, 3, 0, 0])):
@@ -304,9 +356,9 @@ def fig_pipeline():
     for r, v in enumerate((0.86, 0.41, 0.12)):
         y = cy - 0.19 + r * 0.19
         ax.add_patch(Rectangle((xs[1] + 0.2, y - 0.055), 0.7 * v, 0.11, fc="#B8C3E3", ec="none"))
-        ax.text(xs[1] + 0.2 + 0.7 * v + 0.05, y, f"{v:.2f}", fontsize=7, color=INK, va="center")
-    ax.text(xs[2] + w / 2, cy - 0.07, "2,627,625", ha="center", va="center", fontsize=12, weight="bold", color="#37474F")
-    ax.text(xs[2] + w / 2, cy + 0.17, "possible solutions", ha="center", va="center", fontsize=7.3, color=INK)
+        put(ax, xs[1] + 0.2 + 0.7 * v + 0.05, y, f"{v:.2f}", 8, INK, va="center")
+    put(ax, xs[2] + w / 2, cy - 0.07, "2,627,625", 13, "#37474F", bold=True, ha="center", va="center")
+    put(ax, xs[2] + w / 2, cy + 0.17, "possible solutions", 8.5, INK, ha="center", va="center")
     order = [2, 0, 3, 1, 1, 3, 0, 2, 0, 2, 1, 3, 3, 1, 2, 0]
     gx0 = xs[3] + (w - (4 * 0.15 + 3 * 0.03)) / 2
     for k, ci in enumerate(order):
@@ -320,8 +372,8 @@ def fig_pipeline():
                                  color="#555555"))
     ax.add_patch(FancyArrowPatch((xb, cy + 0.2), (xa, cy + 0.2), arrowstyle="-|>", mutation_scale=13, lw=1.4,
                                  color="#555555"))
-    ax.text((xa + xb) / 2, cy - 0.25, "guess", ha="center", va="center", fontsize=7.3, color=INK)
-    ax.text((xa + xb) / 2, cy + 0.33, "answer", ha="center", va="center", fontsize=7.3, color=INK)
+    put(ax, (xa + xb) / 2, cy - 0.25, "guess", 8.5, INK, ha="center", va="center")
+    put(ax, (xa + xb) / 2, cy + 0.33, "answer", 8.5, INK, ha="center", va="center")
     save_exact(fig, "fig_pipeline")
 
 
@@ -331,17 +383,16 @@ def fig_ladder():
     # results/01_model_vs_system/mix_eval.json "two models + wordplay + checker" (best combination 34.6 / 36.3).
     rows = [("Model alone", 6.0), ("System, greedy player", 11.1), ("System, best-guess player", 20.6),
             ("Best combination, best-guess", 34.6), ("Best combination, look-ahead", 36.3)]
-    fig, ax = plt.subplots(figsize=(7, 2.7))
+    fig, ax = plt.subplots(figsize=(5.6, 2.2))
     ys = range(len(rows))[::-1]
     cols = ["#B0B0B0", "#8DB4E0", "#4A7FC1", "#2E5C99", "#1F3F6E"]
     ax.barh(list(ys), [v for _, v in rows], color=cols, height=0.62)
     for y, (lab, v) in zip(ys, rows):
-        ax.text(v + 0.6, y, f"{v:g}%", va="center", fontsize=10, color=INK)
+        ax.text(v + 0.6, y, f"{v:.1f}\\%", va="center", fontsize=8.5, color=INK)
     ax.set_yticks(list(ys)); ax.set_yticklabels([r for r, _ in rows])
-    ax.set_xlim(0, 42); ax.set_xlabel("Wins on the 350 held-out puzzles (%)")
+    ax.set_xlim(0, 42); ax.set_xlabel(tex("Wins on the 350 held-out puzzles (%)"))
     for s in ("top", "right"):
         ax.spines[s].set_visible(False)
-    ax.set_title("The same 8B model wins 6% alone and 21% inside the system", loc="left", fontsize=11)
     save(fig, "fig_ladder")
 
 
@@ -349,20 +400,19 @@ def fig_ladder():
 def fig_control():
     r = json.loads((REPO / "results/04_control_boards/result.json").read_text())
     real, mix = r["real dev"], r["mixed"]
-    metrics = [("Wins, best-guess (%)", 100 * real["win"]["P2_map"], 100 * mix["win"]["P2_map"]),
-               ("Purple groups suggested (%)", 100 * real["recall_by_colour"][3], 100 * mix["recall_by_colour"][3])]
-    fig, ax = plt.subplots(figsize=(6, 2.6))
+    metrics = [(tex("Wins, best-guess (%)"), 100 * real["win"]["P2_map"], 100 * mix["win"]["P2_map"]),
+               (tex("Purple groups suggested (%)"), 100 * real["recall_by_colour"][3], 100 * mix["recall_by_colour"][3])]
+    fig, ax = plt.subplots(figsize=(4.6, 2.3))
     w = 0.36
     for i, (lab, a, b) in enumerate(metrics):
-        ax.bar(i - w / 2, a, w, color="#9AA5B1", label="Real puzzles" if i == 0 else None)
-        ax.bar(i + w / 2, b, w, color="#2E5C99", label="Control boards, same groups" if i == 0 else None)
-        ax.text(i - w / 2, a + 1, f"{a:.0f}", ha="center", fontsize=9.5)
-        ax.text(i + w / 2, b + 1, f"{b:.0f}", ha="center", fontsize=9.5)
+        ax.bar(i - w / 2, a, w, color="#9AA5B1", edgecolor="white", linewidth=1.5, label="Real puzzles" if i == 0 else None)
+        ax.bar(i + w / 2, b, w, color="#2E5C99", edgecolor="white", linewidth=1.5, label="Control boards, same groups" if i == 0 else None)
+        ax.text(i - w / 2, a + 1, f"{a:.0f}", ha="center", fontsize=8.5)
+        ax.text(i + w / 2, b + 1, f"{b:.0f}", ha="center", fontsize=8.5)
     ax.set_xticks(range(len(metrics))); ax.set_xticklabels([m[0] for m in metrics])
-    ax.set_ylim(0, 52); ax.legend(frameon=False, fontsize=9, loc="upper center", ncol=2)
+    ax.set_ylim(0, 52); ax.legend(frameon=False, fontsize=8.5, loc="upper center", ncol=2)
     for s in ("top", "right"):
         ax.spines[s].set_visible(False)
-    ax.set_title("Removing deliberate decoys: 100 development boards", loc="left", fontsize=11)
     save(fig, "fig_control")
 
 
@@ -377,5 +427,5 @@ if __name__ == "__main__":
     fig_taxonomy()
     fig_control_boys()
     fig_aha()
-    print("wrote", sorted(p.name for p in OUT.glob("*.png")))
+    print("wrote", sorted(p.name for p in OUT.glob("*.pdf")))
     print("text too wide:", OVERFLOW or "none")
