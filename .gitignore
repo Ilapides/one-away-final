@@ -1,6 +1,9 @@
 /cache
 /cache_replication
-/data/connections-data
+/data/connections-data/*
+!/data/connections-data/data/
+/data/connections-data/data/*
+!/data/connections-data/data/all_puzzles.jsonl
 /data/precomputed
 __pycache__/
 *.pyc

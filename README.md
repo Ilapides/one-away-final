@@ -16,9 +16,20 @@ job of solving it into three parts, so that each part can be measured on its own
    Each answer from the game (correct, one away, wrong) rules out every split it contradicts. Three players
    choose guesses from these beliefs: greedy, best-guess and look-ahead.
 
+## What this repository is
+
+This repository is a summary of the finished work, not a record of how the work was done. It holds the final
+code, the scripts and saved outputs behind each result in the report, and the report itself. The project was
+developed in a separate working repository over the semester, with many branches, exploratory runs, abandoned
+approaches and working notes; those are not included here. The commit history of this repository starts from
+that finished state, so it does not show when or in what order the work was done. `RESEARCH_LOG.md` is a
+condensed account of the main experiments and decisions in the order they happened, written from the working
+records; it is not a complete day-by-day log.
+
 ## Results
 
-Wins on the 350 held-out puzzles (not used for any tuning), with 95% bootstrap intervals in the report:
+Wins on the 350 held-out puzzles, with 95% bootstrap intervals in the report. One later change to the checker
+was influenced by results on these puzzles (report section 8.1), so the top two rows may be slightly optimistic.
 
 | Setting | Wins |
 |---|---|
@@ -37,8 +48,8 @@ decoys raise best-guess wins from 21% to 37%.
 `RESEARCH_LOG.md` records what we ran, in order, what each result was and what we decided after it.
 The report (`report/report.pdf`) gives the full account.
 
-**Status.** Final: everything in the table above and in report sections 5.1 to 5.8. The one candidate
-improvement that qualified on development puzzles (a reasoning-model check) gave no confirmed gain on the
+**Status.** Final: everything in the table above and in report sections 5.1 to 5.8. The candidate
+improvement we selected on development puzzles (a reasoning-model check) gave no confirmed gain on the
 held-out puzzles (section 5.8, `experiments/07_heldout_reasoning_check/`). Not run: a final test on 150
 untouched puzzles.
 
@@ -58,7 +69,7 @@ untouched puzzles.
 
 Puzzle sets (`splits/splits.json`): training 300 (120 used to fit the scorer), development 100, held-out 350
 (the "test" 200 and "extra" 150 of the split file), unused 248 (the final test is drawn from these), and 60
-puzzles from 2023 used only to check for memorisation.
+puzzles from 2023 used only to check for memorization.
 
 | Study | Report section |
 |---|---|
@@ -68,14 +79,12 @@ puzzles from 2023 used only to check for memorisation.
 | `04_control_boards` | 5.5 control boards without deliberate decoys |
 | `05_dimensions` | 5.6 model size, attempts, prompts, wordplay code, checker, re-asking, similarity model, scorer |
 | `06_candidate_improvements` | 5.7 screen of five candidate improvements on development puzzles |
-| `07_heldout_reasoning_check` | 5.8 held-out test of the one candidate that qualified |
+| `07_heldout_reasoning_check` | 5.8 held-out test of the candidate we selected |
 
 ## Reproduce
 
 ```bash
 python3.10 -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt
-git clone https://github.com/CSymes/connections-data data/connections-data
-git -C data/connections-data checkout 5554bd9606e423ce70bd0545f3e21d623631d86e
 python -m pytest tests -q
 python run_pilot.py precompute          # all 2,627,625 partitions, about 50 s
 ```
@@ -99,5 +108,8 @@ different numbers.
 | Candidate improvements | `cd experiments/06_candidate_improvements && python step1.py && python step3.py C E` |
 | Report figures | `python report/make_figs.py` |
 
-The puzzles are New York Times content, taken from a public archive that states no license; this repository
-is kept private for that reason.
+**Puzzles.** All 1,208 puzzles are included in `data/connections-data/data/all_puzzles.jsonl`, copied unchanged
+from [CSymes/connections-data](https://github.com/CSymes/connections-data) at commit `5554bd9` (2023-06-12 to
+2026-10-01). `data/SOURCE.json` gives the full commit and the file's SHA-256 hash. `splits/splits.json` says which
+puzzles are in each set. The puzzles are New York Times content, taken from a public archive that states no
+license; this repository is kept private for that reason.
